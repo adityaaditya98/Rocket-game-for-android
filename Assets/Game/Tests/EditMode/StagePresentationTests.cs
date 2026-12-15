@@ -27,6 +27,89 @@ namespace RocketGame.Tests
             Assert.That(entry.Thumbnail, Is.Not.Null, "The map preview sprite was not imported.");
         }
 
+        [TestCase("Stage01_DesertOutpost", 14, 0)]
+        [TestCase("Stage02_ArcticHarbor", 13, 1)]
+        [TestCase("Stage03_VolcanicCanyon", 14, 3)]
+        [TestCase("Stage04_MegapolisAtoll", 11, 2)]
+        public void GeneratedCourseHasACompleteRouteAndResetHazards(string stageId, int budget, int movers)
+        {
+            string path = $"Assets/Game/Levels/{stageId}/Prefabs/Generated_Environment.prefab";
+            var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+            Assert.That(prefab, Is.Not.Null);
+            StageWorld world = prefab.GetComponent<StageWorld>();
+            Assert.That(world.Hazards, Has.Length.EqualTo(movers));
+            Assert.That(world.GoldRoute.Length, Is.GreaterThan(8));
+            Assert.That(world.GoldRoute[^1], Is.EqualTo(world.Target.localPosition));
+            Assert.That(world.CashCore.GetComponentsInChildren<Collider>(), Is.Empty);
+            Transform course = world.transform.Find("Hard Cut V3 course");
+            int counted = 0;
+            foreach (Transform landmark in course)
+            {
+                if (landmark.GetComponentInChildren<Collider>(true) == null) continue;
+                if (stageId == "Stage04_MegapolisAtoll" && (landmark.name.StartsWith("Skyline cluster") ||
+                    landmark.GetComponent<CourseHazard>() != null)) continue;
+                if (stageId == "Stage02_ArcticHarbor" && landmark.GetComponent<CourseHazard>() != null) continue;
+                counted++;
+            }
+            Assert.That(counted, Is.EqualTo(budget));
+            foreach (CourseHazard hazard in world.Hazards)
+            {
+                Assert.That(hazard.Warning.activeSelf, Is.False);
+                Assert.That(hazard.Body.gameObject.activeSelf, Is.False);
+                Assert.That(hazard.Body.GetComponentsInChildren<Collider>(true), Is.Not.Empty);
+            }
+        }
+
+        [Test]
+        public void HazardTelegraphsForASecondAndResetsOnRetry()
+        {
+            var root = new GameObject("Test hazard");
+            try
+            {
+                CourseHazard hazard = root.AddComponent<CourseHazard>();
+                hazard.Warning = new GameObject("Cue");
+                hazard.Warning.transform.SetParent(root.transform);
+                hazard.Body = GameObject.CreatePrimitive(PrimitiveType.Cube).transform;
+                hazard.Body.SetParent(root.transform);
+                hazard.From = Vector3.left * 18;
+                hazard.To = Vector3.right * 18;
+                hazard.ResetRun();
+                hazard.Step(1.15f, 0);
+                Assert.That(hazard.Body.gameObject.activeSelf, Is.False, "A late arrival missed the warning.");
+                hazard.ResetRun();
+                hazard.Step(0, 0);
+                hazard.Step(.99f, 0);
+                Assert.That(hazard.Warning.activeSelf, Is.True);
+                Assert.That(hazard.Body.gameObject.activeSelf, Is.False);
+                hazard.Step(1.01f, 0);
+                Assert.That(hazard.Warning.activeSelf, Is.False);
+                Assert.That(hazard.Body.gameObject.activeSelf, Is.True);
+                hazard.ResetRun();
+                Assert.That(hazard.Body.gameObject.activeSelf, Is.False);
+                Assert.That(hazard.Body.localPosition, Is.EqualTo(hazard.From));
+            }
+            finally { Object.DestroyImmediate(root); }
+        }
+
+        [Test]
+        public void FastCourseSweepCanCollectTheCoreAndRetryRestoresIt()
+        {
+            var root = new GameObject("Test course");
+            try
+            {
+                StageWorld world = root.AddComponent<StageWorld>();
+                world.CashCore = new GameObject("Core").transform;
+                world.CashCore.SetParent(root.transform);
+                world.CollectCore(Vector3.back * 25, Vector3.forward * 25);
+                Assert.That(world.CoreCollected, Is.True);
+                Assert.That(world.CashCore.gameObject.activeSelf, Is.False);
+                world.ResetCourse();
+                Assert.That(world.CoreCollected, Is.False);
+                Assert.That(world.CashCore.gameObject.activeSelf, Is.True);
+            }
+            finally { Object.DestroyImmediate(root); }
+        }
+
         [TestCase("DuneRunner", "Ivory fuselage", -2.42f)]
         [TestCase("FrostPike", "Frost Pike hull", -2.40f)]
         [TestCase("CinderHauler", "Cinder Hauler hull", -2.45f)]

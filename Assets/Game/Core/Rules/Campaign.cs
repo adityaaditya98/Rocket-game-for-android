@@ -200,16 +200,18 @@ namespace RocketGame
         public double Multiplier { get; }
         public long Income { get; }
         public long Bonus { get; }
-        public long Total => Income + Bonus;
+        public long RiskBonus { get; }
+        public long Total => Income + Bonus + RiskBonus;
         public bool Victory { get; }
         public bool NewRecord { get; }
 
-        internal FlightResult(int distance, double multiplier, long income, long bonus, bool victory, bool record)
+        internal FlightResult(int distance, double multiplier, long income, long bonus, bool victory, bool record, long riskBonus)
         {
             Distance = distance;
             Multiplier = multiplier;
             Income = income;
             Bonus = bonus;
+            RiskBonus = riskBonus;
             Victory = victory;
             NewRecord = record;
         }
@@ -228,7 +230,7 @@ namespace RocketGame
             this.stage = stage;
         }
 
-        public FlightResult Finish(int meters, bool victory, float x = 0, float y = 0, float z = 0)
+        public FlightResult Finish(int meters, bool victory, float x = 0, float y = 0, float z = 0, bool cashCore = false)
         {
             if (result != null) return result;
             meters = Math.Max(0, meters);
@@ -254,7 +256,7 @@ namespace RocketGame
                 data.CompletedStages |= 1 << stage;
                 data.UnlockedStage = Math.Max(data.UnlockedStage, Math.Min(stage + 1, CampaignData.StageCount - 1));
             }
-            result = new FlightResult(meters, multiplier, income, bonus, victory, record);
+            result = new FlightResult(meters, multiplier, income, bonus, victory, record, victory && cashCore ? 50L * (stage + 1) : 0);
             data.Cash = CampaignData.Add(data.Cash, result.Total);
             data.LifetimeMeters = CampaignData.Add(data.LifetimeMeters, meters);
             data.Flights = CampaignData.AddOne(data.Flights);

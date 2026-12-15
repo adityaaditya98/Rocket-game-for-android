@@ -35,23 +35,20 @@ namespace RocketGame
                 art.Box("Painted apron stripe", world.Details, stage.LaunchPosition + new Vector3(36 - i * 14, -2.37f, 10),
                     new Vector3(7, 0.04f, 0.34f), ArcadeArt.Amber);
 
-            int segments = Mathf.CeilToInt(stage.Distance / 122f);
+            int segments = Mathf.CeilToInt(stage.Distance / 250f);
             for (int i = -1; i <= segments; i++)
             {
-                float z = i * 122 + Range(-26, 26);
+                float z = i * 250 + Range(-26, 26);
                 if (stage.Id == 3)
                 {
                     City(-126, z, i);
                     City(150, z + 30, i + 6);
-                    if (i > 0 && i % 9 == 0 && z < stage.Distance - 175) Bridge(z);
                 }
                 else
                 {
                     Cliff(-116 - Range(0, 23), z, Range(56, 82), Range(30, 90));
                     bool secondWall = stage.Id == 2 || i % 3 == 0;
                     if (secondWall) Cliff((stage.Id == 2 ? 114 : 187) + Range(0, 24), z + 18, Range(45, 72), Range(19, 73));
-                    if (i % (stage.Id == 0 ? 4 : 2) == 0 && i > 0 && z < stage.Distance - 150)
-                        Cliff((i % 4 == 0 ? 1 : -1) * Range(30, 54), z + 55, Range(7, 15), Range(6, 27));
                 }
                 if (i % 2 == 0)
                 {
@@ -68,9 +65,6 @@ namespace RocketGame
             }
 
             BuildLaunchShelter();
-            if (stage.Id == 2)
-                foreach (int offset in new[] { 265, 1250, 2460, 3530 })
-                    if (offset < stage.Distance - 180) BasaltArch(offset);
 
             world.Target = art.Group("Primary target", root, stage.TargetPosition).transform;
             if (stage.Id == 0) Ship(world.Target);
@@ -85,11 +79,14 @@ namespace RocketGame
                 part.transform.localRotation = Quaternion.Euler(Range(0, 80), Range(0, 360), Range(0, 80));
             }
             world.Debris.gameObject.SetActive(false);
+            HardCutCourse.Build(stage, world, art);
             ApplyPresentation(stage, world, shader);
 
             foreach (var renderer in root.GetComponentsInChildren<MeshRenderer>(true))
                 renderer.gameObject.isStatic = renderer.transform != world.Target &&
-                    !renderer.transform.IsChildOf(world.Target) && !renderer.transform.IsChildOf(world.Debris);
+                    !renderer.transform.IsChildOf(world.Target) && !renderer.transform.IsChildOf(world.Debris) &&
+                    renderer.GetComponentInParent<CourseHazard>(true) == null &&
+                    (world.CashCore == null || !renderer.transform.IsChildOf(world.CashCore));
 
             return world;
 
@@ -105,7 +102,6 @@ namespace RocketGame
                 Color color = Color.Lerp(stage.Terrain, stage.TerrainAccent, Range(0, .68f));
                 int shapeSeed = random.Next(1, int.MaxValue);
                 var rock = art.Ringed(name + " near", lodRoot, Vector3.zero, rings, 8, color, shapeSeed);
-                rock.AddComponent<MeshCollider>().sharedMesh = rock.GetComponent<MeshFilter>().sharedMesh;
                 if (radius < 22) return;
                 var distantRock = art.Ringed(name + " far", lodRoot, Vector3.zero,
                     new[] { rings[0], rings[2], rings[4] }, 5, color, shapeSeed);
@@ -153,17 +149,6 @@ namespace RocketGame
                 art.Box("Dish receiver", dish.transform, Vector3.up * 1.5f, new Vector3(.34f, 3, .34f), roof);
             }
 
-            void BasaltArch(float z)
-            {
-                foreach (int side in new[] { -1, 1 })
-                    Cliff(side * 55, z, 21, 59);
-                var span = art.Ringed("Basalt arch lintel", root, new Vector3(0, 63, z),
-                    new[] { new Vector2(-63, 2), new Vector2(-49, 12), new Vector2(39, 10), new Vector2(62, 2) },
-                    7, stage.TerrainAccent, random.Next(1, int.MaxValue));
-                span.transform.localRotation = Quaternion.Euler(0, 0, 90);
-                span.AddComponent<MeshCollider>().sharedMesh = span.GetComponent<MeshFilter>().sharedMesh;
-            }
-
             void Tower(float x, float z)
             {
                 var position = new Vector3(x, stage.LaunchPosition.y, z);
@@ -179,24 +164,17 @@ namespace RocketGame
 
             void City(float x, float z, int seed)
             {
-                art.Box("Offshore quay", root, new Vector3(x, 0, z), new Vector3(99, 13, 104), stage.Terrain, true);
+                art.Box("Offshore quay", root, new Vector3(x, 0, z), new Vector3(99, 13, 104), stage.Terrain);
                 for (int building = 0; building < 4; building++)
                 {
                     float height = 20 + Mathf.Abs(Mathf.Sin(seed * 4.1f + building)) * 75;
                     Vector3 center = new Vector3(x + (building % 2 == 0 ? -20 : 20), height * 0.5f, z + (building < 2 ? -23 : 22));
                     art.Box("Skyline building", root, center, new Vector3(23, height, 22),
-                        Color.Lerp(stage.Structure, stage.TerrainAccent, Range(0, .7f)), true);
+                        Color.Lerp(stage.Structure, stage.TerrainAccent, Range(0, .7f)));
                     for (int band = 1; band < 4; band++)
                         art.Box("Window ribbon", world.Details, center + new Vector3(0, height * (band * 0.18f - 0.35f), -11),
                             new Vector3(22, 1.1f, .18f), stage.Sky);
                 }
-            }
-
-            void Bridge(float z)
-            {
-                art.Box("Bridge span", root, new Vector3(0, 74, z), new Vector3(276, 6, 15), stage.Structure, true);
-                foreach (int side in new[] { -1, 1 })
-                    art.Box("Bridge pier", root, new Vector3(side * 60, 35, z), new Vector3(8, 77, 12), stage.Structure, true);
             }
 
             void Ship(Transform target)
@@ -264,7 +242,7 @@ namespace RocketGame
             if (stage.Id == 0)
             {
                 if (root.Find("Sandstone survey arch") == null) SurveyArch();
-                EnsureStageZeroObstacles();
+                if (root.Find(HardCutCourse.RootName) == null) EnsureStageZeroObstacles();
                 return;
             }
             if (world.Details.Find("Campaign landmarks") != null) return;

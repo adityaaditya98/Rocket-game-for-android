@@ -9,7 +9,7 @@ namespace RocketGame
         private readonly Texture2D texture;
         private readonly ParticleSystem[] fire = new ParticleSystem[3];
         private readonly ParticleSystem[] smoke = new ParticleSystem[3];
-        private readonly ParticleSystem dust, vapor, embers;
+        private readonly ParticleSystem dust, vapor, embers, launchSmoke;
         private int next;
 
         public FlightEffects(Transform parent, Shader shader)
@@ -36,6 +36,7 @@ namespace RocketGame
             dust = Create(parent, "Desert liftoff dust", false, 18, new Color(.85f, .63f, .43f, .55f), 1.9f, .43f, 3.8f);
             vapor = Create(parent, "Arctic launch vapor", false, 14, new Color(.80f, .94f, 1f, .58f), 2.05f, .52f, 4.3f);
             embers = Create(parent, "Volcanic ignition embers", false, 18, new Color(1f, .46f, .12f), .27f, .52f, 5.5f);
+            launchSmoke = Create(parent, "Volcanic launch smoke", false, 12, new Color(.23f, .19f, .18f, .58f), 1.5f, .8f, 4);
             for (int i = 0; i < fire.Length; i++)
             {
                 fire[i] = Create(parent, "Impact fire", false, 78, ArcadeArt.Amber, 3.1f, .68f, 27);
@@ -60,13 +61,24 @@ namespace RocketGame
                 3 => new Color(.35f, .73f, 1f),
                 _ => new Color(1f, .66f, .17f)
             };
+            Color plume = stage switch
+            {
+                1 => Color.white,
+                2 => new Color32(255, 243, 196, 255),
+                3 => new Color32(215, 243, 255, 255),
+                _ => new Color32(255, 209, 102, 255)
+            };
             main.startColor = cosmetic ? new ParticleSystem.MinMaxGradient(new Color(.22f, .88f, 1))
-                : stage == 3 ? new ParticleSystem.MinMaxGradient(tint, new Color(.87f, .96f, 1f))
-                : new ParticleSystem.MinMaxGradient(tint);
-            main.startSize = stage == 3 ? new ParticleSystem.MinMaxCurve(.37f, .94f)
-                : new ParticleSystem.MinMaxCurve(.65f, 1.82f);
+                : new ParticleSystem.MinMaxGradient(tint, plume);
+            main.startSize = stage switch
+            {
+                1 => new ParticleSystem.MinMaxCurve(.42f, 1.09f),
+                2 => new ParticleSystem.MinMaxCurve(.86f, 2.32f),
+                3 => new ParticleSystem.MinMaxCurve(.31f, .80f),
+                _ => new ParticleSystem.MinMaxCurve(.62f, 1.55f)
+            };
             var shape = effect.shape;
-            shape.angle = stage == 3 ? 6 : 12;
+            shape.angle = stage == 3 ? 4 : stage == 2 ? 17 : 10;
             shape.radius = stage == 3 ? .19f : .32f;
         }
 
@@ -79,6 +91,12 @@ namespace RocketGame
                 ? stage.LaunchPosition + new Vector3(0, -1.05f, -1.65f) : nozzlePosition;
             burst.Play();
             burst.Emit(Mathf.RoundToInt(burst.main.maxParticles * strength));
+            if (stage.Id == 2)
+            {
+                launchSmoke.transform.position = nozzlePosition;
+                launchSmoke.Play();
+                launchSmoke.Emit(Mathf.RoundToInt(launchSmoke.main.maxParticles * strength));
+            }
         }
 
         public void Burst(Vector3 position, bool victory, float strength)
@@ -101,6 +119,7 @@ namespace RocketGame
             dust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             vapor.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             embers.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            launchSmoke.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             foreach (ParticleSystem effect in fire) effect.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             foreach (ParticleSystem effect in smoke) effect.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
         }

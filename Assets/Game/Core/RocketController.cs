@@ -17,6 +17,7 @@ namespace RocketGame
 
         private Rigidbody body;
         private StageDefinition stage;
+        private StageWorld course;
         private FlightProgress progress;
         private int collisionMask;
         private float fuel, duration, elapsed, thrust, speed, yaw, pitch, turn, inputScale, pitchSign;
@@ -41,9 +42,10 @@ namespace RocketGame
             previous = point;
         }
 
-        public void Launch(StageDefinition definition, CampaignData data, int mask)
+        public void Launch(StageDefinition definition, CampaignData data, int mask, StageWorld world = null)
         {
             stage = definition;
+            course = world;
             yaw = 0;
             pitch = stage.LaunchPitch;
             Park(stage.LaunchPosition, Quaternion.Euler(-pitch, 0, 0));
@@ -89,7 +91,7 @@ namespace RocketGame
                 if (fuel == 0) FuelDepleted?.Invoke();
             }
 
-            if (elapsed > Mathf.Min(100, duration + 18) || position.y < -70 || position.y > 400 ||
+            if (elapsed > Mathf.Min(100, duration + stage.GlideSeconds) || position.y < -70 || position.y > 400 ||
                 Mathf.Abs(position.x) > 600 || position.z > stage.Distance + 280 || position.z < -230)
             {
                 Finish(null, position);
@@ -111,15 +113,17 @@ namespace RocketGame
             Vector3 acceleration = powered
                 ? heading * thrust - velocity * (thrust / Mathf.Max(1, speed))
                     + (heading * velocity.magnitude - velocity) * 2.2f
-                : Vector3.down * stage.Gravity - velocity * 0.21f + (heading * velocity.magnitude - velocity) * 0.48f;
+                : Vector3.down * stage.GlideGravity - velocity * stage.GlideDrag + (heading * velocity.magnitude - velocity) * 0.48f;
             Vector3 nextVelocity = Vector3.ClampMagnitude(velocity + acceleration * dt, speed * 1.08f);
             Vector3 travel = nextVelocity * dt;
+            if (course != null) course.StepHazards(elapsed, position.z, nextVelocity.z);
             if (travel.sqrMagnitude > 0.0001f &&
                 Physics.SphereCast(position, 0.72f, travel.normalized, out RaycastHit hit, travel.magnitude, collisionMask, QueryTriggerInteraction.Ignore))
             {
                 Finish(hit.collider, hit.point);
                 return;
             }
+            if (course != null) course.CollectCore(position, position + travel);
             body.linearVelocity = nextVelocity;
         }
 
