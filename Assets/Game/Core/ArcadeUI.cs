@@ -319,11 +319,12 @@ namespace RocketGame
             flight.gameObject.SetActive(true);
         }
 
-        public void FlightData(float remaining, float distance, float fuel, Vector3 target, Camera camera, bool passed = false)
+        public void FlightData(float remaining, float distance, float fuel, Vector3 target, Camera camera, bool passed = false, bool core = false)
         {
             if (passed) targetDistance.text = "PASSED";
             else targetDistance.SetText("{0:0} m", remaining);
-            traveled.SetText("{0:0} m", distance);
+            if (core) traveled.SetText("{0:0} m  •  CORE", distance);
+            else traveled.SetText("{0:0} m", distance);
             fuelFill.anchorMax = new Vector2(fuel, 1);
             Vector3 screenPoint = camera.WorldToScreenPoint(target);
             if (screenPoint.z <= 0) { marker.gameObject.SetActive(false); return; }
@@ -365,6 +366,7 @@ namespace RocketGame
             modalBack = game.ReturnToHangar;
             string summary = $"REWARDABLE     {result.Distance:N0}\u00A0m\nMULTIPLIER     ×{result.Multiplier:0.00}\nFLIGHT INCOME     ${result.Income:N0}";
             if (result.Bonus > 0) summary += $"\nCLEAR BONUS     ${result.Bonus:N0}";
+            if (result.RiskBonus > 0) summary += $"\nRISK ROUTE     ${result.RiskBonus:N0}";
             summary += $"\nTOTAL     ${result.Total:N0}";
             Label(card, summary, 46, .055f, .26f, .945f, .79f);
             if (result.NewRecord) Label(card, "NEW RECORD", 41, .08f, .19f, .92f, .29f).color = Gold;

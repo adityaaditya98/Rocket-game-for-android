@@ -19,6 +19,9 @@ namespace RocketGame
         public AudioClip AmbientLoop, VictoryCue;
         public Color Sky, LightColor, Water, Terrain, TerrainAccent, Structure;
         public Material Skybox;
+        public float GlideSeconds => Id switch { 0 => 23, 1 => 28, 2 => 37, _ => 45 };
+        public float GlideDrag => Id switch { 0 => .034f, 1 => .027f, 2 => .020f, _ => .012f };
+        public float GlideGravity => Gravity * .065f;
         public float HazeStart => Id switch { 0 => 155, 1 => 210, 2 => 245, _ => 315 };
         public float HazeEnd => Id switch { 0 => 1040, 1 => 2150, 2 => 2700, _ => 3450 };
         public Vector3 TargetPosition => new Vector3(0, TargetHeight, Distance);

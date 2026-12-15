@@ -17,6 +17,17 @@ The checked-in version is 6000.3.22f1. The package manifest specifies URP 17.3.0
 - Use **MAPS** to replay unlocked stages, **MISSIONS** to claim progress rewards, and **SHOP** to spend earned cash on cosmetics.
 - Failed flights pay for forward progress. The target yields a clear bonus and unlocks the next map.
 
+## Hard Cut V3
+
+The four maps are generated from the ordered obstacle layouts in `Assets/Game/Core/HardCutCourse.cs`. In Unity, **Rocket Game → Generate Stage Presentation** refreshes the scenes, environment and vehicle prefabs, materials and thumbnails. **Rocket Game → Capture Hard Cut Stage Previews** captures new 16:9 previews using the generated environments and rocket prefabs.
+
+- [Desert Outpost · Dune Runner](docs/previews/Stage01_DesertOutpost.png)
+- [Arctic Harbor · Frost Pike](docs/previews/Stage02_ArcticHarbor.png)
+- [Volcanic Canyon · Cinder Hauler](docs/previews/Stage03_VolcanicCanyon.png)
+- [Megapolis Atoll · Skyline Dart](docs/previews/Stage04_MegapolisAtoll.png)
+
+Follow the gold dots for the main route. Orange dashes mark an optional Cash Core route. A collected core pays $50 × the stage number when the rocket hits the target.
+
 ## Test and build
 
 Use **Rocket Game → Run Tests** or the Unity Test Runner. To run independent campaign checks, use `pwsh -File Tools/Test-Campaign.ps1`. To check C# syntax, use `pwsh -File Tools/Test-Syntax.ps1`.

@@ -104,7 +104,7 @@ namespace RocketGame
         {
             Color orange = new Color32(192, 76, 39, 255);
             Color dark = new Color32(54, 60, 57, 255);
-            Color body = skin ? new Color(0.70f, 0.84f, 0.87f) : Ivory;
+            Color body = BodyPaint(skin, new Color32(244, 235, 221, 255));
             float width = .86f + tier * .06f;
             const int sides = 8;
             const float tail = -2.42f;
@@ -148,6 +148,12 @@ namespace RocketGame
                 Axial("Reinforced collar", Vector3.zero, dark, sides,
                     new Vector2(.54f, width * 1.023f), new Vector2(.78f, width * 1.023f));
 
+            Box("Teal skimmer canopy", root, new Vector3(0, width * .94f, .67f), new Vector3(width * .76f, .29f, 1.09f),
+                new Color32(31, 111, 120, 255)).transform.localRotation = Quaternion.Euler(-8, 0, 0);
+            Box("Belly heat shield", root, new Vector3(0, -width * .88f, -.11f), new Vector3(width * 1.32f, .24f, 2.3f), dark);
+            foreach (int side in new[] { -1, 1 })
+                Box("Amber navigation light", root, new Vector3(side * width * .95f, .06f, -.24f),
+                    new Vector3(.17f, .16f, .36f), new Color32(255, 209, 102, 255));
             return NozzleAnchor(root, tail);
 
             void Axial(string name, Vector3 position, Color paint, int facets, params Vector2[] rings)
@@ -179,6 +185,14 @@ namespace RocketGame
             TailFins(root, "Swept ice fin", navy, 4, 45f,
                 new(width * .81f, .03f), new(1.53f + tier * .07f, -1.82f), new(1.27f, -2.02f), new(width * .72f, -1.79f));
             TierHardware(root, tier, width, navy, frost);
+            Box("Frost canopy", root, new Vector3(0, width * .96f, .66f), new Vector3(.48f, .21f, .86f), frost);
+            Axial(root, "Pitot probe", frost, 6, new(3.68f, .065f), new(4.34f, .031f));
+            foreach (int side in new[] { -1, 1 })
+                Box("Cryo skid", root, new Vector3(side * width * .66f, -width * .77f, -.11f),
+                    new Vector3(.12f, .15f, 2.52f), frost);
+            TailFins(root, "Cyan fin leading edge", frost, 4, 45f,
+                new(width * .84f, .03f), new(1.53f + tier * .07f, -1.82f),
+                new(1.42f + tier * .07f, -1.79f), new(width * .84f, -.12f));
             return NozzleAnchor(root, tail);
         }
 
@@ -190,10 +204,15 @@ namespace RocketGame
             const float tail = -2.45f;
             Axial(root, "Cinder Hauler hull", BodyPaint(skin, charcoal), 6, new(-1.97f, width * .81f),
                 new(-1.47f, width), new(1.25f, width), new(2.05f, width * .80f), new(2.29f, width * .58f));
+            Color hot = new Color32(255, 179, 71, 255);
+            Axial(root, "Copper heat shield nose", copper, 6, new(1.48f, width * .96f),
+                new(2.19f, width * .72f), new(2.46f, width * .41f));
+            Box("Amber vision slit", root, new Vector3(0, width * .80f, 1.87f), new Vector3(.83f, .19f, .35f), hot);
             for (int rib = 0; rib < 3; rib++)
             {
                 float z = -.89f + rib * .59f;
                 Axial(root, "Copper cooling rib", copper, 6, new(z, width * 1.02f), new(z + .19f, width * 1.07f));
+                Axial(root, "Glowing rib seam", hot, 6, new(z + .18f, width * 1.072f), new(z + .226f, width * 1.055f));
             }
             Axial(root, "Copper exhaust collar", copper, 6, new(tail, width * .68f), new(-2.17f, width * .72f),
                 new(-1.93f, width * .81f));
@@ -207,17 +226,27 @@ namespace RocketGame
         {
             Color graphite = new Color32(45, 53, 75, 255);
             Color teal = new Color32(40, 193, 182, 255);
-            float width = .66f + tier * .04f;
+            Color neon = new Color32(56, 240, 208, 255);
+            float width = .61f + tier * .04f;
             const float tail = -2.79f;
             Axial(root, "Skyline Dart hull", BodyPaint(skin, graphite), 6,
                 new(-2.46f, width * .72f), new(-1.48f, width), new(1.80f, width),
-                new(2.74f, width * .64f), new(3.68f, width * .07f));
+                new(2.87f, width * .64f), new(4.15f, width * .055f));
             Axial(root, "Teal intake shoulders", teal, 6, new(.79f, width * 1.022f), new(1.04f, width * 1.022f));
             Axial(root, "Teal shroud", teal, 6, new(tail, width * .59f), new(-2.57f, width * .65f), new(-2.42f, width * .73f));
             TailFins(root, "Teal forward blade", teal, 4, 45f,
                 new(width * .78f, .81f), new(1.62f + tier * .065f, -.76f), new(1.39f, -.87f), new(width * .72f, -.12f));
             TailFins(root, "Graphite aft blade", graphite, 4, 45f,
                 new(width * .75f, -.48f), new(2.10f + tier * .06f, -2.06f), new(1.77f, -2.30f), new(width * .64f, -1.95f));
+            Axial(root, "Ionic nozzle ring", neon, 6, new(tail, width * .62f), new(-2.69f, width * .65f));
+            Box("Low blue canopy", root, new Vector3(0, width * .89f, 1.03f), new Vector3(.48f, .18f, 1.04f), new Color32(85, 168, 202, 255));
+            foreach (int side in new[] { -1, 1 })
+            {
+                Box("Cyan pinstripe", root, new Vector3(side * width * .86f, width * .37f, -.12f),
+                    new Vector3(.065f, .075f, 3.14f), neon);
+                Box("Twin tail marker", root, new Vector3(side * width * .67f, width * .50f, -2.54f),
+                    new Vector3(.14f, .12f, .44f), neon);
+            }
             TierHardware(root, tier, width, graphite, teal);
             return NozzleAnchor(root, tail);
         }
@@ -258,12 +287,32 @@ namespace RocketGame
                 Axial(root, "Reinforced collar", trim, 6, new(-1.66f, width * 1.045f), new(-1.37f, width * 1.045f));
         }
 
-        public void Launcher(Transform root, int tier, bool arctic, bool skin)
+        public void Launcher(Transform root, int tier, bool arctic, bool skin) => Launcher(root, tier, arctic ? 1 : 0, skin);
+
+        public void Launcher(Transform root, int tier, int stageId, bool skin)
         {
-            Color paint = skin ? new Color(0.35f, 0.48f, 0.25f) : Teal;
+            bool arctic = stageId == 1;
+            Color trim = stageId switch
+            {
+                1 => new Color32(108, 225, 242, 255),
+                2 => new Color32(190, 112, 73, 255),
+                3 => new Color32(56, 240, 208, 255),
+                _ => new Color32(229, 178, 101, 255)
+            };
+            Color standard = stageId switch
+            {
+                1 => new Color32(61, 91, 130, 255),
+                2 => new Color32(65, 55, 59, 255),
+                3 => new Color32(45, 53, 75, 255),
+                _ => Teal
+            };
+            Color paint = skin ? new Color(0.35f, 0.48f, 0.25f) : standard;
+            foreach (int side in new[] { -1, 1 })
+                Box("Stage launcher livery", root, new Vector3(side * (tier == 2 ? 2.23f : 1.51f), -.7f, -.45f),
+                    new Vector3(.2f, .23f, 2.7f), trim);
             if (arctic || tier == 3)
             {
-                GameObject hull = Ringed("Submarine hull", root, new Vector3(0, arctic ? -2.40f : -1.3f, 0),
+                GameObject hull = Ringed("Submarine hull", root, new Vector3(0, arctic ? -2.40f : -4.20f, 0),
                     new[] { new Vector2(-8, 0.6f), new Vector2(-5, 2.5f), new Vector2(5, 2.5f), new Vector2(9, 0.3f) }, 12, paint);
                 hull.transform.localRotation = Quaternion.Euler(90, 0, 0);
                 if (arctic)
@@ -272,14 +321,20 @@ namespace RocketGame
                         Box("Open launch cradle", root, new Vector3(side * 1.45f, -1.04f, 0),
                             new Vector3(.65f, .65f, 4.2f), paint);
                 }
-                else Box("Silo frame", root, new Vector3(0, 0.2f, 0), new Vector3(3.8f, 0.9f, 4.8f), Teal);
+                else
+                    foreach (int side in new[] { -1, 1 })
+                        Box("Open silo guide", root, new Vector3(side * 1.8f, -1.32f, 0),
+                            new Vector3(.38f, .42f, 5.2f), trim);
             }
             else if (tier == 2)
             {
                 foreach (int x in new[] { -1, 1 })
                 foreach (int z in new[] { -1, 1 })
                     Box("Gantry leg", root, new Vector3(x * 2.1f, -1.8f, z * 2.3f), new Vector3(0.36f, 4.1f, 0.36f), paint);
-                Box("Gantry deck", root, Vector3.up * 0.2f, new Vector3(4.8f, 0.55f, 5.1f), Amber);
+                Box("Lower gantry deck", root, Vector3.down * 2.35f, new Vector3(4.8f, .42f, 5.1f), trim);
+                foreach (int side in new[] { -1, 1 })
+                    Box("Open gantry rail", root, new Vector3(side * 1.77f, -.75f, -.12f),
+                        new Vector3(.31f, .27f, 4.4f), trim).transform.localRotation = Quaternion.Euler(-18, 0, 0);
             }
             else
             {
@@ -296,7 +351,7 @@ namespace RocketGame
                         new[] { new Vector2(-0.28f, 0.65f), new Vector2(0.28f, 0.65f) }, 10, new Color(0.13f, 0.16f, 0.16f));
                     wheel.transform.localRotation = Quaternion.Euler(0, 0, 90);
                 }
-                GameObject rail = Box("Launch rail", root, new Vector3(0, 0.2f, 0.8f), new Vector3(1.8f, 0.32f, 4f), paint);
+                GameObject rail = Box("Launch rail", root, new Vector3(0, -.79f, .8f), new Vector3(1.6f, .27f, 4f), paint);
                 rail.transform.localRotation = Quaternion.Euler(-16, 0, 0);
             }
         }

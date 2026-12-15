@@ -68,3 +68,11 @@ Assert-Value 'twenty unique flight settlements' $campaign.Flights 20
 Assert-Value 'all four stage clears' $campaign.CompletedStages 15
 Assert-Value 'record survives twenty settlements' $campaign.Records[3].Meters 7000
 Assert-Value 'last failed flight retains its crash location after victory' $campaign.Records[3].Z 5600
+$coreRun = [RocketGame.FlightSettlement]::new($campaign, 3)
+$coreResult = $coreRun.Finish(7000, $true, 0, 0, 0, $true)
+Assert-Value 'risk route bonus' $coreResult.RiskBonus 200
+$cashAfterCore = $campaign.Cash
+[void] $coreRun.Finish(7000, $true, 0, 0, 0, $true)
+Assert-Value 'risk route bonus settles once' $campaign.Cash $cashAfterCore
+$crashWithCore = [RocketGame.FlightSettlement]::new($campaign, 3)
+Assert-Value 'risk route requires victory' ($crashWithCore.Finish(900, $false, 0, 0, 900, $true)).RiskBonus 0

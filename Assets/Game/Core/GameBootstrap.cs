@@ -29,7 +29,7 @@ namespace RocketGame
         private FlightEffects effects;
         private GameObject stageActors, launcher, model, recordFlag;
         private RocketController rocket;
-        private ParticleSystem exhaust;
+        private ParticleSystem exhaust, secondExhaust;
         private Rigidbody rocketBody;
         private Camera view;
         private Light sun;
@@ -122,6 +122,7 @@ namespace RocketGame
             Time.timeScale = 1;
             ui.Loading("LOADING " + Catalog.Stages[requestedStage].Name.ToUpperInvariant());
             audio.SetEngine(false);
+            if (secondExhaust != null) secondExhaust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             audio.SetStage(null);
             effects.Clear();
             if (recordFlag != null) recordFlag.SetActive(false);
@@ -170,6 +171,7 @@ namespace RocketGame
             rocket.Impacted += HandleImpact;
             rocket.FuelDepleted += HandleFuelDepleted;
             exhaust = effects.Exhaust(craft.transform);
+            secondExhaust = loader.Definition.Id == 3 ? effects.Exhaust(craft.transform) : null;
             BuildVisuals();
             if (recordFlag == null)
             {
@@ -187,6 +189,11 @@ namespace RocketGame
         {
             exhaust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             exhaust.transform.SetParent(rocket.transform, false);
+            if (secondExhaust != null)
+            {
+                secondExhaust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+                secondExhaust.transform.SetParent(rocket.transform, false);
+            }
             Remove(ref model);
             Remove(ref launcher);
             vehicleArt?.Dispose();
@@ -195,10 +202,17 @@ namespace RocketGame
             int tier = level >= 20 ? 3 : level >= 10 ? 2 : level >= 5 ? 1 : 0;
             StageDefinition stage = loader.Definition;
             launcher = art.Group("Launcher", stageActors.transform, stage.LaunchPosition + Vector3.down * .35f);
-            vehicleArt.Launcher(launcher.transform, tier, stage.Id == 1, (Data.EquippedCosmetics & 4) != 0);
+            vehicleArt.Launcher(launcher.transform, tier, stage.Id, (Data.EquippedCosmetics & 4) != 0);
             model = art.Group("Rocket visuals", rocket.transform);
             Transform nozzle = vehicleArt.Rocket(model.transform, tier, (Data.EquippedCosmetics & 1) != 0, stage.Id);
-            FlightEffects.AttachExhaust(exhaust, nozzle, stage.Id, (Data.EquippedCosmetics & 2) != 0);
+            bool exhaustSkin = (Data.EquippedCosmetics & 2) != 0;
+            FlightEffects.AttachExhaust(exhaust, nozzle, stage.Id, exhaustSkin);
+            if (secondExhaust != null)
+            {
+                FlightEffects.AttachExhaust(secondExhaust, nozzle, stage.Id, exhaustSkin);
+                exhaust.transform.localPosition = Vector3.left * .23f;
+                secondExhaust.transform.localPosition = Vector3.right * .23f;
+            }
             if (states.Current == GameState.Hangar) MeasureHangar();
         }
 
@@ -220,6 +234,7 @@ namespace RocketGame
             rocketBody.Sleep();
             exhaust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             audio.SetEngine(false);
+            if (secondExhaust != null) secondExhaust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             audio.SetStage(null);
             effects.Clear();
             loader.World.ResetTarget();
@@ -268,11 +283,17 @@ namespace RocketGame
             if (!states.Move(GameState.Powered)) return;
             ui.Countdown(0);
             unscaledFlightTime = 0;
-            rocket.Launch(loader.Definition, Data, 1);
+            rocket.Launch(loader.Definition, Data, 1, loader.World);
             effects.LaunchBurst(loader.Definition, exhaust.transform.position, quality.Emission);
             var emission = exhaust.emission;
-            emission.rateOverTime = 120 * quality.Emission;
+            emission.rateOverTime = (secondExhaust == null ? 120 : 60) * quality.Emission;
             exhaust.Play();
+            if (secondExhaust != null)
+            {
+                var secondEmission = secondExhaust.emission;
+                secondEmission.rateOverTime = emission.rateOverTime;
+                secondExhaust.Play();
+            }
             audio.SetEngine(true);
         }
 
@@ -281,6 +302,7 @@ namespace RocketGame
             if (!states.Move(GameState.Glide)) return;
             audio.SetEngine(false);
             exhaust.Stop();
+            if (secondExhaust != null) secondExhaust.Stop();
         }
 
         private void HandleImpact(Collider collider, Vector3 point)
@@ -289,7 +311,7 @@ namespace RocketGame
             if (!states.Move(victory ? GameState.Victory : GameState.Impact)) return;
             impactPoint = point;
             int distance = victory ? loader.Definition.Distance : rocket.RewardableMeters;
-            FlightResult reward = settlement.Finish(distance, victory, point.x, point.y, point.z);
+            FlightResult reward = settlement.Finish(distance, victory, point.x, point.y, point.z, loader.World.CoreCollected);
             Persist();
             rocket.gameObject.SetActive(false);
             audio.SetEngine(false);
@@ -456,7 +478,7 @@ namespace RocketGame
                 Vector3 target = loader.Definition.TargetPosition;
                 float remaining = Mathf.Max(0f, loader.Definition.Distance - rocket.Distance);
                 ui.FlightData(remaining, rocket.Distance, rocket.FuelFraction, target, view,
-                    rocket.Distance >= loader.Definition.Distance);
+                    rocket.Distance >= loader.Definition.Distance, loader.World.CoreCollected);
                 audio.SetSpeed(rocket.Velocity.magnitude);
             }
             if (unscaledFlightTime > 1) quality.RecordFrame(Time.unscaledDeltaTime);

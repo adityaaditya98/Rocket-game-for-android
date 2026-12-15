@@ -29,6 +29,20 @@ namespace RocketGame.Tests
         }
 
         [Test]
+        public void CashCoreSettlesOnlyOnVictoryAndOnlyOnce()
+        {
+            var data = new CampaignData { Cash = 0, Profit = 12 };
+            var crash = new FlightSettlement(data, 3).Finish(120, false, cashCore: true);
+            Assert.That(crash.RiskBonus, Is.Zero);
+            var run = new FlightSettlement(data, 3);
+            FlightResult result = run.Finish(7000, true, cashCore: true);
+            Assert.That(result.RiskBonus, Is.EqualTo(200));
+            Assert.That(run.Finish(7000, true), Is.SameAs(result));
+            Assert.That(data.Cash, Is.EqualTo(crash.Total + result.Total));
+            Assert.That(data.Records[3].Meters, Is.EqualTo(7000));
+        }
+
+        [Test]
         public void ARecordStoresTheImpactLocation()
         {
             var data = new CampaignData();

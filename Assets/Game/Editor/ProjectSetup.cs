@@ -136,18 +136,11 @@ namespace RocketGame.Editor
                     string generatedName = "Generated " + Names[i];
                     GameObject root = scene.GetRootGameObjects().FirstOrDefault(candidate =>
                         candidate.name == generatedName && candidate.TryGetComponent<StageWorld>(out _));
-                    if (root == null)
-                    {
-                        root = new GameObject(generatedName);
-                        SceneManager.MoveGameObjectToScene(root, scene);
-                        StageArt.Populate(config, root.transform, shader);
-                        PersistMeshes(root, folder);
-                    }
-                    else
-                    {
-                        StageArt.ApplyPresentation(config, root.GetComponent<StageWorld>(), shader);
-                        PersistMeshes(root, folder, "Presentation");
-                    }
+                    if (root != null) Object.DestroyImmediate(root);
+                    root = new GameObject(generatedName);
+                    SceneManager.MoveGameObjectToScene(root, scene);
+                    StageArt.Populate(config, root.transform, shader);
+                    PersistMeshes(root, folder, "HardCutV3");
                     PrefabUtility.SaveAsPrefabAsset(root, folder + "/Prefabs/Generated_Environment.prefab");
                     if (!EditorSceneManager.SaveScene(scene, ScenePath(i)))
                         throw new InvalidOperationException("Could not save " + ScenePath(i));
@@ -167,8 +160,10 @@ namespace RocketGame.Editor
             for (int tier = 0; tier < 4; tier++)
             {
                 for (int stage = 0; stage < rocketNames.Length; stage++)
+                {
                     Generate(rocketNames[stage] + "_" + (tier + 1), root => art.Rocket(root, tier, false, stage));
-                Generate("DuneRunner_Launcher_" + (tier + 1), root => art.Launcher(root, tier, false, false));
+                    Generate(rocketNames[stage] + "_Launcher_" + (tier + 1), root => art.Launcher(root, tier, stage, false));
+                }
                 Generate("Launcher_" + (tier + 1), root => art.Launcher(root, tier, false, false));
             }
             Generate("Launcher_Arctic", root => art.Launcher(root, 0, true, false));
@@ -568,8 +563,41 @@ namespace RocketGame.Editor
             }
         }
 
+        [MenuItem("Rocket Game/Capture Hard Cut Stage Previews")]
+        public static void CaptureStagePreviews()
+        {
+            if (SystemInfo.graphicsDeviceType == GraphicsDeviceType.Null)
+                throw new InvalidOperationException("A graphics device is required to capture stage previews.");
+            for (int stage = 0; stage < Ids.Length; stage++)
+                DrawThumbnail(Core + "/Thumbnails/" + Ids[stage] + ".png", stage);
+            AssetDatabase.SaveAssets();
+            Validate();
+        }
+
         private static void DrawThumbnail(string path, int stage)
         {
+            if (stage >= 0)
+            {
+                string[] names = { "DuneRunner", "FrostPike", "CinderHauler", "SkylineDart" };
+                if (SystemInfo.graphicsDeviceType != GraphicsDeviceType.Null)
+                {
+                    var definition = AssetDatabase.LoadAssetAtPath<StageDefinition>(ConfigPath(stage));
+                    string rocket = Core + "/Vehicles/Prefabs/" + names[stage] + "_4.prefab";
+                    string environment = Levels + "/" + Ids[stage] + "/Prefabs/Generated_Environment.prefab";
+                    byte[] image = HardCutPreview.Render(definition, environment, rocket);
+                    Directory.CreateDirectory("docs/previews");
+                    File.WriteAllBytes("docs/previews/" + Ids[stage] + ".png", image);
+                    File.WriteAllBytes(path, image);
+                    ImportThumbnail(path);
+                    return;
+                }
+                if (File.Exists("docs/previews/" + Ids[stage] + ".png"))
+                {
+                    File.Copy("docs/previews/" + Ids[stage] + ".png", path, true);
+                    ImportThumbnail(path);
+                    return;
+                }
+            }
             int width = stage < 0 ? 256 : 320, height = stage < 0 ? 256 : 160;
             var texture = new Texture2D(width, height, TextureFormat.RGB24, false);
             var (horizon, zenith) = StageArt.SkyGradient(stage);
@@ -593,9 +621,16 @@ namespace RocketGame.Editor
             texture.Apply();
             File.WriteAllBytes(path, texture.EncodeToPNG());
             Object.DestroyImmediate(texture);
+            if (stage >= 0) ImportThumbnail(path);
+            else AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceSynchronousImport);
+        }
+
+        private static void ImportThumbnail(string path)
+        {
             AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceSynchronousImport);
-            if (stage >= 0 && AssetImporter.GetAtPath(path) is TextureImporter import)
+            if (AssetImporter.GetAtPath(path) is TextureImporter import)
             {
+                import.maxTextureSize = 512;
                 import.textureType = TextureImporterType.Sprite;
                 import.spriteImportMode = SpriteImportMode.Single;
                 import.mipmapEnabled = false;
