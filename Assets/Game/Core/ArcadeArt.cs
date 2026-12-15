@@ -1,0 +1,318 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace RocketGame
+{
+    public sealed class ArcadeArt : IDisposable
+    {
+        private readonly Dictionary<Color, Material> materials = new Dictionary<Color, Material>();
+        private readonly List<Mesh> meshes = new List<Mesh>();
+        private readonly Shader shader;
+        public static readonly Color Ivory = new Color(0.93f, 0.88f, 0.72f);
+        public static readonly Color Teal = new Color(0.04f, 0.25f, 0.26f);
+        public static readonly Color Amber = new Color(1f, 0.55f, 0.05f);
+
+        public ArcadeArt(Shader shader) => this.shader = shader != null ? shader : Shader.Find("Universal Render Pipeline/Lit");
+
+        public GameObject Group(string name, Transform parent, Vector3 position = default)
+        {
+            var result = new GameObject(name);
+            if (parent != null) result.transform.SetParent(parent, false);
+            result.transform.localPosition = position;
+            return result;
+        }
+
+        public GameObject Box(string name, Transform parent, Vector3 pos, Vector3 scale, Color color, bool collision = false)
+        {
+            var box = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            box.name = name;
+            box.transform.SetParent(parent, false);
+            box.transform.localPosition = pos;
+            box.transform.localScale = scale;
+            box.GetComponent<Renderer>().sharedMaterial = MaterialFor(color);
+            if (!collision) RemoveCollider(box.GetComponent<Collider>());
+            return box;
+        }
+
+        public GameObject Ringed(string name, Transform parent, Vector3 pos, Vector2[] rings, int sides, Color color, int variation = 0)
+        {
+            var vertices = new List<Vector3>();
+            var indices = new List<int>();
+            var random = new System.Random(variation);
+            var points = new Vector3[rings.Length, sides];
+            for (int ring = 0; ring < rings.Length; ring++)
+            for (int i = 0; i < sides; i++)
+            {
+                float angle = 2 * Mathf.PI * i / sides;
+                float radius = rings[ring].y * (variation == 0 ? 1f : (0.82f + (float)random.NextDouble() * 0.28f));
+                points[ring, i] = new Vector3(Mathf.Cos(angle) * radius, rings[ring].x, Mathf.Sin(angle) * radius);
+            }
+            for (int ring = 0; ring < rings.Length - 1; ring++)
+            for (int i = 0; i < sides; i++)
+            {
+                int next = (i + 1) % sides;
+                Face(points[ring, i], points[ring + 1, i], points[ring + 1, next]);
+                Face(points[ring, i], points[ring + 1, next], points[ring, next]);
+            }
+            for (int i = 1; i < sides - 1; i++)
+            {
+                Face(points[0, 0], points[0, i], points[0, i + 1]);
+                int top = rings.Length - 1;
+                Face(points[top, 0], points[top, i + 1], points[top, i]);
+            }
+            return MeshObject(name, parent, pos, vertices.ToArray(), indices.ToArray(), color);
+
+            void Face(Vector3 a, Vector3 b, Vector3 c)
+            {
+                int offset = vertices.Count;
+                vertices.Add(a); vertices.Add(b); vertices.Add(c);
+                indices.Add(offset); indices.Add(offset + 1); indices.Add(offset + 2);
+            }
+        }
+
+        public GameObject MeshObject(string name, Transform parent, Vector3 position, Vector3[] vertices, int[] triangles, Color color)
+        {
+            GameObject result = Group(name, parent, position);
+            var mesh = new Mesh { name = name, vertices = vertices, triangles = triangles };
+            mesh.RecalculateNormals();
+            mesh.RecalculateBounds();
+            meshes.Add(mesh);
+            result.AddComponent<MeshFilter>().sharedMesh = mesh;
+            result.AddComponent<MeshRenderer>().sharedMaterial = MaterialFor(color);
+            return result;
+        }
+
+        public Material MaterialFor(Color color)
+        {
+            if (materials.TryGetValue(color, out Material found)) return found;
+            var material = new Material(shader) { name = ColorUtility.ToHtmlStringRGB(color), color = color };
+            if (material.HasProperty("_Smoothness")) material.SetFloat("_Smoothness", 0.18f);
+            materials.Add(color, material);
+            return material;
+        }
+
+        public Transform Rocket(Transform root, int tier, bool skin, int stageId) => stageId switch
+        {
+            1 => FrostPike(root, tier, skin),
+            2 => CinderHauler(root, tier, skin),
+            3 => SkylineDart(root, tier, skin),
+            _ => DuneRunner(root, tier, skin)
+        };
+
+        private Transform DuneRunner(Transform root, int tier, bool skin)
+        {
+            Color orange = new Color32(192, 76, 39, 255);
+            Color dark = new Color32(54, 60, 57, 255);
+            Color body = skin ? new Color(0.70f, 0.84f, 0.87f) : Ivory;
+            float width = .86f + tier * .06f;
+            const int sides = 8;
+            const float tail = -2.42f;
+            Axial("Ivory fuselage", Vector3.zero, body, sides,
+                new Vector2(-1.83f, width * .84f), new Vector2(-1.31f, width),
+                new Vector2(1.08f, width), new Vector2(1.47f, width * .89f));
+            Axial("Burnt orange nose", Vector3.zero, orange, sides,
+                new Vector2(1.47f, width * .89f), new Vector2(2.19f, width * .53f),
+                new Vector2(2.68f, width * .13f));
+            Axial("Tail collar", Vector3.zero, orange, sides,
+                new Vector2(-1.84f, width * .85f), new Vector2(-1.30f, width * 1.015f),
+                new Vector2(-1.12f, width * 1.015f));
+            Axial("Engine bell", Vector3.zero, dark, sides,
+                new Vector2(tail, width * .68f), new Vector2(-2.12f, width * .70f),
+                new Vector2(-1.82f, width * .57f));
+
+            float span = tier >= 2 ? 2.19f : 1.98f;
+            for (int i = 0; i < 4; i++)
+            {
+                Transform radial = Group("Dune Runner fin mount", root).transform;
+                radial.localRotation = Quaternion.Euler(0, 0, 45 + i * 90);
+                Vector3 leading = new Vector3(width * .73f, 0, .38f);
+                Vector3 tip = new Vector3(span, 0, -1.80f);
+                Vector3 trailing = new Vector3(width * .71f, 0, -2.02f);
+                Vector3 stripeStart = Vector3.Lerp(leading, tip, .68f);
+                Vector3 stripeEnd = Vector3.Lerp(trailing, tip, .68f);
+                MeshObject("Burnt orange delta fin", radial, Vector3.zero,
+                    new[] { leading, stripeStart, stripeEnd, trailing },
+                    new[] { 0, 1, 2, 0, 2, 3, 2, 1, 0, 3, 2, 0 }, orange);
+                MeshObject("Dark fin tip", radial, Vector3.zero, new[] { stripeStart, tip, stripeEnd },
+                    new[] { 0, 1, 2, 2, 1, 0 }, dark);
+            }
+
+            if (tier == 1)
+            {
+                foreach (int side in new[] { -1, 1 })
+                    Axial("Twin booster", new Vector3(side * (width + .13f), 0, 0), dark, 6,
+                        new Vector2(-1.98f, .29f), new Vector2(.33f, .29f), new Vector2(.86f, .06f));
+            }
+            if (tier == 3)
+                Axial("Reinforced collar", Vector3.zero, dark, sides,
+                    new Vector2(.54f, width * 1.023f), new Vector2(.78f, width * 1.023f));
+
+            return NozzleAnchor(root, tail);
+
+            void Axial(string name, Vector3 position, Color paint, int facets, params Vector2[] rings)
+            {
+                Ringed(name, root, position, rings, facets, paint).transform.localRotation = Quaternion.Euler(90, 0, 0);
+            }
+        }
+
+        private Transform NozzleAnchor(Transform root, float tail)
+        {
+            Transform anchor = Group("Nozzle anchor", root, Vector3.forward * tail).transform;
+            anchor.localRotation = Quaternion.Euler(0, 180, 0);
+            return anchor;
+        }
+
+        private Transform FrostPike(Transform root, int tier, bool skin)
+        {
+            Color navy = new Color32(26, 47, 82, 255);
+            Color frost = new Color32(108, 225, 242, 255);
+            Color hull = BodyPaint(skin, new Color32(232, 235, 223, 255));
+            float width = .65f + tier * .045f;
+            const float tail = -2.40f;
+            Axial(root, "Frost Pike hull", hull, 8, new(-2.04f, width * .81f), new(-1.55f, width),
+                new(1.35f, width), new(2.55f, width * .78f), new(3.75f, width * .09f));
+            Axial(root, "Navy motor shroud", navy, 8, new(-2.29f, width * .69f), new(-1.58f, width * 1.018f),
+                new(-1.24f, width * 1.019f));
+            Axial(root, "Cyan nozzle ring", frost, 8, new(tail, width * .72f), new(-2.27f, width * .74f));
+            Axial(root, "Navy identification band", navy, 8, new(1.13f, width * 1.017f), new(1.42f, width * 1.01f));
+            TailFins(root, "Swept ice fin", navy, 4, 45f,
+                new(width * .81f, .03f), new(1.53f + tier * .07f, -1.82f), new(1.27f, -2.02f), new(width * .72f, -1.79f));
+            TierHardware(root, tier, width, navy, frost);
+            return NozzleAnchor(root, tail);
+        }
+
+        private Transform CinderHauler(Transform root, int tier, bool skin)
+        {
+            Color charcoal = new Color32(65, 55, 59, 255);
+            Color copper = new Color32(190, 112, 73, 255);
+            float width = 1.10f + tier * .055f;
+            const float tail = -2.45f;
+            Axial(root, "Cinder Hauler hull", BodyPaint(skin, charcoal), 6, new(-1.97f, width * .81f),
+                new(-1.47f, width), new(1.25f, width), new(2.05f, width * .80f), new(2.29f, width * .58f));
+            for (int rib = 0; rib < 3; rib++)
+            {
+                float z = -.89f + rib * .59f;
+                Axial(root, "Copper cooling rib", copper, 6, new(z, width * 1.02f), new(z + .19f, width * 1.07f));
+            }
+            Axial(root, "Copper exhaust collar", copper, 6, new(tail, width * .68f), new(-2.17f, width * .72f),
+                new(-1.93f, width * .81f));
+            TailFins(root, "Hauler brake vane", charcoal, 3, 25f,
+                new(width * .75f, -.42f), new(1.78f + tier * .09f, -.99f), new(1.86f + tier * .09f, -1.81f), new(width * .69f, -1.94f));
+            TierHardware(root, tier, width, charcoal, copper);
+            return NozzleAnchor(root, tail);
+        }
+
+        private Transform SkylineDart(Transform root, int tier, bool skin)
+        {
+            Color graphite = new Color32(45, 53, 75, 255);
+            Color teal = new Color32(40, 193, 182, 255);
+            float width = .66f + tier * .04f;
+            const float tail = -2.79f;
+            Axial(root, "Skyline Dart hull", BodyPaint(skin, graphite), 6,
+                new(-2.46f, width * .72f), new(-1.48f, width), new(1.80f, width),
+                new(2.74f, width * .64f), new(3.68f, width * .07f));
+            Axial(root, "Teal intake shoulders", teal, 6, new(.79f, width * 1.022f), new(1.04f, width * 1.022f));
+            Axial(root, "Teal shroud", teal, 6, new(tail, width * .59f), new(-2.57f, width * .65f), new(-2.42f, width * .73f));
+            TailFins(root, "Teal forward blade", teal, 4, 45f,
+                new(width * .78f, .81f), new(1.62f + tier * .065f, -.76f), new(1.39f, -.87f), new(width * .72f, -.12f));
+            TailFins(root, "Graphite aft blade", graphite, 4, 45f,
+                new(width * .75f, -.48f), new(2.10f + tier * .06f, -2.06f), new(1.77f, -2.30f), new(width * .64f, -1.95f));
+            TierHardware(root, tier, width, graphite, teal);
+            return NozzleAnchor(root, tail);
+        }
+
+        private static Color BodyPaint(bool skin, Color standard) => skin ? new Color(.70f, .84f, .87f) : standard;
+
+        private void Axial(Transform root, string name, Color paint, int facets, params Vector2[] rings)
+        {
+            Ringed(name, root, Vector3.zero, rings, facets, paint).transform.localRotation = Quaternion.Euler(90, 0, 0);
+        }
+
+        private void TailFins(Transform root, string name, Color paint, int count, float roll,
+            Vector2 leading, Vector2 tip, Vector2 corner, Vector2 trailing)
+        {
+            for (int i = 0; i < count; i++)
+            {
+                GameObject fin = MeshObject(name, root, Vector3.zero,
+                    new[] { Point(leading), Point(tip), Point(corner), Point(trailing) },
+                    new[] { 0, 1, 2, 0, 2, 3, 2, 1, 0, 3, 2, 0 }, paint);
+                fin.transform.localRotation = Quaternion.Euler(0, 0, roll + i * 360f / count);
+            }
+
+            static Vector3 Point(Vector2 point) => new Vector3(point.x, 0, point.y);
+        }
+
+        private void TierHardware(Transform root, int tier, float width, Color dark, Color trim)
+        {
+            if (tier == 1)
+            {
+                foreach (int side in new[] { -1, 1 })
+                {
+                    GameObject booster = Ringed("Twin booster", root, Vector3.right * (side * (width + .15f)),
+                        new[] { new Vector2(-2.10f, .28f), new Vector2(.23f, .28f), new Vector2(.85f, .04f) }, 6, dark);
+                    booster.transform.localRotation = Quaternion.Euler(90, 0, 0);
+                }
+            }
+            if (tier == 3)
+                Axial(root, "Reinforced collar", trim, 6, new(-1.66f, width * 1.045f), new(-1.37f, width * 1.045f));
+        }
+
+        public void Launcher(Transform root, int tier, bool arctic, bool skin)
+        {
+            Color paint = skin ? new Color(0.35f, 0.48f, 0.25f) : Teal;
+            if (arctic || tier == 3)
+            {
+                GameObject hull = Ringed("Submarine hull", root, new Vector3(0, arctic ? -2.40f : -1.3f, 0),
+                    new[] { new Vector2(-8, 0.6f), new Vector2(-5, 2.5f), new Vector2(5, 2.5f), new Vector2(9, 0.3f) }, 12, paint);
+                hull.transform.localRotation = Quaternion.Euler(90, 0, 0);
+                if (arctic)
+                {
+                    foreach (int side in new[] { -1, 1 })
+                        Box("Open launch cradle", root, new Vector3(side * 1.45f, -1.04f, 0),
+                            new Vector3(.65f, .65f, 4.2f), paint);
+                }
+                else Box("Silo frame", root, new Vector3(0, 0.2f, 0), new Vector3(3.8f, 0.9f, 4.8f), Teal);
+            }
+            else if (tier == 2)
+            {
+                foreach (int x in new[] { -1, 1 })
+                foreach (int z in new[] { -1, 1 })
+                    Box("Gantry leg", root, new Vector3(x * 2.1f, -1.8f, z * 2.3f), new Vector3(0.36f, 4.1f, 0.36f), paint);
+                Box("Gantry deck", root, Vector3.up * 0.2f, new Vector3(4.8f, 0.55f, 5.1f), Amber);
+            }
+            else
+            {
+                float length = tier == 1 ? 7.5f : 5.8f;
+                Box("Launcher chassis", root, new Vector3(0, -0.8f, 0), new Vector3(3.0f, 0.64f, length), paint);
+                Box("Cabin", root, new Vector3(0, -.41f, -length * .35f), new Vector3(2.9f, .92f, 1.8f), paint);
+                Box("Cabin glass", root, new Vector3(0, -.04f, -length * .35f - .88f),
+                    new Vector3(2.46f, .30f, .12f), new Color(.19f, .37f, .40f));
+                for (int side = -1; side <= 1; side += 2)
+                for (int axle = 0; axle < 2 + tier; axle++)
+                {
+                    float z = Mathf.Lerp(-length * 0.36f, length * 0.36f, axle / (1f + tier));
+                    GameObject wheel = Ringed("Wheel", root, new Vector3(side * 1.55f, -1.4f, z),
+                        new[] { new Vector2(-0.28f, 0.65f), new Vector2(0.28f, 0.65f) }, 10, new Color(0.13f, 0.16f, 0.16f));
+                    wheel.transform.localRotation = Quaternion.Euler(0, 0, 90);
+                }
+                GameObject rail = Box("Launch rail", root, new Vector3(0, 0.2f, 0.8f), new Vector3(1.8f, 0.32f, 4f), paint);
+                rail.transform.localRotation = Quaternion.Euler(-16, 0, 0);
+            }
+        }
+
+        private static void RemoveCollider(Collider collider)
+        {
+            if (Application.isPlaying) { collider.enabled = false; UnityEngine.Object.Destroy(collider); }
+            else UnityEngine.Object.DestroyImmediate(collider);
+        }
+
+        public void Dispose()
+        {
+            foreach (Material material in materials.Values)
+                if (material != null) UnityEngine.Object.Destroy(material);
+            foreach (Mesh mesh in meshes)
+                if (mesh != null) UnityEngine.Object.Destroy(mesh);
+        }
+    }
+}

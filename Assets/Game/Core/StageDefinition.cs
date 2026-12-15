@@ -1,0 +1,26 @@
+using UnityEngine;
+
+namespace RocketGame
+{
+    [CreateAssetMenu(menuName = "Rocket Game/Stage")]
+    public sealed class StageDefinition : ScriptableObject
+    {
+        public int Id;
+        public int Distance = 1200;
+        public Vector3 LaunchPosition = new Vector3(0, 12, 0);
+        public float LaunchPitch = 18;
+        public float TargetHeight = 18;
+        public float StartingSpeed = 27;
+        public float Thrust = 44;
+        public float MaxSpeed = 78;
+        public float FuelSeconds = 9;
+        public float SteeringDegrees = 60;
+        public float Gravity = 12;
+        public AudioClip AmbientLoop, VictoryCue;
+        public Color Sky, LightColor, Water, Terrain, TerrainAccent, Structure;
+        public Material Skybox;
+        public float HazeStart => Id switch { 0 => 155, 1 => 210, 2 => 245, _ => 315 };
+        public float HazeEnd => Id switch { 0 => 1040, 1 => 2150, 2 => 2700, _ => 3450 };
+        public Vector3 TargetPosition => new Vector3(0, TargetHeight, Distance);
+    }
+}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2de170f8c585e34fae9c6766e416a37, type: 3}
+  m_Name: StageCatalog
+  m_EditorClassIdentifier: RocketGame.Runtime::RocketGame.StageCatalog
+  Stages:
+  - Id: Stage01_DesertOutpost
+    Name: Desert Outpost
+    Target: Coastal Command Ship
+    Thumbnail: {fileID: 21300000, guid: 755afb2648703ab4e9d2fa4ca8aad31c, type: 3}
+    Accent: {r: 0.8980392, g: 0.69803923, b: 0.39607844, a: 1}
+  - Id: Stage02_ArcticHarbor
+    Name: Arctic Harbor
+    Target: Icebound Fortress
+    Thumbnail: {fileID: 21300000, guid: cfac5f6dfc6229c42b0c7676dce3adff, type: 3}
+    Accent: {r: 0.88235295, g: 0.95686275, b: 0.96862745, a: 1}
+  - Id: Stage03_VolcanicCanyon
+    Name: Volcanic Canyon
+    Target: Magma Stronghold
+    Thumbnail: {fileID: 21300000, guid: 51a4ff4f4531c4e43b5e3e828a59ec97, type: 3}
+    Accent: {r: 0.44705883, g: 0.30588236, b: 0.28235295, a: 1}
+  - Id: Stage04_MegapolisAtoll
+    Name: Megapolis Atoll
+    Target: Offshore Command Citadel
+    Thumbnail: {fileID: 21300000, guid: 5402fe55bd9dcee4781f7a15d9553139, type: 3}
+    Accent: {r: 0.6862745, g: 0.7607843, b: 0.70980394, a: 1}

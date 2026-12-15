@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95910973629c7b942b86803ee58e4ac6, type: 3}
+  m_Name: Stage04_MegapolisAtoll_Config
+  m_EditorClassIdentifier: RocketGame.Runtime::RocketGame.StageDefinition
+  Id: 3
+  Distance: 7000
+  LaunchPosition: {x: 0, y: 12, z: 0}
+  LaunchPitch: 18
+  TargetHeight: 24
+  StartingSpeed: 81
+  Thrust: 98
+  MaxSpeed: 211
+  FuelSeconds: 18
+  SteeringDegrees: 60
+  Gravity: 15
+  AmbientLoop: {fileID: 8300000, guid: e1950e6bf1f0e624191b048d36d1a861, type: 3}
+  VictoryCue: {fileID: 8300000, guid: 6a498eae9d8da224a92d1d9da1cd731c, type: 3}
+  Sky: {r: 0.3764706, g: 0.6901961, b: 0.84313726, a: 1}
+  LightColor: {r: 1, g: 0.9490196, b: 0.85490197, a: 1}
+  Water: {r: 0.14509805, g: 0.49019608, b: 0.67058825, a: 1}
+  Terrain: {r: 0.45490196, g: 0.5411765, b: 0.53333336, a: 1}
+  TerrainAccent: {r: 0.6862745, g: 0.7607843, b: 0.70980394, a: 1}
+  Structure: {r: 0.22352941, g: 0.38039216, b: 0.45882353, a: 1}
+  Skybox: {fileID: 2100000, guid: 3788298a599ff9d418808f344c8ee1bd, type: 2}
