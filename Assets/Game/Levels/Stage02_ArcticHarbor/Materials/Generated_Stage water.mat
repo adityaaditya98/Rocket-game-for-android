@@ -22,12 +22,34 @@ Material:
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
-    m_TexEnvs: []
+    m_TexEnvs:
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 09c649445725d5f4c850b4462ae389d3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _CrestStrength: 0.34
+    - _EmissionStrength: 2.4
+    - _EmissionTiling: 0.02
     - _GlintFade: 1
+    - _Lava: 0
+    - _NormalStrength: 0.95
+    - _NormalTiling: 0.055
+    - _SpecPower: 110
+    - _SpecStrength: 1.4
     - _WaveStrength: 0.16
     m_Colors:
-    - _BaseColor: {r: 0.16078432, g: 0.34901962, b: 0.45490196, a: 1}
+    - _BaseColor: {r: 0.019956494, g: 0.08990886, b: 0.15718265, a: 0.9}
+    - _CrestColor: {r: 1.0738368, g: 1.1440189, b: 1.1679907, a: 1.25}
+    - _DeepColor: {r: 0.015795637, g: 0.070694305, b: 0.12530607, a: 1}
+    - _EmissionScroll: {r: 0.004, g: 0.002, b: 0, a: 0}
+    - _FresnelColor: {r: 0.20100604, g: 0.3256153, b: 0.42257547, a: 0.75}
+    - _ScrollA: {r: 0.012, g: 0.005, b: 0, a: 0}
+    - _ScrollB: {r: -0.008, g: 0.009, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

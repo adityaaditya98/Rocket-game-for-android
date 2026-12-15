@@ -3,13 +3,34 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
 using Object = UnityEngine.Object;
 
 namespace RocketGame.Editor
 {
     internal static class HardCutPreview
     {
+        private static bool warmedUp;
+
         internal static byte[] Render(StageDefinition stage, string environmentPath, string rocketPath)
+        {
+            if (!warmedUp)
+            {
+                // The first camera render in a fresh editor/batch process can pick up stale material state
+                // (rocket previews came out dark/blue). Render one throwaway frame so shaders, textures and
+                // material properties settle before the real stage captures.
+                warmedUp = true;
+                const string warmEnv = "Assets/Game/Levels/Stage01_DesertOutpost/Prefabs/Generated_Environment.prefab";
+                const string warmRocket = "Assets/Game/GeneratedCore/Vehicles/Prefabs/DuneRunner_4.prefab";
+                var warmStage = AssetDatabase.LoadAssetAtPath<StageDefinition>("Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset");
+                if (warmStage != null && AssetDatabase.LoadAssetAtPath<GameObject>(warmEnv) != null &&
+                    AssetDatabase.LoadAssetAtPath<GameObject>(warmRocket) != null)
+                    RenderInternal(warmStage, warmEnv, warmRocket);
+            }
+            return RenderInternal(stage, environmentPath, rocketPath);
+        }
+
+        private static byte[] RenderInternal(StageDefinition stage, string environmentPath, string rocketPath)
         {
             Scene previous = SceneManager.GetActiveScene();
             Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Additive);
@@ -21,7 +42,15 @@ namespace RocketGame.Editor
             bool oldFog = RenderSettings.fog;
             AmbientMode oldAmbientMode = RenderSettings.ambientMode;
             Color oldAmbientLight = RenderSettings.ambientLight;
+            Color oldAmbientSky = RenderSettings.ambientSkyColor;
+            Color oldAmbientEquator = RenderSettings.ambientEquatorColor;
+            Color oldAmbientGround = RenderSettings.ambientGroundColor;
+            DefaultReflectionMode oldReflectionMode = RenderSettings.defaultReflectionMode;
+            int oldReflectionResolution = RenderSettings.defaultReflectionResolution;
+            float oldReflectionIntensity = RenderSettings.reflectionIntensity;
+            int oldReflectionBounces = RenderSettings.reflectionBounces;
             Texture2D pixels = null;
+            VolumeProfile previewProfile = null;
 
             try
             {
@@ -46,24 +75,32 @@ namespace RocketGame.Editor
                 camera.farClipPlane = 2700;
                 camera.targetTexture = target;
                 camera.clearFlags = CameraClearFlags.Skybox;
-
-                RenderSettings.skybox = stage.Skybox;
-                RenderSettings.fog = false;
-                RenderSettings.ambientMode = AmbientMode.Flat;
-                RenderSettings.ambientLight = new Color(.42f, .46f, .53f);
+                camera.allowHDR = false;
+                camera.GetUniversalAdditionalCameraData().renderPostProcessing = true;
 
                 var light = new GameObject("Preview daylight").AddComponent<Light>();
                 light.transform.SetParent(rig.transform);
                 light.type = LightType.Directional;
-                light.intensity = 1.08f;
-                light.color = Color.Lerp(stage.LightColor, Color.white, .62f);
                 light.transform.rotation = Quaternion.Euler(43, -36, 0);
+                ArcadeLook.ApplyStageEnvironment(stage, light);
+                light.intensity = 1.0f;
+                light.color = Color.Lerp(stage.LightColor, Color.white, .42f);
+                RenderSettings.fog = false;
+
+                // Keyed camera-side fill keeps the hero rocket readable even when the stage sun is blocked
+                // by a landmark in the preview composition.
                 var fill = new GameObject("Camera-side fill").AddComponent<Light>();
                 fill.transform.SetParent(rig.transform);
                 fill.type = LightType.Directional;
-                fill.intensity = .60f;
-                fill.color = new Color(.79f, .87f, 1);
+                fill.intensity = .82f;
+                fill.color = Color.Lerp(stage.LightColor, Color.white, .35f);
                 fill.transform.rotation = camera.transform.rotation;
+
+                previewProfile = ArcadeLook.CreatePostProfile();
+                var volume = rig.AddComponent<Volume>();
+                volume.isGlobal = true;
+                volume.priority = 10f;
+                volume.sharedProfile = previewProfile;
 
                 GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(rocketPath);
                 GameObject rocket = Object.Instantiate(prefab, rig.transform);
@@ -110,10 +147,18 @@ namespace RocketGame.Editor
                 if (pixels != null) Object.DestroyImmediate(pixels);
                 Object.DestroyImmediate(rig);
                 Object.DestroyImmediate(target);
+                if (previewProfile != null) Object.DestroyImmediate(previewProfile);
                 RenderSettings.skybox = oldSky;
                 RenderSettings.fog = oldFog;
                 RenderSettings.ambientMode = oldAmbientMode;
                 RenderSettings.ambientLight = oldAmbientLight;
+                RenderSettings.ambientSkyColor = oldAmbientSky;
+                RenderSettings.ambientEquatorColor = oldAmbientEquator;
+                RenderSettings.ambientGroundColor = oldAmbientGround;
+                RenderSettings.defaultReflectionMode = oldReflectionMode;
+                RenderSettings.defaultReflectionResolution = oldReflectionResolution;
+                RenderSettings.reflectionIntensity = oldReflectionIntensity;
+                RenderSettings.reflectionBounces = oldReflectionBounces;
                 SceneManager.SetActiveScene(previous);
                 EditorSceneManager.CloseScene(scene, true);
             }

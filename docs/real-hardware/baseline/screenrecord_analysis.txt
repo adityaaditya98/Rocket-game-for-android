@@ -1,0 +1,14 @@
+=== p0_hangar_540p.mp4 ===
+command_total: ffmpeg -hide_banner -i "docs/real-hardware/baseline/p0_hangar_540p.mp4" -vf showinfo -f null -
+command_unique: ffmpeg -hide_banner -i "docs/real-hardware/baseline/p0_hangar_540p.mp4" -vf mpdecimate,showinfo -f null -
+Duration: 00:00:06.01, start: 0.000000, bitrate: 98 kb/s
+Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 540x1170, 91 kb/s, 59.24 fps, 59.73 tbr, 10740k tbn (default)
+total_frames=357 changed_frames_after_mpdecimate=2 unique_ratio=0.0056
+
+=== p0_flight_540p.mp4 ===
+command_total: ffmpeg -hide_banner -i "docs/real-hardware/baseline/p0_flight_540p.mp4" -vf showinfo -f null -
+command_unique: ffmpeg -hide_banner -i "docs/real-hardware/baseline/p0_flight_540p.mp4" -vf mpdecimate,showinfo -f null -
+Duration: 00:00:09.98, start: 0.000000, bitrate: 446 kb/s
+Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 540x1170, 439 kb/s, 59.80 fps, 60 tbr, 15360 tbn (default)
+total_frames=598 changed_frames_after_mpdecimate=584 unique_ratio=0.9766
+

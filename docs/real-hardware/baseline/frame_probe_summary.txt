@@ -1,0 +1,14 @@
+Frame timing probe (development APK built 21:57, dev-only Phase0FrameProbe.cs, Unity FrameTiming + Time.unscaledDeltaTime; ROCKET_FRAME_PROBE logcat lines)
+Source: baseline/probe_hangar_raw.txt and baseline/probe_flight_raw.txt
+Format: 5 s windows; frame = unscaledDeltaTime p50/p90/p99 ms; cpu = FrameTiming.cpuFrameTime p50/p90/p99 ms (newest timing per frame, deduplicated by frame timestamps so cpuN ~= frameN); context/flightPct from RocketController.Flying polling; event lines mark flight_start/flight_end. GPU timing unavailable on this device/renderer.
+
+--- Desert Outpost hangar (static, warmed windows) ---
+12-15 21:58:03.512 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=10.00 context=hangar flightPct=0.0 dtAvg=16.78 jank17=5.4 jank33=0.3 jank50=0.0 frameN=298 frame=16.7/16.8/17.5 cpuN=298 cpu=16.7/17.0/19.6
+12-15 21:58:08.512 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=15.00 context=hangar flightPct=0.0 dtAvg=16.72 jank17=4.0 jank33=0.3 jank50=0.0 frameN=299 frame=16.7/16.8/17.5 cpuN=299 cpu=16.7/17.0/17.6
+
+--- Desert flight (events + periodic windows; only context=flight windows are pass/fail samples) ---
+12-15 21:58:10.580 I/Unity   (16761): ROCKET_FRAME_PROBE event=flight_start t=17.07
+12-15 21:58:13.514 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=20.00 context=mixed flightPct=59.0 dtAvg=16.67 jank17=6.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/17.0/18.9
+12-15 21:58:18.514 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=25.00 context=flight flightPct=100.0 dtAvg=16.67 jank17=6.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/17.0/17.5
+12-15 21:58:23.514 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=30.01 context=flight flightPct=100.0 dtAvg=16.67 jank17=6.3 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/16.9/17.2
+

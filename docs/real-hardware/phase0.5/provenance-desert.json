@@ -1,0 +1,2519 @@
+{
+  "phase": "0.5",
+  "generated": "2026-12-15",
+  "scope": "Desert Outpost hardware slice (vehicles, target/debris, world kit, Cash Core), UI icon/thumbnail art, VFX/audio slice and LODs",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipPath": "D:\\Tools\\blender-4.5.9-windows-x64.zip",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:\\RocketHardware\\source\\Desert",
+    "exportDir": "Assets/Game/Content/Hardware/Desert/Models",
+    "import": "Unity built-in FBX ModelImporter (.fbx), material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.cs; wrapper prefabs under Assets/Game/Content/Hardware/Desert/Prefabs",
+    "scriptsSha256": {
+      "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
+      "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
+      "build_lods.py": "8169d920d38c85b670ed0b44e3e0c553e252caf4c234231e0c61af4940353175",
+      "collect_stats.py": "101f87c9a6d90b90e7303589daf95e4faf39afcf81460939c6ca5e5df5e0845b",
+      "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase0.5/blender-mesh-stats.json",
+    "lodMeshStats": "docs/real-hardware/phase0.5/lod-mesh-stats.json",
+    "lodGenerator": "Tools/RealHardware/blender/build_lods.py"
+  },
+  "contentScriptsSha256": {
+    "build_phase05_audio.py": "aaef36645fe8debe0a0980f799f91d4367f5d975113217560e5ff371d421bf6a",
+    "build_phase05_fx_textures.py": "80bed5e0f5f035eb9f4bcfcd7ed55792192d45259ad707629168603c03c25991"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 0.5 meshes, LOD derivatives, VFX textures, UI icon renders, map thumbnail render and audio clips are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS, Unity batch editor, Python stdlib/numpy/Pillow synthesis). Hardware materials and VFX reuse existing license-cleared PBR texture sets. No third-party meshes, textures or audio samples were added."
+  },
+  "materials": {
+    "Canvas": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Canvas.mat",
+      "guid": "eda438a4757eb2248b953feba1207931"
+    },
+    "Concrete_Base": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Concrete_Base.mat",
+      "guid": "a0c16d716ab63d04caaa46c487c6531c"
+    },
+    "Concrete_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Concrete_Dark.mat",
+      "guid": "73261ff61b1bb7844bc18948078be35d"
+    },
+    "Core_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Core_Dark.mat",
+      "guid": "9c7da41391d0e3141b5bb4d8e1ae24f1"
+    },
+    "Core_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Core_Gold.mat",
+      "guid": "39c8ce45025f0ec4e9ea17acd2798cb0"
+    },
+    "Emit_Amber": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Emit_Amber.mat",
+      "guid": "25f3c64360578404eabd88d20536b1f2"
+    },
+    "Emit_Engine": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Emit_Engine.mat",
+      "guid": "984f55d27c82a3643876e4c43e0d3efd"
+    },
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Emit_Gold.mat",
+      "guid": "6c89ccf8b3225a146982a4638143f2cf"
+    },
+    "Emit_Red": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Emit_Red.mat",
+      "guid": "218c64537e1e55047aeef574ac63cc7d"
+    },
+    "Emit_White": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Emit_White.mat",
+      "guid": "6a73af52d8841554181c366f51ee05b0"
+    },
+    "Glass_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Glass_Dark.mat",
+      "guid": "fef91408ab0abda4d8ef81709a28426c"
+    },
+    "Glass_Teal": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Glass_Teal.mat",
+      "guid": "8d422a6ed424bd14990d99d528bad979"
+    },
+    "Hull_Ivory": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Hull_Ivory.mat",
+      "guid": "2cef430578c15754782f83eac6befa89"
+    },
+    "Hull_Orange": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Hull_Orange.mat",
+      "guid": "bdcf9ac1866bce94592648fb46a6b0d9"
+    },
+    "Launcher_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Launcher_Dark.mat",
+      "guid": "fd1f08cd495cf5343b5d7bb4cf5d7d19"
+    },
+    "Launcher_Olive": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Launcher_Olive.mat",
+      "guid": "3eec956685848d9468b91286e9bcc6d9"
+    },
+    "Launcher_Sand": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Launcher_Sand.mat",
+      "guid": "e2ead69d0ce5d514397cdcb74334fa74"
+    },
+    "Metal_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Metal_Dark.mat",
+      "guid": "f8ec0f5d0c72ed34aaf8164596685f40"
+    },
+    "Metal_Rust": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Metal_Rust.mat",
+      "guid": "ab53956438f83c34381cd105fb209607"
+    },
+    "Metal_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Metal_Steel.mat",
+      "guid": "d488c3cae5dc94e4ca824be77580aaaf"
+    },
+    "Rock_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Rock_Dark.mat",
+      "guid": "1dba4e0a442391f439eb6ea66c229bc6"
+    },
+    "Rock_Light": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Rock_Light.mat",
+      "guid": "28a5c3ba1d6494a4fa7cfd2a1f543074"
+    },
+    "Rock_Sandstone": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Rock_Sandstone.mat",
+      "guid": "8b3b349e5ea4c4e459581883eae20bf7"
+    },
+    "Rubber_Tire": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Rubber_Tire.mat",
+      "guid": "45b9e08cedb2bf0449fc352ab0f4cddb"
+    },
+    "Ship_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Ship_Dark.mat",
+      "guid": "453aec6fb56e0af48bb1fb4c6fd24748"
+    },
+    "Ship_Deck": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Ship_Deck.mat",
+      "guid": "1224fe7b4a5fe5447b0edba3a1d14cb5"
+    },
+    "Ship_Hull": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Ship_Hull.mat",
+      "guid": "77ede6ab9327cb940a5492c53a5aeac3"
+    },
+    "Ship_Red": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Ship_Red.mat",
+      "guid": "8b5d09a9cbdc786408b890cab2b58161"
+    },
+    "Wood_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Wood_Dark.mat",
+      "guid": "04a0ebdb7fd37b143bacd0be9a09d524"
+    },
+    "Wood_Wreck": {
+      "asset": "Assets/Game/Content/Hardware/Desert/Materials/Wood_Wreck.mat",
+      "guid": "239bbdbde7bf84548b34d4056a1ce9f9"
+    }
+  },
+  "assets": {
+    "DuneRunner_Tier0": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DuneRunner_Tier0.fbx",
+      "fbxSha256": "d8018f09c65e17f3d2102806b0e36027668d88b0a9a4808f8cdbca8c12b20773",
+      "fbxGuid": "69fec21ece27b4e4087e55bda08d2f0c",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DuneRunner_Tier0.blend",
+      "sourceBlendSha256": "c5b1c3ca3072ddb018f7bd5d6cf7cf6cb1174787f4d2bc20d6af11a34657d37d",
+      "triangles": 4944,
+      "vertices": 2790,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        4944,
+        2866,
+        1384
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier0_LOD1.fbx",
+          "fbxSha256": "12aa9616e16adcc6f1ed54782b70c8aad5df201cd74f5338e4857cd4955ad6b7",
+          "triangles": 2866,
+          "vertices": 1751,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier0_LOD2.fbx",
+          "fbxSha256": "81ff90ac399a1346f394a95c6e07ef280332012f4f1864c30008cbcc700f75f5",
+          "triangles": 1384,
+          "vertices": 980,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier0.prefab"
+      ],
+      "prefabGuids": [
+        "bd3c92c9fcbf3e640bc862dd9bebfb7b"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_Engine",
+        "Glass_Teal",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DuneRunner_Tier1": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DuneRunner_Tier1.fbx",
+      "fbxSha256": "f3b94bc185a8c01ade88e95aebb1a1f67ab0f253fe5512520e2b6dc853c41516",
+      "fbxGuid": "46a24c7e174f64546a1b9ca119622920",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DuneRunner_Tier1.blend",
+      "sourceBlendSha256": "925d41a3918d504d3de087d36b148d1215206904097a64d19d3e33f27dadd1ea",
+      "triangles": 5816,
+      "vertices": 3318,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        5816,
+        3372,
+        1628
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier1_LOD1.fbx",
+          "fbxSha256": "302cf946c0debc919d582d0766bf236ae5e124f2fc580edeeca727cf082b9e33",
+          "triangles": 3372,
+          "vertices": 2094,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier1_LOD2.fbx",
+          "fbxSha256": "d3d20e0bd613d79ff19ad26929eb8d9e761b74d5b092fc4ab59a884506723104",
+          "triangles": 1628,
+          "vertices": 1171,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier1.prefab"
+      ],
+      "prefabGuids": [
+        "85faff0091b4a7a4aa9dbb17351f998a"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_Engine",
+        "Glass_Teal",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DuneRunner_Tier2": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DuneRunner_Tier2.fbx",
+      "fbxSha256": "fef41c4d689a707f5c989116ca43cfc9579429b90aba6edc9870aa879ac8dc2d",
+      "fbxGuid": "09bee864dd6643d418869de64be632a8",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DuneRunner_Tier2.blend",
+      "sourceBlendSha256": "c9b4887c8d4bce3ef1320f07bd97e22a9c4244637ee7f0fafe8dfb812203a564",
+      "triangles": 6132,
+      "vertices": 3486,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        6132,
+        3556,
+        1716
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier2_LOD1.fbx",
+          "fbxSha256": "fd2e8da61ce253b8063827139b33231d1ff0fa3de0c6190311704f40c913ff9a",
+          "triangles": 3556,
+          "vertices": 2196,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier2_LOD2.fbx",
+          "fbxSha256": "17f9fe0e3a58c40b94547d7399c5a388b83f16e12c730a1785cb083aa762d8b7",
+          "triangles": 1716,
+          "vertices": 1225,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier2.prefab"
+      ],
+      "prefabGuids": [
+        "d32768270139f754d9cf28b26c88544d"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_Engine",
+        "Glass_Teal",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DuneRunner_Tier3": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DuneRunner_Tier3.fbx",
+      "fbxSha256": "b1423055a4f6f298ef8942731b6e01dfc4f7c5cb27394e3d1d3ee9d4acf37709",
+      "fbxGuid": "0853a47560e600448ad138a85dce8ef4",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DuneRunner_Tier3.blend",
+      "sourceBlendSha256": "a185904350f27d2d5dd1d064754bd72873e2a43407d8763ea3d6e38a1c53c93e",
+      "triangles": 6888,
+      "vertices": 3894,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        6888,
+        3994,
+        1928
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier3_LOD1.fbx",
+          "fbxSha256": "68df368512cf08cc8c784d644d1d57a65359a3aea2ef5f777f58b90b5ffcc6e9",
+          "triangles": 3994,
+          "vertices": 2445,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DuneRunner_Tier3_LOD2.fbx",
+          "fbxSha256": "ad8d2d2f70b51e4656137bfcc69cfccb2eba437ec905a3104bca64886d4be7b5",
+          "triangles": 1928,
+          "vertices": 1361,
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier3.prefab"
+      ],
+      "prefabGuids": [
+        "0d60403e8482270428c82e2125c62831"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_Engine",
+        "Glass_Teal",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DesertLauncher_Tier0": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DesertLauncher_Tier0.fbx",
+      "fbxSha256": "cde80da0d0f5cb6ee3f95c508807573713c76e2be964f19e26849eaf8b4690f4",
+      "fbxGuid": "7eb02bdff60761b4ea40a43e21d40999",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DesertLauncher_Tier0.blend",
+      "sourceBlendSha256": "9d625c10b91d01fd67cdb52f15c57130e55dede906b245652dfa9766967e9a2e",
+      "triangles": 9452,
+      "vertices": 5172,
+      "sourceMaterialSlots": 9,
+      "lodTris": [
+        9452,
+        5482,
+        2646
+      ],
+      "lodMaterialCounts": [
+        9,
+        9,
+        9
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier0_LOD1.fbx",
+          "fbxSha256": "3f14bcdeb94c6c4ab851b733b61d779aecdf36cc8afa752663bdb3528e8b60ce",
+          "triangles": 5482,
+          "vertices": 3187,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier0_LOD2.fbx",
+          "fbxSha256": "eac968aad41c4bd7546d3555a7faa7da6515681c90bee0c6dd51075fc38a9eac",
+          "triangles": 2646,
+          "vertices": 1769,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier0.prefab"
+      ],
+      "prefabGuids": [
+        "b76f2a7b574d70a43a210ed858acb510"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 9,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_White",
+        "Glass_Dark",
+        "Launcher_Dark",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Metal_Steel",
+        "Rubber_Tire"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DesertLauncher_Tier1": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DesertLauncher_Tier1.fbx",
+      "fbxSha256": "5cc33e371d8a1d7396878482953fd57f3705b075860ac56d6d571cb13fd1b736",
+      "fbxGuid": "f13ed5e39755b534382e5b28a39cd370",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DesertLauncher_Tier1.blend",
+      "sourceBlendSha256": "3b5299e5abed7b5322cc3b74c857ab5dab7629d2482af1a6288bdf9e81d32327",
+      "triangles": 12448,
+      "vertices": 6812,
+      "sourceMaterialSlots": 10,
+      "lodTris": [
+        12448,
+        7218,
+        3484
+      ],
+      "lodMaterialCounts": [
+        10,
+        10,
+        10
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier1_LOD1.fbx",
+          "fbxSha256": "9f6d2ee844f34f41d02fb5cee5488b36e94ade2a2b8c8daddb7c73c6b0792503",
+          "triangles": 7218,
+          "vertices": 4197,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier1_LOD2.fbx",
+          "fbxSha256": "f3c4015c7dbc8a4f452255bc04caba350af2c468ba75bf586dcbbd22f5ae191f",
+          "triangles": 3484,
+          "vertices": 2330,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier1.prefab"
+      ],
+      "prefabGuids": [
+        "7a2125072e871294680a574a12bbe48c"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 10,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_White",
+        "Glass_Dark",
+        "Launcher_Dark",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Metal_Steel",
+        "Rubber_Tire"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DesertLauncher_Tier2": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DesertLauncher_Tier2.fbx",
+      "fbxSha256": "9a96164668f6af0714ea213c67e8df5b05fd1dab78f1036c4c9e65cd36b227fe",
+      "fbxGuid": "b4a04f20d1acbd542bbcfa7f56bd3fb8",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DesertLauncher_Tier2.blend",
+      "sourceBlendSha256": "e4c4704d73fb90d7f9d329d52d519683f9d01d11a6a584b25819f47ece84cfde",
+      "triangles": 14796,
+      "vertices": 8100,
+      "sourceMaterialSlots": 11,
+      "lodTris": [
+        14796,
+        8580,
+        3600
+      ],
+      "lodMaterialCounts": [
+        11,
+        11,
+        11
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier2_LOD1.fbx",
+          "fbxSha256": "448a832c81595710bed89e4cf71709ddc952b0c2eaae1884ceb83e49953575c5",
+          "triangles": 8580,
+          "vertices": 4992,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier2_LOD2.fbx",
+          "fbxSha256": "79e032c745ddaf33c1612bf2949859141dc643d6b365f2827f334c0a522e7f26",
+          "triangles": 3600,
+          "vertices": 2502,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.2433
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier2.prefab"
+      ],
+      "prefabGuids": [
+        "ad429d9ba3f156d46a6a9a2fb5fa699e"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 11,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_White",
+        "Glass_Dark",
+        "Hull_Orange",
+        "Launcher_Dark",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Metal_Steel",
+        "Rubber_Tire"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "DesertLauncher_Tier3": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Vehicles/DesertLauncher_Tier3.fbx",
+      "fbxSha256": "4cf7f568f64da14409fb40b476ae21ea19a0d099b2fa0519f6d84b9dc227b8dd",
+      "fbxGuid": "6acdecd603296c146be06ab3961b90f6",
+      "sourceBlend": "D:/RocketHardware/source/Desert/DesertLauncher_Tier3.blend",
+      "sourceBlendSha256": "2a08841428e269c6de3d43596b956e6f0981a2a2d9660e221359211175072ab0",
+      "triangles": 15364,
+      "vertices": 8412,
+      "sourceMaterialSlots": 11,
+      "lodTris": [
+        15364,
+        8910,
+        3600
+      ],
+      "lodMaterialCounts": [
+        11,
+        11,
+        11
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier3_LOD1.fbx",
+          "fbxSha256": "122678e012bd35d3c5683f926c5a2b5cd31318f129890879aeadab92aef6c1e4",
+          "triangles": 8910,
+          "vertices": 5185,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/DesertLauncher_Tier3_LOD2.fbx",
+          "fbxSha256": "0f169e2122578a1b28baaa2c3ef7b34efc2bf0178273179326933a9c87bcf9ca",
+          "triangles": 3600,
+          "vertices": 2530,
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "ratio": 0.2343
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier3.prefab"
+      ],
+      "prefabGuids": [
+        "b831384ff199928488458509872bcfe0"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 11,
+      "unityMaterials": [
+        "Emit_Amber",
+        "Emit_White",
+        "Glass_Dark",
+        "Hull_Orange",
+        "Launcher_Dark",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Metal_Steel",
+        "Rubber_Tire"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "CoastalCommandShip": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Targets/CoastalCommandShip.fbx",
+      "fbxSha256": "36a03ef0725e8c7337eb21603bedad91020e097d07be507917b6bddb2ef6133e",
+      "fbxGuid": "0e06147a8d5560147b3cfd396919c855",
+      "sourceBlend": "D:/RocketHardware/source/Desert/CoastalCommandShip.blend",
+      "sourceBlendSha256": "66862f5838b728f3cf7a2a57c2b061898a866c3658ac8b39d2db0d413a0cc0de",
+      "triangles": 8014,
+      "vertices": 4442,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        8014,
+        4648,
+        2242
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/CoastalCommandShip_LOD1.fbx",
+          "fbxSha256": "c81ed1c59c49d8de637060e67b99de7818bb2ee3ff3b9ab67f9299e149f5abc4",
+          "triangles": 4648,
+          "vertices": 2759,
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/CoastalCommandShip_LOD2.fbx",
+          "fbxSha256": "ae771c2f5119f69a3da022862f3f39fd9fb04326d2369ed57104386e9c91fa7c",
+          "triangles": 2242,
+          "vertices": 1556,
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Targets/CoastalCommandShip.prefab"
+      ],
+      "prefabGuids": [
+        "6831bf63ae98ed64baf7b79766e49ec8"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterials": [
+        "Emit_Gold",
+        "Glass_Dark",
+        "Metal_Dark",
+        "Ship_Dark",
+        "Ship_Deck",
+        "Ship_Hull",
+        "Ship_Red"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "CommandShipDebris": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Targets/CommandShipDebris.fbx",
+      "fbxSha256": "ce28150ef4d5421b252a6a481178d6bee8031b2348985e788fa67ff3d6a22d96",
+      "fbxGuid": "526c25a675956f54a99245705667723d",
+      "sourceBlend": "D:/RocketHardware/source/Desert/CommandShipDebris.blend",
+      "sourceBlendSha256": "6aef074963726c797a58f8c8d203285eb2e9350792b88221541e6e0d23d57f6c",
+      "triangles": 612,
+      "vertices": 336,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        612,
+        354,
+        170
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/CommandShipDebris_LOD1.fbx",
+          "fbxSha256": "b197bbe48080478e5f79d19e8a33c4dee71f37f58c9ceda14dc0c2448265dcea",
+          "triangles": 354,
+          "vertices": 207,
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/CommandShipDebris_LOD2.fbx",
+          "fbxSha256": "16535bb72098625256335db8bbb0b80df9a72d98eac32780491468dd8384d260",
+          "triangles": 170,
+          "vertices": 115,
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/Targets/CommandShipDebris.prefab"
+      ],
+      "prefabGuids": [
+        "e522475c9979b5e4fa42bc3955f66404"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterials": [
+        "Emit_Gold",
+        "Glass_Dark",
+        "Metal_Dark",
+        "Ship_Dark",
+        "Ship_Deck",
+        "Ship_Hull",
+        "Ship_Red"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "CashCore": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/Props/CashCore.fbx",
+      "fbxSha256": "b1598bef5522c2f056fd596206332751b7728df00549cda13c45daf116be0d96",
+      "fbxGuid": "2333d734400f6f8459d3feee01960495",
+      "sourceBlend": "D:/RocketHardware/source/Desert/CashCore.blend",
+      "sourceBlendSha256": "cc285d0a3826756d9193424ebd49d2e0a33e20844b99cfa71c87e541dc58220a",
+      "triangles": 2096,
+      "vertices": 1152,
+      "sourceMaterialSlots": 3,
+      "lodTris": [
+        2096,
+        1214
+      ],
+      "lodMaterialCounts": [
+        3,
+        3
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/CashCore_LOD1.fbx",
+          "fbxSha256": "ac0eeba2651e179b2a324fdd4c9df6ed69dca4df90ff4d456ba75328915d876c",
+          "triangles": 1214,
+          "vertices": 711,
+          "materials": [
+            "Core_Dark",
+            "Core_Gold",
+            "Emit_Gold"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/CashCore.prefab"
+      ],
+      "prefabGuids": [
+        "df9c73ca73aaa7e4495f72f0b907d7d1"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 3,
+      "unityMaterials": [
+        "Core_Dark",
+        "Core_Gold",
+        "Emit_Gold"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_SeaStack_A": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_SeaStack_A.fbx",
+      "fbxSha256": "3ba5b3dcf8949609163da41932ec2ce39db22eae4c117fc674b9567c2e4053a4",
+      "fbxGuid": "73eaab0355ab25e489f7c78f108858ef",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_SeaStack_A.blend",
+      "sourceBlendSha256": "0f8cb924fbb39b7a6a44e4d38ebcb3393b8e9e4d74f83c9d0676cbdab6e47c38",
+      "triangles": 492,
+      "vertices": 264,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        492,
+        284,
+        136
+      ],
+      "lodMaterialCounts": [
+        2,
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SeaStack_A_LOD1.fbx",
+          "fbxSha256": "b8779eef13fa2e3a67f2eb9b8b2c47b1c973f298f6b583f63d04c716ae2b7a3c",
+          "triangles": 284,
+          "vertices": 160,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SeaStack_A_LOD2.fbx",
+          "fbxSha256": "89ebe29856a7683c1a6b712b5cb670b042b385f75b8247851fab0965de285210",
+          "triangles": 136,
+          "vertices": 86,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SeaStack_A.prefab"
+      ],
+      "prefabGuids": [
+        "a174aca859f2eeb4f8a51770a9d49192"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_SeaStack_B": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_SeaStack_B.fbx",
+      "fbxSha256": "27ff66c2589164350955b4a989302c83a5a2540f4b0f5ea148d2636aa714eab2",
+      "fbxGuid": "c2f86a54623ea5d4fa2379cbdea10b2a",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_SeaStack_B.blend",
+      "sourceBlendSha256": "9f095ffdf406dd20678bf926baa1ed7b8c5506aa153cae90b2d99ac4cce21174",
+      "triangles": 492,
+      "vertices": 264,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        492,
+        284,
+        136
+      ],
+      "lodMaterialCounts": [
+        2,
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SeaStack_B_LOD1.fbx",
+          "fbxSha256": "b1f7c5928acea56d39353c7f40deca8bacc2f1979b9c200d8049ba6eeb8e60e8",
+          "triangles": 284,
+          "vertices": 160,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SeaStack_B_LOD2.fbx",
+          "fbxSha256": "d84126122e3027e13a69422e1d650c346de9462e5d34f1093c75f4fa6be9d531",
+          "triangles": 136,
+          "vertices": 86,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SeaStack_B.prefab"
+      ],
+      "prefabGuids": [
+        "b5890d9bea10c174185fb49e0a41a0c4"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_SeaStack_C": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_SeaStack_C.fbx",
+      "fbxSha256": "0cd13decbd13dbf080d5a7e96673b4d16b200d11ebde66c4cf944bce638136c5",
+      "fbxGuid": "d1956959311ca8c47a03d3b71e538b67",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_SeaStack_C.blend",
+      "sourceBlendSha256": "f55ed19180eee4634a3caf9659422054094ee797ca66d47866d2cdbe52dce13d",
+      "triangles": 492,
+      "vertices": 264,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        492,
+        284,
+        136
+      ],
+      "lodMaterialCounts": [
+        2,
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SeaStack_C_LOD1.fbx",
+          "fbxSha256": "9530641b4b099887b8cdda2f648f0ece33227dfb36ac30a59d56916747f4c30b",
+          "triangles": 284,
+          "vertices": 160,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SeaStack_C_LOD2.fbx",
+          "fbxSha256": "1c561f3b57dec9bcbccd371d142f09b44b9e79a176411924bd28bda5a4789e9d",
+          "triangles": 136,
+          "vertices": 86,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SeaStack_C.prefab"
+      ],
+      "prefabGuids": [
+        "22114b11defa5c643a23ed4a2831ddbc"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_Needle": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_Needle.fbx",
+      "fbxSha256": "27b68f9a68119061bdef7f6b2dee3edf5cb797412ed340c26b5e0770fcd391c3",
+      "fbxGuid": "e13b088d774ad7749abfc93e3bae9e07",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_Needle.blend",
+      "sourceBlendSha256": "7160e6677336019ce7c7b896327db021455f790f1d46684cc71399fbe2029157",
+      "triangles": 444,
+      "vertices": 240,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        444,
+        256
+      ],
+      "lodMaterialCounts": [
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_Needle_LOD1.fbx",
+          "fbxSha256": "69e47d6df0f1278a177d930f73cbc9efc8ce0397e955b7055a669eb739ef7e6b",
+          "triangles": 256,
+          "vertices": 146,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Needle.prefab"
+      ],
+      "prefabGuids": [
+        "c9c0ee62e594e1446984caa1042596d4"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_Tooth_A": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_Tooth_A.fbx",
+      "fbxSha256": "4f4900056e8e0889647d5a31ebbddb894e753cdcc4b5843178189a76a15d395f",
+      "fbxGuid": "9a1f32aa8013a684698b8199ea3b40c8",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_Tooth_A.blend",
+      "sourceBlendSha256": "5e5df345a25b5bad148ba9e6cc7d4716ce4cd47656270eeb5cede45e5f59cc09",
+      "triangles": 444,
+      "vertices": 240,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        444,
+        256
+      ],
+      "lodMaterialCounts": [
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_Tooth_A_LOD1.fbx",
+          "fbxSha256": "5bd7742eb7d068e324d3882a2ac3d6906a69b196d23c699cc1cd8a6ccc3e5106",
+          "triangles": 256,
+          "vertices": 146,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Tooth_A.prefab"
+      ],
+      "prefabGuids": [
+        "97f3addf5bdf8c74ba6e37b14ce7a530"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_Tooth_B": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_Tooth_B.fbx",
+      "fbxSha256": "684f3065f98c120c83e2607bd35a0760559103b89e0d679abaf208d002ab0bd3",
+      "fbxGuid": "759516901a509a74082c4b4d9906208c",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_Tooth_B.blend",
+      "sourceBlendSha256": "08bf3f73f5617ad0fe18c39c8e8481c81b955b555b621ac27d78024d50aac7c5",
+      "triangles": 444,
+      "vertices": 240,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        444,
+        256
+      ],
+      "lodMaterialCounts": [
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_Tooth_B_LOD1.fbx",
+          "fbxSha256": "8d205864c94b15c7acff49bab62d6cb163f4d1dcc014685e7fea7984db1dc7f2",
+          "triangles": 256,
+          "vertices": 146,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Tooth_B.prefab"
+      ],
+      "prefabGuids": [
+        "a5961f367e53ccb42a99aba874c5e18f"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_Tooth_C": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_Tooth_C.fbx",
+      "fbxSha256": "edec7ed6dc9aed4907fd9eb6f783c1e3fe35d587431c8970ed4a6dc80ec71225",
+      "fbxGuid": "f93aa2feba658fd41a3ffb09a06a4222",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_Tooth_C.blend",
+      "sourceBlendSha256": "ae63f0c616fc15249a1340f1e3cce233e73e4082c8d51df5bed9231bed0cbb7e",
+      "triangles": 444,
+      "vertices": 240,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        444,
+        256
+      ],
+      "lodMaterialCounts": [
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_Tooth_C_LOD1.fbx",
+          "fbxSha256": "b2a2e32e73f8a1d0f09548a203eea896596f09c1a8cdae44f6c3d033efede0fb",
+          "triangles": 256,
+          "vertices": 146,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Tooth_C.prefab"
+      ],
+      "prefabGuids": [
+        "5ece169d86e1ef948bae2e418e5d4477"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_Arch": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_Arch.fbx",
+      "fbxSha256": "45ca1a020253ccedad229615f03a94c78780697fee914e3d25e03a6ed0b6ac68",
+      "fbxGuid": "eefa6e8150c461f46b489b191d981a01",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_Arch.blend",
+      "sourceBlendSha256": "7a4810beb1f34191882c5c3aa34ac20af0d58832fb63a3cea29b4c2def619ebf",
+      "triangles": 1580,
+      "vertices": 854,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        1580,
+        916,
+        442
+      ],
+      "lodMaterialCounts": [
+        2,
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_Arch_LOD1.fbx",
+          "fbxSha256": "1ea836c945887551b56bc1ccca753c4e9a7b930f46345e92b4bad431b449b0a9",
+          "triangles": 916,
+          "vertices": 522,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_Arch_LOD2.fbx",
+          "fbxSha256": "39417966759781d0f245d9b0abe37ee94430a70d7dd3751f1d11ab81b0b90c33",
+          "triangles": 442,
+          "vertices": 285,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Arch.prefab"
+      ],
+      "prefabGuids": [
+        "1b13bda62a209a244a78cf820ff09f33"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Rock_SurveyArch": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Rock_SurveyArch.fbx",
+      "fbxSha256": "90a179b65a8978c699d87ff5996634e288cf288cc8845ab3b16928c820940241",
+      "fbxGuid": "6a49486f5cdeb204cae925cb8dd5b4a0",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Rock_SurveyArch.blend",
+      "sourceBlendSha256": "75025e6ce772fbf768756751b411ad660aa2a337167c8b562d9c5da5ff0523f0",
+      "triangles": 1580,
+      "vertices": 854,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        1580,
+        916
+      ],
+      "lodMaterialCounts": [
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Rock_SurveyArch_LOD1.fbx",
+          "fbxSha256": "7f853ff3c464489987490f00fbc4dd6070f9611f12db2d499e8a559566914da0",
+          "triangles": 916,
+          "vertices": 522,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SurveyArch.prefab"
+      ],
+      "prefabGuids": [
+        "b7f1f30cf47ce4f43a7c7fd701206797"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Cliff_A": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Cliff_A.fbx",
+      "fbxSha256": "c2e27bfbfcad92155cfd6b98f0a2780878d011c455703ded6f68632cacaca24c",
+      "fbxGuid": "9299e2c94159ab44e94a6d0526a0cdd4",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Cliff_A.blend",
+      "sourceBlendSha256": "dec9291fa8b02113ff524415c41fe711c2326748719ac0dd128bb80021ee71cb",
+      "triangles": 516,
+      "vertices": 280,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        516,
+        298,
+        144
+      ],
+      "lodMaterialCounts": [
+        2,
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Cliff_A_LOD1.fbx",
+          "fbxSha256": "b36b3962392b708e64dda5b5954593dfe42c1f8ff86222c3784efec935372618",
+          "triangles": 298,
+          "vertices": 171,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Cliff_A_LOD2.fbx",
+          "fbxSha256": "28cc1af466faee6db8616efef3000dede0e43116d9f7fa60588675b62aeefc4d",
+          "triangles": 144,
+          "vertices": 94,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Cliff_A.prefab"
+      ],
+      "prefabGuids": [
+        "33cb90c671babaf47a33df6c906921db"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Cliff_B": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Rocks/Cliff_B.fbx",
+      "fbxSha256": "12ffeb561eeac00c35efc770ce6133517b10d555d7ad8183d3be30b52ec6e223",
+      "fbxGuid": "8b252facaa912404a8ad17ebb5388925",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Cliff_B.blend",
+      "sourceBlendSha256": "d910afd2f8f09a4c9163bca84e52a660edfd32300257b0dd594acd88639a91b4",
+      "triangles": 516,
+      "vertices": 280,
+      "sourceMaterialSlots": 2,
+      "lodTris": [
+        516,
+        298,
+        144
+      ],
+      "lodMaterialCounts": [
+        2,
+        2,
+        2
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Cliff_B_LOD1.fbx",
+          "fbxSha256": "e1b5ca4235559dc3cc8d5985866eb00cc80435e0627f94fbf5df457ac2417291",
+          "triangles": 298,
+          "vertices": 171,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Cliff_B_LOD2.fbx",
+          "fbxSha256": "7e54cce9a53f6def98de64eb6b72d9970e881730ee834e1891cee73b8f38df2e",
+          "triangles": 144,
+          "vertices": 94,
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Cliff_B.prefab"
+      ],
+      "prefabGuids": [
+        "05a9aa9ae93d68548898aa72c7c399eb"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 2,
+      "unityMaterials": [
+        "Rock_Dark",
+        "Rock_Sandstone"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Wreck_Trawler_A": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Wrecks/Wreck_Trawler_A.fbx",
+      "fbxSha256": "245e1732f51354cbb703ec00002cd1301d7b86e3a3be5875423c53069aa3b267",
+      "fbxGuid": "1d218c2602bcb974bad7cf025a8cb576",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Wreck_Trawler_A.blend",
+      "sourceBlendSha256": "b74ce39bf03a6a1742774860a583620bb077b379d9d2fe1c944bf03d669f3958",
+      "triangles": 4862,
+      "vertices": 2817,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        4862,
+        2818
+      ],
+      "lodMaterialCounts": [
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Wreck_Trawler_A_LOD1.fbx",
+          "fbxSha256": "d9ca8e751acedca9c27de678cfa5af6e0104f2696b5c0658cfb9f18217062393",
+          "triangles": 2818,
+          "vertices": 1795,
+          "materials": [
+            "Canvas",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Wreck_Trawler_A.prefab"
+      ],
+      "prefabGuids": [
+        "7d9052d08cafabb4e8e9f86b3ba3de1f"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterials": [
+        "Canvas",
+        "Glass_Dark",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Wood_Dark",
+        "Wood_Wreck"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Wreck_Trawler_B": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Wrecks/Wreck_Trawler_B.fbx",
+      "fbxSha256": "a7014bcef36ba2c3ead2d3bc325ef85d54f5307f93836d1b3f0c6f6ad5f3e99c",
+      "fbxGuid": "bd66087f946d08d499c381f3e78a5b07",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Wreck_Trawler_B.blend",
+      "sourceBlendSha256": "71f71a77c8e695ae697615e1d603e901e6f6753caa74798b4fda3d4d5492de83",
+      "triangles": 4796,
+      "vertices": 2785,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        4796,
+        2780
+      ],
+      "lodMaterialCounts": [
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Wreck_Trawler_B_LOD1.fbx",
+          "fbxSha256": "0dbb9732276fc3e16c700c0f9ee299db260f221ea541b2f1a5fcc226c45fb8cc",
+          "triangles": 2780,
+          "vertices": 1777,
+          "materials": [
+            "Canvas",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Wreck_Trawler_B.prefab"
+      ],
+      "prefabGuids": [
+        "1421347b1823b42418522bf1b5a47741"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterials": [
+        "Canvas",
+        "Glass_Dark",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Wood_Dark",
+        "Wood_Wreck"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "Wreck_Trawler_Mast": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/Wrecks/Wreck_Trawler_Mast.fbx",
+      "fbxSha256": "261919e57a2e7431c996c8e7b223b36ed05cae3781754cb2bff1834c3464d140",
+      "fbxGuid": "663ed5acbddcf624087f5a16c77e13d3",
+      "sourceBlend": "D:/RocketHardware/source/Desert/Wreck_Trawler_Mast.blend",
+      "sourceBlendSha256": "880e31d785247252bdc097be0f0db4d2c00d3774f7c770b6aec0cc8f545447b8",
+      "triangles": 5079,
+      "vertices": 2954,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        5079,
+        2945
+      ],
+      "lodMaterialCounts": [
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/Wreck_Trawler_Mast_LOD1.fbx",
+          "fbxSha256": "3286ce14015bbd2979b27bb6aad6f8ca2cd4a01a4e2ac2bf4453ed1908923be5",
+          "triangles": 2945,
+          "vertices": 1887,
+          "materials": [
+            "Canvas",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "ratio": 0.58
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/Wreck_Trawler_Mast.prefab"
+      ],
+      "prefabGuids": [
+        "5310a27330b39e44aa044bf866d0a48b"
+      ],
+      "prefabLodLevels": [
+        2
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterials": [
+        "Canvas",
+        "Glass_Dark",
+        "Metal_Dark",
+        "Metal_Rust",
+        "Wood_Dark",
+        "Wood_Wreck"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "LaunchOperations": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/LaunchSite/LaunchOperations.fbx",
+      "fbxSha256": "0c842691d0b06caa604dbdd138cd74da61b7fc476fb51cceb44ccf2278710a0e",
+      "fbxGuid": "433d828014313d448a37575cd38aacef",
+      "sourceBlend": "D:/RocketHardware/source/Desert/LaunchOperations.blend",
+      "sourceBlendSha256": "f7d8fb3cebb37166535b37d26409207b2a012294445a3d60423aab58dec02df9",
+      "triangles": 4516,
+      "vertices": 2480,
+      "sourceMaterialSlots": 10,
+      "lodTris": [
+        4516,
+        2618,
+        1264
+      ],
+      "lodMaterialCounts": [
+        10,
+        10,
+        10
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/LaunchOperations_LOD1.fbx",
+          "fbxSha256": "a96cb9f34601912a74a9ebd588b69b663c4717862c096cbc550ad37fa7fd31f5",
+          "triangles": 2618,
+          "vertices": 1531,
+          "materials": [
+            "Concrete_Base",
+            "Concrete_Dark",
+            "Emit_Amber",
+            "Emit_Red",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/LaunchOperations_LOD2.fbx",
+          "fbxSha256": "6eea88058c1fa6913ec384a7e4b06a24cd9490b9f998fc1f2183f925b49fbb1c",
+          "triangles": 1264,
+          "vertices": 854,
+          "materials": [
+            "Concrete_Base",
+            "Concrete_Dark",
+            "Emit_Amber",
+            "Emit_Red",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/LaunchOperations.prefab"
+      ],
+      "prefabGuids": [
+        "5ce5fba011735a64984e04e3397090d6"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 10,
+      "unityMaterials": [
+        "Concrete_Base",
+        "Concrete_Dark",
+        "Emit_Amber",
+        "Emit_Red",
+        "Glass_Dark",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "RadarArray": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/LaunchSite/RadarArray.fbx",
+      "fbxSha256": "7e69abbd40159733b662188d657b40f35ab884d0fc33b26a19e7949c08410af9",
+      "fbxGuid": "cd76d1551514eac4f82a5f69411e9730",
+      "sourceBlend": "D:/RocketHardware/source/Desert/RadarArray.blend",
+      "sourceBlendSha256": "81201d592b099edfd3175f46d42fb99934cba0e0cada547620788a9cbbc8e4b3",
+      "triangles": 1834,
+      "vertices": 1043,
+      "sourceMaterialSlots": 5,
+      "lodTris": [
+        1834,
+        1062,
+        512
+      ],
+      "lodMaterialCounts": [
+        5,
+        5,
+        5
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/RadarArray_LOD1.fbx",
+          "fbxSha256": "83f1f49d7c8ace940dddf1cc2be3077551c1be33eda8d5a99260e382b3adda22",
+          "triangles": 1062,
+          "vertices": 657,
+          "materials": [
+            "Concrete_Base",
+            "Concrete_Dark",
+            "Hull_Ivory",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/RadarArray_LOD2.fbx",
+          "fbxSha256": "e7357f39bda4bb66e597189a19568724f8fa495fb4c67de5afb68ceea7da33e9",
+          "triangles": 512,
+          "vertices": 382,
+          "materials": [
+            "Concrete_Base",
+            "Concrete_Dark",
+            "Hull_Ivory",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/RadarArray.prefab"
+      ],
+      "prefabGuids": [
+        "c2fd84d120185c64190293faceb85452"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 5,
+      "unityMaterials": [
+        "Concrete_Base",
+        "Concrete_Dark",
+        "Hull_Ivory",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "LookoutTower": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/LaunchSite/LookoutTower.fbx",
+      "fbxSha256": "513a34818da9f4fb333e90d85dadcbf4b2ee6ea5e74d810f1aaa35060a10ded3",
+      "fbxGuid": "2e9554f645fd1b54e904bfe290dd58af",
+      "sourceBlend": "D:/RocketHardware/source/Desert/LookoutTower.blend",
+      "sourceBlendSha256": "5ad351ee8e6218a0fc63bea7e8c626e6a5516e1dc23afb1dc8c2dd7fd4a9f2f0",
+      "triangles": 2680,
+      "vertices": 1552,
+      "sourceMaterialSlots": 9,
+      "lodTris": [
+        2680,
+        1554,
+        750
+      ],
+      "lodMaterialCounts": [
+        9,
+        9,
+        9
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/LookoutTower_LOD1.fbx",
+          "fbxSha256": "c99f43e07e22b56c7da7988bac17e0978e84dca4f65a32b2af4a2f0b8365c1ad",
+          "triangles": 1554,
+          "vertices": 989,
+          "materials": [
+            "Concrete_Dark",
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/LookoutTower_LOD2.fbx",
+          "fbxSha256": "fec5f45d5162795a0b1ef3541471c08bc490be8174c6e65e119952502d1a923c",
+          "triangles": 750,
+          "vertices": 587,
+          "materials": [
+            "Concrete_Dark",
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/LookoutTower.prefab"
+      ],
+      "prefabGuids": [
+        "7cacd51562d308e4dbff773261b0f740"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 9,
+      "unityMaterials": [
+        "Concrete_Dark",
+        "Emit_Amber",
+        "Emit_White",
+        "Glass_Dark",
+        "Hull_Orange",
+        "Launcher_Dark",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    },
+    "BaseProps": {
+      "modelFbx": "Assets/Game/Content/Hardware/Desert/Models/World/LaunchSite/BaseProps.fbx",
+      "fbxSha256": "280318b7498c2a6b829ac2bfc1a2aaba92f0e23f6d768d6d507ceadd6b948a9d",
+      "fbxGuid": "dafe58f82e482f94181fe2cba502b09d",
+      "sourceBlend": "D:/RocketHardware/source/Desert/BaseProps.blend",
+      "sourceBlendSha256": "fc6bc72539ecc5d0e23529f711938cc92d558f6566f21b734b946a59424dfe2f",
+      "triangles": 1288,
+      "vertices": 700,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        1288,
+        746,
+        360
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/BaseProps_LOD1.fbx",
+          "fbxSha256": "51271a29e562a6e420cb77dada43693fe37a5484c847227c501874848bd08a12",
+          "triangles": 746,
+          "vertices": 429,
+          "materials": [
+            "Concrete_Base",
+            "Hull_Orange",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Desert/Models/LODs/BaseProps_LOD2.fbx",
+          "fbxSha256": "bef4a090aa0533fb2f9be670e2793a78137c75e9da64ef4186effe831829a017",
+          "triangles": 360,
+          "vertices": 236,
+          "materials": [
+            "Concrete_Base",
+            "Hull_Orange",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Desert/Prefabs/World/BaseProps.prefab"
+      ],
+      "prefabGuids": [
+        "a4264e9a6d9961742926af32a23911c5"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterials": [
+        "Concrete_Base",
+        "Hull_Orange",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Dark",
+        "Metal_Steel",
+        "Wood_Dark",
+        "Wood_Wreck"
+      ],
+      "containsCollider": false,
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; no third-party meshes or textures added in Phase 0.5"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Environment/DesertHardwareOverlay.prefab",
+    "prefabGuid": "1e0a482d7a8e67646978083301000e8c",
+    "childCount": 33,
+    "presenterFields": {
+      "targetPrefab": "6831bf63ae98ed64baf7b79766e49ec8",
+      "debrisPrefab": "e522475c9979b5e4fa42bc3955f66404",
+      "hardwareCore": "local:7857609867199560215"
+    },
+    "prefabSha256": "b0494a0bdd8bd9984855847f8b85d9fa28436d23fbb4e55089b910ab99706dc2"
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset",
+    "configSha256": "a4efb3a71e7b3d762f1f0a7dfeabf272ea8aaffd6ee65e09bd5043e44ad3217b",
+    "rocketPrefabGuids": [
+      "bd3c92c9fcbf3e640bc862dd9bebfb7b",
+      "85faff0091b4a7a4aa9dbb17351f998a",
+      "d32768270139f754d9cf28b26c88544d",
+      "0d60403e8482270428c82e2125c62831"
+    ],
+    "launcherPrefabGuids": [
+      "b76f2a7b574d70a43a210ed858acb510",
+      "7a2125072e871294680a574a12bbe48c",
+      "ad429d9ba3f156d46a6a9a2fb5fa699e",
+      "b831384ff199928488458509872bcfe0"
+    ],
+    "overlayGuid": "1e0a482d7a8e67646978083301000e8c",
+    "configReferencesAll": true,
+    "audioClipGuids": {
+      "engine_rocket": "90e4000e9e9cdd74492babd712c7d70c",
+      "launch_servo": "53eba7f958ee4d54f8f2afc563208f8a",
+      "impact_explosion": "26d02752db0d90f4a8aec9c90b02b4f9",
+      "ambience_desert_outpost": "9386ba43b3c33bc4b9b0b3e6eba969e2"
+    },
+    "audioReferencesAll": true,
+    "catalog": {
+      "asset": "Assets/Game/GeneratedCore/StageCatalog.asset",
+      "sha256": "76c63177e9da91d113856f8d5b477693b05feb989b9da6549fa0ec51a082e70e",
+      "thumbnailGuid": "755afb2648703ab4e9d2fa4ca8aad31c",
+      "thumbnailReferenced": true
+    }
+  },
+  "uiArt": {
+    "upgrade_missile": {
+      "path": "Assets/Game/Resources/UI/upgrade_missile.png",
+      "sha256": "93f18f625a8ff15f8ea37ae2629746d3169363a04ce715d4664a478a44d07e3a",
+      "bytes": 48383,
+      "role": "ui_icon",
+      "sourcePrefab": "DuneRunner_Tier3",
+      "guid": "b82cb94bf9414414fa00e500d26e0d74",
+      "width": 512,
+      "height": 512
+    },
+    "upgrade_fuel": {
+      "path": "Assets/Game/Resources/UI/upgrade_fuel.png",
+      "sha256": "52cd1be9fcbdd9372ff49f777967bcd067b862370b26249b757efc6c20328ac0",
+      "bytes": 81899,
+      "role": "ui_icon",
+      "sourcePrefab": "DesertLauncher_Tier1",
+      "guid": "d17eb027b82d2634cade421b383b4ade",
+      "width": 512,
+      "height": 512
+    },
+    "upgrade_profit": {
+      "path": "Assets/Game/Resources/UI/upgrade_profit.png",
+      "sha256": "2a0fd745a8f0d9fd685c0fe448a2ba9f428ea8a046dae1ddf179536c42982bad",
+      "bytes": 126397,
+      "role": "ui_icon",
+      "sourcePrefab": "CashCore",
+      "guid": "d8815b4f2831af4479af464c4cff151d",
+      "width": 512,
+      "height": 512
+    },
+    "shop_skin_glacier": {
+      "path": "Assets/Game/Resources/UI/shop_skin_glacier.png",
+      "sha256": "030364a8f6e4c0e0d4329aca668f5e46baec9fc2638319396e8e9c3dbe2808f5",
+      "bytes": 45362,
+      "role": "ui_icon",
+      "sourcePrefab": "DuneRunner_Tier2",
+      "guid": "5a4bb0583230f9940904cb4b13d17869",
+      "width": 512,
+      "height": 512
+    },
+    "shop_exhaust_cyan": {
+      "path": "Assets/Game/Resources/UI/shop_exhaust_cyan.png",
+      "sha256": "44c99dc728110418ca8cb4c7370632af4e664f65450985aeb88a34acb148fbdc",
+      "bytes": 36182,
+      "role": "ui_icon",
+      "sourcePrefab": "DuneRunner_Tier2",
+      "guid": "326f16e5318921747a82e82dcd7b51d1",
+      "width": 512,
+      "height": 512
+    },
+    "shop_launcher_olive": {
+      "path": "Assets/Game/Resources/UI/shop_launcher_olive.png",
+      "sha256": "ffaabd797fd3e06ee0b021a1a97d86fa69a19eba3b5745cd5c78c9939bf43f56",
+      "bytes": 83197,
+      "role": "ui_icon",
+      "sourcePrefab": "DesertLauncher_Tier0",
+      "guid": "24b7d09e8e2a95c4096d21ad3b4ce3d3",
+      "width": 512,
+      "height": 512
+    },
+    "map_thumbnail_desert_outpost": {
+      "path": "Assets/Game/GeneratedCore/Thumbnails/Stage01_DesertOutpost.png",
+      "sha256": "0d65199c99918bafff3597cbb802e2396d309a1d72f3f07f8ae3c6147a401aec",
+      "bytes": 677758,
+      "role": "map_thumbnail",
+      "source": "Desert hardware overlay + config (Phase05ContentBuilder)",
+      "guid": "755afb2648703ab4e9d2fa4ca8aad31c",
+      "width": 1280,
+      "height": 720
+    },
+    "preview_desert_hardware": {
+      "path": "docs/real-hardware/phase0.5/preview-desert-hardware.png",
+      "sha256": "0d65199c99918bafff3597cbb802e2396d309a1d72f3f07f8ae3c6147a401aec",
+      "bytes": 677758,
+      "role": "evidence_preview",
+      "width": 1280,
+      "height": 720
+    },
+    "contentBuilder": {
+      "path": "Assets/Game/Editor/Phase05ContentBuilder.cs",
+      "sha256": "da39f8147b461fb6b74ba412db7d169cd58e6d42f424349a047ca7e4dcb1cb3a",
+      "bytes": 25748,
+      "role": "generator"
+    },
+    "uiCode": {
+      "path": "Assets/Game/Core/ArcadeUI.cs",
+      "sha256": "0e05b824da3029d5be68e10a0c6ff5b26d46f644cdcdefeae4455ce8f2cef434",
+      "bytes": 29004,
+      "role": "runtime_ui"
+    }
+  },
+  "fx": {
+    "DesertExhaust": {
+      "path": "Assets/Game/Resources/Vfx/DesertExhaust.png",
+      "sha256": "00598945e54e773e612c50f363448bb34201ea085f6f24344515a20a383104f0",
+      "bytes": 16050,
+      "role": "vfx_texture",
+      "guid": "005711c571d2abe48948839456bfff0b",
+      "width": 256,
+      "height": 256
+    },
+    "DesertLaunchDust": {
+      "path": "Assets/Game/Resources/Vfx/DesertLaunchDust.png",
+      "sha256": "8caf4761f37bef53c496fb560b309a8df60e29f9a06d14741c7c2f4b20f94fc2",
+      "bytes": 17431,
+      "role": "vfx_texture",
+      "guid": "a7f330fb1078c0d4886f0126dbfed21c",
+      "width": 256,
+      "height": 256
+    },
+    "ExplosionFire": {
+      "path": "Assets/Game/Resources/Vfx/ExplosionFire.png",
+      "sha256": "2753a275e6f49285e317430282c92695122e6dccdc042082386ff889ab505939",
+      "bytes": 16363,
+      "role": "vfx_texture",
+      "guid": "5bcc33f85dccd00419263c3fec3af265",
+      "width": 256,
+      "height": 256
+    },
+    "ExplosionSmoke": {
+      "path": "Assets/Game/Resources/Vfx/ExplosionSmoke.png",
+      "sha256": "82883f6a0a5bd4f31c2549bb2a46ded2f89a58d112f1ff965d61740bcd7aaf3a",
+      "bytes": 18539,
+      "role": "vfx_texture",
+      "guid": "f244f61dcb2968b4598830bbf833a647",
+      "width": 256,
+      "height": 256
+    },
+    "WaterSplash": {
+      "path": "Assets/Game/Resources/Vfx/WaterSplash.png",
+      "sha256": "4ac832e60fad6eb099054441f5651f4a856d036f39e5f67c87ad5c0f2aa37706",
+      "bytes": 15991,
+      "role": "vfx_texture",
+      "guid": "b1bb44b9f355e02428d10da9e1419561",
+      "width": 256,
+      "height": 256
+    },
+    "ShockwaveRing": {
+      "path": "Assets/Game/Resources/Vfx/ShockwaveRing.png",
+      "sha256": "6368be14e46d04b0a2dddecc0913ae6dbb3823a29f6837f1dbb531f0dca342f6",
+      "bytes": 13214,
+      "role": "vfx_texture",
+      "guid": "954fcae3a46d8384db035c17d52f9e31",
+      "width": 256,
+      "height": 256
+    },
+    "Spark": {
+      "path": "Assets/Game/Resources/Vfx/Spark.png",
+      "sha256": "fbf8954a158ab9aa0799e8caa63f5704455e5087341d0fa7fcb6fd4b66d0fadd",
+      "bytes": 777,
+      "role": "vfx_texture",
+      "guid": "2c7d874f865362849bea460a64e59455",
+      "width": 64,
+      "height": 64
+    },
+    "flightEffects": {
+      "path": "Assets/Game/Core/FlightEffects.cs",
+      "sha256": "82b064b768b5462ef7b194bbb7a3afbba5531501bf9b07366d6703437048ff1d",
+      "bytes": 17098,
+      "role": "runtime_fx"
+    },
+    "gameBootstrap": {
+      "path": "Assets/Game/Core/GameBootstrap.cs",
+      "sha256": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
+      "bytes": 29598,
+      "role": "runtime_fx_hooks"
+    }
+  },
+  "audio": {
+    "engine_rocket": {
+      "path": "Assets/Game/Content/Hardware/Desert/Audio/engine_rocket.wav",
+      "sha256": "63b2ee4a6af2cd4f56a95fd5cff2960b80e37a75c3b2ce19de61264213c20a70",
+      "bytes": 70604,
+      "role": "audio_clip",
+      "guid": "90e4000e9e9cdd74492babd712c7d70c",
+      "rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "frames": 35280,
+      "seconds": 1.6
+    },
+    "launch_servo": {
+      "path": "Assets/Game/Content/Hardware/Desert/Audio/launch_servo.wav",
+      "sha256": "888cc0fed944d73cab1441f76b6119ffb8ce5b033b7448b13246c1cfe39a8198",
+      "bytes": 70604,
+      "role": "audio_clip",
+      "guid": "53eba7f958ee4d54f8f2afc563208f8a",
+      "rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "frames": 35280,
+      "seconds": 1.6
+    },
+    "impact_explosion": {
+      "path": "Assets/Game/Content/Hardware/Desert/Audio/impact_explosion.wav",
+      "sha256": "fb85983bc590b5f3004a04781f3a1376ae0b1dc44cd1d26405a8cc0fa112b0e1",
+      "bytes": 97064,
+      "role": "audio_clip",
+      "guid": "26d02752db0d90f4a8aec9c90b02b4f9",
+      "rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "frames": 48510,
+      "seconds": 2.2
+    },
+    "ambience_desert_outpost": {
+      "path": "Assets/Game/Content/Hardware/Desert/Audio/ambience_desert_outpost.wav",
+      "sha256": "29c1a76223143906e00ac0498c5f88969c1d521b715f18042dcdec7497e41ce9",
+      "bytes": 352844,
+      "role": "audio_clip",
+      "guid": "9386ba43b3c33bc4b9b0b3e6eba969e2",
+      "rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "frames": 176400,
+      "seconds": 8.0
+    },
+    "arcadeAudio": {
+      "path": "Assets/Game/Core/ArcadeAudio.cs",
+      "sha256": "d909223548b7294ab523068b518092d143cee1f3eb5694a0e458f917fcbb9e97",
+      "bytes": 4997,
+      "role": "runtime_audio"
+    },
+    "stageDefinition": {
+      "path": "Assets/Game/Core/StageDefinition.cs",
+      "sha256": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
+      "bytes": 1651,
+      "role": "audio_schema"
+    }
+  },
+  "budgetCheck": {
+    "rocketTriangles": [
+      [
+        4944,
+        2866,
+        1384
+      ],
+      [
+        5816,
+        3372,
+        1628
+      ],
+      [
+        6132,
+        3556,
+        1716
+      ],
+      [
+        6888,
+        3994,
+        1928
+      ]
+    ],
+    "launcherTriangles": [
+      [
+        9452,
+        5482,
+        2646
+      ],
+      [
+        12448,
+        7218,
+        3484
+      ],
+      [
+        14796,
+        8580,
+        3600
+      ],
+      [
+        15364,
+        8910,
+        3600
+      ]
+    ],
+    "shipTriangles": [
+      8014,
+      4648,
+      2242
+    ],
+    "shipMaterialSlots": 7,
+    "rocketMaterialSlots": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "launcherMaterialSlots": [
+      9,
+      10,
+      11,
+      11
+    ],
+    "cashCoreTriangles": [
+      2096,
+      1214
+    ],
+    "cashCoreMaterialSlots": 3,
+    "caps": {
+      "note": "Per-entry budgets in manifest.draft.json are the source of truth; validator derives compliance per bound prefab."
+    }
+  }
+}

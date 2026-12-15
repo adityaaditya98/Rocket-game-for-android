@@ -1,0 +1,262 @@
+--------- beginning of kernel
+12-15 23:44:27.666 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+--------- beginning of main
+12-15 23:44:27.621 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:27.621 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:27.621 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:27.621 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:27.622 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:27.624 D/ConnectivityService( 1697): NetReassign [no changes] [c 1] [a 0] [i 1]
+12-15 23:44:28.162 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:28.721 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:29.075 I/        (    0): [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-15 23:44:29.075 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:29.075 I/        (    0): [ccci1/net]ccmni0(1,1), irat_MD1, rx=(724,377977,1877), tx=(648,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 23:44:29.075 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:29.075 I/        (    0): [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,1877), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-15 23:44:29.075 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:29.075 I/        (    0): [ccci1/net]ccmni2(1,1), irat_MD1, rx=(57,20010,1877), tx=(58,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 23:44:29.075 I/        (    0): [ccci1/cif]total cnt=37955;rxq0 isr_cnt=5;rxq1 isr_cnt=983;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3038;rxq5 isr_cnt=33701;rxq6 isr_cnt=228;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-15 23:44:28.728 I/Unity   (20366): ROCKET_FRAME_PROBE event=flight_start t=354.38
+12-15 23:44:28.728 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:28.728 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:28.728 I/Unity   (20366): 
+12-15 23:44:29.777 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:29.545 I/Unity   (20366): ROCKET_FRAME_PROBE reason=periodic t=355.20 context=mixed flightPct=16.8 dtAvg=16.78 jank17=5.4 jank33=0.3 jank50=0.0 frameN=298 frame=16.7/16.8/17.5 cpuN=298 cpu=16.7/17.1/18.3
+12-15 23:44:29.545 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:29.545 I/Unity   (20366): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 23:44:29.545 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:29.545 I/Unity   (20366): 
+12-15 23:44:29.664 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+--------- beginning of system
+12-15 23:44:29.794 D/PowerUI ( 2038): can't show warning due to - plugged: true status unknown: false
+12-15 23:44:30.299 W/healthd (    0): battery l=74 v=3972 t=46.5 h=2 st=2 c=98800 fc=4358300 cc=976 chg=u
+12-15 23:44:30.833 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:30.627 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:30.627 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:30.627 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:30.627 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:30.628 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:30.630 D/ConnectivityService( 1697): NetReassign [no changes] [c 0] [a 1] [i 1]
+12-15 23:44:31.509 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 23:44:31.166 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:31.889 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:32.945 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:32.668 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:34.001 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:33.636 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:33.636 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:33.636 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:33.636 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:33.637 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:34.170 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:34.545 I/Unity   (20366): ROCKET_FRAME_PROBE reason=periodic t=360.20 context=flight flightPct=100.0 dtAvg=16.67 jank17=3.3 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.5 cpuN=300 cpu=16.7/17.0/17.5
+12-15 23:44:34.545 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:34.545 I/Unity   (20366): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 23:44:34.545 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:34.545 I/Unity   (20366): 
+12-15 23:44:35.057 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:34.735 I/thermal_repeater( 1067): [recvMdThermalInfo] ret=27, strLen=127,  3, 54, -50, 0, 32767, 9456
+12-15 23:44:35.775 E/mtk_charger_alarm_timer_func(    0): not suspend, wake up charger
+12-15 23:44:35.778 W/mt635x_auxadc_read_raw(    0): 3 callbacks suppressed
+12-15 23:44:35.778 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x5144, adc_result=3999
+12-15 23:44:35.809 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1a2, adc_result=459
+12-15 23:44:35.810 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-15 23:44:35.810 E/Vbat=3999,Ibat=-3387,I=0,VChr=4875,T=46,Soc=67(    0): 74,CT:1:1 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-15 23:44:35.811 E/mtk_is_charger_on(    0): charger_online=1, chr_type=1
+12-15 23:44:35.812 E/mtk_charger_start_timer(    0): alarm timer start:104123 330506922
+12-15 23:44:35.814 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1a6, adc_result=463
+12-15 23:44:35.815 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-15 23:44:35.817 E/        (    0): [SW_JEITA] Battery Temperature not recovery to normal temperature charging mode yet!!
+12-15 23:44:35.818 E/[SW_JEITA]preState(    0): 4 newState:4 tmp:45 cv:4090000 jeita_enable_dual_chg: 0
+12-15 23:44:35.860 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:35.989 E/tmp     (    0): 45 (jeita:1 sm:4 cv:4090000 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-15 23:44:36.119 E/[mtk_pe40_get_ibus] chg2_watt(    0): 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-15 23:44:36.120 E/pe40_ready(    0): 1 hv:1 thermal:-1,1400000 tmp:46,39,16 pps:0 en:1 ibus:0 80
+12-15 23:44:36.121 E/mtk_pe20_start_algorithm(    0): stop, PE+20 is not connected
+12-15 23:44:36.122 E/mtk_pe_start_algorithm(    0): stop, PE+ is not connected
+12-15 23:44:36.171 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:35.672 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:36.222 E/mtk_pe_start_algorithm(    0): vchr_org = 5000, vchr_after = 4875, delta = -125
+12-15 23:44:36.223 E/mt6360_pmu_chg.2.auto(    0): mt6360_run_aicc: mivr stat not act
+12-15 23:44:36.225 I/mt6360_pmu_chg.2.auto(    0): mt6360_enable_te: en = 1
+12-15 23:44:36.226 E/chg1    (    0): 1 chg2:0 chg2_chip_en:0
+12-15 23:44:36.226 E/safety_check state(    0): 1 en:0 thermal:-1
+12-15 23:44:36.511 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 23:44:36.534 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4090mV
+12-15 23:44:36.534 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: VBUS = 4875mV, IBUS = 417mA, VSYS = 3935mV, VBAT = 3951mV, IBAT = 12mA
+12-15 23:44:36.534 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-15 23:44:36.534 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-15 23:44:36.193 D/ActivityManager( 1697): sync unfroze 30799 com.android.providers.calendar for 7
+12-15 23:44:36.193 D/BackgroundInstallControlService( 1697): Package event received: 0
+12-15 23:44:36.199 D/DataAggregator( 2184):   provider WeatherProvider: 0 targets
+12-15 23:44:36.199 D/DataAggregator( 2184):   provider CalendarProvider: 0 targets
+12-15 23:44:36.199 D/DataAggregator( 2184):   provider AlarmProvider: 0 targets
+12-15 23:44:36.199 D/DataAggregator( 2184):   provider MediaProvider: 0 targets
+12-15 23:44:36.199 D/DataAggregator( 2184):   provider NowPlayingProvider: 0 targets
+12-15 23:44:36.199 D/DataAggregator( 2184):   provider SmartspacerBridgeProvider: 0 targets
+12-15 23:44:36.200 D/DataAggregator( 2184):   provider GoogleSmartspaceProvider: 0 targets
+12-15 23:44:36.200 D/DataAggregator( 2184):   targets unchanged (0), skipping broadcast
+12-15 23:44:36.641 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:36.642 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:36.642 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:36.642 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:36.643 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:37.201 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:36.791 D/ccci_mdinit(  931): (1):monitor_time_update_thread round:3206 ########
+12-15 23:44:37.174 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:38.261 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:38.675 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:39.313 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:39.315 I/        (    0): [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-15 23:44:39.315 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:39.315 I/        (    0): [ccci1/net]ccmni0(1,1), irat_MD1, rx=(724,377977,1877), tx=(648,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 23:44:39.315 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:39.315 I/        (    0): [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,1877), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-15 23:44:39.315 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:39.315 I/        (    0): [ccci1/net]ccmni2(1,1), irat_MD1, rx=(57,20010,1877), tx=(58,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 23:44:39.315 I/        (    0): [ccci1/cif]total cnt=37957;rxq0 isr_cnt=5;rxq1 isr_cnt=983;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3038;rxq5 isr_cnt=33703;rxq6 isr_cnt=228;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-15 23:44:39.546 I/Unity   (20366): ROCKET_FRAME_PROBE reason=periodic t=365.20 context=flight flightPct=100.0 dtAvg=16.67 jank17=5.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.5 cpuN=300 cpu=16.7/16.9/17.4
+12-15 23:44:39.546 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:39.546 I/Unity   (20366): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 23:44:39.546 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:39.546 I/Unity   (20366): 
+12-15 23:44:39.650 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:39.650 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:39.650 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:39.650 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:39.650 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:40.369 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:40.176 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:41.425 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:41.511 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 23:44:41.678 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:42.483 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:42.656 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:42.656 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:42.656 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:42.656 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:42.657 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:43.537 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:43.179 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:44.593 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:44.547 I/Unity   (20366): ROCKET_FRAME_PROBE reason=periodic t=370.20 context=flight flightPct=100.0 dtAvg=16.67 jank17=6.7 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.5 cpuN=300 cpu=16.7/16.9/17.2
+12-15 23:44:44.547 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:44.547 I/Unity   (20366): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 23:44:44.547 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:44.547 I/Unity   (20366): 
+12-15 23:44:44.681 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:44.746 I/thermal_repeater( 1067): [recvMdThermalInfo] ret=27, strLen=127,  3, 54, -50, 0, 32767, 9456
+12-15 23:44:45.649 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:45.812 E/mtk_charger_alarm_timer_func(    0): not suspend, wake up charger
+12-15 23:44:45.815 W/mt635x_auxadc_read_raw(    0): 3 callbacks suppressed
+12-15 23:44:45.815 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x513e, adc_result=3998
+12-15 23:44:45.329 W/libbinder.BackendUnifiedServiceManager(20999): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-15 23:44:45.329 W/libbinder.BpBinder(20999): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 23:44:45.329 W/libbinder.ProcessState(20999): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 23:44:45.844 I/servicemanager(    0): Caller(pid=20999,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:45.846 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1a1, adc_result=458
+12-15 23:44:45.847 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fe, adc_result=2810
+12-15 23:44:45.847 E/Vbat=3998,Ibat=-3192,I=0,VChr=4875,T=46,Soc=67(    0): 74,CT:1:1 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-15 23:44:45.848 E/mtk_is_charger_on(    0): charger_online=1, chr_type=1
+12-15 23:44:45.849 E/mtk_charger_start_timer(    0): alarm timer start:104133 367345153
+12-15 23:44:45.851 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1a0, adc_result=457
+12-15 23:44:45.852 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0xa02, adc_result=2814
+12-15 23:44:45.853 E/        (    0): [SW_JEITA] Battery Temperature between 45 and 60 !!
+12-15 23:44:45.854 E/[SW_JEITA]preState(    0): 4 newState:4 tmp:46 cv:4090000 jeita_enable_dual_chg: 0
+12-15 23:44:45.357 E/ion     (20999): ioctl c0044901 failed with code -1: Invalid argument
+12-15 23:44:45.866 I/servicemanager(    0): Caller(pid=20999,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:45.896 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:46.026 E/tmp     (    0): 46 (jeita:1 sm:4 cv:4090000 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-15 23:44:46.155 E/[mtk_pe40_get_ibus] chg2_watt(    0): 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-15 23:44:46.156 E/pe40_ready(    0): 1 hv:1 thermal:-1,1400000 tmp:46,39,16 pps:0 en:1 ibus:0 80
+12-15 23:44:46.157 E/mtk_pe20_start_algorithm(    0): stop, PE+20 is not connected
+12-15 23:44:46.158 E/mtk_pe_start_algorithm(    0): stop, PE+ is not connected
+12-15 23:44:45.667 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:45.667 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:45.667 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:45.667 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:45.667 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:46.207 E/mtk_pe_start_algorithm(    0): vchr_org = 5000, vchr_after = 4875, delta = -125
+12-15 23:44:46.208 E/mt6360_pmu_chg.2.auto(    0): mt6360_run_aicc: mivr stat not act
+12-15 23:44:46.210 I/mt6360_pmu_chg.2.auto(    0): mt6360_enable_te: en = 1
+12-15 23:44:46.210 E/chg1    (    0): 1 chg2:0 chg2_chip_en:0
+12-15 23:44:45.999 W/UnityMain(20366): type=1400 audit(0.0:4961): avc:  denied  { link } for  name="campaign.json" dev="fuse" ino=16227 scontext=u:r:untrusted_app:s0:c197,c256,c512,c768 tcontext=u:object_r:fuse:s0 tclass=file permissive=0 app=com.RocketArcade.RocketArcade
+12-15 23:44:46.211 E/safety_check state(    0): 1 en:0 thermal:-1
+12-15 23:44:46.508 I/ufshcd-mtk bootdevice(    0): rr,ret 0,4007 us
+12-15 23:44:46.513 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 23:44:46.009 I/Unity   (20366): ROCKET_FRAME_PROBE event=flight_end t=371.65
+12-15 23:44:46.009 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:46.009 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:46.009 I/Unity   (20366): 
+12-15 23:44:46.519 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4090mV
+12-15 23:44:46.519 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: VBUS = 4875mV, IBUS = 417mA, VSYS = 3928mV, VBAT = 3945mV, IBAT = 10mA
+12-15 23:44:46.519 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-15 23:44:46.519 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-15 23:44:46.520 I/vibrator_drv vibrator_enable(94)(    0): [vibrator]cancel hrtimer, cust:25ms, value:550, activate:1, shutdown:0
+12-15 23:44:46.520 I/vibrator_drv on_vibrator(77)(    0): update vibrator enable, ldo=0
+12-15 23:44:46.184 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:46.520 I/vibrator_drv vibr_Enable(50)(    0): vibr enable
+12-15 23:44:46.705 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:47.070 I/vibrator_drv vibrator_timer_func(131)(    0): [vibrator]set vibr_state 0
+12-15 23:44:47.070 I/vibrator_drv off_vibrator(83)(    0): update vibrator disable, ldo=1
+12-15 23:44:47.070 I/vibrator_drv vibr_Disable(64)(    0): vibr disable
+12-15 23:44:47.071 I/vibrator_drv vibrator_enable(94)(    0): [vibrator]cancel hrtimer, cust:25ms, value:550, activate:0, shutdown:0
+12-15 23:44:47.131 W/libbinder.BackendUnifiedServiceManager(21004): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-15 23:44:47.132 W/libbinder.BpBinder(21004): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 23:44:47.132 W/libbinder.ProcessState(21004): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 23:44:47.071 I/vibrator_drv off_vibrator(83)(    0): update vibrator disable, ldo=0
+12-15 23:44:47.645 I/servicemanager(    0): Caller(pid=21004,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:47.156 E/ion     (21004): ioctl c0044901 failed with code -1: Invalid argument
+12-15 23:44:47.664 I/servicemanager(    0): Caller(pid=21004,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:47.760 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:47.686 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:48.821 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:48.676 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:48.676 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:48.676 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:48.676 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:48.677 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:49.363 I/sd 0    (    0): 0:0:2: [sdc] Synchronizing SCSI cache
+12-15 23:44:49.372 I/ufshcd-mtk bootdevice(    0): rs,ret 0,7728 us
+12-15 23:44:49.555 I/        (    0): [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-15 23:44:49.555 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:49.555 I/        (    0): [ccci1/net]ccmni0(1,1), irat_MD1, rx=(724,377977,1877), tx=(648,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 23:44:49.555 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:49.555 I/        (    0): [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,1877), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-15 23:44:49.555 I/[ccci1/net]to(    0): clr(681:0)
+12-15 23:44:49.555 I/        (    0): [ccci1/net]ccmni2(1,1), irat_MD1, rx=(57,20010,1877), tx=(58,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 23:44:49.555 I/        (    0): [ccci1/cif]total cnt=37959;rxq0 isr_cnt=5;rxq1 isr_cnt=983;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3038;rxq5 isr_cnt=33705;rxq6 isr_cnt=228;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-15 23:44:49.187 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:49.873 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:49.547 I/Unity   (20366): ROCKET_FRAME_PROBE reason=periodic t=375.20 context=mixed flightPct=28.7 dtAvg=16.67 jank17=6.7 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.5 cpuN=300 cpu=16.7/17.0/17.7
+12-15 23:44:49.547 I/Unity   (20366): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 23:44:49.547 I/Unity   (20366): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 23:44:49.547 I/Unity   (20366): RocketGame.Phase0FrameProbe:Update()
+12-15 23:44:49.547 I/Unity   (20366): 
+12-15 23:44:49.577 W/libbinder.BackendUnifiedServiceManager(21008): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-15 23:44:49.577 W/libbinder.BpBinder(21008): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 23:44:49.577 W/libbinder.ProcessState(21008): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 23:44:50.091 I/servicemanager(    0): Caller(pid=21008,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:49.602 E/ion     (21008): ioctl c0044901 failed with code -1: Invalid argument
+12-15 23:44:50.110 I/servicemanager(    0): Caller(pid=21008,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:50.929 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:50.689 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 23:44:51.443 W/[name:spm&]Power/swap CNT(IdleBus26m)(    0): [0] = (3481), [1] = (693), [2] = (275), [3] = (139), [4] = (92), [5] = (100), [6] = (2924), [7] = (1075),
+12-15 23:44:51.443 W/[name:spm&]Power/swap IdleBus26m_block_cnt(    0): [BY_SSR] = 4,
+12-15 23:44:51.443 W/[name:spm&]Power/swap IdleBus26m_block_mask(    0): 0x00000000, 0x00000000, 0x00040000, 0x00000800, 0x00000000, 0x00000000, 0x00000000, 0x00000000, idle_pll_block_mask: 0x00000005
+12-15 23:44:51.443 W/[name:spm&][resource_req_block] user(    0): 0xc, 0x0
+12-15 23:44:51.515 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 23:44:51.985 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 50
+12-15 23:44:51.548 W/libbinder.BackendUnifiedServiceManager(21012): Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-15 23:44:51.548 W/libbinder.BpBinder(21012): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-15 23:44:51.548 W/libbinder.ProcessState(21012): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-15 23:44:52.062 I/servicemanager(    0): Caller(pid=21012,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:51.573 E/ion     (21012): ioctl c0044901 failed with code -1: Invalid argument
+12-15 23:44:52.081 I/servicemanager(    0): Caller(pid=21012,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-15 23:44:51.685 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 23:44:51.686 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 23:44:51.686 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 23:44:51.686 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 23:44:51.686 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 23:44:52.191 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check

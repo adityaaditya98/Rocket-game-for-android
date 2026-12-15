@@ -49,9 +49,17 @@ Mesh:
       format: 0
       dimension: 3
     - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 0
       offset: 0
       format: 0
       dimension: 0
+    - stream: 0
+      offset: 40
+      format: 0
+      dimension: 2
     - stream: 0
       offset: 0
       format: 0
@@ -88,16 +96,8 @@ Mesh:
       offset: 0
       format: 0
       dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    m_DataSize: 96
-    _typelessdata: 7524373f000000005c8fc23e0000000000000000000000009febdb3f00000000711b8dbf000000000000000000000000191edb3f000000004469efbf000000000000000000000000f31f323f00000000ae4701c000000000000080bf00000000
+    m_DataSize: 192
+    _typelessdata: 7524373f000000005c8fc23e000000000000000000000000d04bcfbe0000000047146a3f000080bf5c8fc23e000000009febdb3f00000000711b8dbf0000000000000000000000000000803f0000000000000000000080bf711b8dbf00000000191edb3f000000004469efbf000000000000000000000000d04bcfbe0000000047146a3f000080bf4469efbf00000000f31f323f00000000ae4701c000000000000080bf00000000d04bcfbe0000000047146a3f000080bff31f323fae4701c0
   m_CompressedMesh:
     m_Vertices:
       m_NumItems: 0

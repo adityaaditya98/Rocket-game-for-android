@@ -15,6 +15,11 @@ namespace RocketGame
         private readonly ArcadeArt art;
         private readonly Transform course;
 
+        private SurfaceId RockSurface => stage.Id switch { 1 => SurfaceId.Ice, 2 => SurfaceId.Basalt, _ => SurfaceId.Sandstone };
+        private SurfaceId RockCrownSurface => stage.Id switch { 1 => SurfaceId.Snow, 2 => SurfaceId.CharredRock, _ => SurfaceId.Sand };
+        private SurfaceId GateStoneSurface => stage.Id == 3 ? SurfaceId.Concrete : stage.Id == 1 ? SurfaceId.Ice : stage.Id == 2 ? SurfaceId.Basalt : SurfaceId.Sandstone;
+        private Color CityConcreteTint => new Color(0.76f, 0.84f, 0.92f);
+
         internal static void Build(StageDefinition stage, StageWorld world, ArcadeArt art)
         {
             var builder = new HardCutCourse(stage, world, art);
@@ -69,10 +74,10 @@ namespace RocketGame
             var ice = Hazard("Calving chunks", 1360, Point(24, 85, 0), Point(24, 5, 0), 0.7f, 1.12f);
             WarningLine(ice, Point(25, 57, -18), Point(25, 8, -18));
             for (int i = 0; i < 3; i++)
-                Box("Falling ice", ice.Body, Point(i * 5 - 5, -i * 6, 0), Point(5, 5, 6), stage.TerrainAccent, true)
+                Box("Falling ice", ice.Body, Point(i * 5 - 5, -i * 6, 0), Point(5, 5, 6), SurfaceId.Ice, true)
                     .transform.localRotation = Quaternion.Euler(20 + 11 * i, 24, 17);
             for (int i = 0; i < 5; i++)
-                Box("Hanging icicle", arch, Point(-42 + 21 * i, 67, 0), Point(3, 10, 6), stage.TerrainAccent, true);
+                Box("Hanging icicle", arch, Point(-42 + 21 * i, 67, 0), Point(3, 10, 6), SurfaceId.Ice, true);
             Wreck("Frozen trawler and mast", 12, 1535, 23, true);
             Rock("Twin iceberg 1", -19, 1920, 23, 45);
             Rock("Twin iceberg 2", 32, 2070, 27, 56);
@@ -90,7 +95,7 @@ namespace RocketGame
             Gate("Basalt arch 2", 1125, 108, 60, 27);
             Geyser(1370, 24, 0.3f);
             Transform plug = Gate("Volcanic Plug and lava tunnel", 2060, 64, 40, 68);
-            Box("Tunnel lip", plug, Point(0, 45, -33), Point(64, 10, 5), Orange, true);
+            Glow("Tunnel lip", plug, Point(0, 45, -33), Point(64, 10, 5), Orange, 1.7f, true);
             Rock("Volcanic Plug west peak", -36, 2060, 23, 96, plug);
             Rock("Volcanic Plug east peak", 34, 2060, 24, 105, plug);
             Gate("Basalt arch 3", 2530, 114, 87, 28);
@@ -110,17 +115,17 @@ namespace RocketGame
         private void Megapolis()
         {
             Transform dock = Landmark("Cargo ship and gantry crane", 0, 450);
-            Box("Cargo hull", dock, Point(0, 7, 0), Point(41, 15, 86), stage.Structure, true);
-            Box("Deck containers", dock, Point(0, 18, -14), Point(26, 9, 40), stage.TerrainAccent, true);
+            Box("Cargo hull", dock, Point(0, 7, 0), Point(41, 15, 86), SurfaceId.Painted, true, stage.Structure);
+            Box("Deck containers", dock, Point(0, 18, -14), Point(26, 9, 40), SurfaceId.CorrugatedSteel, true, new Color(0.78f, 0.88f, 0.95f));
             foreach (int side in new[] { -1, 1 })
             {
-                Box("Crane frame", dock, Point(19 * side, 26, 0), Point(4, 47, 7), stage.Structure, true);
-                Box("Crane cross brace", dock, Point(17 * side, 29, 9), Point(3, 32, 3), stage.TerrainAccent, true)
+                Box("Crane frame", dock, Point(19 * side, 26, 0), Point(4, 47, 7), SurfaceId.DarkSteel, true);
+                Box("Crane cross brace", dock, Point(17 * side, 29, 9), Point(3, 32, 3), SurfaceId.BrushedSteel, true)
                     .transform.localRotation = Quaternion.Euler(32, 0, 0);
             }
-            Box("Crane beam", dock, Point(0, 51, 0), Point(45, 6, 10), stage.TerrainAccent, true);
-            Box("Suspended orange container", dock, Point(0, 34, -4), Point(12, 7, 8), Orange, true);
-            Box("Crane warning lamp", dock, Point(0, 55, -2), Point(4, 2, 3), Gold);
+            Box("Crane beam", dock, Point(0, 51, 0), Point(45, 6, 10), SurfaceId.BrushedSteel, true);
+            Box("Suspended orange container", dock, Point(0, 34, -4), Point(12, 7, 8), SurfaceId.Painted, true, Orange);
+            Glow("Crane warning lamp", dock, Point(0, 55, -2), Point(4, 2, 3), Gold, 1.4f);
 
             int[] decks = { 1010, 2170, 3420, 4380, 5540, 6760 };
             for (int i = 0; i < decks.Length; i++)
@@ -128,8 +133,8 @@ namespace RocketGame
                 Transform bridge = Gate("Bridge deck " + (i + 1), decks[i], 126, i == 5 ? 83 : 71, 24);
                 if (i == 5)
                 {
-                    Box("Final bridge crown", bridge, Point(0, 111, 2), Point(142, 8, 13), stage.Structure, true);
-                    Box("Final arch light", bridge, Point(0, 99, -12), Point(23, 2, 2), Gold);
+                    Box("Final bridge crown", bridge, Point(0, 111, 2), Point(142, 8, 13), SurfaceId.DarkSteel, true);
+                    Glow("Final arch light", bridge, Point(0, 99, -12), Point(23, 2, 2), Gold, 1.35f);
                 }
             }
 
@@ -139,32 +144,33 @@ namespace RocketGame
             {
                 Transform district = Landmark(i == 1 ? "Downtown hero tower" : "Skyline cluster " + (i + 1), side * (i == 1 ? 54 : 103), quays[i]);
                 float height = i == 1 ? 144 : i >= 3 ? 50 : 106;
-                Box("Concrete quay", district, Point(0, 1, 0), Point(56, 9, 111), stage.Terrain, true);
-                Box("Glass tower", district, Point(0, height / 2, 0), Point(39, height, 35), stage.Structure, true);
+                Box("Concrete quay", district, Point(0, 1, 0), Point(56, 9, 111), SurfaceId.Concrete, true, CityConcreteTint);
+                Box("Glass tower", district, Point(0, height / 2, 0), Point(39, height, 35), SurfaceId.CityFacade, true);
                 for (int band = 1; band < 5; band++)
-                    Box("Warm window ribbon", district, Point(0, height * band / 5, -17.6f), Point(37, 4, .5f), Gold);
+                    Glow("Warm window ribbon", district, Point(0, height * band / 5, -17.6f), Point(37, 4, .5f), StageArt.WarmWindow, 1.15f);
             }
 
             Gate("Finance skybridge", 1610, 133, 67, 24);
             Transform skybridge = Gate("Downtown skybridge", 2670, 75, 57, 27);
-            Box("Downtown hanging cyan sign", skybridge, Point(0, 54, -13), Point(17, 3, 2), Cyan, true);
+            Glow("Downtown hanging cyan sign", skybridge, Point(0, 54, -13), Point(17, 3, 2), Cyan, 1.55f, true);
 
             CourseHazard airship = Hazard("Cargo airship", 5010, Point(-115, 79, 0), Point(115, 79, 0), 1.1f, 4);
             var balloon = art.Ringed("Pale blimp", airship.Body, Vector3.zero,
-                new[] { new Vector2(-28, 0.5f), new Vector2(-16, 8), new Vector2(12, 10), new Vector2(26, .5f) }, 10, ArcadeArt.Ivory);
+                new[] { new Vector2(-28, 0.5f), new Vector2(-16, 8), new Vector2(12, 10), new Vector2(26, .5f) }, 10,
+                SurfaceId.Painted, 0, ArcadeArt.Ivory);
             balloon.transform.localRotation = Quaternion.Euler(0, 0, 90);
             balloon.AddComponent<MeshCollider>().sharedMesh = balloon.GetComponent<MeshFilter>().sharedMesh;
-            Box("Airship gondola", airship.Body, Point(0, -9, 0), Point(17, 5, 8), stage.Structure, true);
-            Box("Orange tail", airship.Body, Point(-23, 0, 0), Point(7, 13, 6), Orange, true);
-            Box("Tail lamp", airship.Body, Point(-25, 2, -3), Point(3, 3, 2), Gold);
+            Box("Airship gondola", airship.Body, Point(0, -9, 0), Point(17, 5, 8), SurfaceId.Painted, true, stage.Structure);
+            Box("Orange tail", airship.Body, Point(-23, 0, 0), Point(7, 13, 6), SurfaceId.Painted, true, Orange);
+            Glow("Tail lamp", airship.Body, Point(-25, 2, -3), Point(3, 3, 2), Gold, 1.4f);
             WarningLine(airship, Point(-89, 74, -10), Point(92, 74, -10));
 
             CourseHazard maglev = Hazard("Maglev train", 5540, Point(-141, 87, 0), Point(142, 87, 0), 2.1f, 2.1f);
-            Box("Train car", maglev.Body, Vector3.zero, Point(50, 9, 9), ArcadeArt.Ivory, true);
-            Box("Orange driving cab", maglev.Body, Point(25, -1, 0), Point(8, 7, 8), Orange, true);
+            Box("Train car", maglev.Body, Vector3.zero, Point(50, 9, 9), SurfaceId.Painted, true, ArcadeArt.Ivory);
+            Box("Orange driving cab", maglev.Body, Point(25, -1, 0), Point(8, 7, 8), SurfaceId.Painted, true, Orange);
             for (int i = 0; i < 4; i++)
-                Box("Train window", maglev.Body, Point(-16 + 10 * i, 1, -4.6f), Point(6, 3, .5f), Cyan);
-            Box("Train headlight", maglev.Body, Point(29.1f, 0, 0), Point(.5f, 4, 6), Gold);
+                Glow("Train window", maglev.Body, Point(-16 + 10 * i, 1, -4.6f), Point(6, 3, .5f), Cyan, 1.35f);
+            Glow("Train headlight", maglev.Body, Point(29.1f, 0, 0), Point(.5f, 4, 6), Gold, 1.6f);
             WarningLine(maglev, Point(-81, 90, -11), Point(113, 90, -11));
 
             Routes(new[] { Point(0, 34, 140), Point(0, 73, 450), Point(0, 43, 1010), Point(0, 48, 1610),
@@ -180,16 +186,16 @@ namespace RocketGame
             for (int i = 0; i < 12; i++)
             {
                 float angle = i * Mathf.PI / 6;
-                Box("Pressure ring dash", ring, Point(x + Mathf.Cos(angle) * 12, 1.5f, Mathf.Sin(angle) * 12),
-                    Point(2.7f, .6f, 1.5f), Orange).transform.localRotation = Quaternion.Euler(0, -i * 30 - 90, 0);
+                Glow("Pressure ring dash", ring, Point(x + Mathf.Cos(angle) * 12, 1.5f, Mathf.Sin(angle) * 12),
+                    Point(2.7f, .6f, 1.5f), Orange, 2.0f).transform.localRotation = Quaternion.Euler(0, -i * 30 - 90, 0);
             }
 
             GameObject plume = art.Ringed("Erupting lava plume", hazard.Body, Vector3.zero,
                 new[] { new Vector2(-37, 7), new Vector2(-21, 9), new Vector2(3, 7), new Vector2(16, 2) },
-                7, Orange, 23);
+                7, SurfaceId.LavaCrust, 23);
             plume.AddComponent<MeshCollider>().sharedMesh = plume.GetComponent<MeshFilter>().sharedMesh;
             for (int i = 0; i < 6; i++)
-                Box("Geyser ember", hazard.Body, Point(-4 + 1.75f * i, 15 + 1.6f * i, i % 2 * 3), Point(1, 2, 1), Gold);
+                Glow("Geyser ember", hazard.Body, Point(-4 + 1.75f * i, 15 + 1.6f * i, i % 2 * 3), Point(1, 2, 1), Gold, 1.6f);
         }
 
         private CourseHazard Hazard(string name, float z, Vector3 from, Vector3 to, float offset, float active)
@@ -210,8 +216,8 @@ namespace RocketGame
         {
             for (int i = 0; i < 12; i++)
             {
-                GameObject dash = Box("Warning dash", hazard.Warning.transform, Vector3.Lerp(from, to, i / 11f),
-                    Point(1.45f, 1.45f, Vector3.Distance(from, to) / 19), Orange);
+                GameObject dash = Glow("Warning dash", hazard.Warning.transform, Vector3.Lerp(from, to, i / 11f),
+                    Point(1.45f, 1.45f, Vector3.Distance(from, to) / 19), Orange, 1.9f);
                 dash.transform.localRotation = Quaternion.LookRotation(to - from, Vector3.forward);
             }
         }
@@ -226,12 +232,12 @@ namespace RocketGame
             int key = risk.Length / 2;
             Transform core = art.Group("Bonus Cash Core", course, risk[key]).transform;
             core.localScale = Vector3.one * (stage.Id == 1 ? 2.9f : 1.5f + stage.Id * .6f);
-            Box("Orange diamond", core, Vector3.zero, Point(1, 1, 1), Orange).transform.localRotation = Quaternion.Euler(33, 29, 45);
+            Glow("Orange diamond", core, Vector3.zero, Point(1, 1, 1), Orange, 1.35f).transform.localRotation = Quaternion.Euler(33, 29, 45);
             for (int i = 0; i < 8; i++)
             {
                 float angle = i * Mathf.PI / 4;
-                Box("Gold core ring", core, Point(Mathf.Cos(angle) * 1.1f, Mathf.Sin(angle) * 1.1f, 0),
-                    Point(.8f, .22f, .22f), Gold).transform.localRotation = Quaternion.Euler(0, 0, 90 + i * 45);
+                Glow("Gold core ring", core, Point(Mathf.Cos(angle) * 1.1f, Mathf.Sin(angle) * 1.1f, 0),
+                    Point(.8f, .22f, .22f), Gold, 1.15f).transform.localRotation = Quaternion.Euler(0, 0, 90 + i * 45);
             }
             world.CashCore = core;
         }
@@ -271,79 +277,86 @@ namespace RocketGame
             Color color = stage.Id == 2 ? Cyan : Gold;
             float width = stage.Id == 0 ? 3.8f : 6.3f;
             float height = 45 + stage.Id * 14;
-            Box("Target signal mast", world.Target, Point(0, 16, -5), Point(width, 32, width), stage.Structure);
-            Brighten(Box("Target beacon lens", world.Target, Point(0, 35, -5), Point(width * 2.5f, width * 2.5f, width * 2.5f), color), color);
-            Brighten(Box("Target beacon beam", world.Target, Point(0, 35 + height / 2, -5), Point(width * .65f, height, width * .65f), color), color);
-            Brighten(Box("Target command windows", world.Target, Point(0, stage.Id == 0 ? 5 : 15, stage.Id == 0 ? -3.1f : -17.8f),
-                Point(stage.Id == 0 ? 17 : 24, 2.5f, .7f), stage.Id == 0 ? Cyan : color), stage.Id == 0 ? Cyan : color);
+            Box("Target signal mast", world.Target, Point(0, 16, -5), Point(width, 32, width), SurfaceId.Painted, tint: stage.Structure);
+            Glow("Target beacon lens", world.Target, Point(0, 35, -5), Point(width * 2.5f, width * 2.5f, width * 2.5f), color, 1.35f);
+            Glow("Target beacon beam", world.Target, Point(0, 35 + height / 2, -5), Point(width * .65f, height, width * .65f), color, 1.25f);
+            Glow("Target command windows", world.Target, Point(0, stage.Id == 0 ? 5 : 15, stage.Id == 0 ? -3.1f : -17.8f),
+                Point(stage.Id == 0 ? 17 : 24, 2.5f, .7f), stage.Id == 0 ? Cyan : color, 1.2f);
 
             if (stage.Id == 1)
                 for (int i = -3; i <= 3; i++)
-                    Box("Fortress crenellation", world.Target, Point(i * 7, 17, -17), Point(4, 4, 4), stage.TerrainAccent);
+                    Box("Fortress crenellation", world.Target, Point(i * 7, 17, -17), Point(4, 4, 4), SurfaceId.Painted, tint: stage.TerrainAccent);
             if (stage.Id == 3)
-                Box("Citadel stepped crown", world.Target, Point(0, 18, 0), Point(35, 6, 31), stage.TerrainAccent);
-        }
-
-        private void Brighten(GameObject obj, Color color)
-        {
-            Material paint = obj.GetComponent<Renderer>().sharedMaterial;
-            if (!paint.HasProperty("_EmissionColor")) return;
-            paint.EnableKeyword("_EMISSION");
-            paint.SetColor("_EmissionColor", color * .8f);
+                Box("Citadel stepped crown", world.Target, Point(0, 18, 0), Point(35, 6, 31), SurfaceId.Painted, tint: stage.TerrainAccent);
         }
 
         private void Buoy(float x, float z)
         {
             Transform buoy = Landmark("Amber guide buoy", x, z);
-            Box("Ice float", buoy, Point(0, 1, 0), Point(10, 2, 9), stage.TerrainAccent);
-            Box("White signal pole", buoy, Point(0, 5, 0), Point(.8f, 9, .8f), ArcadeArt.Ivory);
-            Brighten(Box("Amber guide lamp", buoy, Point(0, 10, 0), Point(2.8f, 2.8f, 2.8f), Gold), Gold);
+            Box("Ice float", buoy, Point(0, 1, 0), Point(10, 2, 9), SurfaceId.Snow);
+            Box("White signal pole", buoy, Point(0, 5, 0), Point(.8f, 9, .8f), SurfaceId.Painted, tint: ArcadeArt.Ivory);
+            Glow("Amber guide lamp", buoy, Point(0, 10, 0), Point(2.8f, 2.8f, 2.8f), Gold, 1.45f);
         }
 
         private void Wreck(string name, float x, float z, float height, bool mast)
         {
             Transform wreck = Landmark(name, x, z);
-            Color hull = stage.Id == 1 ? stage.Structure : new Color32(122, 77, 60, 255);
+            Color hullTint = stage.Id == 1 ? new Color(0.5f, 0.56f, 0.64f) : new Color(0.92f, 0.86f, 0.8f);
             var body = art.Ringed("Wreck hull", wreck, Point(0, 4, 0),
-                new[] { new Vector2(-25, .5f), new Vector2(-16, 6), new Vector2(12, 7), new Vector2(24, 1.5f) }, 7, hull);
+                new[] { new Vector2(-25, .5f), new Vector2(-16, 6), new Vector2(12, 7), new Vector2(24, 1.5f) }, 7,
+                SurfaceId.Timber, 0, hullTint);
             body.transform.localRotation = Quaternion.Euler(81, 16, 16);
             body.AddComponent<MeshCollider>().sharedMesh = body.GetComponent<MeshFilter>().sharedMesh;
-            Box("Broken deck cabin", wreck, Point(0, height * .58f, -7), Point(11, height, 12), stage.TerrainAccent, true);
+            Box("Broken deck cabin", wreck, Point(0, height * .58f, -7), Point(11, height, 12), SurfaceId.Painted, true, stage.TerrainAccent);
             if (!mast) return;
-            Box("Tall mast", wreck, Point(0, height + 6, 0), Point(2, 26, 2), Dark, true).transform.localRotation = Quaternion.Euler(0, 0, -11);
-            Box("Ragged sail", wreck, Point(4, height + 10, 0), Point(7, 9, .6f), ArcadeArt.Ivory, true)
+            Box("Tall mast", wreck, Point(0, height + 6, 0), Point(2, 26, 2), SurfaceId.Timber, true, new Color(0.5f, 0.44f, 0.38f))
+                .transform.localRotation = Quaternion.Euler(0, 0, -11);
+            Box("Ragged sail", wreck, Point(4, height + 10, 0), Point(7, 9, .6f), SurfaceId.Painted, true, ArcadeArt.Ivory)
                 .transform.localRotation = Quaternion.Euler(0, 25, 12);
-            Brighten(Box("Mast warning lamp", wreck, Point(2.5f, height + 18, 0), Point(3, 2, 2), Gold), Gold);
+            Glow("Mast warning lamp", wreck, Point(2.5f, height + 18, 0), Point(3, 2, 2), Gold, 1.4f);
         }
 
         private Transform Gate(string name, float z, float width, float clearance, float depth)
         {
             Transform gate = Landmark(name, 0, z);
-            Color stone = stage.Id == 3 ? stage.Structure : stage.Terrain;
+            SurfaceId stone = GateStoneSurface;
+            Color? stoneTint = stage.Id == 3 ? CityConcreteTint : (Color?)null;
+            SurfaceId edgeSurface = stage.Id switch
+            {
+                1 => SurfaceId.Snow,
+                3 => SurfaceId.Painted,
+                2 => SurfaceId.Painted,
+                _ => SurfaceId.Sand
+            };
+            Color? edgeTint = stage.Id >= 2 ? stage.TerrainAccent : (Color?)null;
             foreach (int side in new[] { -1, 1 })
             {
                 float x = (width / 2 + depth * .31f) * side;
-                Box("Solid gate pier", gate, Point(x, clearance / 2, 0), Point(depth * .62f, clearance, depth), stone, true);
+                Box("Solid gate pier", gate, Point(x, clearance / 2, 0), Point(depth * .62f, clearance, depth), stone, true, stoneTint);
                 Box("Lit pier edge", gate, Point(x - side * depth * .2f, clearance / 2, -depth * .501f),
-                    Point(depth * .09f, clearance * .89f, .65f), stage.TerrainAccent);
+                    Point(depth * .09f, clearance * .89f, .65f), edgeSurface, tint: edgeTint);
             }
 
             bool curved = stage.Id != 3 && !name.StartsWith("Volcanic Plug", System.StringComparison.Ordinal);
             if (curved) ArchSpan(gate, width, clearance, depth, stone);
-            else Box("Overhead span", gate, Point(0, clearance + 5, 0), Point(width + depth * .8f, 10, depth), stone, true);
+            else Box("Overhead span", gate, Point(0, clearance + 5, 0), Point(width + depth * .8f, 10, depth),
+                stage.Id == 3 ? SurfaceId.DarkSteel : stone, true, stoneTint);
             int panels = stage.Id == 3 ? 6 : 4;
             for (int i = 0; i < panels; i++)
             {
                 float along = Mathf.Lerp(-.41f, .41f, i / (float)(panels - 1));
                 float rise = curved ? width * .15f * Mathf.Sqrt(1 - 4 * along * along) : 0;
-                Box("Span edge and warning trim", gate, Point(along * width, clearance + rise + 2, -depth * .51f),
-                    Point(width * .10f, 2.1f, .75f), stage.Id == 3 ? (i % 2 == 0 ? Cyan : Gold) : stage.TerrainAccent);
+                Vector3 pos = Point(along * width, clearance + rise + 2, -depth * .51f);
+                Vector3 size = Point(width * .10f, 2.1f, .75f);
+                if (stage.Id == 3)
+                    Glow("Span edge and warning trim", gate, pos, size, i % 2 == 0 ? Cyan : Gold, 1.2f);
+                else
+                    Box("Span edge and warning trim", gate, pos, size, SurfaceId.Painted, tint: stage.TerrainAccent);
             }
             return gate;
         }
 
-
-        private void ArchSpan(Transform gate, float width, float clearance, float depth, Color color)
+        private void ArchSpan(Transform gate, float width, float clearance, float depth, SurfaceId surface)
         {
             const int facets = 9;
             var points = new Vector3[(facets + 1) * 4];
@@ -370,7 +383,7 @@ namespace RocketGame
             Quad(0, 1, 2, 3);
             int last = facets * 4;
             Quad(last + 3, last + 2, last + 1, last);
-            var span = art.MeshObject("Faceted overhead arch", gate, Vector3.zero, points, triangles.ToArray(), color);
+            var span = art.MeshObject("Faceted overhead arch", gate, Vector3.zero, points, triangles.ToArray(), surface);
             span.AddComponent<MeshCollider>().sharedMesh = span.GetComponent<MeshFilter>().sharedMesh;
 
             void Quad(int a, int b, int c, int d)
@@ -385,16 +398,24 @@ namespace RocketGame
             Transform group = art.Group(name, parent ?? course, Point(x, 0, parent == null ? z : 0)).transform;
             Vector2[] rings = { new(-3, radius), new(height * .25f, radius * .94f),
                 new(height * .70f, radius * .64f), new(height * .91f, radius * .42f), new(height, radius * .19f) };
-            var rock = art.Ringed("Faceted obstacle", group, Vector3.zero, rings, 7, stage.Terrain, (int)z);
+            var rock = art.Ringed("Faceted obstacle", group, Vector3.zero, rings, 7, RockSurface, (int)z);
             rock.AddComponent<MeshCollider>().sharedMesh = rock.GetComponent<MeshFilter>().sharedMesh;
             art.Ringed("Lit crown", group, Vector3.zero,
                 new[] { new Vector2(height * .91f, radius * .43f), new Vector2(height + .24f, radius * .20f) },
-                7, stage.TerrainAccent, (int)z);
+                7, RockCrownSurface, (int)z);
         }
 
         private Transform Landmark(string name, float x, float z) => art.Group(name, course, Point(x, 0, z)).transform;
+
         private GameObject Box(string name, Transform group, Vector3 pos, Vector3 size, Color paint, bool solid = false) =>
             art.Box(name, group, pos, size, paint, solid);
+
+        private GameObject Box(string name, Transform group, Vector3 pos, Vector3 size, SurfaceId surface, bool solid = false, Color? tint = null) =>
+            art.Box(name, group, pos, size, surface, solid, tint);
+
+        private GameObject Glow(string name, Transform group, Vector3 pos, Vector3 size, Color color, float strength = 1.2f, bool solid = false) =>
+            art.EmissiveBox(name, group, pos, size, color, strength, solid);
+
         private static Vector3 Point(float x, float y, float z) => new Vector3(x, y, z);
     }
 }

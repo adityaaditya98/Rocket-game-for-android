@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -138,6 +139,11 @@ namespace RocketGame
                     "BEST " + data.Records[data.CurrentStage].Meters + " m", 38, 0, 0, 1, 1);
                 Label(Panel("Rank", menus, .60f, .845f, .965f, .899f, Ink),
                     rank + "   LV " + data.Missile, 35, 0, 0, 1, 1);
+                if (!string.IsNullOrEmpty(game.LastFlightNotice))
+                {
+                    RectTransform notice = Panel("Last flight", menus, .035f, .754f, .965f, .804f, Ink);
+                    Label(notice, game.LastFlightNotice, 34, .03f, .10f, .97f, .93f).color = Gold;
+                }
                 ButtonAt(menus, "TAP TO LAUNCH", game.Launch, .07f, .317f, .93f, .409f, true, 72);
                 for (int upgrade = 0; upgrade < 3; upgrade++)
                 {
@@ -146,19 +152,12 @@ namespace RocketGame
                     long cost = CampaignData.Cost(kind, level);
                     float x = .035f + upgrade * .314f;
                     RectTransform card = Panel(kind.ToString(), menus, x, .084f, x + .302f, .302f, Ink);
-                    Label(card, kind.ToString().ToUpperInvariant(), 42, .03f, .71f, .97f, .96f);
-                    if (kind == Upgrade.Fuel)
-                    {
-                        RectTransform tank = Panel("Fuel tank", card, .43f, .49f, .57f, .62f, Gold);
-                        Panel("Tank cap", card, .49f, .62f, .57f, .66f, Gold);
-                        RectTransform stripe = Panel("Tank stripe", tank, .37f, .12f, .63f, .88f, Mid);
-                        stripe.localRotation = Quaternion.Euler(0, 0, 40);
-                    }
-                    else
-                        Label(card, kind == Upgrade.Missile ? "▲" : "●", 70, .05f, .35f, .95f, .77f).color = Gold;
-                    Label(card, "LV " + level, 34, .04f, .26f, .96f, .42f);
+                    Label(card, kind.ToString().ToUpperInvariant(), 42, .03f, .74f, .97f, .96f);
+                    string iconName = kind == Upgrade.Missile ? "upgrade_missile" : kind == Upgrade.Fuel ? "upgrade_fuel" : "upgrade_profit";
+                    Icon(card, iconName, .14f, .34f, .86f, .72f);
+                    Label(card, "LV " + level, 32, .04f, .23f, .96f, .37f);
                     Button button = ButtonAt(card, cost == long.MaxValue ? "MAX" : "$" + cost.ToString("N0"),
-                        () => game.BuyUpgrade(kind), .075f, .08f, .925f, .26f);
+                        () => game.BuyUpgrade(kind), .075f, .06f, .925f, .22f);
                     button.interactable = data.Cash >= cost && cost != long.MaxValue;
                 }
             }
@@ -251,28 +250,30 @@ namespace RocketGame
         private void ShopCards(CampaignData data)
         {
             string[] names = { "GLACIER ROCKET SKIN", "CYAN EXHAUST", "OLIVE LAUNCHER FINISH" };
+            string[] icons = { "shop_skin_glacier", "shop_exhaust_cyan", "shop_launcher_olive" };
             RectTransform area = Scroller(menus, 3, 255);
             for (int index = 0; index < names.Length; index++)
             {
                 int selected = index;
                 RectTransform row = Row(area, index, 255);
-                Label(row, names[index], 45, .04f, .54f, .96f, .92f, TextAlignmentOptions.MidlineLeft);
+                Icon(row, icons[index], .02f, .10f, .20f, .90f);
+                Label(row, names[index], 43, .23f, .54f, .97f, .92f, TextAlignmentOptions.MidlineLeft);
                 int cost = 500 + index * 300;
                 bool owned = (data.OwnedCosmetics & (1 << index)) != 0;
                 bool equipped = (data.EquippedCosmetics & (1 << index)) != 0;
-                Label(row, equipped ? "EQUIPPED" : owned ? "OWNED" : "$" + cost.ToString("N0"), 35, .04f, .12f, .60f, .50f, TextAlignmentOptions.MidlineLeft);
+                Label(row, equipped ? "EQUIPPED" : owned ? "OWNED" : "$" + cost.ToString("N0"), 35, .23f, .12f, .64f, .50f, TextAlignmentOptions.MidlineLeft);
                 Button button = ButtonAt(row, equipped ? "REMOVE" : owned ? "EQUIP" : "BUY", () =>
                 {
                     if (owned) game.Equip(selected);
                     else Confirm("BUY COSMETIC?", names[selected] + "  $" + cost.ToString("N0"), () => game.Equip(selected), RefreshMenu);
-                }, .65f, .13f, .96f, .48f);
+                }, .68f, .13f, .965f, .48f);
                 button.interactable = owned || data.Cash >= cost;
             }
         }
 
         private void SettingsCards(CampaignData data)
         {
-            RectTransform area = Scroller(menus, data.CompletedStages == 15 ? 11 : 10, 122);
+            RectTransform area = Scroller(menus, data.CompletedStages == 15 ? 13 : 12, 122);
             Option("MASTER VOLUME", $"{data.Volume:P0}", 0, () => data.Volume = NextVolume(data.Volume));
             Option("MUSIC", $"{data.Music:P0}", 1, () => data.Music = NextVolume(data.Music));
             Option("SFX", $"{data.Effects:P0}", 2, () => data.Effects = NextVolume(data.Effects));
@@ -281,13 +282,15 @@ namespace RocketGame
             Option("INVERT PITCH", data.InvertPitch ? "ON" : "OFF", 5, () => data.InvertPitch = !data.InvertPitch);
             Option("QUALITY", new[] { "AUTO", "LOW", "MEDIUM", "HIGH" }[data.Quality], 6, () => data.Quality = (data.Quality + 1) % 4);
             Option("FPS", new[] { "AUTO", "30", "60" }[data.FrameRate], 7, () => data.FrameRate = (data.FrameRate + 1) % 3);
-            RectTransform records = Row(area, 8, 122);
+            Option("JOYSTICK", data.FixedJoystick ? "FIXED" : "FLOATING", 8, () => data.FixedJoystick = !data.FixedJoystick);
+            Option("ROUTE GUIDES", data.ShowGuides ? "ON" : "OFF", 9, () => data.ShowGuides = !data.ShowGuides);
+            RectTransform records = Row(area, 10, 122);
             Label(records, "RECORDS", 40, .04f, .08f, .64f, .92f, TextAlignmentOptions.MidlineLeft);
             ButtonAt(records, "VIEW", () => ShowRecords(data), .66f, .11f, .96f, .89f, false, 42);
-            ButtonAt(Row(area, 9, 122), "RESET PROGRESS", () => Confirm("RESET PROGRESS?", "This clears upgrades, maps, records and cosmetics.", game.ResetProgress, RefreshMenu),
+            ButtonAt(Row(area, 11, 122), "RESET PROGRESS", () => Confirm("RESET PROGRESS?", "This clears upgrades, maps, records and cosmetics.", game.ResetProgress, RefreshMenu),
                 .04f, .13f, .96f, .87f, false, 42);
             if (data.CompletedStages == 15)
-                Option("CHALLENGE FLIGHTS", data.Challenge ? "ON" : "OFF", 10, () => data.Challenge = !data.Challenge);
+                Option("CHALLENGE FLIGHTS", data.Challenge ? "ON" : "OFF", 12, () => data.Challenge = !data.Challenge);
 
             void Option(string name, string value, int index, Action set)
             {
@@ -319,10 +322,9 @@ namespace RocketGame
             flight.gameObject.SetActive(true);
         }
 
-        public void FlightData(float remaining, float distance, float fuel, Vector3 target, Camera camera, bool passed = false, bool core = false)
+        public void FlightData(float remaining, float distance, float fuel, Vector3 target, Camera camera, bool core = false)
         {
-            if (passed) targetDistance.text = "PASSED";
-            else targetDistance.SetText("{0:0} m", remaining);
+            targetDistance.SetText("{0:0} m", remaining);
             if (core) traveled.SetText("{0:0} m  •  CORE", distance);
             else traveled.SetText("{0:0} m", distance);
             fuelFill.anchorMax = new Vector2(fuel, 1);
@@ -376,7 +378,13 @@ namespace RocketGame
                 ButtonAt(card, "REPLAY", game.ReturnToHangar, .06f, .06f, .47f, .18f, false);
                 ButtonAt(card, "NEXT MAP", () => game.ChangeStage(current + 1), .52f, .06f, .94f, .18f);
             }
-            else ButtonAt(card, result.Victory ? "HANGAR" : "OK", game.ReturnToHangar, .20f, .06f, .80f, .18f);
+            else if (result.Victory)
+                ButtonAt(card, "HANGAR", game.ReturnToHangar, .20f, .06f, .80f, .18f);
+            else
+            {
+                ButtonAt(card, "RETRY", game.RetryFlight, .52f, .06f, .94f, .18f);
+                ButtonAt(card, "HANGAR", game.ReturnToHangar, .06f, .06f, .47f, .18f, false);
+            }
         }
 
         private void Confirm(string title, string description, Action accept, Action cancel, string acceptLabel = "CONFIRM", Action back = null)
@@ -463,6 +471,24 @@ namespace RocketGame
             image.color = color;
             image.raycastTarget = raycast;
             return container;
+        }
+
+        private static readonly Dictionary<string, Sprite> iconCache = new Dictionary<string, Sprite>();
+
+        private static void Icon(Transform parent, string iconName, float x1, float y1, float x2, float y2)
+        {
+            if (!iconCache.TryGetValue(iconName, out Sprite sprite))
+            {
+                sprite = Resources.Load<Sprite>("UI/" + iconName);
+                iconCache[iconName] = sprite;
+            }
+            if (sprite == null) return;
+            RectTransform container = Rect("Icon " + iconName, parent, x1, y1, x2, y2);
+            var image = container.gameObject.AddComponent<Image>();
+            image.sprite = sprite;
+            image.color = Color.white;
+            image.preserveAspect = true;
+            image.raycastTarget = false;
         }
 
         private static RectTransform Rect(string name, Transform parent, float x1, float y1, float x2, float y2)

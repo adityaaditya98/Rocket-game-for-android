@@ -15,7 +15,9 @@ The checked-in version is 6000.3.22f1. The package manifest specifies URP 17.3.0
 - Tap **TAP TO LAUNCH**. Touch and drag in the lower part of the display to steer.
 - In Unity, use W/S or the arrow keys for pitch and A/D or left/right for yaw. Escape pauses or resumes.
 - Use **MAPS** to replay unlocked stages, **MISSIONS** to claim progress rewards, and **SHOP** to spend earned cash on cosmetics.
-- Failed flights pay for forward progress. The target yields a clear bonus and unlocks the next map.
+- Failed flights pay for forward progress and return straight to the pad with a last-flight summary; new crash records and victories open the full reward ledger.
+- In **SET**, switch **JOYSTICK** between `FLOATING` and `FIXED`, and toggle **ROUTE GUIDES** for A/B testing against the reference flight feel.
+- The target yields a clear bonus and unlocks the next map.
 
 ## Hard Cut V3
 
@@ -27,6 +29,14 @@ The four maps are generated from the ordered obstacle layouts in `Assets/Game/Co
 - [Megapolis Atoll · Skyline Dart](docs/previews/Stage04_MegapolisAtoll.png)
 
 Follow the gold dots for the main route. Orange dashes mark an optional Cash Core route. A collected core pays $50 × the stage number when the rocket hits the target.
+
+## Texture & material upgrade
+
+All 3D surfaces now use packed PBR materials (BaseColor, normal, mask with metallic/AO/smoothness, emission) from CC0 ambientCG sets plus original procedural maps. The packed textures live in `Assets/Game/Resources/Surfaces`, are mapped by `Assets/Game/Core/SurfaceLibrary.cs`, and are applied by the UV-generating `ArcadeArt` pipeline. Water/lava use `Assets/Game/Core/Shaders/ArcadeWater.shader`; skies use `Assets/Game/Core/Shaders/StageGradient.shader` with clouds, sun halo and horizon haze. `FlightEffects` uses the generated `VfxSoftPuff.png` sprite. URP post-processing is enabled on quality tiers 1–2 and disabled on tier 0.
+
+- Regenerate procedural textures (deterministic, numpy + Pillow): `python Tools/TextureUpgrade/generate_procedural_textures.py`.
+- Regenerate scenes, prefabs, materials, thumbnails and previews: **Rocket Game → Generate Stage Presentation**, then **Rocket Game → Capture Hard Cut Stage Previews** (or in batch: `-executeMethod RocketGame.Editor.ProjectSetup.InitializeBatch`, then `CaptureStagePreviewsBatch` with a graphics device).
+- Texture sources, licences and modifications: [docs/provenance-textures.md](docs/provenance-textures.md).
 
 ## Test and build
 
