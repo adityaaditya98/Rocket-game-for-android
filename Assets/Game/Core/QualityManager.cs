@@ -81,6 +81,8 @@ namespace RocketGame
         {
             camera.allowMSAA = quality == 2;
             camera.allowHDR = quality == 2;
+            UniversalAdditionalCameraData cameraData = camera.GetUniversalAdditionalCameraData();
+            cameraData.renderPostProcessing = quality > 0;
         }
 
         private void OnDestroy()

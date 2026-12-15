@@ -1,0 +1,87 @@
+--------- beginning of main
+12-15 21:58:01.616 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+--------- beginning of kernel
+12-15 21:58:02.222 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:02.251 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:02.673 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 48
+12-15 21:58:03.278 E/mtk_charger_alarm_timer_func(    0): not suspend, wake up charger
+12-15 21:58:03.281 W/mt635x_auxadc_read_raw(    0): 3 callbacks suppressed
+12-15 21:58:03.281 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x533a, adc_result=4096
+12-15 21:58:03.311 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1bf, adc_result=491
+12-15 21:58:03.312 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-15 21:58:03.312 E/Vbat=4096,Ibat=-2246,I=0,VChr=4875,T=43,Soc=78(    0): 83,CT:1:1 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-15 21:58:03.313 E/mtk_is_charger_on(    0): charger_online=1, chr_type=1
+12-15 21:58:03.314 E/mtk_charger_start_timer(    0): alarm timer start:97730 832770003
+12-15 21:58:03.316 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1bb, adc_result=486
+12-15 21:58:03.318 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9ff, adc_result=2811
+12-15 21:58:03.320 E/        (    0): [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-15 21:58:03.320 E/[SW_JEITA]preState(    0): 3 newState:3 tmp:44 cv:0 jeita_enable_dual_chg: 1
+12-15 21:58:03.362 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 48
+12-15 21:58:03.492 E/tmp     (    0): 44 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-15 21:58:03.621 E/[mtk_pe40_get_ibus] chg2_watt(    0): 0 ibat2:0 ibat1:0 ibat:0 ibus1:420000 ibus2:0 ibus:420000
+12-15 21:58:03.622 E/pe40_ready(    0): 1 hv:1 thermal:-1,1600000 tmp:44,39,16 pps:0 en:1 ibus:0 80
+12-15 21:58:03.623 E/mtk_pe20_start_algorithm(    0): stop, PE+20 is not connected
+12-15 21:58:03.118 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:03.624 E/mtk_pe_start_algorithm(    0): stop, PE+ is not connected
+12-15 21:58:03.673 E/mtk_pe_start_algorithm(    0): vchr_org = 5000, vchr_after = 4875, delta = -125
+12-15 21:58:03.674 E/mt6360_pmu_chg.2.auto(    0): mt6360_run_aicc: mivr stat not act
+12-15 21:58:03.676 I/mt6360_pmu_chg.2.auto(    0): mt6360_enable_te: en = 1
+12-15 21:58:03.676 E/chg1    (    0): 1 chg2:0 chg2_chip_en:0
+12-15 21:58:03.677 E/safety_check state(    0): 1 en:0 thermal:-1
+12-15 21:58:03.985 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4400mV, IEOC = 200mA, CV = 4330mV
+12-15 21:58:03.985 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: VBUS = 4875mV, IBUS = 420mA, VSYS = 4052mV, VBAT = 4058mV, IBAT = 12mA
+12-15 21:58:03.985 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-15 21:58:03.985 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-15 21:58:03.512 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=10.00 context=hangar flightPct=0.0 dtAvg=16.78 jank17=5.4 jank33=0.3 jank50=0.0 frameN=298 frame=16.7/16.8/17.5 cpuN=298 cpu=16.7/17.0/19.6
+12-15 21:58:03.512 I/Unity   (16761): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 21:58:03.512 I/Unity   (16761): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 21:58:03.512 I/Unity   (16761): RocketGame.Phase0FrameProbe:Update()
+12-15 21:58:03.512 I/Unity   (16761): 
+12-15 21:58:03.762 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:03.762 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:03.762 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:03.762 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:03.763 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:03.764 D/ConnectivityService( 1697): NetReassign [no changes] [c 0] [a 0] [i 1]
+12-15 21:58:04.435 I/sd 0    (    0): 0:0:2: [sdc] Synchronizing SCSI cache
+12-15 21:58:04.444 I/ufshcd-mtk bootdevice(    0): rs,ret 0,7567 us
+12-15 21:58:04.510 W/wmt_lib_ps_handler(    0): 1 callbacks suppressed
+12-15 21:58:04.510 I/        (    0): conn2ap_btif0_wakeup_out_b EIRQ handler
+12-15 21:58:04.510 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:04.543 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:04.917 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 21:58:04.620 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+--------- beginning of system
+12-15 21:58:05.427 W/ActivityManager( 1697): Unable to start service Intent { act=com.google.android.verifier.backport.VERIFY_PACKAGE xflg=0x4 pkg=com.google.android.verifier } U=0: not found
+12-15 21:58:05.428 W/ActivityManager( 1697): Unbind failed: could not find connection for android.os.BinderProxy@1e3f57
+12-15 21:58:06.057 I/Finsky:background(14885): [2] Memory trim requested to level 40
+12-15 21:58:06.058 I/Finsky  (16198): [2] Memory trim requested to level 40
+12-15 21:58:06.058 I/Finsky  (16198): [2] Flushing in-memory image cache
+12-15 21:58:06.058 I/Finsky  (16198): [2] Flushing in-memory Lottie composition cache
+12-15 21:58:06.122 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:06.507 D/BoundBrokerSvc( 6260): onUnbind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-15 21:58:06.604 D/BoundBrokerSvc( 6260): onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-15 21:58:06.768 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:06.769 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:06.769 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:06.769 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:06.769 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:06.777 I/NearbyMediums( 6260): Wifi changed new SSID: <unknown ssid>
+12-15 21:58:06.777 I/NearbyMediums( 6260): WifiLanConnectivityInfo is not changed, skip notify.
+12-15 21:58:06.778 D/ConnectivityService( 1697): NetReassign [no changes] [c 0] [a 0] [i 1]
+12-15 21:58:06.782 V/PowerManagerService( 1697): FrozenStateChangeCallback was already unregistered
+12-15 21:58:06.843 D/ActivityManager( 1697): freezing 30799 com.android.providers.calendar
+12-15 21:58:06.846 D/InetDiagMessage( 1697): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-15 21:58:06.847 D/InetDiagMessage( 1697): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-15 21:58:06.847 D/InetDiagMessage( 1697): Destroyed live tcp sockets for uids={10091} in 2ms
+12-15 21:58:07.735 I/ufshcd-mtk bootdevice(    0): rr,ret 0,4148 us
+12-15 21:58:07.743 I/ufshcd-mtk bootdevice(    0): rs,ret 0,7650 us
+12-15 21:58:07.278 I/NearbySharing( 6260): Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-15 21:58:07.624 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:08.464 D/SatelliteController( 2283): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-15 21:58:08.466 D/SatelliteController( 2283): getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-15 21:58:08.512 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=15.00 context=hangar flightPct=0.0 dtAvg=16.72 jank17=4.0 jank33=0.3 jank50=0.0 frameN=299 frame=16.7/16.8/17.5 cpuN=299 cpu=16.7/17.0/17.6
+12-15 21:58:08.512 I/Unity   (16761): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 21:58:08.512 I/Unity   (16761): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 21:58:08.512 I/Unity   (16761): RocketGame.Phase0FrameProbe:Update()
+12-15 21:58:08.512 I/Unity   (16761): 

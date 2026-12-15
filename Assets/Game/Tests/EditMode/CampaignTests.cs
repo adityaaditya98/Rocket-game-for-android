@@ -78,6 +78,30 @@ namespace RocketGame.Tests
         }
 
         [Test]
+        public void TargetRemainingTracksDistanceNotPathLength()
+        {
+            float atLaunch = TargetRange.Remaining(0, 12, 0, 0, 18, 1200);
+            float afterClimb = TargetRange.Remaining(0, 500, 0, 0, 18, 1200);
+            Assert.That(atLaunch, Is.EqualTo(1200.015f).Within(.01f));
+            Assert.That(afterClimb, Is.GreaterThan(1200f), "Climbing away must not reduce the target distance.");
+            Assert.That(TargetRange.Remaining(0, 18, 600, 0, 18, 1200), Is.EqualTo(600f).Within(.001f));
+        }
+
+        [Test]
+        public void OnlyOrdinaryFailuresSkipTheRewardModal()
+        {
+            var data = new CampaignData();
+            FlightResult recordCrash = new FlightSettlement(data, 0).Finish(500, false, 0, 0, 500);
+            Assert.That(recordCrash.NewRecord, Is.True);
+            Assert.That(recordCrash.AutoReturn, Is.False, "A new crash record keeps the full ledger.");
+            FlightResult ordinaryCrash = new FlightSettlement(data, 0).Finish(300, false, 0, 0, 300);
+            Assert.That(ordinaryCrash.NewRecord, Is.False);
+            Assert.That(ordinaryCrash.AutoReturn, Is.True, "An ordinary crash returns directly to the hangar.");
+            FlightResult victory = new FlightSettlement(data, 0).Finish(1200, true);
+            Assert.That(victory.AutoReturn, Is.False, "Victory keeps the reward modal.");
+        }
+
+        [Test]
         public void AFlightCannotSkipTheGlideOrRewardSequence()
         {
             var state = new FlightStateMachine();

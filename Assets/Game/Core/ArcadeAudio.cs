@@ -8,6 +8,7 @@ namespace RocketGame
         private const int Rate = 22050;
         private AudioSource engine, sounds, music, ambience;
         private AudioClip click, impact, victory, engineLoop, musicLoop, stageCue;
+        private AudioClip impactClip, servoClip;
         private float effectVolume, speed = .6f;
         private bool engineOn, suspended;
 
@@ -27,6 +28,7 @@ namespace RocketGame
                 Mathf.Sin(2 * Mathf.PI * 165 * time) * .6f) * .055f * Mathf.Pow(Mathf.Sin(Mathf.PI * time / 8), 2));
             engine.clip = engineLoop;
             music.clip = musicLoop;
+            impactClip = impact;
         }
 
         public void Configure(CampaignData data)
@@ -46,7 +48,15 @@ namespace RocketGame
             sounds.Stop();
             ambience.clip = stage != null ? stage.AmbientLoop : null;
             stageCue = stage != null ? stage.VictoryCue : null;
+            engine.clip = stage != null && stage.EngineLoop != null ? stage.EngineLoop : engineLoop;
+            impactClip = stage != null && stage.ImpactClip != null ? stage.ImpactClip : impact;
+            servoClip = stage != null ? stage.LaunchServo : null;
             if (ambience.clip != null) ambience.Play();
+        }
+
+        public void LaunchServo()
+        {
+            if (servoClip != null) sounds.PlayOneShot(servoClip, effectVolume);
         }
 
         public void SetEngine(bool active)
@@ -73,7 +83,7 @@ namespace RocketGame
         public void Click() => sounds.PlayOneShot(click, effectVolume);
         public void Impact(bool won)
         {
-            sounds.PlayOneShot(impact, effectVolume);
+            sounds.PlayOneShot(impactClip != null ? impactClip : impact, effectVolume);
             if (won) sounds.PlayOneShot(stageCue != null ? stageCue : victory, effectVolume * .78f);
         }
 

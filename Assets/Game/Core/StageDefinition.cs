@@ -17,6 +17,8 @@ namespace RocketGame
         public float SteeringDegrees = 60;
         public float Gravity = 12;
         public AudioClip AmbientLoop, VictoryCue;
+        [Header("Phase 0.5 Audio (optional; null uses built-in procedural clips)")]
+        public AudioClip EngineLoop, LaunchServo, ImpactClip;
         public Color Sky, LightColor, Water, Terrain, TerrainAccent, Structure;
         public Material Skybox;
         public float GlideSeconds => Id switch { 0 => 23, 1 => 28, 2 => 37, _ => 45 };
@@ -25,5 +27,10 @@ namespace RocketGame
         public float HazeStart => Id switch { 0 => 155, 1 => 210, 2 => 245, _ => 315 };
         public float HazeEnd => Id switch { 0 => 1040, 1 => 2150, 2 => 2700, _ => 3450 };
         public Vector3 TargetPosition => new Vector3(0, TargetHeight, Distance);
+
+        [Header("Real Hardware (optional; null falls back to ArcadeArt)")]
+        public GameObject[] RocketModels = new GameObject[0];
+        public GameObject[] LauncherModels = new GameObject[0];
+        public GameObject EnvironmentHardware;
     }
 }

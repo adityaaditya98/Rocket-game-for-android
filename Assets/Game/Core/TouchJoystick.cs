@@ -6,6 +6,7 @@ namespace RocketGame
     public sealed class TouchJoystick : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
     {
         public RectTransform Base, Knob;
+        public bool FixedAnchor { get; set; }
         private RectTransform area;
         private int pointer = int.MinValue;
         private Vector2 origin, value;
@@ -17,9 +18,10 @@ namespace RocketGame
         public void OnPointerDown(PointerEventData eventData)
         {
             if (pointer != int.MinValue || area == null) return;
-            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(area, eventData.position, eventData.pressEventCamera, out origin)) return;
+            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(area, eventData.position, eventData.pressEventCamera, out Vector2 local)) return;
             pointer = eventData.pointerId;
-            Base.anchoredPosition = origin;
+            origin = local;
+            Base.anchoredPosition = FixedAnchor ? new Vector2(0, -area.rect.height * .5f + 190f) : origin;
             Base.gameObject.SetActive(true);
             OnDrag(eventData);
         }

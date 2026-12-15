@@ -59,7 +59,7 @@ namespace RocketGame
         public int Flights, Purchases, NewRecords, ClaimedMissions, OwnedCosmetics, EquippedCosmetics;
         public long LifetimeMeters;
         public bool InvertPitch, Challenge;
-        public bool Vibration = true;
+        public bool Vibration = true, FixedJoystick, ShowGuides = true;
         public float Sensitivity = 1, Volume = 1, Music = 0.7f, Effects = 1;
         public int Quality, FrameRate;
         public FlightRecord[] Records = NewRecordsArray();
@@ -194,6 +194,15 @@ namespace RocketGame
         }
     }
 
+    public static class TargetRange
+    {
+        public static float Remaining(float x, float y, float z, float targetX, float targetY, float targetZ)
+        {
+            double dx = x - targetX, dy = y - targetY, dz = z - targetZ;
+            return (float)Math.Sqrt(dx * dx + dy * dy + dz * dz);
+        }
+    }
+
     public sealed class FlightResult
     {
         public int Distance { get; }
@@ -204,6 +213,7 @@ namespace RocketGame
         public long Total => Income + Bonus + RiskBonus;
         public bool Victory { get; }
         public bool NewRecord { get; }
+        public bool AutoReturn => !Victory && !NewRecord;
 
         internal FlightResult(int distance, double multiplier, long income, long bonus, bool victory, bool record, long riskBonus)
         {

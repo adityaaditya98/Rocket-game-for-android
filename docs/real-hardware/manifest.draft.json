@@ -1,0 +1,4311 @@
+{
+  "schemaVersion": "0.1-draft",
+  "generated": "2026-12-15",
+  "owner": "Rocket Arcade human owner",
+  "lead": "Lead Engineer & Technical Art Director",
+  "supervisor": "gpt-6.3-astra (Codex, high reasoning)",
+  "status": "phase0.5-desert-slice-implemented-awaiting-gate0.5",
+  "definitionOfReal": "Manifest-approved authored hardware; zero unapproved primitive/low-detail stand-ins at final acceptance; original or license-cleared; readable at real portrait gameplay distance.",
+  "exemptionPolicy": {
+    "categories": [
+      "fx_billboard",
+      "decal",
+      "route_marker",
+      "collider_proxy",
+      "invisible_helper"
+    ],
+    "scope": "Explicit entry required with asset category + stage; expires at the gate where that category/stage is upgraded; final Gate 5 allows no legacy exemptions.",
+    "legacyExemptions": [],
+    "desertExemptionExpiryGate": "0.5",
+    "finalGate": "5 (zero legacy exemptions allowed)"
+  },
+  "budgets": {
+    "hero_rocket": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 15000,
+      "lod2_tris": 5000,
+      "materials_max": 8,
+      "primary_texture_px": 2048,
+      "shadow_lod_max": 1
+    },
+    "hero_launcher": {
+      "lods": 3,
+      "lod0_tris": 40000,
+      "lod1_tris": 12000,
+      "lod2_tris": 4000,
+      "materials_max": 11,
+      "primary_texture_px": 2048,
+      "shadow_lod_max": 1
+    },
+    "target_capital": {
+      "lods": 3,
+      "lod0_tris": 90000,
+      "lod1_tris": 30000,
+      "lod2_tris": 8000,
+      "materials_max": 8,
+      "primary_texture_px": 2048,
+      "shadow_lod_max": 1
+    },
+    "hero_landmark": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 10,
+      "primary_texture_px": 2048,
+      "shadow_lod_max": 1
+    },
+    "mid_landmark": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 6,
+      "primary_texture_px": 1024,
+      "shadow_lod_max": 1
+    },
+    "repeat_prop": {
+      "lods": 2,
+      "lod0_tris": 8000,
+      "lod1_tris": 2000,
+      "lod2_tris": 0,
+      "materials_max": 12,
+      "primary_texture_px": 1024,
+      "shadow_lod_max": 0
+    },
+    "pickup": {
+      "lods": 2,
+      "lod0_tris": 8000,
+      "lod1_tris": 1500,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "primary_texture_px": 1024,
+      "shadow_lod_max": 0
+    },
+    "ui_item_art": {
+      "lods": 1,
+      "lod0_tris": 0,
+      "lod1_tris": 0,
+      "lod2_tris": 0,
+      "materials_max": 0,
+      "primary_texture_px": 2048,
+      "note": "Rendered from real prefabs or authored icon atlas; 512x512 cards/shop icons, 1280x720 map thumbnails allowed (<=2K primary cap); no new runtime 3D cost."
+    },
+    "fx_audio": {
+      "lods": 1,
+      "lod0_tris": 0,
+      "lod1_tris": 0,
+      "lod2_tris": 0,
+      "materials_max": 0,
+      "primary_texture_px": 512,
+      "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+    }
+  },
+  "reuseExistingTextures": {
+    "surfaceLibrary": "Assets/Game/Resources/Surfaces (50 files, 53.41 MB; ambientCG CC0 + original procedural)",
+    "provenance": "docs/provenance-textures.md; extend, do not replace",
+    "pass": "Existing PBR textures/shaders/look remain in use unless a new asset needs unique detail maps; new textures follow same packing/import contract and provenance extension."
+  },
+  "assetCount": 94,
+  "assets": [
+    {
+      "id": "rocket.desert_outpost.dune_runner.t0",
+      "category": "hero_rocket",
+      "category_label": "Dune Runner",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.DuneRunner(runtime) + GeneratedCore/Vehicles/Prefabs/DuneRunner_1.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 4.4,
+        "height": 2.4,
+        "basis": "preserve current Dune Runner bounds/nozzle"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier0.prefab",
+          "prefabGuid": "bd3c92c9fcbf3e640bc862dd9bebfb7b",
+          "meshSubassets": [
+            {
+              "fileID": -3987119981428497506,
+              "fbxGuid": "69fec21ece27b4e4087e55bda08d2f0c"
+            },
+            {
+              "fileID": -7638287863916892388,
+              "fbxGuid": "874429425b75e2543ae6b43e083bd5ce"
+            },
+            {
+              "fileID": 709527130016209560,
+              "fbxGuid": "2b1fcda5a0d6bfc40a8c1e810a8e5d9a"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "rocket.desert_outpost.dune_runner.t1",
+      "category": "hero_rocket",
+      "category_label": "Dune Runner",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.DuneRunner(runtime) + GeneratedCore/Vehicles/Prefabs/DuneRunner_2.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 4.4,
+        "height": 2.4,
+        "basis": "preserve current Dune Runner bounds/nozzle"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier1.prefab",
+          "prefabGuid": "85faff0091b4a7a4aa9dbb17351f998a",
+          "meshSubassets": [
+            {
+              "fileID": -3991068152447685956,
+              "fbxGuid": "068f94395b18db94a81c080846cb7ec8"
+            },
+            {
+              "fileID": -8670669664758865439,
+              "fbxGuid": "d4ae3f7cc652b4947b871a2eeff77351"
+            },
+            {
+              "fileID": 1598948650034228212,
+              "fbxGuid": "46a24c7e174f64546a1b9ca119622920"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "rocket.desert_outpost.dune_runner.t2",
+      "category": "hero_rocket",
+      "category_label": "Dune Runner",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.DuneRunner(runtime) + GeneratedCore/Vehicles/Prefabs/DuneRunner_3.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 4.4,
+        "height": 2.4,
+        "basis": "preserve current Dune Runner bounds/nozzle"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier2.prefab",
+          "prefabGuid": "d32768270139f754d9cf28b26c88544d",
+          "meshSubassets": [
+            {
+              "fileID": -4373051800627339627,
+              "fbxGuid": "b197bc7d368b50c4ba0eefc7fe24df65"
+            },
+            {
+              "fileID": 3697875206439496720,
+              "fbxGuid": "09bee864dd6643d418869de64be632a8"
+            },
+            {
+              "fileID": 8170529295455789897,
+              "fbxGuid": "a2f596968f587594db4a2a40124d5e5b"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "rocket.desert_outpost.dune_runner.t3",
+      "category": "hero_rocket",
+      "category_label": "Dune Runner",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.DuneRunner(runtime) + GeneratedCore/Vehicles/Prefabs/DuneRunner_4.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 4.4,
+        "height": 2.4,
+        "basis": "preserve current Dune Runner bounds/nozzle"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DuneRunner_Tier3.prefab",
+          "prefabGuid": "0d60403e8482270428c82e2125c62831",
+          "meshSubassets": [
+            {
+              "fileID": -1221808543190220920,
+              "fbxGuid": "2ed56d1339a44e1429920214fd135731"
+            },
+            {
+              "fileID": -5148969043302170468,
+              "fbxGuid": "ac00edf5e34d45c4bb3cfc2e310b3b2a"
+            },
+            {
+              "fileID": -5225395606883369136,
+              "fbxGuid": "0853a47560e600448ad138a85dce8ef4"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_Engine",
+            "Glass_Teal",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "launcher.desert_outpost.t0",
+      "category": "hero_launcher",
+      "category_label": "Desert Outpost launcher tier 0",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.Launcher(... stageId=0) + Vehicles/Prefabs/DuneRunner_Launcher_1.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 11,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier0.prefab",
+          "prefabGuid": "b76f2a7b574d70a43a210ed858acb510",
+          "meshSubassets": [
+            {
+              "fileID": -918969473728469758,
+              "fbxGuid": "9cd11a5ed27494c449c2d362fb9979ec"
+            },
+            {
+              "fileID": 4858416028991744708,
+              "fbxGuid": "7e3d5bc41729c4342ae502e67ba98871"
+            },
+            {
+              "fileID": 8269515910039056669,
+              "fbxGuid": "7eb02bdff60761b4ea40a43e21d40999"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "launcher.desert_outpost.t1",
+      "category": "hero_launcher",
+      "category_label": "Desert Outpost launcher tier 1",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.Launcher(... stageId=0) + Vehicles/Prefabs/DuneRunner_Launcher_2.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 11,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier1.prefab",
+          "prefabGuid": "7a2125072e871294680a574a12bbe48c",
+          "meshSubassets": [
+            {
+              "fileID": -7582275403776377852,
+              "fbxGuid": "3cfef5f5897596644ba51ba461acc199"
+            },
+            {
+              "fileID": 2056138449690824148,
+              "fbxGuid": "8c3c91a8874d34541baf6f32d1987781"
+            },
+            {
+              "fileID": 5773386032195718275,
+              "fbxGuid": "f13ed5e39755b534382e5b28a39cd370"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "launcher.desert_outpost.t2",
+      "category": "hero_launcher",
+      "category_label": "Desert Outpost launcher tier 2",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.Launcher(... stageId=0) + Vehicles/Prefabs/DuneRunner_Launcher_3.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 11,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier2.prefab",
+          "prefabGuid": "ad429d9ba3f156d46a6a9a2fb5fa699e",
+          "meshSubassets": [
+            {
+              "fileID": -134926273502862073,
+              "fbxGuid": "b4a04f20d1acbd542bbcfa7f56bd3fb8"
+            },
+            {
+              "fileID": -2616417463125929008,
+              "fbxGuid": "78bd89ae3bc64c047a201fac740fac79"
+            },
+            {
+              "fileID": -7426034599561835061,
+              "fbxGuid": "74c82f0dee3f8ae4d8e09e8bd2e8bcc3"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "launcher.desert_outpost.t3",
+      "category": "hero_launcher",
+      "category_label": "Desert Outpost launcher tier 3",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "ArcadeArt.Launcher(... stageId=0) + Vehicles/Prefabs/DuneRunner_Launcher_4.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 11,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Vehicles/DesertLauncher_Tier3.prefab",
+          "prefabGuid": "b831384ff199928488458509872bcfe0",
+          "meshSubassets": [
+            {
+              "fileID": -8033993676439019356,
+              "fbxGuid": "2b0ac364ed3d0be40a63604e85e7122f"
+            },
+            {
+              "fileID": 1543521374235385009,
+              "fbxGuid": "4b28fad1a2d1e0c46bc4ccf89af9bae3"
+            },
+            {
+              "fileID": 900071121069581614,
+              "fbxGuid": "6acdecd603296c146be06ab3961b90f6"
+            }
+          ],
+          "materials": [
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Metal_Steel",
+            "Rubber_Tire"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "target.desert_outpost.coastal_command_ship",
+      "category": "target_capital",
+      "category_label": "Coastal Command Ship",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "StageArt.Ship/Fortress + HardCutCourse.Beacon (procedural boxes/rings) + Primary target in Generated_Environment.prefab",
+      "current_metrics": {
+        "current_scene_tris_stage_total": 4032,
+        "materials_env_total": 22
+      },
+      "target": "Detailed Coastal Command Ship matching exact existing hitbox envelope; beacon/mast visible final approach in gold color; authored destruction debris set.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 34,
+        "height": 29,
+        "length": 57,
+        "basis": "exact current target hitbox envelope"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Targets/CoastalCommandShip.prefab",
+          "prefabGuid": "6831bf63ae98ed64baf7b79766e49ec8",
+          "meshSubassets": [
+            {
+              "fileID": 1242102784589514621,
+              "fbxGuid": "0e06147a8d5560147b3cfd396919c855"
+            },
+            {
+              "fileID": 4586786582008390772,
+              "fbxGuid": "5d19f2c353767284cb1f002e249edad6"
+            },
+            {
+              "fileID": 5238695288064550485,
+              "fbxGuid": "03d1b5d2174f6004dba7d1d602527dd2"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Targets/CommandShipDebris.prefab",
+          "prefabGuid": "e522475c9979b5e4fa42bc3955f66404",
+          "meshSubassets": [
+            {
+              "fileID": -901992322682183797,
+              "fbxGuid": "9a05deea8c5b8834dad3f5bb4c5e8bcb"
+            },
+            {
+              "fileID": -9048662133110593361,
+              "fbxGuid": "526c25a675956f54a99245705667723d"
+            },
+            {
+              "fileID": 8939343797384977740,
+              "fbxGuid": "5ff3e0c5557ccb0498286c957e80a976"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "rocket.arctic_harbor.frost_pike.t0",
+      "category": "hero_rocket",
+      "category_label": "Frost Pike",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.FrostPike(runtime) + GeneratedCore/Vehicles/Prefabs/FrostPike_1.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 3.0,
+        "height": 2.25,
+        "basis": "preserve current Frost Pike bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.arctic_harbor.frost_pike.t1",
+      "category": "hero_rocket",
+      "category_label": "Frost Pike",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.FrostPike(runtime) + GeneratedCore/Vehicles/Prefabs/FrostPike_2.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 3.0,
+        "height": 2.25,
+        "basis": "preserve current Frost Pike bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.arctic_harbor.frost_pike.t2",
+      "category": "hero_rocket",
+      "category_label": "Frost Pike",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.FrostPike(runtime) + GeneratedCore/Vehicles/Prefabs/FrostPike_3.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 3.0,
+        "height": 2.25,
+        "basis": "preserve current Frost Pike bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.arctic_harbor.frost_pike.t3",
+      "category": "hero_rocket",
+      "category_label": "Frost Pike",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.FrostPike(runtime) + GeneratedCore/Vehicles/Prefabs/FrostPike_4.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.1,
+        "width": 3.0,
+        "height": 2.25,
+        "basis": "preserve current Frost Pike bounds/nozzle"
+      }
+    },
+    {
+      "id": "launcher.arctic_harbor.t0",
+      "category": "hero_launcher",
+      "category_label": "Arctic Harbor launcher tier 0",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=1) + Vehicles/Prefabs/FrostPike_Launcher_1.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.arctic_harbor.t1",
+      "category": "hero_launcher",
+      "category_label": "Arctic Harbor launcher tier 1",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=1) + Vehicles/Prefabs/FrostPike_Launcher_2.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.arctic_harbor.t2",
+      "category": "hero_launcher",
+      "category_label": "Arctic Harbor launcher tier 2",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=1) + Vehicles/Prefabs/FrostPike_Launcher_3.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.arctic_harbor.t3",
+      "category": "hero_launcher",
+      "category_label": "Arctic Harbor launcher tier 3",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=1) + Vehicles/Prefabs/FrostPike_Launcher_4.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "target.arctic_harbor.icebound_fortress",
+      "category": "target_capital",
+      "category_label": "Icebound Fortress",
+      "stage": "arctic_harbor",
+      "phase": "2",
+      "current_ref": "StageArt.Ship/Fortress + HardCutCourse.Beacon (procedural boxes/rings) + Primary target in Generated_Environment.prefab",
+      "current_metrics": {
+        "current_scene_tris_stage_total": 5114,
+        "materials_env_total": 24
+      },
+      "target": "Detailed Icebound Fortress matching exact existing hitbox envelope; beacon/mast visible final approach in gold color; authored destruction debris set.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 70,
+        "height": 42,
+        "length": 51,
+        "basis": "exact current target hitbox envelope"
+      }
+    },
+    {
+      "id": "rocket.volcanic_canyon.cinder_hauler.t0",
+      "category": "hero_rocket",
+      "category_label": "Cinder Hauler",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.CinderHauler(runtime) + GeneratedCore/Vehicles/Prefabs/CinderHauler_1.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.35,
+        "width": 3.5,
+        "height": 2.8,
+        "basis": "preserve current Cinder Hauler bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.volcanic_canyon.cinder_hauler.t1",
+      "category": "hero_rocket",
+      "category_label": "Cinder Hauler",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.CinderHauler(runtime) + GeneratedCore/Vehicles/Prefabs/CinderHauler_2.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.35,
+        "width": 3.5,
+        "height": 2.8,
+        "basis": "preserve current Cinder Hauler bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.volcanic_canyon.cinder_hauler.t2",
+      "category": "hero_rocket",
+      "category_label": "Cinder Hauler",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.CinderHauler(runtime) + GeneratedCore/Vehicles/Prefabs/CinderHauler_3.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.35,
+        "width": 3.5,
+        "height": 2.8,
+        "basis": "preserve current Cinder Hauler bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.volcanic_canyon.cinder_hauler.t3",
+      "category": "hero_rocket",
+      "category_label": "Cinder Hauler",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.CinderHauler(runtime) + GeneratedCore/Vehicles/Prefabs/CinderHauler_4.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 5.35,
+        "width": 3.5,
+        "height": 2.8,
+        "basis": "preserve current Cinder Hauler bounds/nozzle"
+      }
+    },
+    {
+      "id": "launcher.volcanic_canyon.t0",
+      "category": "hero_launcher",
+      "category_label": "Volcanic Canyon launcher tier 0",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=2) + Vehicles/Prefabs/CinderHauler_Launcher_1.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.volcanic_canyon.t1",
+      "category": "hero_launcher",
+      "category_label": "Volcanic Canyon launcher tier 1",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=2) + Vehicles/Prefabs/CinderHauler_Launcher_2.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.volcanic_canyon.t2",
+      "category": "hero_launcher",
+      "category_label": "Volcanic Canyon launcher tier 2",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=2) + Vehicles/Prefabs/CinderHauler_Launcher_3.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.volcanic_canyon.t3",
+      "category": "hero_launcher",
+      "category_label": "Volcanic Canyon launcher tier 3",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=2) + Vehicles/Prefabs/CinderHauler_Launcher_4.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "target.volcanic_canyon.magma_stronghold",
+      "category": "target_capital",
+      "category_label": "Magma Stronghold",
+      "stage": "volcanic_canyon",
+      "phase": "2",
+      "current_ref": "StageArt.Ship/Fortress + HardCutCourse.Beacon (procedural boxes/rings) + Primary target in Generated_Environment.prefab",
+      "current_metrics": {
+        "current_scene_tris_stage_total": 8518,
+        "materials_env_total": 22
+      },
+      "target": "Detailed Magma Stronghold matching exact existing hitbox envelope; beacon/mast visible final approach in cyan-white color; authored destruction debris set.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 70,
+        "height": 42,
+        "length": 51,
+        "basis": "exact current target hitbox envelope"
+      }
+    },
+    {
+      "id": "rocket.megapolis_atoll.skyline_dart.t0",
+      "category": "hero_rocket",
+      "category_label": "Skyline Dart",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.SkylineDart(runtime) + GeneratedCore/Vehicles/Prefabs/SkylineDart_1.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.1,
+        "width": 3.6,
+        "height": 2.2,
+        "basis": "preserve current Skyline Dart bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.megapolis_atoll.skyline_dart.t1",
+      "category": "hero_rocket",
+      "category_label": "Skyline Dart",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.SkylineDart(runtime) + GeneratedCore/Vehicles/Prefabs/SkylineDart_2.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.1,
+        "width": 3.6,
+        "height": 2.2,
+        "basis": "preserve current Skyline Dart bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.megapolis_atoll.skyline_dart.t2",
+      "category": "hero_rocket",
+      "category_label": "Skyline Dart",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.SkylineDart(runtime) + GeneratedCore/Vehicles/Prefabs/SkylineDart_3.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.1,
+        "width": 3.6,
+        "height": 2.2,
+        "basis": "preserve current Skyline Dart bounds/nozzle"
+      }
+    },
+    {
+      "id": "rocket.megapolis_atoll.skyline_dart.t3",
+      "category": "hero_rocket",
+      "category_label": "Skyline Dart",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.SkylineDart(runtime) + GeneratedCore/Vehicles/Prefabs/SkylineDart_4.prefab",
+      "current_metrics": {
+        "nodes": "15-24",
+        "tris": "220-328",
+        "materials": "3-6",
+        "skins": 2
+      },
+      "target": "Detailed hard-surface rocket with stage silhouette, tier hardware, nozzle anchor, 2 skin material sets, LODs, shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 15000,
+        "lod2_tris": 5000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.1,
+        "width": 3.6,
+        "height": 2.2,
+        "basis": "preserve current Skyline Dart bounds/nozzle"
+      }
+    },
+    {
+      "id": "launcher.megapolis_atoll.t0",
+      "category": "hero_launcher",
+      "category_label": "Megapolis Atoll launcher tier 0",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=3) + Vehicles/Prefabs/SkylineDart_Launcher_1.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.megapolis_atoll.t1",
+      "category": "hero_launcher",
+      "category_label": "Megapolis Atoll launcher tier 1",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=3) + Vehicles/Prefabs/SkylineDart_Launcher_2.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.megapolis_atoll.t2",
+      "category": "hero_launcher",
+      "category_label": "Megapolis Atoll launcher tier 2",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=3) + Vehicles/Prefabs/SkylineDart_Launcher_3.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "launcher.megapolis_atoll.t3",
+      "category": "hero_launcher",
+      "category_label": "Megapolis Atoll launcher tier 3",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "ArcadeArt.Launcher(... stageId=3) + Vehicles/Prefabs/SkylineDart_Launcher_4.prefab",
+      "current_metrics": {
+        "nodes": "6-13",
+        "tris": "108-288",
+        "materials": "2-4"
+      },
+      "target": "Stage-specific launcher/erector vehicle or gantry with hydraulic/cradle/track/track details; sits correctly under rocket; LODs and shadow proxy.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 40000,
+        "lod1_tris": 12000,
+        "lod2_tris": 4000,
+        "materials_max": 6,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "length": 6.5,
+        "width": 4.2,
+        "height": 4.5,
+        "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
+      }
+    },
+    {
+      "id": "target.megapolis_atoll.offshore_command_citadel",
+      "category": "target_capital",
+      "category_label": "Offshore Command Citadel",
+      "stage": "megapolis_atoll",
+      "phase": "2",
+      "current_ref": "StageArt.Ship/Fortress + HardCutCourse.Beacon (procedural boxes/rings) + Primary target in Generated_Environment.prefab",
+      "current_metrics": {
+        "current_scene_tris_stage_total": 16960,
+        "materials_env_total": 28
+      },
+      "target": "Detailed Offshore Command Citadel matching exact existing hitbox envelope; beacon/mast visible final approach in gold color; authored destruction debris set.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 70,
+        "height": 42,
+        "length": 51,
+        "basis": "exact current target hitbox envelope"
+      }
+    },
+    {
+      "id": "landmark.desert.sea_stacks",
+      "category": "landmark_group",
+      "category_label": "Sandstone sea stacks (zigzag corridor)",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 5,
+      "current_ref": "HardCutCourse.Desert Rock(...) ring stacks",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 24,
+        "length": 24,
+        "height": 30,
+        "basis": "per unit; current rock height 24-34 m"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SeaStack_A.prefab",
+          "prefabGuid": "a174aca859f2eeb4f8a51770a9d49192",
+          "meshSubassets": [
+            {
+              "fileID": -4245785973743864797,
+              "fbxGuid": "7923d69e4369f2740b1a5322becdbc41"
+            },
+            {
+              "fileID": 4873309075052553888,
+              "fbxGuid": "159317e4e00e2ab41840f6b6ff4905ad"
+            },
+            {
+              "fileID": 6845315062051881602,
+              "fbxGuid": "73eaab0355ab25e489f7c78f108858ef"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SeaStack_B.prefab",
+          "prefabGuid": "b5890d9bea10c174185fb49e0a41a0c4",
+          "meshSubassets": [
+            {
+              "fileID": -3403377710808815499,
+              "fbxGuid": "416a77947d2055741a481f31bc88dfd8"
+            },
+            {
+              "fileID": -4564501250870935764,
+              "fbxGuid": "c2f86a54623ea5d4fa2379cbdea10b2a"
+            },
+            {
+              "fileID": -6540594187805053656,
+              "fbxGuid": "43143b33452ebb14bbeb56f55b012af6"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SeaStack_C.prefab",
+          "prefabGuid": "22114b11defa5c643a23ed4a2831ddbc",
+          "meshSubassets": [
+            {
+              "fileID": 3020152243834910986,
+              "fbxGuid": "9fb869c5d8e63e447864208738c0cb42"
+            },
+            {
+              "fileID": 3997517283838141974,
+              "fbxGuid": "d1956959311ca8c47a03d3b71e538b67"
+            },
+            {
+              "fileID": 500695164938207642,
+              "fbxGuid": "26f95caefed6e8a4181f224acee4126b"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "landmark.desert.sandstone_arches",
+      "category": "landmark_group",
+      "category_label": "Twin sandstone arch gates",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 2,
+      "current_ref": "HardCutCourse.Gate(...) + ArchSpan",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 38,
+        "length": 13,
+        "height": 42,
+        "basis": "per gate; span 38 m, clearance 36 m, depth 13 m + arch rise"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Arch.prefab",
+          "prefabGuid": "1b13bda62a209a244a78cf820ff09f33",
+          "meshSubassets": [
+            {
+              "fileID": -2674732896692499506,
+              "fbxGuid": "eefa6e8150c461f46b489b191d981a01"
+            },
+            {
+              "fileID": 1089311078111329838,
+              "fbxGuid": "c4b3d052937f19945bbed6d309355539"
+            },
+            {
+              "fileID": 2766779181664237539,
+              "fbxGuid": "f05a9291c3f0a5a46888693ee3f80e51"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "landmark.desert.rock_needle",
+      "category": "landmark_group",
+      "category_label": "Rock needle",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 1,
+      "current_ref": "HardCutCourse.Rock(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 14,
+        "length": 14,
+        "height": 27,
+        "basis": "current rock radius/height"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Needle.prefab",
+          "prefabGuid": "c9c0ee62e594e1446984caa1042596d4",
+          "meshSubassets": [
+            {
+              "fileID": -542279462256532939,
+              "fbxGuid": "67d2a83ef452cf342b1d0bb103361fec"
+            },
+            {
+              "fileID": 5683265750634354332,
+              "fbxGuid": "e13b088d774ad7749abfc93e3bae9e07"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 2
+        }
+      ]
+    },
+    {
+      "id": "landmark.desert.shipwrecks",
+      "category": "landmark_group",
+      "category_label": "Shipwrecks 1-3 incl. tall mast",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 3,
+      "current_ref": "HardCutCourse.Wreck(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 6,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 25,
+        "length": 50,
+        "height": 40,
+        "basis": "per wreck incl. tall mast"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Wreck_Trawler_A.prefab",
+          "prefabGuid": "7d9052d08cafabb4e8e9f86b3ba3de1f",
+          "meshSubassets": [
+            {
+              "fileID": -8449448940888741025,
+              "fbxGuid": "dc58d5840d8426a4d8d6a9a3114db2ee"
+            },
+            {
+              "fileID": 2928706884779916744,
+              "fbxGuid": "1d218c2602bcb974bad7cf025a8cb576"
+            }
+          ],
+          "materials": [
+            "Canvas",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "lodLevels": 2
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Wreck_Trawler_B.prefab",
+          "prefabGuid": "1421347b1823b42418522bf1b5a47741",
+          "meshSubassets": [
+            {
+              "fileID": -7367126276456311715,
+              "fbxGuid": "733cf19038cb8774682c04d5c52f878f"
+            },
+            {
+              "fileID": 590698738654456677,
+              "fbxGuid": "bd66087f946d08d499c381f3e78a5b07"
+            }
+          ],
+          "materials": [
+            "Canvas",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "lodLevels": 2
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Wreck_Trawler_Mast.prefab",
+          "prefabGuid": "5310a27330b39e44aa044bf866d0a48b",
+          "meshSubassets": [
+            {
+              "fileID": -8109203411416019824,
+              "fbxGuid": "9d831481645d2504dbd10d7d7c6e8237"
+            },
+            {
+              "fileID": 4385043826107930490,
+              "fbxGuid": "663ed5acbddcf624087f5a16c77e13d3"
+            }
+          ],
+          "materials": [
+            "Canvas",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Metal_Rust",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "lodLevels": 2
+        }
+      ]
+    },
+    {
+      "id": "landmark.desert.rock_teeth",
+      "category": "landmark_group",
+      "category_label": "Low rock teeth",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 3,
+      "current_ref": "HardCutCourse.Rock(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 16,
+        "length": 16,
+        "height": 23,
+        "basis": "per tooth; height 17-25 m"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Tooth_A.prefab",
+          "prefabGuid": "97f3addf5bdf8c74ba6e37b14ce7a530",
+          "meshSubassets": [
+            {
+              "fileID": -4355369530795371629,
+              "fbxGuid": "5dc62ae7e4b4c004a98b9bfb3360107e"
+            },
+            {
+              "fileID": 5822719881260227623,
+              "fbxGuid": "9a1f32aa8013a684698b8199ea3b40c8"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 2
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Tooth_B.prefab",
+          "prefabGuid": "a5961f367e53ccb42a99aba874c5e18f",
+          "meshSubassets": [
+            {
+              "fileID": -1842570091184856136,
+              "fbxGuid": "8fc5adb6d650cd44690007ad4ab275b3"
+            },
+            {
+              "fileID": -2022575831119981398,
+              "fbxGuid": "759516901a509a74082c4b4d9906208c"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 2
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_Tooth_C.prefab",
+          "prefabGuid": "5ece169d86e1ef948bae2e418e5d4477",
+          "meshSubassets": [
+            {
+              "fileID": -1414169115761900558,
+              "fbxGuid": "00a8ae9e269fb274d97fdce2077a77aa"
+            },
+            {
+              "fileID": -5939332810500194845,
+              "fbxGuid": "f93aa2feba658fd41a3ffb09a06a4222"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 2
+        }
+      ]
+    },
+    {
+      "id": "landmark.desert.survey_arch",
+      "category": "landmark_group",
+      "category_label": "Survey arch landmark (scenery, no collider)",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 1,
+      "current_ref": "StageArt.SurveyArch()",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 26,
+        "length": 12,
+        "height": 45,
+        "basis": "scenery arch"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Rock_SurveyArch.prefab",
+          "prefabGuid": "b7f1f30cf47ce4f43a7c7fd701206797",
+          "meshSubassets": [
+            {
+              "fileID": -5717666641183346553,
+              "fbxGuid": "3500e37eb18300040ba78ce451072c7a"
+            },
+            {
+              "fileID": 659642090797380807,
+              "fbxGuid": "6a49486f5cdeb204cae925cb8dd5b4a0"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 2
+        }
+      ]
+    },
+    {
+      "id": "landmark.desert.launch_site",
+      "category": "landmark_group",
+      "category_label": "Launch apron, operations shelter, radar dish, lookout towers",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 1,
+      "current_ref": "StageArt.BuildLaunchShelter/Tower + Launch apron",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 10,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "dimensions": {
+        "unit": "m",
+        "width": 120,
+        "length": 160,
+        "height": 35,
+        "basis": "launch complex footprint incl. shelter/radar/towers"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/LaunchOperations.prefab",
+          "prefabGuid": "5ce5fba011735a64984e04e3397090d6",
+          "meshSubassets": [
+            {
+              "fileID": -4631435677116518861,
+              "fbxGuid": "c7db0ea4aa0917d4fbc38ca209a79891"
+            },
+            {
+              "fileID": 3420497566827478491,
+              "fbxGuid": "5c052142e83325641998c325b7243bab"
+            },
+            {
+              "fileID": 4795233031233130709,
+              "fbxGuid": "433d828014313d448a37575cd38aacef"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Concrete_Dark",
+            "Emit_Amber",
+            "Emit_Red",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/RadarArray.prefab",
+          "prefabGuid": "c2fd84d120185c64190293faceb85452",
+          "meshSubassets": [
+            {
+              "fileID": -9027769690112405580,
+              "fbxGuid": "ba47e28806f648148be19402c60f4bc2"
+            },
+            {
+              "fileID": 5895771588657064123,
+              "fbxGuid": "cd76d1551514eac4f82a5f69411e9730"
+            },
+            {
+              "fileID": 7847024679170798897,
+              "fbxGuid": "afeaefd93748ef040a1cd842c2aadec7"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Concrete_Dark",
+            "Hull_Ivory",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/LookoutTower.prefab",
+          "prefabGuid": "7cacd51562d308e4dbff773261b0f740",
+          "meshSubassets": [
+            {
+              "fileID": -1887810432106410359,
+              "fbxGuid": "2e9554f645fd1b54e904bfe290dd58af"
+            },
+            {
+              "fileID": -2449619943071224294,
+              "fbxGuid": "7b4977d70a7b98f4fbabe8f698343be3"
+            },
+            {
+              "fileID": 8928368962906374778,
+              "fbxGuid": "224950d025ff4564faac1a1b6592ac9c"
+            }
+          ],
+          "materials": [
+            "Concrete_Dark",
+            "Emit_Amber",
+            "Emit_White",
+            "Glass_Dark",
+            "Hull_Orange",
+            "Launcher_Dark",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/BaseProps.prefab",
+          "prefabGuid": "a4264e9a6d9961742926af32a23911c5",
+          "meshSubassets": [
+            {
+              "fileID": -3596816906134690564,
+              "fbxGuid": "dafe58f82e482f94181fe2cba502b09d"
+            },
+            {
+              "fileID": -426696295564692583,
+              "fbxGuid": "28447ee7cc04dee4fab1b3e76c038708"
+            },
+            {
+              "fileID": 7011646724485166094,
+              "fbxGuid": "e54ea909ba9974a4c9be02020dfd62ab"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Hull_Orange",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Dark",
+            "Metal_Steel",
+            "Wood_Dark",
+            "Wood_Wreck"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Cliff_A.prefab",
+          "prefabGuid": "33cb90c671babaf47a33df6c906921db",
+          "meshSubassets": [
+            {
+              "fileID": -4503888366115751309,
+              "fbxGuid": "1b1c54ac57223524fb4d1d2116e39527"
+            },
+            {
+              "fileID": 2141426934691132989,
+              "fbxGuid": "0e581bc8a295f484a967cbd4c20da204"
+            },
+            {
+              "fileID": 5582414085704382983,
+              "fbxGuid": "9299e2c94159ab44e94a6d0526a0cdd4"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/Cliff_B.prefab",
+          "prefabGuid": "05a9aa9ae93d68548898aa72c7c399eb",
+          "meshSubassets": [
+            {
+              "fileID": -4633782244506694289,
+              "fbxGuid": "d8ed430cfe16f00499940d103eb4bd45"
+            },
+            {
+              "fileID": -8548250212349174967,
+              "fbxGuid": "02d5ec85d44a70442ad7a24b7baadac7"
+            },
+            {
+              "fileID": 2042227632756431458,
+              "fbxGuid": "8b252facaa912404a8ad17ebb5388925"
+            }
+          ],
+          "materials": [
+            "Rock_Dark",
+            "Rock_Sandstone"
+          ],
+          "lodLevels": 3
+        }
+      ]
+    },
+    {
+      "id": "landmark.arctic.ice_needles",
+      "category": "landmark_group",
+      "category_label": "Launch ice needles",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 3,
+      "current_ref": "HardCutCourse.Arctic Rock(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 20,
+        "length": 20,
+        "height": 34,
+        "basis": "per ice needle; height 24-44 m"
+      }
+    },
+    {
+      "id": "landmark.arctic.iceberg_slalom",
+      "category": "landmark_group",
+      "category_label": "Slalom icebergs",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 6,
+      "current_ref": "HardCutCourse.Arctic Rock(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 44,
+        "length": 44,
+        "height": 70,
+        "basis": "per slalom iceberg; height 58-82 m"
+      }
+    },
+    {
+      "id": "landmark.arctic.calving_arch",
+      "category": "landmark_group",
+      "category_label": "Calving ice arch + hanging icicles + falling chunks",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "HardCutCourse.Gate(...) + Hazard(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 102,
+        "length": 19,
+        "height": 90,
+        "basis": "calving arch; clearance 62 m + icicles"
+      }
+    },
+    {
+      "id": "landmark.arctic.frozen_trawler",
+      "category": "landmark_group",
+      "category_label": "Frozen trawler with mast",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "HardCutCourse.Wreck(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 45,
+        "length": 60,
+        "height": 25,
+        "basis": "frozen wreck incl. mast"
+      }
+    },
+    {
+      "id": "landmark.arctic.twin_bergs",
+      "category": "landmark_group",
+      "category_label": "Twin icebergs",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 2,
+      "current_ref": "HardCutCourse.Rock(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 50,
+        "length": 50,
+        "height": 50,
+        "basis": "per twin iceberg; radius 23-27 m, height 45-56 m"
+      }
+    },
+    {
+      "id": "landmark.arctic.guide_buoys",
+      "category": "repeat_prop_group",
+      "category_label": "Amber guide buoys + harbor channel beacons",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 4,
+      "current_ref": "HardCutCourse.Buoy + StageArt.HarborBeacons",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 2000,
+        "lod2_tris": 0,
+        "materials_max": 2,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 18,
+        "length": 18,
+        "height": 31,
+        "basis": "buoy/beacon incl. lamp"
+      }
+    },
+    {
+      "id": "landmark.arctic.environment",
+      "category": "landmark_group",
+      "category_label": "Glacier cliffs, pack ice, launch site, radar, towers",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "StageArt.Cliff/BuildLaunchShelter/Tower/Campaign landmarks",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 500,
+        "length": 500,
+        "height": 90,
+        "basis": "kitting footprint (cliffs, pack ice, shelter)"
+      }
+    },
+    {
+      "id": "landmark.volcanic.basalt_arches",
+      "category": "landmark_group",
+      "category_label": "Basalt arch gates",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "count": 5,
+      "current_ref": "HardCutCourse.Gate(...) + ArchSpan",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 108,
+        "length": 27,
+        "height": 112,
+        "basis": "per arch; span 100-114 m, clearance 76-87 m"
+      }
+    },
+    {
+      "id": "landmark.volcanic.basalt_teeth",
+      "category": "landmark_group",
+      "category_label": "Basalt teeth",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "count": 5,
+      "current_ref": "HardCutCourse.Rock(...)",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 44,
+        "length": 44,
+        "height": 60,
+        "basis": "per tooth; height 47-72 m"
+      }
+    },
+    {
+      "id": "landmark.volcanic.plug_tunnel",
+      "category": "landmark_group",
+      "category_label": "Volcanic Plug + lava tunnel",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "HardCutCourse.Gate(...) + peaks + Tunnel lip",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 124,
+        "length": 68,
+        "height": 120,
+        "basis": "plug peaks + 40 m lava tunnel"
+      }
+    },
+    {
+      "id": "landmark.volcanic.geysers",
+      "category": "repeat_prop_group",
+      "category_label": "Lava geysers (3 moving), warning rings and plume art",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "count": 3,
+      "current_ref": "HardCutCourse.Geyser + Hazard",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 2000,
+        "lod2_tris": 0,
+        "materials_max": 2,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 30,
+        "length": 30,
+        "height": 71,
+        "basis": "per geyser; plume height 54 m + ring"
+      }
+    },
+    {
+      "id": "landmark.volcanic.launch_env",
+      "category": "landmark_group",
+      "category_label": "Canyon cliffs, lava basin/crust, columnar basalt, launch site, radar, towers",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "StageArt.Cliff/Campaign landmarks + launch site",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 500,
+        "length": 500,
+        "height": 100,
+        "basis": "kitting footprint"
+      }
+    },
+    {
+      "id": "landmark.megapolis.cargo_dock",
+      "category": "landmark_group",
+      "category_label": "Cargo ship + gantry crane + containers",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "HardCutCourse.Megapolis dock landmark",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 45,
+        "length": 90,
+        "height": 60,
+        "basis": "cargo ship + gantry crane"
+      }
+    },
+    {
+      "id": "landmark.megapolis.bridge_decks",
+      "category": "landmark_group",
+      "category_label": "Bridge decks 1-6 incl. crown arch",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 6,
+      "current_ref": "HardCutCourse.Gate(...) bridge deck",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 20000,
+        "lod1_tris": 5000,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 126,
+        "length": 24,
+        "height": 75,
+        "basis": "per bridge deck; final bridge higher"
+      }
+    },
+    {
+      "id": "landmark.megapolis.skyline",
+      "category": "landmark_group",
+      "category_label": "Offshore quays + hero tower + 4 skyline clusters + Dusk Spire (240 buildings/720 ribbons currently)",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 5,
+      "current_ref": "StageArt.City + HardCutCourse Megapolis quays/districts + DuskSpire",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 56,
+        "length": 111,
+        "height": 144,
+        "basis": "per quay/district module; mega cluster"
+      }
+    },
+    {
+      "id": "landmark.megapolis.skybridges",
+      "category": "landmark_group",
+      "category_label": "Finance + Downtown skybridges",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 2,
+      "current_ref": "HardCutCourse.Gate(...) + hanging sign",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 70,
+        "length": 27,
+        "height": 80,
+        "basis": "per skybridge"
+      }
+    },
+    {
+      "id": "landmark.megapolis.airship",
+      "category": "landmark_group",
+      "category_label": "Cargo airship hazard + warning line",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "HardCutCourse.Hazard + blimp ring",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 58,
+        "length": 90,
+        "height": 22,
+        "basis": "airship incl. gondola"
+      }
+    },
+    {
+      "id": "landmark.megapolis.maglev",
+      "category": "landmark_group",
+      "category_label": "Maglev train hazard + warning line",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "HardCutCourse.Hazard + train boxes",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 50,
+        "length": 9,
+        "height": 9,
+        "basis": "maglev car (multi-car rig)"
+      }
+    },
+    {
+      "id": "landmark.megapolis.launch_env",
+      "category": "landmark_group",
+      "category_label": "Launch apron, operations shelter, radar, towers, water",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 1,
+      "current_ref": "StageArt.BuildLaunchShelter/Tower + Launch apron",
+      "current_metrics": {
+        "geometry": "procedural 8-sided rings / 12-tri boxes"
+      },
+      "target": "Authored landmark/repeat prop kit matching gameplay silhouettes, collider envelopes, route clearance, hazard warnings and biome wear; LODs + instancing where repeated.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 45000,
+        "lod1_tris": 12000,
+        "lod2_tris": 3000,
+        "materials_max": 4,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "dimensions": {
+        "unit": "m",
+        "width": 500,
+        "length": 500,
+        "height": 100,
+        "basis": "kitting footprint"
+      }
+    },
+    {
+      "id": "pickup.cash_core.desert_outpost",
+      "category": "pickup",
+      "category_label": "Bonus Cash Core (Desert)",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Hero collectible: armored data/reactor core with emissive rings; pickup radius/position unchanged; readable in portrait.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 4,
+        "length": 4,
+        "height": 4,
+        "basis": "collectible incl. ring; preserve pickup radius/position"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/World/CashCore.prefab",
+          "prefabGuid": "df9c73ca73aaa7e4495f72f0b907d7d1",
+          "meshSubassets": [
+            {
+              "fileID": -8373479473070058030,
+              "fbxGuid": "e9815c5330c1fa44689eae6b0d28d51e"
+            },
+            {
+              "fileID": 7557825806806423906,
+              "fbxGuid": "2333d734400f6f8459d3feee01960495"
+            }
+          ],
+          "materials": [
+            "Core_Dark",
+            "Core_Gold",
+            "Emit_Gold"
+          ],
+          "lodLevels": 2
+        }
+      ]
+    },
+    {
+      "id": "pickup.cash_core.arctic_harbor",
+      "category": "pickup",
+      "category_label": "Bonus Cash Core (Arctic)",
+      "stage": "arctic_harbor",
+      "phase": "4",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Hero collectible variant matching arctic hazard palette.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 4,
+        "length": 4,
+        "height": 4,
+        "basis": "collectible incl. ring; preserve pickup radius/position"
+      }
+    },
+    {
+      "id": "pickup.cash_core.volcanic_canyon",
+      "category": "pickup",
+      "category_label": "Bonus Cash Core (Volcanic)",
+      "stage": "volcanic_canyon",
+      "phase": "4",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Hero collectible variant matching volcanic palette.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 4,
+        "length": 4,
+        "height": 4,
+        "basis": "collectible incl. ring; preserve pickup radius/position"
+      }
+    },
+    {
+      "id": "pickup.cash_core.megapolis_atoll",
+      "category": "pickup",
+      "category_label": "Bonus Cash Core (Megapolis)",
+      "stage": "megapolis_atoll",
+      "phase": "4",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Hero collectible variant matching megapolis palette.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 4,
+        "length": 4,
+        "height": 4,
+        "basis": "collectible incl. ring; preserve pickup radius/position"
+      }
+    },
+    {
+      "id": "pickup.target_beacon.desert_outpost",
+      "category": "pickup",
+      "category_label": "Target beacon/mast (gold)",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Authored beacon mast part of target; gold beam/lamp visible final approach.",
+      "budget": {
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 7,
+        "length": 7,
+        "height": 48,
+        "basis": "mast/beacon assembly within target envelope"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Desert/Prefabs/Targets/CoastalCommandShip.prefab",
+          "prefabGuid": "6831bf63ae98ed64baf7b79766e49ec8",
+          "meshSubassets": [
+            {
+              "fileID": 1242102784589514621,
+              "fbxGuid": "0e06147a8d5560147b3cfd396919c855"
+            },
+            {
+              "fileID": 4586786582008390772,
+              "fbxGuid": "5d19f2c353767284cb1f002e249edad6"
+            },
+            {
+              "fileID": 5238695288064550485,
+              "fbxGuid": "03d1b5d2174f6004dba7d1d602527dd2"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Glass_Dark",
+            "Metal_Dark",
+            "Ship_Dark",
+            "Ship_Deck",
+            "Ship_Hull",
+            "Ship_Red"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "sharedPrefabWith": "target.desert_outpost.coastal_command_ship"
+    },
+    {
+      "id": "pickup.target_beacon.arctic_harbor",
+      "category": "pickup",
+      "category_label": "Target beacon/mast (gold)",
+      "stage": "arctic_harbor",
+      "phase": "2",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Gold beacon on Icebound Fortress; clear final approach.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 7,
+        "length": 7,
+        "height": 48,
+        "basis": "mast/beacon assembly within target envelope"
+      }
+    },
+    {
+      "id": "pickup.target_beacon.volcanic_canyon",
+      "category": "pickup",
+      "category_label": "Target beacon/mast (cyan-white)",
+      "stage": "volcanic_canyon",
+      "phase": "2",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Cyan-white beacon on Magma Stronghold; preserve stage-specific contrast.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 7,
+        "length": 7,
+        "height": 48,
+        "basis": "mast/beacon assembly within target envelope"
+      }
+    },
+    {
+      "id": "pickup.target_beacon.megapolis_atoll",
+      "category": "pickup",
+      "category_label": "Target beacon/mast (gold)",
+      "stage": "megapolis_atoll",
+      "phase": "2",
+      "current_ref": "Procedural UI shapes/Labels + ArcadeArt/StageArt generated geometry",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "target": "Gold beacon on citadel; readable against dusk skyline.",
+      "budget": {
+        "lods": 2,
+        "lod0_tris": 8000,
+        "lod1_tris": 1500,
+        "lod2_tris": 0,
+        "materials_max": 3,
+        "primary_texture_px": 1024,
+        "shadow_lod_max": 0
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P1",
+      "count": 1,
+      "dimensions": {
+        "unit": "m",
+        "width": 7,
+        "length": 7,
+        "height": 48,
+        "basis": "mast/beacon assembly within target envelope"
+      }
+    },
+    {
+      "id": "fx.exhaust.desert_outpost",
+      "category": "fx_audio",
+      "category_label": "Launch/exhaust plume + smoke trail (Dune Runner)",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/DesertExhaust.png",
+          "sha256": "00598945e54e773e612c50f363448bb34201ea085f6f24344515a20a383104f0",
+          "bytes": 16050
+        }
+      ]
+    },
+    {
+      "id": "fx.launch_burst.desert_outpost",
+      "category": "fx_audio",
+      "category_label": "Pad ignition dust/flash/smoke",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/DesertLaunchDust.png",
+          "sha256": "8caf4761f37bef53c496fb560b309a8df60e29f9a06d14741c7c2f4b20f94fc2",
+          "bytes": 17431
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/ShockwaveRing.png",
+          "sha256": "6368be14e46d04b0a2dddecc0913ae6dbb3823a29f6837f1dbb531f0dca342f6",
+          "bytes": 13214
+        }
+      ]
+    },
+    {
+      "id": "fx.destruction.desert_outpost",
+      "category": "fx_audio",
+      "category_label": "Command ship impact/explosion/debris/sinking",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/ExplosionFire.png",
+          "sha256": "2753a275e6f49285e317430282c92695122e6dccdc042082386ff889ab505939",
+          "bytes": 16363
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/ExplosionSmoke.png",
+          "sha256": "82883f6a0a5bd4f31c2549bb2a46ded2f89a58d112f1ff965d61740bcd7aaf3a",
+          "bytes": 18539
+        }
+      ]
+    },
+    {
+      "id": "fx.exhaust.arctic_harbor",
+      "category": "fx_audio",
+      "category_label": "Frost Pike exhaust + vapor trail",
+      "stage": "arctic_harbor",
+      "phase": "1",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "fx.exhaust.volcanic_canyon",
+      "category": "fx_audio",
+      "category_label": "Cinder Hauler ember exhaust",
+      "stage": "volcanic_canyon",
+      "phase": "1",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "fx.exhaust.megapolis_atoll",
+      "category": "fx_audio",
+      "category_label": "Skyline Dart ion exhaust",
+      "stage": "megapolis_atoll",
+      "phase": "1",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "fx.water_splash",
+      "category": "fx_audio",
+      "category_label": "Ocean splash/spray on crash and debris",
+      "stage": "shared",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/WaterSplash.png",
+          "sha256": "4ac832e60fad6eb099054441f5651f4a856d036f39e5f67c87ad5c0f2aa37706",
+          "bytes": 15991
+        }
+      ]
+    },
+    {
+      "id": "fx.ice_calving",
+      "category": "fx_audio",
+      "category_label": "Falling ice chunks/crack cue",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "fx.lava_geyser",
+      "category": "fx_audio",
+      "category_label": "Geyser eruption/embers/pressure ring",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "fx.impact_explosion",
+      "category": "fx_audio",
+      "category_label": "Universal hull impact, fireball, secondary debris, camera shake polish",
+      "stage": "shared",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/ExplosionFire.png",
+          "sha256": "2753a275e6f49285e317430282c92695122e6dccdc042082386ff889ab505939",
+          "bytes": 16363
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/ExplosionSmoke.png",
+          "sha256": "82883f6a0a5bd4f31c2549bb2a46ded2f89a58d112f1ff965d61740bcd7aaf3a",
+          "bytes": 18539
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/Spark.png",
+          "sha256": "fbf8954a158ab9aa0799e8caa63f5704455e5087341d0fa7fcb6fd4b66d0fadd",
+          "bytes": 777
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/ShockwaveRing.png",
+          "sha256": "6368be14e46d04b0a2dddecc0913ae6dbb3823a29f6837f1dbb531f0dca342f6",
+          "bytes": 13214
+        }
+      ]
+    },
+    {
+      "id": "audio.engine_rocket",
+      "category": "fx_audio",
+      "category_label": "Layered engine ignition/spool/glide wind/rumble",
+      "stage": "shared",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Desert/Audio/engine_rocket.wav",
+          "sha256": "63b2ee4a6af2cd4f56a95fd5cff2960b80e37a75c3b2ce19de61264213c20a70",
+          "bytes": 70604
+        }
+      ]
+    },
+    {
+      "id": "audio.launch_servo",
+      "category": "fx_audio",
+      "category_label": "Launcher hydraulics/clamps/vent for hangar/launch",
+      "stage": "shared",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Desert/Audio/launch_servo.wav",
+          "sha256": "888cc0fed944d73cab1441f76b6119ffb8ce5b033b7448b13246c1cfe39a8198",
+          "bytes": 70604
+        }
+      ]
+    },
+    {
+      "id": "audio.impact_explosion",
+      "category": "fx_audio",
+      "category_label": "Explosion/debris/water impact layers",
+      "stage": "shared",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Desert/Audio/impact_explosion.wav",
+          "sha256": "fb85983bc590b5f3004a04781f3a1376ae0b1dc44cd1d26405a8cc0fa112b0e1",
+          "bytes": 97064
+        }
+      ]
+    },
+    {
+      "id": "audio.ambience.desert_outpost",
+      "category": "fx_audio",
+      "category_label": "Desert coast ambience",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": true,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "implemented_phase0.5",
+      "priority": "P0",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Desert/Audio/ambience_desert_outpost.wav",
+          "sha256": "29c1a76223143906e00ac0498c5f88969c1d521b715f18042dcdec7497e41ce9",
+          "bytes": 352844
+        }
+      ]
+    },
+    {
+      "id": "audio.ambience.arctic_harbor",
+      "category": "fx_audio",
+      "category_label": "Arctic harbor ambience",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "audio.ambience.volcanic_canyon",
+      "category": "fx_audio",
+      "category_label": "Volcanic canyon ambience",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "audio.ambience.megapolis_atoll",
+      "category": "fx_audio",
+      "category_label": "Megapolis dusk city/sea ambience",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "audio.ui_pickup",
+      "category": "fx_audio",
+      "category_label": "Upgrade purchase, core pickup, reward stings",
+      "stage": "shared",
+      "phase": "4",
+      "current_ref": "Particle pools in FlightEffects.cs + synthesized clips in ArcadeAudio.cs",
+      "current_metrics": {
+        "note": "Current VFX are simple particle sprites; audio is synthesized."
+      },
+      "target": "Authored FX/audio with mobile-friendly budgets, original/license-cleared source, layered realism and gameplay readability.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 512,
+        "note": "Billboard/particle budgets and audio format limits set per asset; exceptions recorded."
+      },
+      "phase0_5_required": false,
+      "legacy_exemption": null,
+      "required": true,
+      "status": "legacy_placeholder",
+      "priority": "P2",
+      "count": 1,
+      "dimensions": {
+        "unit": "asset-specific",
+        "note": "FX/audio; budgeted per effect, not world-space size"
+      }
+    },
+    {
+      "id": "ui.upgrade_cards",
+      "category": "ui_item_art",
+      "category_label": "MISSILE / FUEL / PROFIT upgrade card hardware icons",
+      "stage": "shared",
+      "phase": "0.5",
+      "count": 3,
+      "target": "Realistic hardware icons/cards rendered from authored assets; maintain labels, affordability states and hit areas.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 1024,
+        "note": "Rendered from real prefabs or authored vector/icon atlas; no new runtime 3D cost."
+      },
+      "current_ref": "Procedural UI shapes/Labels + generated previews",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "status": "implemented_phase0.5",
+      "required": true,
+      "phase0_5_required": true,
+      "priority": "P0",
+      "dimensions": {
+        "unit": "px",
+        "width": 512,
+        "height": 512
+      },
+      "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
+      "legacy_exemption": null,
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/UI/upgrade_missile.png",
+          "sha256": "93f18f625a8ff15f8ea37ae2629746d3169363a04ce715d4664a478a44d07e3a",
+          "bytes": 48383
+        },
+        {
+          "path": "Assets/Game/Resources/UI/upgrade_fuel.png",
+          "sha256": "52cd1be9fcbdd9372ff49f777967bcd067b862370b26249b757efc6c20328ac0",
+          "bytes": 81899
+        },
+        {
+          "path": "Assets/Game/Resources/UI/upgrade_profit.png",
+          "sha256": "2a0fd745a8f0d9fd685c0fe448a2ba9f428ea8a046dae1ddf179536c42982bad",
+          "bytes": 126397
+        }
+      ]
+    },
+    {
+      "id": "ui.shop_items",
+      "category": "ui_item_art",
+      "category_label": "Glacier rocket finish / Cyan exhaust / Olive launcher finish thumbnails",
+      "stage": "shared",
+      "phase": "0.5",
+      "count": 3,
+      "target": "Real material/exhaust/launcher preview renders; keep shop row layout and labels.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 1024,
+        "note": "Rendered from real prefabs or authored vector/icon atlas; no new runtime 3D cost."
+      },
+      "current_ref": "Procedural UI shapes/Labels + generated previews",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "status": "implemented_phase0.5",
+      "required": true,
+      "phase0_5_required": true,
+      "priority": "P0",
+      "dimensions": {
+        "unit": "px",
+        "width": 512,
+        "height": 512
+      },
+      "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
+      "legacy_exemption": null,
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/UI/shop_skin_glacier.png",
+          "sha256": "030364a8f6e4c0e0d4329aca668f5e46baec9fc2638319396e8e9c3dbe2808f5",
+          "bytes": 45362
+        },
+        {
+          "path": "Assets/Game/Resources/UI/shop_exhaust_cyan.png",
+          "sha256": "44c99dc728110418ca8cb4c7370632af4e664f65450985aeb88a34acb148fbdc",
+          "bytes": 36182
+        },
+        {
+          "path": "Assets/Game/Resources/UI/shop_launcher_olive.png",
+          "sha256": "ffaabd797fd3e06ee0b021a1a97d86fa69a19eba3b5745cd5c78c9939bf43f56",
+          "bytes": 83197
+        }
+      ]
+    },
+    {
+      "id": "ui.map_thumbnail.desert_outpost",
+      "category": "ui_item_art",
+      "category_label": "Desert Outpost 16:9 map thumbnail/preview",
+      "stage": "desert_outpost",
+      "phase": "0.5",
+      "count": 1,
+      "target": "Regenerated from real Desert scene + Dune Runner via HardCutPreview/CaptureStagePreviews.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 1024,
+        "note": "Rendered from real prefabs or authored vector/icon atlas; no new runtime 3D cost."
+      },
+      "current_ref": "Procedural UI shapes/Labels + generated previews",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "status": "implemented_phase0.5",
+      "required": true,
+      "phase0_5_required": true,
+      "priority": "P0",
+      "dimensions": {
+        "unit": "px",
+        "width": 1280,
+        "height": 720
+      },
+      "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
+      "legacy_exemption": null,
+      "artifacts": [
+        {
+          "path": "Assets/Game/GeneratedCore/Thumbnails/Stage01_DesertOutpost.png",
+          "sha256": "0d65199c99918bafff3597cbb802e2396d309a1d72f3f07f8ae3c6147a401aec",
+          "bytes": 677758
+        }
+      ]
+    },
+    {
+      "id": "ui.map_thumbnail.arctic_harbor",
+      "category": "ui_item_art",
+      "category_label": "Arctic Harbor 16:9 map thumbnail/preview",
+      "stage": "arctic_harbor",
+      "phase": "3",
+      "count": 1,
+      "target": "Regenerated from real Arctic scene + Frost Pike after Phase 2/3 upgrades.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 1024,
+        "note": "Rendered from real prefabs or authored vector/icon atlas; no new runtime 3D cost."
+      },
+      "current_ref": "Procedural UI shapes/Labels + generated previews",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "status": "legacy_placeholder",
+      "required": true,
+      "phase0_5_required": false,
+      "priority": "P2",
+      "dimensions": {
+        "unit": "px",
+        "width": 1280,
+        "height": 720
+      },
+      "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
+      "legacy_exemption": null
+    },
+    {
+      "id": "ui.map_thumbnail.volcanic_canyon",
+      "category": "ui_item_art",
+      "category_label": "Volcanic Canyon 16:9 map thumbnail/preview",
+      "stage": "volcanic_canyon",
+      "phase": "3",
+      "count": 1,
+      "target": "Regenerated from real Volcanic scene + Cinder Hauler after Phase 2/3 upgrades.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 1024,
+        "note": "Rendered from real prefabs or authored vector/icon atlas; no new runtime 3D cost."
+      },
+      "current_ref": "Procedural UI shapes/Labels + generated previews",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "status": "legacy_placeholder",
+      "required": true,
+      "phase0_5_required": false,
+      "priority": "P2",
+      "dimensions": {
+        "unit": "px",
+        "width": 1280,
+        "height": 720
+      },
+      "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
+      "legacy_exemption": null
+    },
+    {
+      "id": "ui.map_thumbnail.megapolis_atoll",
+      "category": "ui_item_art",
+      "category_label": "Megapolis Atoll 16:9 map thumbnail/preview",
+      "stage": "megapolis_atoll",
+      "phase": "3",
+      "count": 1,
+      "target": "Regenerated from real Megapolis scene + Skyline Dart after Phase 2/3 upgrades.",
+      "budget": {
+        "lods": 1,
+        "lod0_tris": 0,
+        "lod1_tris": 0,
+        "lod2_tris": 0,
+        "materials_max": 0,
+        "primary_texture_px": 1024,
+        "note": "Rendered from real prefabs or authored vector/icon atlas; no new runtime 3D cost."
+      },
+      "current_ref": "Procedural UI shapes/Labels + generated previews",
+      "current_metrics": {
+        "geometry": "flat primitives / procedural boxes"
+      },
+      "status": "legacy_placeholder",
+      "required": true,
+      "phase0_5_required": false,
+      "priority": "P2",
+      "dimensions": {
+        "unit": "px",
+        "width": 1280,
+        "height": 720
+      },
+      "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
+      "legacy_exemption": null
+    }
+  ],
+  "schemaNotes": {
+    "countsAndDimensions": "Every entry carries count + dimensions (world metres, hitbox envelope, px or asset-specific FX unit) and explicit priority P0/P1/P2.",
+    "phase0_5_required": "True for every entry with phase == 0.5; includes shared UI upgrade cards/shop icons and Desert map thumbnail.",
+    "destinationBindings": "Phase 0.5 will populate prefabGuid, fbxGuid and per-mesh fileID (multi-subasset FBX) per entry; validator resolves renderers by prefab/mesh subasset GUID, not primitive-name heuristics.",
+    "runtimePath": "Validator coverage includes runtime catalog / GameBootstrap vehicle provider and UI icon prefabs, not only generated stage prefabs.",
+    "cosmetics": "Glacier hull, Cyan exhaust and Olive launcher are independent cosmetic flags; catalog must expose them without coupling.",
+    "addressables": "Per-stage Addressables bundles load/unload with the stage; no cross-stage hardware asset dependencies."
+  },
+  "phase0_5_scope": {
+    "required": 30,
+    "implemented_hardware": 18,
+    "implemented_artifacts": 12,
+    "implemented_total": 30,
+    "pending": [],
+    "overlay": "Assets/Game/Content/Hardware/Desert/Prefabs/Environment/DesertHardwareOverlay.prefab",
+    "overlayGuid": "1e0a482d7a8e67646978083301000e8c",
+    "provenance": "docs/real-hardware/phase0.5/provenance-desert.json"
+  },
+  "budgetAmendments": {
+    "date": "2026-12-15",
+    "phase": "0.5",
+    "note": "Draft budgets reconciled with measured authored assets after supervisor review; validator checks every bound prefab/LOD against these per-entry values.",
+    "changes": [
+      {
+        "entries": "launcher.desert_outpost.t0..t3",
+        "field": "materials_max",
+        "from": 6,
+        "to": 11,
+        "reason": "Measured 9-11 material slots keep distinct tire/glass/painted/metal/emissive hardware readable on the one launcher rendered at a time; triangle and LOD budgets unchanged."
+      },
+      {
+        "entries": "landmark.desert.shipwrecks",
+        "field": "materials_max",
+        "from": 3,
+        "to": 6,
+        "reason": "Authored trawler wrecks use 6 slots (two timber, two metals, glass, canvas) across three models; LOD0 <= 5,079 tris, LOD1 <= 2,945 tris."
+      },
+      {
+        "entries": "landmark.desert.launch_site",
+        "field": "materials_max",
+        "from": 4,
+        "to": 10,
+        "reason": "LaunchOperations uses 10 slots (concrete, steel, painted, glass, emissives, hazard trim); Radar/Lookout/BaseProps 5-9 slots."
+      },
+      {
+        "entries": "pickup.target_beacon.desert_outpost",
+        "field": "budget",
+        "from": "pickup profile (3 mats / 8000 tris)",
+        "to": "target_capital profile",
+        "reason": "Beacon is implemented inside CoastalCommandShip.prefab and shares its 7 slots / 8,014-8,278 tris."
+      }
+    ]
+  }
+}

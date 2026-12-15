@@ -52,6 +52,17 @@ $data.Cash = [long]::MaxValue - 1
 $saturation = [RocketGame.FlightSettlement]::new($data, 0)
 [void] $saturation.Finish(500, $false)
 Assert-Value 'currency saturation' $data.Cash ([long]::MaxValue)
+$launchRange = [RocketGame.TargetRange]::Remaining(0, 12, 0, 0, 18, 1200)
+Assert-Value 'target range ignores detour length' ([Math]::Round($launchRange, 3)) 1200.015
+Assert-Value 'climbing away does not fake target progress' (([RocketGame.TargetRange]::Remaining(0, 500, 0, 0, 18, 1200)) -gt 1200) $true
+Assert-Value 'target range straight ahead' ([Math]::Round([RocketGame.TargetRange]::Remaining(0, 18, 600, 0, 18, 1200), 3)) 600
+$autoData = [RocketGame.CampaignData]::new()
+$autoRecord = [RocketGame.FlightSettlement]::new($autoData, 0).Finish(500, $false, 0, 0, 500)
+Assert-Value 'new crash record keeps the ledger' $autoRecord.AutoReturn $false
+$autoOrdinary = [RocketGame.FlightSettlement]::new($autoData, 0).Finish(300, $false, 0, 0, 300)
+Assert-Value 'ordinary crash auto returns' $autoOrdinary.AutoReturn $true
+$autoVictory = [RocketGame.FlightSettlement]::new($autoData, 0).Finish(1200, $true)
+Assert-Value 'victory keeps the reward modal' $autoVictory.AutoReturn $false
 $campaign = [RocketGame.CampaignData]::new()
 $distances = @(1200,2500,4500,7000)
 for ($stage = 0; $stage -lt $distances.Count; $stage++) {

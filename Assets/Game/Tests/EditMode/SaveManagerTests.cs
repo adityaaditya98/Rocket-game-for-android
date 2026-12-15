@@ -51,6 +51,23 @@ namespace RocketGame.Tests
         }
 
         [Test]
+        public void OlderSavesUseDefaultGuideAndJoystickSettings()
+        {
+            string directory = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(directory);
+            try
+            {
+                File.WriteAllText(Path.Combine(directory, "campaign.json"),
+                    "{\"Version\":1,\"Cash\":250,\"Missile\":2,\"Fuel\":1,\"Profit\":1}");
+                CampaignData data = new SaveManager(directory).Read();
+                Assert.That(data.Cash, Is.EqualTo(250));
+                Assert.That(data.ShowGuides, Is.True, "Older saves keep route guides enabled.");
+                Assert.That(data.FixedJoystick, Is.False, "Older saves keep the floating joystick.");
+            }
+            finally { Directory.Delete(directory, true); }
+        }
+
+        [Test]
         public void CorruptionRecoversTheLastValidBackup()
         {
             string directory = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"));

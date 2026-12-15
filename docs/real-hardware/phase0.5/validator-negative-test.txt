@@ -1,0 +1,28 @@
+=== budget violation (launcher.t0 materials_max lowered to 8 < actual 9) === exit=1
+FAIL DesertLauncher_Tier0: 9 material slots exceeds launcher.desert_outpost.t0 budget 8
+FAIL DesertLauncher_Tier0: LOD0 uses 9 materials > budget 8 (launcher.desert_outpost.t0)
+FAIL DesertLauncher_Tier0: LOD1 uses 9 materials > budget 8 (launcher.desert_outpost.t0)
+FAIL DesertLauncher_Tier0: LOD2 uses 9 materials > budget 8 (launcher.desert_outpost.t0)
+SCOPE required_phase0.5=30 implemented_total=30 (hardware=18 artifacts=12) pending=0
+RESULT: FAIL (4 issues)
+=== status pending not reflected in summary / missing implementation === exit=1
+FAIL phase0_5_scope implemented counts do not match actual manifest entries
+FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
+SCOPE required_phase0.5=30 implemented_total=29 (hardware=18 artifacts=11) pending=1
+FAIL Gate 0.5 final mode: 1 required Phase 0.5 entries are still pending
+RESULT: FAIL (3 issues)
+=== LOD2 triangle budget violation (rocket.t0 lod2 1000 < 1384) === exit=1
+FAIL DuneRunner_Tier0: LOD2 has 1384 tris > budget 1000 (rocket.desert_outpost.dune_runner.t0)
+SCOPE required_phase0.5=30 implemented_total=30 (hardware=18 artifacts=12) pending=0
+RESULT: FAIL (1 issues)
+=== duplicate material slots (Cash Core prefab gains 3 duplicate serialized slots -> 6 > budget 3) === exit=1
+FAIL CashCore: 6 material slots exceeds pickup.cash_core.desert_outpost budget 3
+SCOPE required_phase0.5=30 implemented_total=30 (hardware=18 artifacts=12) pending=0
+RESULT: FAIL (1 issues)
+=== thumbnail sprite reference removed from StageCatalog (cached provenance must not mask stale reference) === exit=1
+FAIL StageCatalog asset does not reference the current Desert thumbnail sprite GUID (live check)
+FAIL StageCatalog asset changed since provenance generation (stale thumbnail validation)
+FAIL Provenance thumbnailReferenced flag does not match live StageCatalog contents
+SCOPE required_phase0.5=30 implemented_total=30 (hardware=18 artifacts=12) pending=0
+RESULT: FAIL (3 issues)
+negative test expected all non-zero: True

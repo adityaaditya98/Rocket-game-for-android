@@ -61,6 +61,29 @@ namespace RocketGame.Tests
         }
 
         [Test]
+        public void RouteGuidesCanBeHiddenWithoutRemovingTheCourse()
+        {
+            var root = new GameObject("Guide toggle test");
+            try
+            {
+                StageWorld world = root.AddComponent<StageWorld>();
+                var course = new GameObject("Hard Cut V3 course").transform;
+                course.SetParent(root.transform);
+                var gold = new GameObject("Gold dotted route").transform;
+                gold.SetParent(course);
+                var orange = new GameObject("Orange risk route").transform;
+                orange.SetParent(course);
+                world.SetGuidesVisible(false);
+                Assert.That(gold.gameObject.activeSelf, Is.False);
+                Assert.That(orange.gameObject.activeSelf, Is.False);
+                world.SetGuidesVisible(true);
+                Assert.That(gold.gameObject.activeSelf, Is.True);
+                Assert.That(orange.gameObject.activeSelf, Is.True);
+            }
+            finally { Object.DestroyImmediate(root); }
+        }
+
+        [Test]
         public void HazardTelegraphsForASecondAndResetsOnRetry()
         {
             var root = new GameObject("Test hazard");

@@ -22,11 +22,27 @@ Material:
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
-    m_TexEnvs: []
+    m_TexEnvs:
+    - _CloudTex:
+        m_Texture: {fileID: 2800000, guid: a38ede4dfc7b5a9479ac0e64571225f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
-    m_Floats: []
+    m_Floats:
+    - _CloudCoverage: 0.58
+    - _CloudOpacity: 0.42
+    - _CloudTiling: 0.5
+    - _HazeStrength: 0.16
+    - _SunHalo: 0.24
+    - _SunSize: 0.042
     m_Colors:
+    - _CloudColor: {r: 0.63529414, g: 0.5803922, b: 0.6901961, a: 1}
+    - _CloudSpeed: {r: 0.005, g: 0.0015, b: 0, a: 0}
+    - _HazeColor: {r: 0.7603922, g: 0.59450984, b: 0.66086274, a: 1}
     - _Horizon: {r: 0.74509805, g: 0.5686275, b: 0.6392157, a: 1}
+    - _MidColor: {r: 0.5019608, g: 0.4, b: 0.57254905, a: 1}
+    - _SunColor: {r: 1, g: 0.80784315, b: 0.74509805, a: 1}
+    - _SunDirection: {r: 0.18, g: 0.08, b: 0.85, a: 0}
     - _Zenith: {r: 0.14901961, g: 0.20392157, b: 0.39215687, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

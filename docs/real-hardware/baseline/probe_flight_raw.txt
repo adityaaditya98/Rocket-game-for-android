@@ -1,0 +1,430 @@
+--------- beginning of kernel
+12-15 21:58:09.555 I/        (    0): [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-15 21:58:09.555 I/[ccci1/net]to(    0): clr(653:0)
+12-15 21:58:09.555 I/        (    0): [ccci1/net]ccmni0(1,1), irat_MD1, rx=(715,376237,1832), tx=(639,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 21:58:09.555 I/[ccci1/net]to(    0): clr(653:0)
+12-15 21:58:09.555 I/        (    0): [ccci1/net]ccmni1(1,1), irat_MD1, rx=(3054,2627113,1832), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 21:58:09.555 I/        (    0): [ccci1/cif]total cnt=35654;rxq0 isr_cnt=5;rxq1 isr_cnt=953;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3026;rxq5 isr_cnt=31448;rxq6 isr_cnt=222;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+--------- beginning of main
+12-15 21:58:09.125 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:09.917 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 21:58:09.755 D/SatelliteController( 2283): iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-15 21:58:09.756 D/SatelliteController( 2283): getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-15 21:58:09.776 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:09.776 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:09.776 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:09.776 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:09.777 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:09.779 D/ConnectivityService( 1697): NetReassign [no changes] [c 1] [a 0] [i 1]
+12-15 21:58:11.080 I/        (    0): conn2ap_btif0_wakeup_out_b EIRQ handler
+12-15 21:58:11.081 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:10.580 I/Unity   (16761): ROCKET_FRAME_PROBE event=flight_start t=17.07
+12-15 21:58:10.580 I/Unity   (16761): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 21:58:10.580 I/Unity   (16761): RocketGame.Phase0FrameProbe:Update()
+12-15 21:58:10.580 I/Unity   (16761): 
+12-15 21:58:11.111 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:10.626 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+--------- beginning of system
+12-15 21:58:11.184 D/ActivityManager( 1697): freezing 16301 com.android.permissioncontroller
+12-15 21:58:11.186 D/InetDiagMessage( 1697): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-15 21:58:11.187 D/InetDiagMessage( 1697): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-15 21:58:11.187 D/InetDiagMessage( 1697): Destroyed live tcp sockets for uids={10164} in 3ms
+12-15 21:58:11.480 V/PowerManagerService( 1697): FrozenStateChangeCallback was already unregistered
+12-15 21:58:11.679 V/PowerManagerService( 1697): FrozenStateChangeCallback was already unregistered
+12-15 21:58:12.128 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:12.913 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 48
+12-15 21:58:12.781 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:12.781 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:12.781 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:12.781 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:12.782 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:12.783 D/ConnectivityService( 1697): NetReassign [no changes] [c 0] [a 0] [i 1]
+12-15 21:58:13.314 E/mtk_charger_alarm_timer_func(    0): not suspend, wake up charger
+12-15 21:58:13.317 W/mt635x_auxadc_read_raw(    0): 3 callbacks suppressed
+12-15 21:58:13.317 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x5265, adc_result=4055
+12-15 21:58:13.348 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1c0, adc_result=492
+12-15 21:58:13.349 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-15 21:58:13.349 E/Vbat=4055,Ibat=-3222,I=0,VChr=4875,T=43,Soc=78(    0): 83,CT:1:1 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-15 21:58:13.350 E/mtk_is_charger_on(    0): charger_online=1, chr_type=1
+12-15 21:58:13.352 E/mtk_charger_start_timer(    0): alarm timer start:97740 870364157
+12-15 21:58:13.354 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1b9, adc_result=484
+12-15 21:58:13.355 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fe, adc_result=2810
+12-15 21:58:13.356 E/        (    0): [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-15 21:58:13.357 E/[SW_JEITA]preState(    0): 3 newState:3 tmp:44 cv:0 jeita_enable_dual_chg: 1
+12-15 21:58:13.366 I/        (    0): conn2ap_btif0_wakeup_out_b EIRQ handler
+12-15 21:58:13.366 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:13.395 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:13.399 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 48
+12-15 21:58:13.528 E/tmp     (    0): 44 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-15 21:58:13.657 E/[mtk_pe40_get_ibus] chg2_watt(    0): 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-15 21:58:13.659 E/pe40_ready(    0): 1 hv:1 thermal:-1,1600000 tmp:44,39,16 pps:0 en:1 ibus:0 80
+12-15 21:58:13.660 E/mtk_pe20_start_algorithm(    0): stop, PE+20 is not connected
+12-15 21:58:13.660 E/mtk_pe_start_algorithm(    0): stop, PE+ is not connected
+12-15 21:58:13.709 E/mtk_pe_start_algorithm(    0): vchr_org = 5000, vchr_after = 4875, delta = -125
+12-15 21:58:13.711 E/mt6360_pmu_chg.2.auto(    0): mt6360_run_aicc: mivr stat not act
+12-15 21:58:13.712 I/mt6360_pmu_chg.2.auto(    0): mt6360_enable_te: en = 1
+12-15 21:58:13.713 E/chg1    (    0): 1 chg2:0 chg2_chip_en:0
+12-15 21:58:13.514 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=20.00 context=mixed flightPct=59.0 dtAvg=16.67 jank17=6.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/17.0/18.9
+12-15 21:58:13.514 I/Unity   (16761): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 21:58:13.514 I/Unity   (16761): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 21:58:13.514 I/Unity   (16761): RocketGame.Phase0FrameProbe:Update()
+12-15 21:58:13.514 I/Unity   (16761): 
+12-15 21:58:13.713 E/safety_check state(    0): 1 en:0 thermal:-1
+12-15 21:58:14.021 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4400mV, IEOC = 200mA, CV = 4330mV
+12-15 21:58:14.021 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: VBUS = 4875mV, IBUS = 420mA, VSYS = 4035mV, VBAT = 4056mV, IBAT = 15mA
+12-15 21:58:14.021 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-15 21:58:14.021 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-15 21:58:13.630 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:14.918 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 21:58:14.922 E/        (    0): [fgauge_read_boot_battery_plug_out_status] rtc_invalid 0 plugout 0 bat_plug_out_time 0 sp3:0xe4 pl:1 0
+12-15 21:58:14.926 W/mt635x_auxadc_read_raw(    0): 3 callbacks suppressed
+12-15 21:58:14.926 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x5258, adc_result=4052
+12-15 21:58:14.957 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1bb, adc_result=486
+12-15 21:58:14.958 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0xa00, adc_result=2812
+12-15 21:58:14.958 E/        (    0): lbat 0 0 0 0
+12-15 21:58:14.958 E/car[-2565,-2241,-2675,-2404,-2629, cycle_car:-2430,ncar:24792] c(    0): 0 3814 vbat:4052 vbus:4875 soc:78 83 gm3:0 0 0 0
+12-15 21:58:14.960 E/tmp     (    0): 44 65535 65535 hcar2:54 lcar2:199 time:97732 sw_iavg:-2640 -2828 1 nafg_m:15 0 0
+12-15 21:58:14.961 E/        (    0): GM3log-nint-nafg 97732 84442 41212 40890 321 15 8282
+12-15 21:58:14.962 E/MTK_FG  (    0): get_kernel_cmd:1 0
+12-15 21:58:14.964 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x532c, adc_result=4093
+12-15 21:58:14.965 E/        (    0): [FGADC_intr_end][FG_INTR_INIT][read_fg_hw_info] curr_1 -3997 curr_2 -2832 Iavg -2828 sign 1 car -2565 ncar -26059 time 7374
+12-15 21:58:14.967 E/        (    0): [FGADC_intr_end][FG_INTR_INIT][read_fg_hw_info] curr_1 -1739 curr_2 -2832 Iavg -2828 sign 1 car -2565 ncar -26059 time 7374
+12-15 21:58:14.970 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1b7, adc_result=482
+12-15 21:58:14.975 E/MTK_FG  (    0): {FGADC}soc:7811 fg_c_soc:9438 fg_v_soc:7811 ui_soc:8293 vc_diff:1627 vc_mode 0 VBAT 40460 T:[44 V 44 C 38] D0_C 10000 D0_V 9997 CAR[c:-2458 v:-9531]Q:[43581 43581 43714 43714] aging 10000 bat_cycle 976 Trk[0:0:0] UI[0:0] Chr[0:0:0] pseudo1 -29 DC_ratio 100 vboot:34199 34086 dod_init[10]
+12-15 21:58:15.132 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:15.717 W/ActivityManager( 1697): Unable to start service Intent { act=com.google.android.verifier.backport.VERIFY_PACKAGE xflg=0x4 pkg=com.google.android.verifier } U=0: not found
+12-15 21:58:15.718 W/ActivityManager( 1697): Unbind failed: could not find connection for android.os.BinderProxy@40d1bc8
+12-15 21:58:15.786 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:15.786 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:15.786 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:15.786 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:15.787 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:15.793 I/NearbyMediums( 6260): Wifi changed new SSID: <unknown ssid>
+12-15 21:58:15.793 I/NearbyMediums( 6260): WifiLanConnectivityInfo is not changed, skip notify.
+12-15 21:58:15.794 D/ConnectivityService( 1697): NetReassign [no changes] [c 1] [a 0] [i 1]
+12-15 21:58:15.801 V/PowerManagerService( 1697): FrozenStateChangeCallback was already unregistered
+12-15 21:58:16.075 D/ActivityManager( 1697): freezing 14885 com.android.vending:background
+12-15 21:58:16.077 D/ActivityManager( 1697): freezing 16198 com.android.vending
+12-15 21:58:16.080 D/InetDiagMessage( 1697): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-15 21:58:16.082 D/InetDiagMessage( 1697): Destroyed 2 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-15 21:58:16.082 D/InetDiagMessage( 1697): Destroyed live tcp sockets for uids={10116} in 3ms
+12-15 21:58:16.295 I/NearbySharing( 6260): Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-15 21:58:16.634 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:17.056 I/SyncIntentOperation( 6260): (REDACTED) Handling the intent: %s.
+12-15 21:58:17.056 I/SyncIntentOperation( 6260): Executing scheduled sync [CONTEXT service_id=80 ]
+12-15 21:58:17.057 I/SyncManager( 6260): Executing syncInBackground [CONTEXT service_id=80 ]
+12-15 21:58:17.057 D/ActivityManager( 1697): sync unfroze 16198 com.android.vending for 6
+12-15 21:58:17.062 W/ProcessStats( 1697): Tracking association SourceState{b224378 system/1000 ImpBg #40826} whose proc state 6 is better than process ProcessState{c99fdd7 com.android.vending/10116 pkg=com.android.vending} proc state 14 (7 skipped)
+12-15 21:58:17.064 I/Finsky  (16198): [2] SCH: job service start with id 9682.
+12-15 21:58:17.577 I/ufshcd-mtk bootdevice(    0): rr,ret 0,4135 us
+12-15 21:58:17.075 D/BackgroundInstallControlService( 1697): Package event received: 0
+12-15 21:58:17.584 I/ufshcd-mtk bootdevice(    0): rs,ret 0,7634 us
+12-15 21:58:17.082 E/ActivityThread( 6260): Failed to find provider info for subscribedfeeds
+12-15 21:58:17.082 E/ActivityThread( 6260): Failed to find provider info for subscribedfeeds
+12-15 21:58:17.082 I/SyncAdapter( 6260): Executing sync via SyncAdapter. [CONTEXT service_id=80 ]
+12-15 21:58:17.082 I/SyncManager( 6260): (REDACTED) Executing sync(type=%s%s)
+12-15 21:58:17.590 I/ufshcd-mtk bootdevice(    0): rr,ret 0,5549 us
+12-15 21:58:17.084 I/Finsky  (16198): [169] SCH: Satisfied jobs for 9682 are: 12-1
+12-15 21:58:17.085 I/Finsky  (16198): [172] SCH: Job 12-1 starting
+12-15 21:58:17.085 I/Finsky  (16198): [2] WM::SCH: Logging work start for 12-1
+12-15 21:58:17.085 I/Finsky  (16198): [2] [ContentSync] job started
+12-15 21:58:17.088 I/SyncManager( 6260): (REDACTED) Syncing data type %s
+12-15 21:58:17.107 W/Auth    ( 6260): [RequestTokenManager] getToken() -> BAD_AUTHENTICATION. App: com.google.android.gms, Service: oauth2:https://www.googleapis.com/auth/chromesync [CONTEXT service_id=343 ]
+12-15 21:58:17.107 W/Auth    ( 6260): btmm: Long live credential not available.
+12-15 21:58:17.107 W/Auth    ( 6260): 	at anoq.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1190)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at anox.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):27)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at anov.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):555)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at anou.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):127)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at afse.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1100)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at afse.d(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at amms.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):31)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at ammy.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):34)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at ammy.p(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):57)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at ammy.f(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):4)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at bunt.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):38)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at bumi.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):35)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at bumw.H(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):5)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at bumw.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):14)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brgj.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):181)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brhd.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brgt.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):23)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brgg.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):9)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brhh.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brgo.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):25)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brhd.o(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):26)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brhd.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):24)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brlb.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):76)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brlo.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):149)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brls.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):398)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at brkd.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):161)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at busk.onPerformSync(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):25)
+12-15 21:58:17.107 W/Auth    ( 6260): 	at android.content.AbstractThreadedSyncAdapter$SyncThread.run(AbstractThreadedSyncAdapter.java:354)
+12-15 21:58:17.107 W/Auth    ( 6260): [RequestTokenManager] Message is Long live credential not available. [CONTEXT service_id=343 ]
+12-15 21:58:17.117 I/Auth    ( 6260): (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+12-15 21:58:17.117 W/Auth    ( 6260): [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gms, scope=oauth2:https://www.googleapis.com/auth/chromesync [CONTEXT service_id=153 ]
+12-15 21:58:17.117 W/Auth    ( 6260): anop: GetToken failed with status code and recovery intent: BadAuthentication
+12-15 21:58:17.117 W/Auth    ( 6260): 	at anou.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):321)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at afse.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1100)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at afse.d(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at amms.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):31)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at ammy.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):34)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at ammy.p(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):57)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at ammy.f(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):4)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at bunt.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):38)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at bumi.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):35)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at bumw.H(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):5)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at bumw.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):14)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brgj.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):181)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brhd.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brgt.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):23)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brgg.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):9)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brhh.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brgo.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):25)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brhd.o(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):26)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brhd.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):24)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brlb.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):76)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brlo.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):149)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brls.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):398)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at brkd.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):161)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at busk.onPerformSync(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):25)
+12-15 21:58:17.117 W/Auth    ( 6260): 	at android.content.AbstractThreadedSyncAdapter$SyncThread.run(AbstractThreadedSyncAdapter.java:354)
+12-15 21:58:17.117 W/Auth    ( 6260): [GoogleAuthUtil] [GoogleAuthUtil] error status:BAD_AUTHENTICATION with method:getTokenWithDetails
+12-15 21:58:17.123 I/SyncScheduler( 6260): (REDACTED) Sync failed with error code %s, rescheduling in %s
+12-15 21:58:17.125 W/SyncManager( 6260): Sync(type=EVENT_SCHEDULED_SYNC) failed with error code AUTH_ERROR_RESOLVABLE. [CONTEXT service_id=80 ]
+12-15 21:58:17.125 W/SyncManager( 6260): bqxw: Authentication exception
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brhh.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):13)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brgo.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):25)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brhd.o(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):26)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brhd.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):24)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brlb.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):76)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brlo.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):149)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brls.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):398)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brkd.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):161)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at busk.onPerformSync(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):25)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at android.content.AbstractThreadedSyncAdapter$SyncThread.run(AbstractThreadedSyncAdapter.java:354)
+12-15 21:58:17.125 W/SyncManager( 6260): Caused by: com.google.android.gms.auth.UserRecoverableAuthException: BadAuthentication
+12-15 21:58:17.125 W/SyncManager( 6260): 	at ammy.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):33)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at amms.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):122)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at ammy.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):34)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at ammy.p(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):57)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at ammy.f(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):4)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at bunt.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):38)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at bumi.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):35)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at bumw.H(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):5)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at bumw.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):14)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brgj.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):181)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brhd.n(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brgt.invoke(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):23)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brgg.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):9)
+12-15 21:58:17.125 W/SyncManager( 6260): 	at brhh.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1)
+12-15 21:58:17.125 W/SyncManager( 6260): 	... 9 more
+12-15 21:58:17.125 I/SyncManager( 6260): (REDACTED) Executing sync(type=%s) finished in %s
+12-15 21:58:17.245 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.media' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.286 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.permission' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.290 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.configinfrastructure' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.290 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.wifi' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.301 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.adservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.304 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.ondevicepersonalization' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.305 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.sdkext' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.305 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.nfcservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.305 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.conscrypt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.310 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.media.swcodec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.328 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.ipsec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.351 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.telephonycore' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.353 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.extservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.363 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.apex.cts.shim' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.373 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.resolv' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.386 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.uprobestats' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.391 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.bt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.394 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.profiling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.401 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.tzdata' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.408 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.appsearch' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.436 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.virt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.439 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.mediaprovider' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.451 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.i18n' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.481 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.494 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.healthfitness' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.504 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.devicelock' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.517 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.crashrecovery' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.539 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.tethering' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.553 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.586 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.runtime' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.591 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.adbd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.604 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.os.statsd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.624 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.rkpd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.635 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.scheduling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.635 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.cellbroadcast' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.639 W/Finsky  (16198): [2] STU: Failed to get storage stats for package 'com.android.art' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-15 21:58:17.640 I/Finsky  (16198): [2] App states replicator found 4 unowned apps
+12-15 21:58:17.651 D/BackgroundInstallControlService( 1697): Package event received: 0
+12-15 21:58:17.658 W/Auth    ( 6260): [RequestTokenManager] getToken() -> BAD_AUTHENTICATION. App: com.android.vending, Service: oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=343 ]
+12-15 21:58:17.658 W/Auth    ( 6260): btmm: Long live credential not available.
+12-15 21:58:17.658 W/Auth    ( 6260): 	at anoq.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1190)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at anox.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):27)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at anov.a(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):555)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at anou.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):127)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at afse.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1100)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at anhu.getAuthToken(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):327)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:248)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:254)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at android.os.Binder.transact(Binder.java:1338)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at digm.onTransact(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):8)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at android.os.Binder.transact(Binder.java:1338)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at cqot.onTransact(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):168)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at android.os.Binder.execTransactInternal(Binder.java:1491)
+12-15 21:58:17.658 W/Auth    ( 6260): 	at android.os.Binder.execTransact(Binder.java:1431)
+12-15 21:58:17.658 W/Auth    ( 6260): [RequestTokenManager] Message is Long live credential not available. [CONTEXT service_id=343 ]
+12-15 21:58:17.667 I/Auth    ( 6260): (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+12-15 21:58:17.667 W/Auth    ( 6260): [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gms, scope=oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=153 ]
+12-15 21:58:17.667 W/Auth    ( 6260): anop: GetToken failed with status code and recovery intent: BadAuthentication
+12-15 21:58:17.667 W/Auth    ( 6260): 	at anou.b(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):321)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at afse.h(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):1100)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at anhu.getAuthToken(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):327)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:248)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:254)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at android.os.Binder.transact(Binder.java:1338)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at digm.onTransact(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):8)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at android.os.Binder.transact(Binder.java:1338)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at cqot.onTransact(:com.google.android.gms@264832035@26.48.32 (260400-1038320082):168)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at android.os.Binder.execTransactInternal(Binder.java:1491)
+12-15 21:58:17.667 W/Auth    ( 6260): 	at android.os.Binder.execTransact(Binder.java:1431)
+12-15 21:58:17.667 W/Auth    ( 6260): [GmsAccountAuthenticatorImpl] error status while fetching token:BadAuthentication [CONTEXT service_id=343 ]
+12-15 21:58:17.670 I/Finsky  (16198): [173] Completed 1 account content syncs with 0 successful.
+12-15 21:58:17.671 I/Finsky  (16198): [173] [ContentSync] Installation state replication failed, parameters=Id: 12-1, CT: 1797352071101, Constraints: [{ L: 15000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }].
+12-15 21:58:17.671 I/Finsky  (16198): [2] [ContentSync] Scheduling sync retry attempt 0.
+12-15 21:58:17.671 I/Finsky  (16198): [2] SCH: jobFinished: 12-1. TimeElapsed: 586ms.
+12-15 21:58:17.671 I/Finsky  (16198): [2] WM::SCH: Logging work end for 12-1
+12-15 21:58:17.672 I/Finsky  (16198): [169] SCH: Attempting to reschedule job: Id: 12-1, Constraints: [{ L: 20000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-15 21:58:17.677 I/Finsky  (16198): [52] SCH: Scheduling phonesky job Id: 1-1337, CT: 1797328842047, Constraints: [{ L: 42433065, D: 85633065, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-15 21:58:17.677 I/Finsky  (16198): [52] SCH: Scheduling phonesky job Id: 34-63, CT: 1797317969231, Constraints: [{ L: 79199959, D: 1375199959, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-15 21:58:17.677 I/Finsky  (16198): [52] SCH: Scheduling phonesky job Id: 34-64, CT: 1797317969687, Constraints: [{ L: 604800000, D: 2591999606, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-15 21:58:17.680 I/Finsky  (16198): [51] SCH: Scheduling 1 system job(s)
+12-15 21:58:17.681 I/Finsky  (16198): [51] SCH: Scheduling system job Id: 9687, L: 19177432, D: 62377432, C: false, I: false, N: 1
+12-15 21:58:17.685 I/Finsky  (16198): [172] SCH: job service finished with id 9682.
+12-15 21:58:17.688 I/Finsky  (16198): [2] Memory trim requested to level 40
+12-15 21:58:17.688 I/Finsky  (16198): [2] Flushing in-memory image cache
+12-15 21:58:17.688 I/Finsky  (16198): [2] Flushing in-memory Lottie composition cache
+12-15 21:58:18.081 I/Finsky  (16198): [45] WM::SCH: Logging work initialize for 12-1
+12-15 21:58:18.082 I/Finsky  (16198): [52] SCH: Scheduling phonesky job Id: 12-1, CT: 1797352097672, Constraints: [{ L: 20000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-15 21:58:18.085 I/Finsky  (16198): [49] SCH: Scheduling 1 system job(s)
+12-15 21:58:18.085 I/Finsky  (16198): [49] SCH: Scheduling system job Id: 9687, L: 19587, D: 62377027, C: false, I: false, N: 1
+12-15 21:58:18.136 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:18.793 I/        (    0): conn2ap_btif0_wakeup_out_b EIRQ handler
+12-15 21:58:18.793 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:18.827 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:18.514 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=25.00 context=flight flightPct=100.0 dtAvg=16.67 jank17=6.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/17.0/17.5
+12-15 21:58:18.514 I/Unity   (16761): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 21:58:18.514 I/Unity   (16761): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 21:58:18.514 I/Unity   (16761): RocketGame.Phase0FrameProbe:Update()
+12-15 21:58:18.514 I/Unity   (16761): 
+12-15 21:58:18.590 I/thermal_repeater( 1067): [recvMdThermalInfo] ret=27, strLen=127,  3, 52, -50, 0, 32767, 9456
+12-15 21:58:18.790 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:18.790 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:18.790 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:18.790 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:18.791 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:18.792 D/ConnectivityService( 1697): NetReassign [no changes] [c 0] [a 1] [i 0]
+12-15 21:58:19.795 I/        (    0): [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-15 21:58:19.795 I/[ccci1/net]to(    0): clr(653:0)
+12-15 21:58:19.795 I/        (    0): [ccci1/net]ccmni0(1,1), irat_MD1, rx=(715,376237,1832), tx=(639,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 21:58:19.795 I/[ccci1/net]to(    0): clr(653:0)
+12-15 21:58:19.795 I/        (    0): [ccci1/net]ccmni1(1,1), irat_MD1, rx=(3054,2627113,1832), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-15 21:58:19.795 I/        (    0): [ccci1/cif]total cnt=35659;rxq0 isr_cnt=5;rxq1 isr_cnt=953;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3026;rxq5 isr_cnt=31453;rxq6 isr_cnt=222;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-15 21:58:19.919 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 21:58:19.638 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:20.779 W/libbinder.Binder( 1697): Binder transaction to android.hardware.input.IInputManager code 1598246212 took 9011ms. Data bytes: 220 Reply bytes: 4 Flags: 16
+12-15 21:58:21.140 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:21.255 W/de.RocketArcade(16761): userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+12-15 21:58:21.268 E/System  (16761): Uncaught exception thrown by finalizer
+12-15 21:58:21.269 E/System  (16761): java.lang.AssertionError: Failed to close dex file in finalizer.
+12-15 21:58:21.269 E/System  (16761): 	at dalvik.system.DexFile.finalize(DexFile.java:388)
+12-15 21:58:21.269 E/System  (16761): 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-15 21:58:21.269 E/System  (16761): 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-15 21:58:21.269 E/System  (16761): 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-15 21:58:21.269 E/System  (16761): 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-15 21:58:21.269 E/System  (16761): 	at java.lang.Thread.run(Thread.java:1563)
+12-15 21:58:21.795 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:21.795 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:21.795 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:21.795 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:21.796 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:21.798 D/ConnectivityService( 1697): NetReassign [no changes] [c 0] [a 1] [i 1]
+12-15 21:58:22.420 I/sd 0    (    0): 0:0:2: [sdc] Synchronizing SCSI cache
+12-15 21:58:22.428 I/ufshcd-mtk bootdevice(    0): rs,ret 0,7595 us
+12-15 21:58:22.433 I/ufshcd-mtk bootdevice(    0): rr,ret 0,4074 us
+12-15 21:58:22.642 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:23.154 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 48
+12-15 21:58:23.352 E/mtk_charger_alarm_timer_func(    0): not suspend, wake up charger
+12-15 21:58:23.355 W/mt635x_auxadc_read_raw(    0): 4 callbacks suppressed
+12-15 21:58:23.355 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x5209, adc_result=4037
+12-15 21:58:23.386 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1bc, adc_result=487
+12-15 21:58:23.387 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9ff, adc_result=2811
+12-15 21:58:23.387 E/Vbat=4037,Ibat=335,I=0,VChr=4875,T=44,Soc=78(    0): 83,CT:1:1 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-15 21:58:23.388 E/mtk_is_charger_on(    0): charger_online=1, chr_type=1
+12-15 21:58:23.388 E/mtk_charger_start_timer(    0): alarm timer start:97750 907168696
+12-15 21:58:23.391 I/        (    0): mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1bb, adc_result=486
+12-15 21:58:23.391 I/        (    0): mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-15 21:58:23.393 E/        (    0): [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-15 21:58:23.394 E/[SW_JEITA]preState(    0): 3 newState:3 tmp:44 cv:0 jeita_enable_dual_chg: 1
+12-15 21:58:23.436 I/mt6360_pmu_chg.2.auto(    0): mt6360_get_tchg: tchg = 48
+12-15 21:58:23.565 E/tmp     (    0): 44 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-15 21:58:23.695 E/[mtk_pe40_get_ibus] chg2_watt(    0): 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-15 21:58:23.696 E/pe40_ready(    0): 1 hv:1 thermal:-1,1600000 tmp:44,39,16 pps:0 en:1 ibus:0 80
+12-15 21:58:23.697 E/mtk_pe20_start_algorithm(    0): stop, PE+20 is not connected
+12-15 21:58:23.698 E/mtk_pe_start_algorithm(    0): stop, PE+ is not connected
+12-15 21:58:23.747 E/mtk_pe_start_algorithm(    0): vchr_org = 5000, vchr_after = 4875, delta = -125
+12-15 21:58:23.748 E/mt6360_pmu_chg.2.auto(    0): mt6360_run_aicc: mivr stat not act
+12-15 21:58:23.750 I/mt6360_pmu_chg.2.auto(    0): mt6360_enable_te: en = 1
+12-15 21:58:23.750 E/chg1    (    0): 1 chg2:0 chg2_chip_en:0
+12-15 21:58:23.514 I/Unity   (16761): ROCKET_FRAME_PROBE reason=periodic t=30.01 context=flight flightPct=100.0 dtAvg=16.67 jank17=6.3 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/16.9/17.2
+12-15 21:58:23.514 I/Unity   (16761): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-15 21:58:23.514 I/Unity   (16761): RocketGame.Phase0FrameProbe:Flush(String)
+12-15 21:58:23.514 I/Unity   (16761): RocketGame.Phase0FrameProbe:Update()
+12-15 21:58:23.514 I/Unity   (16761): 
+12-15 21:58:23.751 E/safety_check state(    0): 1 en:0 thermal:-1
+12-15 21:58:24.058 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4400mV, IEOC = 200mA, CV = 4330mV
+12-15 21:58:24.059 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: VBUS = 4875mV, IBUS = 417mA, VSYS = 4052mV, VBAT = 4080mV, IBAT = 27mA
+12-15 21:58:24.059 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-15 21:58:24.059 I/mt6360_pmu_chg.2.auto(    0): mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-15 21:58:24.144 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:24.920 W/[name:spm&]Power/swap IdleBus26m(    0): No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-15 21:58:24.681 D/[BT]    (  883): mtk_bt_op: BT_VND_OP_LPM_WAKE_SET_STATE
+12-15 21:58:24.681 I/bluetooth(12204): system/gd/hci/le_address_manager.cc:581 GetNextPrivateAddressIntervalRange: client=LeAddressManager, nonwake=8m40s, wake=14m4s
+12-15 21:58:24.683 I/bluetooth(12204): system/gd/hci/le_address_manager.cc:782 OnCommandComplete: Received command complete with op_code LE_SET_RANDOM_ADDRESS(0x2005)
+12-15 21:58:24.683 I/bluetooth(12204): system/gd/hci/le_address_manager.cc:802 OnCommandComplete: update random address : xx:xx:xx:xx:8d:2b
+12-15 21:58:24.683 I/bluetooth(12204): system/gd/hci/le_address_manager.cc:397 resume_registered_clients: Resuming registered clients
+12-15 21:58:24.683 I/bluetooth(12204): system/gd/hci/le_scanning_manager_impl.cc:627 stop_scan: Scanning already stopped, return!
+12-15 21:58:25.188 I/[STP-PSM] [I]stp_psm_disable_by_tx_rx_density(    0): STP speed rx:0 tx:32
+12-15 21:58:25.188 I/[STP-PSM] [I]stp_psm_disable_by_tx_rx_density(    0): Low speed,Enable monitor
+12-15 21:58:25.190 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:25.190 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:25.191 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:25.191 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:25.251 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:24.804 D/WifiHAL ( 2004): WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-15 21:58:24.804 D/WifiHAL ( 2004): In GetFeatureSetCommand::handleResponse for 5
+12-15 21:58:24.804 D/WifiHAL ( 2004): vendor_id = 0x0, subcmd = 0x0
+12-15 21:58:24.804 I/WifiHAL ( 2004): feature_set=0x8488141a
+12-15 21:58:24.805 I/HalDevMgr( 1697): bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 21:58:25.331 I/sd 0    (    0): 0:0:2: [sdc] Synchronizing SCSI cache
+12-15 21:58:25.340 I/ufshcd-mtk bootdevice(    0): rs,ret 0,7559 us
+12-15 21:58:25.646 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:26.206 I/ufshcd-mtk bootdevice(    0): rr,ret 0,4025 us
+12-15 21:58:27.462 I/        (    0): conn2ap_btif0_wakeup_out_b EIRQ handler
+12-15 21:58:27.462 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:27.463 I/[MTK-BT]BT_read(    0): Shorten read count from 2048 to 2048
+12-15 21:58:26.955 I/bt_btif_dm(12204): system/btif/src/btif_dm.cc:685 btif_update_remote_properties: CoD from storage was zero
+12-15 21:58:26.956 I/bt_btif_dm(12204): system/btif/src/btif_dm.cc:715 btif_update_remote_properties: xx:xx:xx:xx:6a:3f[random] CoD: 0x000000 -> 0x001f00
+12-15 21:58:26.981 I/NearbyDiscovery( 6260): (REDACTED) [trigger-id=Scan56848ADB] FastPairCache: First time advertise data with bloom filter, %s, %s, %s
+12-15 21:58:27.491 I/MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl(    0): enter deep idle
+12-15 21:58:26.987 I/NearbyDiscovery( 6260): (REDACTED) loadFastPairModule: checkFeaturesAreAvailable:%d
+12-15 21:58:26.987 I/NearbyDiscovery( 6260): loadFastPairModule: FastPair module is downloaded. [CONTEXT service_id=265 ]
+12-15 21:58:26.990 I/NearbyDiscovery( 6260): (REDACTED) %s
+12-15 21:58:26.991 I/NearbyDiscovery( 6260): (REDACTED) %s
+12-15 21:58:26.991 I/NearbyDiscovery( 6260): (REDACTED) %s
+12-15 21:58:27.148 W/EffectHeartbeatMonitor( 3594): Heartbeat stalled: count=0 unchanged since last check
+12-15 21:58:27.736 D/ActivityManager( 1697): freezing 16198 com.android.vending
+12-15 21:58:27.739 D/InetDiagMessage( 1697): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-15 21:58:27.740 D/InetDiagMessage( 1697): Destroyed 1 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-15 21:58:27.740 D/InetDiagMessage( 1697): Destroyed live tcp sockets for uids={10116} in 3ms
+12-15 21:58:28.254 I/logd    (    0): logdr: UID=2000 GID=2000 PID=16887 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

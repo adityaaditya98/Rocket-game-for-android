@@ -29,6 +29,15 @@ namespace RocketGame
             if (CashCore != null) CashCore.gameObject.SetActive(true);
         }
 
+        public void SetGuidesVisible(bool visible)
+        {
+            foreach (Transform child in GetComponentsInChildren<Transform>(true))
+            {
+                if (child.name == "Gold dotted route" || child.name == "Orange risk route")
+                    child.gameObject.SetActive(visible);
+            }
+        }
+
         public void StepHazards(float elapsed, float rocketZ, float forwardSpeed)
         {
             bool moved = false;

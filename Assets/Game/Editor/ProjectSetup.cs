@@ -65,6 +65,7 @@ namespace RocketGame.Editor
             GenerateUIReady();
             ConfigureAddressables();
             AssetDatabase.SaveAssets();
+            CleanupGeneratedAssets();
         }
 
         [MenuItem("Rocket Game/Generate Stage Presentation")]
@@ -72,10 +73,54 @@ namespace RocketGame.Editor
         {
             GenerateStages();
             GenerateRocketVariants();
+            AssetDatabase.SaveAssets();
+            CleanupGeneratedAssets();
+            AssetDatabase.Refresh();
             for (int stage = 0; stage < Ids.Length; stage++)
                 DrawThumbnail(Core + "/Thumbnails/" + Ids[stage] + ".png", stage);
             AssetDatabase.SaveAssets();
             Validate();
+        }
+
+        /// <summary>
+        /// Removes stale Generated_* materials and meshes left behind by older generator runs. Only assets that are
+        /// not referenced by the current stage scenes/configs/prefabs or the generated vehicle prefabs are deleted.
+        /// </summary>
+        private static void CleanupGeneratedAssets()
+        {
+            var keep = new HashSet<string>(StringComparer.Ordinal);
+            for (int i = 0; i < Ids.Length; i++)
+            {
+                string folder = Levels + "/" + Ids[i];
+                foreach (string root in new[] { ScenePath(i), ConfigPath(i), folder + "/Prefabs/Generated_Environment.prefab" })
+                foreach (string dependency in AssetDatabase.GetDependencies(root, true))
+                    keep.Add(dependency);
+                CleanupFolder(folder, keep);
+            }
+
+            string vehicles = Core + "/Vehicles";
+            if (Directory.Exists(vehicles + "/Prefabs"))
+                foreach (string prefab in Directory.GetFiles(vehicles + "/Prefabs", "*.prefab"))
+                foreach (string dependency in AssetDatabase.GetDependencies(prefab.Replace('\\', '/'), true))
+                    keep.Add(dependency);
+            CleanupFolder(vehicles, keep);
+            AssetDatabase.SaveAssets();
+        }
+
+        private static void CleanupFolder(string folder, HashSet<string> keep)
+        {
+            if (Directory.Exists(folder + "/Materials"))
+                foreach (string file in Directory.GetFiles(folder + "/Materials", "Generated_*.mat"))
+                {
+                    string path = file.Replace('\\', '/');
+                    if (!keep.Contains(path)) AssetDatabase.DeleteAsset(path);
+                }
+            if (Directory.Exists(folder + "/Meshes"))
+                foreach (string file in Directory.GetFiles(folder + "/Meshes", "Generated_*.asset"))
+                {
+                    string path = file.Replace('\\', '/');
+                    if (!keep.Contains(path)) AssetDatabase.DeleteAsset(path);
+                }
         }
 
         [MenuItem("Rocket Game/Generate All Stages")]
@@ -119,10 +164,7 @@ namespace RocketGame.Editor
                     config.Structure = Structure[i];
                     config.LightColor = i == 1 ? Hex("E3F2FF") : Hex("FFF2DA");
                 }
-                var (horizon, zenith) = StageArt.SkyGradient(i);
-                var gradient = new Material(sky) { name = Names[i] + " sky" };
-                gradient.SetColor("_Horizon", horizon);
-                gradient.SetColor("_Zenith", zenith);
+                Material gradient = CreateSkyMaterial(i, sky, Names[i] + " sky");
                 string skyPath = i == 0 ? "DesertSky.mat" : "StageSky.mat";
                 config.Skybox = Put(gradient, folder + "/Materials/" + skyPath);
                 Object.DestroyImmediate(gradient);
@@ -523,6 +565,16 @@ namespace RocketGame.Editor
                 Material material = renderer.sharedMaterial;
                 if (material == null || AssetDatabase.Contains(material)) continue;
                 Material saved = Put(material, folder + "/Materials/Generated_" + material.name + ".mat");
+                // CopySerialized over an existing material asset can drop enabled shader keywords
+                // (emission toggle, lava shader feature, ...). Merge the source keywords explicitly.
+                string[] sourceKeywords = material.shaderKeywords;
+                if (sourceKeywords != null && sourceKeywords.Length > 0)
+                {
+                    var merged = new HashSet<string>(saved.shaderKeywords ?? System.Array.Empty<string>());
+                    foreach (string keyword in sourceKeywords) merged.Add(keyword);
+                    saved.shaderKeywords = new List<string>(merged).ToArray();
+                    EditorUtility.SetDirty(saved);
+                }
                 renderer.sharedMaterial = saved;
             }
         }
@@ -561,6 +613,15 @@ namespace RocketGame.Editor
                 if (!AssetDatabase.IsValidFolder(next)) AssetDatabase.CreateFolder(folder, names[i]);
                 folder = next;
             }
+        }
+
+        // Batch-mode entry point: open a saved scene first so HardCutPreview can create its additive
+        // preview rig without hitting Unity's "untitled scene unsaved" limitation.
+        public static void CaptureStagePreviewsBatch()
+        {
+            if (EditorSceneManager.GetActiveScene().path != Bootstrap)
+                EditorSceneManager.OpenScene(Bootstrap, OpenSceneMode.Single);
+            CaptureStagePreviews();
         }
 
         [MenuItem("Rocket Game/Capture Hard Cut Stage Previews")]
@@ -688,6 +749,64 @@ namespace RocketGame.Editor
         {
             ColorUtility.TryParseHtmlString("#" + text, out Color value);
             return value;
+        }
+
+        public static Material CreateSkyMaterial(int stage, Shader sky, string name)
+        {
+            var (horizon, zenith) = StageArt.SkyGradient(stage);
+            Color mid = stage switch
+            {
+                1 => new Color32(132, 178, 205, 255),
+                2 => new Color32(128, 84, 92, 255),
+                3 => new Color32(128, 102, 146, 255),
+                _ => new Color32(118, 166, 196, 255)
+            };
+            Color sun = stage switch
+            {
+                1 => new Color32(232, 244, 255, 255),
+                2 => new Color32(255, 188, 130, 255),
+                3 => new Color32(255, 206, 190, 255),
+                _ => new Color32(255, 232, 186, 255)
+            };
+            Color cloud = stage switch
+            {
+                1 => new Color32(206, 224, 236, 255),
+                2 => new Color32(104, 80, 90, 255),
+                3 => new Color32(162, 148, 176, 255),
+                _ => new Color32(244, 212, 178, 255)
+            };
+            Vector4 sunDirection = stage switch
+            {
+                1 => new Vector4(0.22f, 0.16f, 0.80f, 0f),
+                2 => new Vector4(-0.16f, 0.09f, 0.86f, 0f),
+                3 => new Vector4(0.18f, 0.08f, 0.85f, 0f),
+                _ => new Vector4(0.28f, 0.12f, 0.82f, 0f)
+            };
+            Vector4 cloudSpeed = stage switch
+            {
+                1 => new Vector4(0.006f, 0.0025f, 0f, 0f),
+                2 => new Vector4(0.004f, 0.002f, 0f, 0f),
+                3 => new Vector4(0.005f, 0.0015f, 0f, 0f),
+                _ => new Vector4(0.0035f, 0.0012f, 0f, 0f)
+            };
+            var material = new Material(sky) { name = name };
+            material.SetColor("_Horizon", horizon);
+            material.SetColor("_MidColor", mid);
+            material.SetColor("_Zenith", zenith);
+            material.SetColor("_SunColor", sun);
+            material.SetVector("_SunDirection", sunDirection);
+            material.SetFloat("_SunSize", stage == 2 ? 0.05f : 0.042f);
+            material.SetFloat("_SunHalo", stage == 2 ? 0.14f : 0.24f);
+            Texture2D clouds = Resources.Load<Texture2D>("Surfaces/CloudNoise");
+            if (clouds != null) material.SetTexture("_CloudTex", clouds);
+            material.SetFloat("_CloudTiling", 0.5f);
+            material.SetVector("_CloudSpeed", cloudSpeed);
+            material.SetColor("_CloudColor", cloud);
+            material.SetFloat("_CloudOpacity", stage switch { 1 => 0.46f, 2 => 0.58f, 3 => 0.42f, _ => 0.4f });
+            material.SetFloat("_CloudCoverage", stage switch { 3 => 0.58f, 1 => 0.5f, 2 => 0.5f, _ => 0.42f });
+            material.SetColor("_HazeColor", Color.Lerp(horizon, Color.white, 0.06f));
+            material.SetFloat("_HazeStrength", stage == 1 ? 0.22f : 0.16f);
+            return material;
         }
 
         private static bool HasUnsetPalette(StageDefinition stage) =>
