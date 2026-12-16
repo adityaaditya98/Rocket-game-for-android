@@ -13,16 +13,22 @@
     "exportDir": "Assets/Game/Content/Hardware/Arctic/Models",
     "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase1.cs; wrapper prefabs under Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles",
     "scriptsSha256": {
+      "build_arctic_targets.py": "5a8dacd9a5efa59cc5ca64a825fcb45e4baddabeb0b4a00deb9b60e458a9d2e7",
       "build_arctic_vehicles.py": "692af2c888230959eadbc3744b610d674247466a0d1d727f91f3d3576b211ccb",
       "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
       "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
       "build_lods.py": "6aa19d8f02d4dcc36d80b530b3d243ac70395f189cc1f17c552b623fddb1704b",
+      "build_megapolis_targets.py": "29002bed0b14413d86b77da4ab87513ec7136aced4d35693c2b5bbc9b15b14be",
       "build_megapolis_vehicles.py": "9cc5d85650049d6b7e5063767d47d60956ce7286b13330ce99cc1bbd9276a886",
+      "build_phase2_lods.py": "cfd931b6d2f12548180a7444a83b3b8963a76663e7d6dde51e95740fea0a5fe5",
+      "build_volcanic_targets.py": "8b0ff0d0690bae75f935dc5fc1534e638b3c175741e88218a464067870b60709",
       "build_volcanic_vehicles.py": "0e1a8be4e6716ab6d3b55dfd5a6af90afd92b9bbf42b08a3c3b3fce5f00e485c",
       "check_arctic_clearance.py": "73b0cea438f7367a5ad2b95cfdcb4bf7abe9bca6717f8505fe5d02eaeebfc4cc",
+      "collect_phase2_stats.py": "a22955a03c3da8079f0392d584ff62b51dc59c4ca7d5339b33d593d90fb63070",
       "collect_stats.py": "596ddbe47d5ffcb241158da40dcc3806f2391939507512f6fd7b840ba11a3b3c",
       "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e",
-      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6"
+      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6",
+      "phase2_target_lib.py": "91fd62b2ab8bbd044bb18010fe4d5829f5de6b8b2b3e10264813f0226c1aa057"
     },
     "contentScriptsSha256": {
       "build_phase1_artifacts.py": "f99d3fc498af3a480c01c244073eb4b11858a1da5dbf1025207af2ccb7bac984",
@@ -51,9 +57,41 @@
     "notes": "All Phase 1 meshes, LOD derivatives and stage exhaust/vapor VFX textures are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS, Python numpy/Pillow synthesis). Materials reuse existing license-cleared Resources/Surfaces PBR sets and original procedural VFX textures. No third-party meshes, textures or audio were added."
   },
   "materials": {
+    "Arctic_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Armor.mat",
+      "guid": "9aa683863906e4f4cb1028bfb83f3787"
+    },
+    "Arctic_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Concrete.mat",
+      "guid": "1b600891fddd3e6448829b0cc44aa6d5"
+    },
+    "Arctic_Emit_Cool": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Cool.mat",
+      "guid": "b62a67c32f74a1044b7bf2a178c34189"
+    },
+    "Arctic_Emit_Warm": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Warm.mat",
+      "guid": "8645477f97fdb3346b4913ed4beb50c9"
+    },
+    "Arctic_Glass": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Glass.mat",
+      "guid": "c3a43acb612b5054bb8e38e5b4679929"
+    },
+    "Arctic_Ice": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Ice.mat",
+      "guid": "f375b1fe7137539408e97362101edd19"
+    },
+    "Arctic_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Steel.mat",
+      "guid": "27d559a4165eb1842ac298523ec7cfa1"
+    },
     "Emit_Cyan": {
       "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Emit_Cyan.mat",
       "guid": "5508f9a3d361d3348835b28e752cb24f"
+    },
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Emit_Gold.mat",
+      "guid": "bf5b6984ed060a845b6e060a38ba8680"
     },
     "Glass_Dark": {
       "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Glass_Dark.mat",
@@ -1020,7 +1058,7 @@
   },
   "stageWiring": {
     "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
-    "configSha256": "8bef4bd3561b223930704fe2687ba998caa4c98bc7c1bc08900cc8c67d260f82",
+    "configSha256": "744edc9f8e3f2b9498ec73da350a655edbad07f9d89ce0c3db9ea660473e79e6",
     "rocketPrefabGuids": [
       "59e5765d31d27e5438ffc3e6d30b291b",
       "9b29dedbc1cd8de43b4872c7b404e0dd",
@@ -1040,9 +1078,9 @@
       "LaunchPitch": "82",
       "TargetHeight": "24",
       "LaunchPosition": "x: 0, y: 9, z: 0",
-      "environmentHardwareValue": "{fileID: 0}",
-      "environmentHardwareNull": true
+      "environmentHardwareValue": "{fileID: 8079574796713068804, guid: 96c167b416caa9e4491ad8ee4abe7075, type: 3}",
+      "environmentHardwareNull": false
     },
-    "environmentHardwarePhase1Legacy": true
+    "environmentHardwarePhase1Legacy": false
   }
 }

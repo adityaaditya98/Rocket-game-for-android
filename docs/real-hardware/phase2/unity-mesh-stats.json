@@ -1,0 +1,443 @@
+{
+    "generatedBy": "RocketGame.Editor.HardwareBuilder.BuildPhase2Targets",
+    "models": [
+        {
+            "stage": "arctic",
+            "model": "IceboundFortress",
+            "kind": "target",
+            "prefabPath": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab",
+            "boundsSize": [
+                69.6182861328125,
+                56.600013732910159,
+                50.11280059814453
+            ],
+            "boundsCenter": [
+                0.09113311767578125,
+                7.700000762939453,
+                -0.14360618591308595
+            ],
+            "boundsMin": [
+                -34.71800994873047,
+                -20.600006103515626,
+                -25.20000648498535
+            ],
+            "boundsMax": [
+                34.90027618408203,
+                36.00000762939453,
+                24.91279411315918
+            ],
+            "lods": [
+                {
+                    "level": 0,
+                    "triangles": 49096,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Arctic_Armor",
+                        "Arctic_Concrete",
+                        "Arctic_Emit_Cool",
+                        "Arctic_Emit_Warm",
+                        "Arctic_Glass",
+                        "Arctic_Ice",
+                        "Arctic_Steel",
+                        "Emit_Gold"
+                    ]
+                },
+                {
+                    "level": 1,
+                    "triangles": 27332,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Arctic_Armor",
+                        "Arctic_Concrete",
+                        "Arctic_Emit_Cool",
+                        "Arctic_Emit_Warm",
+                        "Arctic_Glass",
+                        "Arctic_Ice",
+                        "Arctic_Steel",
+                        "Emit_Gold"
+                    ]
+                },
+                {
+                    "level": 2,
+                    "triangles": 6840,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Arctic_Armor",
+                        "Arctic_Concrete",
+                        "Arctic_Emit_Cool",
+                        "Arctic_Emit_Warm",
+                        "Arctic_Glass",
+                        "Arctic_Ice",
+                        "Arctic_Steel",
+                        "Emit_Gold"
+                    ]
+                }
+            ]
+        },
+        {
+            "stage": "arctic",
+            "model": "IceboundFortressDebris",
+            "kind": "debris",
+            "prefabPath": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortressDebris.prefab",
+            "boundsSize": [
+                63.497371673583987,
+                18.01407814025879,
+                37.131591796875
+            ],
+            "boundsCenter": [
+                0.6634845733642578,
+                5.574049472808838,
+                -2.153064727783203
+            ],
+            "boundsMin": [
+                -31.085201263427736,
+                -3.4329895973205568,
+                -20.718860626220704
+            ],
+            "boundsMax": [
+                32.41217041015625,
+                14.58108901977539,
+                16.412731170654298
+            ],
+            "lods": [
+                {
+                    "level": 0,
+                    "triangles": 1540,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Arctic_Armor",
+                        "Arctic_Concrete",
+                        "Arctic_Emit_Cool",
+                        "Arctic_Emit_Warm",
+                        "Arctic_Glass",
+                        "Arctic_Ice",
+                        "Arctic_Steel",
+                        "Emit_Gold"
+                    ]
+                },
+                {
+                    "level": 1,
+                    "triangles": 892,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Arctic_Armor",
+                        "Arctic_Concrete",
+                        "Arctic_Emit_Cool",
+                        "Arctic_Emit_Warm",
+                        "Arctic_Glass",
+                        "Arctic_Ice",
+                        "Arctic_Steel",
+                        "Emit_Gold"
+                    ]
+                },
+                {
+                    "level": 2,
+                    "triangles": 430,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Arctic_Armor",
+                        "Arctic_Concrete",
+                        "Arctic_Emit_Cool",
+                        "Arctic_Emit_Warm",
+                        "Arctic_Glass",
+                        "Arctic_Ice",
+                        "Arctic_Steel",
+                        "Emit_Gold"
+                    ]
+                }
+            ]
+        },
+        {
+            "stage": "volcanic",
+            "model": "MagmaStronghold",
+            "kind": "target",
+            "prefabPath": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab",
+            "boundsSize": [
+                69.34776306152344,
+                56.600013732910159,
+                49.86529541015625
+            ],
+            "boundsCenter": [
+                -0.001499176025390625,
+                7.700000762939453,
+                -0.026315689086914064
+            ],
+            "boundsMin": [
+                -34.67538070678711,
+                -20.600006103515626,
+                -24.95896339416504
+            ],
+            "boundsMax": [
+                34.67238235473633,
+                36.00000762939453,
+                24.90633201599121
+            ],
+            "lods": [
+                {
+                    "level": 0,
+                    "triangles": 38140,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_CyanWhite",
+                        "Volcanic_Armor",
+                        "Volcanic_Basalt",
+                        "Volcanic_Concrete",
+                        "Volcanic_Copper",
+                        "Volcanic_Emit_Ember",
+                        "Volcanic_Glass",
+                        "Volcanic_Steel"
+                    ]
+                },
+                {
+                    "level": 1,
+                    "triangles": 22120,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_CyanWhite",
+                        "Volcanic_Armor",
+                        "Volcanic_Basalt",
+                        "Volcanic_Concrete",
+                        "Volcanic_Copper",
+                        "Volcanic_Emit_Ember",
+                        "Volcanic_Glass",
+                        "Volcanic_Steel"
+                    ]
+                },
+                {
+                    "level": 2,
+                    "triangles": 6864,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_CyanWhite",
+                        "Volcanic_Armor",
+                        "Volcanic_Basalt",
+                        "Volcanic_Concrete",
+                        "Volcanic_Copper",
+                        "Volcanic_Emit_Ember",
+                        "Volcanic_Glass",
+                        "Volcanic_Steel"
+                    ]
+                }
+            ]
+        },
+        {
+            "stage": "volcanic",
+            "model": "MagmaStrongholdDebris",
+            "kind": "debris",
+            "prefabPath": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStrongholdDebris.prefab",
+            "boundsSize": [
+                58.801368713378909,
+                15.382551193237305,
+                34.749908447265628
+            ],
+            "boundsCenter": [
+                0.8361129760742188,
+                5.790323734283447,
+                -0.5589122772216797
+            ],
+            "boundsMin": [
+                -28.564571380615236,
+                -1.900951862335205,
+                -17.933866500854493
+            ],
+            "boundsMax": [
+                30.236797332763673,
+                13.481599807739258,
+                16.816041946411134
+            ],
+            "lods": [
+                {
+                    "level": 0,
+                    "triangles": 1688,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_CyanWhite",
+                        "Volcanic_Armor",
+                        "Volcanic_Basalt",
+                        "Volcanic_Concrete",
+                        "Volcanic_Copper",
+                        "Volcanic_Emit_Ember",
+                        "Volcanic_Glass",
+                        "Volcanic_Steel"
+                    ]
+                },
+                {
+                    "level": 1,
+                    "triangles": 978,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_CyanWhite",
+                        "Volcanic_Armor",
+                        "Volcanic_Basalt",
+                        "Volcanic_Concrete",
+                        "Volcanic_Copper",
+                        "Volcanic_Emit_Ember",
+                        "Volcanic_Glass",
+                        "Volcanic_Steel"
+                    ]
+                },
+                {
+                    "level": 2,
+                    "triangles": 472,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_CyanWhite",
+                        "Volcanic_Armor",
+                        "Volcanic_Basalt",
+                        "Volcanic_Concrete",
+                        "Volcanic_Copper",
+                        "Volcanic_Emit_Ember",
+                        "Volcanic_Glass",
+                        "Volcanic_Steel"
+                    ]
+                }
+            ]
+        },
+        {
+            "stage": "megapolis",
+            "model": "OffshoreCommandCitadel",
+            "kind": "target",
+            "prefabPath": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab",
+            "boundsSize": [
+                69.23749542236328,
+                56.600013732910159,
+                49.36766052246094
+            ],
+            "boundsCenter": [
+                0.0,
+                7.700000762939453,
+                0.224884033203125
+            ],
+            "boundsMin": [
+                -34.61874771118164,
+                -20.600006103515626,
+                -24.458946228027345
+            ],
+            "boundsMax": [
+                34.61874771118164,
+                36.00000762939453,
+                24.908714294433595
+            ],
+            "lods": [
+                {
+                    "level": 0,
+                    "triangles": 48684,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_Gold",
+                        "Megapolis_Armor",
+                        "Megapolis_Concrete",
+                        "Megapolis_DarkSteel",
+                        "Megapolis_DeckSteel",
+                        "Megapolis_Emit_Cool",
+                        "Megapolis_Emit_Warm",
+                        "Megapolis_Glass"
+                    ]
+                },
+                {
+                    "level": 1,
+                    "triangles": 27334,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_Gold",
+                        "Megapolis_Armor",
+                        "Megapolis_Concrete",
+                        "Megapolis_DarkSteel",
+                        "Megapolis_DeckSteel",
+                        "Megapolis_Emit_Cool",
+                        "Megapolis_Emit_Warm",
+                        "Megapolis_Glass"
+                    ]
+                },
+                {
+                    "level": 2,
+                    "triangles": 6840,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_Gold",
+                        "Megapolis_Armor",
+                        "Megapolis_Concrete",
+                        "Megapolis_DarkSteel",
+                        "Megapolis_DeckSteel",
+                        "Megapolis_Emit_Cool",
+                        "Megapolis_Emit_Warm",
+                        "Megapolis_Glass"
+                    ]
+                }
+            ]
+        },
+        {
+            "stage": "megapolis",
+            "model": "OffshoreCommandCitadelDebris",
+            "kind": "debris",
+            "prefabPath": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadelDebris.prefab",
+            "boundsSize": [
+                51.623863220214847,
+                15.37664794921875,
+                31.956897735595704
+            ],
+            "boundsCenter": [
+                -0.4169769287109375,
+                6.002768516540527,
+                1.0268421173095704
+            ],
+            "boundsMin": [
+                -26.22890853881836,
+                -1.6855554580688477,
+                -14.951606750488282
+            ],
+            "boundsMax": [
+                25.394954681396486,
+                13.691092491149903,
+                17.005290985107423
+            ],
+            "lods": [
+                {
+                    "level": 0,
+                    "triangles": 988,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_Gold",
+                        "Megapolis_Armor",
+                        "Megapolis_Concrete",
+                        "Megapolis_DarkSteel",
+                        "Megapolis_DeckSteel",
+                        "Megapolis_Emit_Cool",
+                        "Megapolis_Emit_Warm",
+                        "Megapolis_Glass"
+                    ]
+                },
+                {
+                    "level": 1,
+                    "triangles": 572,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_Gold",
+                        "Megapolis_Armor",
+                        "Megapolis_Concrete",
+                        "Megapolis_DarkSteel",
+                        "Megapolis_DeckSteel",
+                        "Megapolis_Emit_Cool",
+                        "Megapolis_Emit_Warm",
+                        "Megapolis_Glass"
+                    ]
+                },
+                {
+                    "level": 2,
+                    "triangles": 276,
+                    "materialSlots": 8,
+                    "materials": [
+                        "Emit_Gold",
+                        "Megapolis_Armor",
+                        "Megapolis_Concrete",
+                        "Megapolis_DarkSteel",
+                        "Megapolis_DeckSteel",
+                        "Megapolis_Emit_Cool",
+                        "Megapolis_Emit_Warm",
+                        "Megapolis_Glass"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,4 +1,4 @@
-PASS Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs and 27 canonical Phase 1 IDs
+PASS Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs, 27 canonical Phase 1 IDs and 6 canonical Phase 2 IDs
 PASS Provenance hashes match for 29 FBX, 49 LOD FBX, 12 scripts and overlay prefab
 PASS UI icon, thumbnail, VFX texture and audio artifact files verified
 PASS Checked 29 hardware prefabs, LOD groups, material slots and triangle budgets against per-entry manifest budgets
@@ -8,6 +8,11 @@ SCOPE required_phase0.5=30 implemented_total=30 (hardware=18 artifacts=12) pendi
 PASS Phase 1 [arctic] provenance hashes, 8 FBX + 16 LOD FBX, fx artifacts and config wiring verified
 PASS Phase 1 [volcanic] provenance hashes, 8 FBX + 16 LOD FBX, fx artifacts and config wiring verified
 PASS Phase 1 [megapolis] provenance hashes, 8 FBX + 16 LOD FBX, fx artifacts and config wiring verified
-SCOPE required_phase1=27 implemented_total=27 (hardware=24 artifacts=3) pending=0 legacy_remaining=37
+SCOPE required_phase1=27 implemented_total=27 (hardware=24 artifacts=3) pending=0 legacy_remaining=31
 PASS Checked 24 Phase 1 vehicle prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, nozzle anchors) against per-entry manifest budgets
+PASS Phase 2 [arctic] provenance hashes, 2 FBX + 4 LOD FBX, gold beacon material Emit_Gold, overlay/presenter and config EnvironmentHardware wiring verified
+PASS Phase 2 [volcanic] provenance hashes, 2 FBX + 4 LOD FBX, cyan-white beacon material Emit_CyanWhite, overlay/presenter and config EnvironmentHardware wiring verified
+PASS Phase 2 [megapolis] provenance hashes, 2 FBX + 4 LOD FBX, gold beacon material Emit_Gold, overlay/presenter and config EnvironmentHardware wiring verified
+SCOPE required_phase2=6 implemented_total=6 (hardware=6) pending=0 legacy_remaining=31
+PASS Checked 6 Phase 2 target/debris prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, beacon material) against per-entry manifest budgets
 RESULT: PASS (all Phase 0.5 entries implemented and budget-verified)

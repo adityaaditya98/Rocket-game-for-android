@@ -1,0 +1,68 @@
+Phase 2 validator negative regression tests (--gate 2)
+Cases: 13/13 failed as expected
+All cases behaved as expected: True
+
+=== Phase 2 target LOD2 triangle budget violation (target.arctic_harbor.icebound_fortress lod2 6000 < actual 6840) === exit=1
+FAIL target.arctic_harbor.icebound_fortress: budget.lod2_tris=6000 differs from target_capital profile 8000
+FAIL IceboundFortress: LOD2 has 6840 tris > budget 6000 (target.arctic_harbor.icebound_fortress)
+FAIL IceboundFortress: Blender LOD2 has 6840 tris > budget 6000 (target.arctic_harbor.icebound_fortress)
+
+=== Phase 2 duplicate material slot in target prefab (IceboundFortress gains 3 duplicate slots -> 11 > budget 8) === exit=1
+FAIL [phase2:arctic] Prefab missing/hash mismatch: Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab
+FAIL IceboundFortress: 11 material slots exceeds target.arctic_harbor.icebound_fortress budget 8
+FAIL pickup.target_beacon.arctic_harbor: target prefab 11 material slots exceeds beacon budget 8
+
+=== Phase 2 wrong prefab binding (target entry drops debris binding) === exit=1
+FAIL target.arctic_harbor.icebound_fortress: hardwareBindings must be exactly [targetPrefab, debrisPrefab]=['Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab', 'Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortressDebris.prefab'], found ['Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab']
+FAIL [phase2:arctic] Provenance prefab not bound in manifest Phase 2 entries: IceboundFortress
+FAIL [phase2:arctic] Provenance prefab not bound in manifest Phase 2 entries: IceboundFortressDebris
+
+=== Phase 2 wrong beacon prefab binding (pickup.target_beacon.arctic_harbor bound to debris prefab) === exit=1
+FAIL pickup.target_beacon.arctic_harbor: beacon entry must bind exactly the integrated target prefab Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab
+
+=== Phase 2 missing target config reference (Stage03 EnvironmentHardware overlay GUID removed) === exit=1
+FAIL [volcanic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase2:volcanic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase2:volcanic] Stage config EnvironmentHardware GUID 00000000000000000000000000000000 differs from overlay prefab GUID 5aa0a888fdde2224c968c87ea141c4c8
+
+=== Phase 2 stale scope/pending mismatch (pickup.target_beacon.megapolis_atoll legacy_placeholder, counters untouched) === exit=1
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL pickup.target_beacon.megapolis_atoll: status is 'legacy_placeholder' (expected implemented_phase2)
+FAIL phase2_scope implemented counts do not match actual manifest entries
+FAIL phase2_scope.pending differs from actual unimplemented Phase 2 entries
+FAIL phase2_scope.stages.megapolis_atoll counts do not match actual manifest entries
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL Gate 2 final mode: 1 required Phase 2 entries are still pending
+
+=== Phase 2 wrong beacon color/material metadata (pickup.target_beacon.volcanic_canyon declared gold) === exit=1
+FAIL pickup.target_beacon.volcanic_canyon: beaconMaterial/beaconColor must be Emit_CyanWhite/cyan-white
+
+=== Phase 2 beacon budget amendment removed (pickup.target_beacon.arctic_harbor reverted to pickup profile 2 LODs / 3 mats) === exit=1
+FAIL pickup.target_beacon.arctic_harbor: amended beacon budget.lods=2 differs from target_capital profile 3
+FAIL pickup.target_beacon.arctic_harbor: amended beacon budget.lod0_tris=8000 differs from target_capital profile 90000
+FAIL pickup.target_beacon.arctic_harbor: amended beacon budget.lod1_tris=1500 differs from target_capital profile 30000
+FAIL pickup.target_beacon.arctic_harbor: amended beacon budget.lod2_tris=0 differs from target_capital profile 8000
+FAIL pickup.target_beacon.arctic_harbor: amended beacon budget.materials_max=3 differs from target_capital profile 8
+FAIL pickup.target_beacon.arctic_harbor: amended beacon budget.primary_texture_px=1024 differs from target_capital profile 2048
+FAIL pickup.target_beacon.arctic_harbor: target prefab 8 material slots exceeds beacon budget 3
+FAIL pickup.target_beacon.arctic_harbor: LOD0 has 49096 tris > budget 8000
+FAIL pickup.target_beacon.arctic_harbor: LOD1 has 27332 tris > budget 1500
+FAIL pickup.target_beacon.arctic_harbor: LOD2 has 6840 tris > budget 0
+FAIL pickup.target_beacon.arctic_harbor: missing documented budget amendment to target_capital profile in manifest budgetAmendments
+
+=== Phase 2 overlay presenter debrisPrefab mutated to target prefab GUID === exit=1
+FAIL [phase2:arctic] overlay prefab missing/hash/guid mismatch: Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab
+FAIL [phase2:arctic] live overlay debrisPrefab reference differs from canonical debris prefab
+
+=== Phase 2 stale provenance beacon emission/intensity (Gate 2 finding 3: old 3.2/white values recorded, live material differs) === exit=1
+FAIL [phase2:volcanic] provenance beacon emissionColorLinear differs from live material Emit_CyanWhite
+FAIL [phase2:volcanic] provenance beacon emissionIntensity 3.2 differs from live material Emit_CyanWhite serialized alpha-derived intensity 1.750
+
+=== Phase 2 Volcanic beacon material restored to actual round-1 white-clipping emission (0.96/2.624/3.2) with matching provenance is rejected by tightened cyan-white rule === exit=1
+FAIL [phase2:volcanic] beacon material Emit_CyanWhite emission (0.960,2.624,3.200) is not cyan-dominant/low-enough to stay cyan-white after tonemapping
+
+=== Phase 2 beacon beam provenance metadata invalid (beam top 20 / wrong material) === exit=1
+FAIL [phase2:volcanic] provenance beacon beam metadata missing/mismatched (authored beam must be integrated in target mesh using Emit_CyanWhite)
+
+=== Phase 2 stale provenance beacon emissionIntensity only (3.6 vs live serialized alpha-derived 1.75) === exit=1
+FAIL [phase2:volcanic] provenance beacon emissionIntensity 3.6 differs from live material Emit_CyanWhite serialized alpha-derived intensity 1.750

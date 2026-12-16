@@ -13,16 +13,22 @@
     "exportDir": "Assets/Game/Content/Hardware/Megapolis/Models",
     "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase1.cs; wrapper prefabs under Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles",
     "scriptsSha256": {
+      "build_arctic_targets.py": "5a8dacd9a5efa59cc5ca64a825fcb45e4baddabeb0b4a00deb9b60e458a9d2e7",
       "build_arctic_vehicles.py": "692af2c888230959eadbc3744b610d674247466a0d1d727f91f3d3576b211ccb",
       "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
       "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
       "build_lods.py": "6aa19d8f02d4dcc36d80b530b3d243ac70395f189cc1f17c552b623fddb1704b",
+      "build_megapolis_targets.py": "29002bed0b14413d86b77da4ab87513ec7136aced4d35693c2b5bbc9b15b14be",
       "build_megapolis_vehicles.py": "9cc5d85650049d6b7e5063767d47d60956ce7286b13330ce99cc1bbd9276a886",
+      "build_phase2_lods.py": "cfd931b6d2f12548180a7444a83b3b8963a76663e7d6dde51e95740fea0a5fe5",
+      "build_volcanic_targets.py": "8b0ff0d0690bae75f935dc5fc1534e638b3c175741e88218a464067870b60709",
       "build_volcanic_vehicles.py": "0e1a8be4e6716ab6d3b55dfd5a6af90afd92b9bbf42b08a3c3b3fce5f00e485c",
       "check_arctic_clearance.py": "73b0cea438f7367a5ad2b95cfdcb4bf7abe9bca6717f8505fe5d02eaeebfc4cc",
+      "collect_phase2_stats.py": "a22955a03c3da8079f0392d584ff62b51dc59c4ca7d5339b33d593d90fb63070",
       "collect_stats.py": "596ddbe47d5ffcb241158da40dcc3806f2391939507512f6fd7b840ba11a3b3c",
       "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e",
-      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6"
+      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6",
+      "phase2_target_lib.py": "91fd62b2ab8bbd044bb18010fe4d5829f5de6b8b2b3e10264813f0226c1aa057"
     },
     "contentScriptsSha256": {
       "build_phase1_artifacts.py": "f99d3fc498af3a480c01c244073eb4b11858a1da5dbf1025207af2ccb7bac984",
@@ -55,6 +61,10 @@
       "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Concrete_Base.mat",
       "guid": "22026bc4a5db1aa4d94bc15681cb0bce"
     },
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Emit_Gold.mat",
+      "guid": "e602eeb804ff45844853f5472953e089"
+    },
     "Emit_Ion": {
       "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Emit_Ion.mat",
       "guid": "80528d7c2ae823d41a44892e5ae4a042"
@@ -86,6 +96,34 @@
     "Launcher_Sand": {
       "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Launcher_Sand.mat",
       "guid": "e522261ab54e82c43b4b36cd4e794421"
+    },
+    "Megapolis_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Armor.mat",
+      "guid": "be11321561e71b14cbcc454dd440d2e4"
+    },
+    "Megapolis_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Concrete.mat",
+      "guid": "1f58a77bfba771e4d9e21192e6a87194"
+    },
+    "Megapolis_DarkSteel": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DarkSteel.mat",
+      "guid": "f3a86fc484cde314fa4352bc65c59f1c"
+    },
+    "Megapolis_DeckSteel": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DeckSteel.mat",
+      "guid": "d24114dce5927c74caa221370f78137a"
+    },
+    "Megapolis_Emit_Cool": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Cool.mat",
+      "guid": "1d965656df4ecee47b6d00a6aa970b15"
+    },
+    "Megapolis_Emit_Warm": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Warm.mat",
+      "guid": "17fa9fc4202687e4b98082d18ae16530"
+    },
+    "Megapolis_Glass": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Glass.mat",
+      "guid": "9023e62eb87135d4d828c688c5d44d81"
     },
     "Metal_Dark": {
       "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Metal_Dark.mat",
@@ -1007,7 +1045,7 @@
   },
   "stageWiring": {
     "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
-    "configSha256": "79fce8f213003bd53e547bb76ee6dd3ddf391d166b78f0e88cbcc27a4b0cda4a",
+    "configSha256": "eba05e26a0ab792268c62953b71c6c4a8c887d5b01fbb239cdc0aa86a984ac20",
     "rocketPrefabGuids": [
       "c00c655d629655c409ccd314d41cffe6",
       "56dd2fd4038bfd04da587b00b565531f",
@@ -1027,9 +1065,9 @@
       "LaunchPitch": "18",
       "TargetHeight": "24",
       "LaunchPosition": "x: 0, y: 12, z: 0",
-      "environmentHardwareValue": "{fileID: 0}",
-      "environmentHardwareNull": true
+      "environmentHardwareValue": "{fileID: 8470361661245003120, guid: 3df2fe53820fd9a48ad1f04da2fdd780, type: 3}",
+      "environmentHardwareNull": false
     },
-    "environmentHardwarePhase1Legacy": true
+    "environmentHardwarePhase1Legacy": false
   }
 }

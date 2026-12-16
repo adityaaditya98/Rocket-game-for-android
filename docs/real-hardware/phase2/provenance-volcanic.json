@@ -1,0 +1,465 @@
+{
+  "phase": "2",
+  "stage": "volcanic",
+  "stageKey": "volcanic_canyon",
+  "stageTitle": "Volcanic",
+  "generated": "2026-12-16",
+  "scope": "Volcanic Phase 2 capital target (MagmaStronghold, LOD0/1/2, 3 LODs, <=8 material slots), authored destruction debris (MagmaStrongholdDebris, 3 LODs) and integrated cyan-white command beacon (Emit_CyanWhite)",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Volcanic",
+    "exportDir": "Assets/Game/Content/Hardware/Volcanic/Models/Targets",
+    "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase2.cs; wrapper prefabs under Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets; overlay under Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment",
+    "scriptsSha256": {
+      "phase2_target_lib.py": "91fd62b2ab8bbd044bb18010fe4d5829f5de6b8b2b3e10264813f0226c1aa057",
+      "build_phase2_lods.py": "cfd931b6d2f12548180a7444a83b3b8963a76663e7d6dde51e95740fea0a5fe5",
+      "collect_phase2_stats.py": "a22955a03c3da8079f0392d584ff62b51dc59c4ca7d5339b33d593d90fb63070",
+      "build_volcanic_targets.py": "8b0ff0d0690bae75f935dc5fc1534e638b3c175741e88218a464067870b60709"
+    },
+    "contentScriptsSha256": {
+      "build_phase2_artifacts.py": "c36f356577374bebc5ed480207eca64854a9fc0b22c70c956f1c839c5aba8d7c",
+      "validate_hardware.py": "f6b7ebd7efe39b32ab3fdb4e1e2d573c1dd78b7ab0ac414f59ad902aae900e96"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "7b1c6229e401252457616c2ab9248e998c23a0d5bccbacea3af02e0610c859f3",
+      "Assets/Game/Core/StageWorld.cs": "447f7b71596680f975f4a5448737479a13598b2446c2789e240230e7a6ccb1ac",
+      "Assets/Game/Core/GameBootstrap.cs": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
+      "Assets/Game/Core/StageDefinition.cs": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
+      "Assets/Game/Editor/HardwareBuilder.Phase2.cs": "a493d56ab655b670667c34dd6fc94e494b63401adf81041b2ef6e21b0fd94d32"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase2/blender-mesh-stats-volcanic.json",
+    "blenderMeshStatsSha256": "b488009f9b90e62ad8d610324760215f3b166db8c1832ad2b1a1231ba2e4274e",
+    "lodMeshStats": "docs/real-hardware/phase2/lod-mesh-stats-volcanic.json",
+    "lodMeshStatsSha256": "2b1db2836bc25fe34b655bb7f20122ca84e1999d64ebf0852476e9b74f8cbfbc",
+    "unityMeshStats": "docs/real-hardware/phase2/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "a516636cb6c3fd9b367d547c37c3f2e30b88149b0a8aec621fad289502f82a05",
+    "lodGenerator": "Tools/RealHardware/blender/build_phase2_lods.py --stage volcanic",
+    "targetAuthoringScript": "Tools/RealHardware/blender/build_volcanic_targets.py"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 2 target, debris and integrated beacon meshes + LOD derivatives are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS). Materials reuse existing license-cleared Resources/Surfaces PBR sets with stage palettes. No third-party meshes, textures or audio were added."
+  },
+  "materials": {
+    "Volcanic_Basalt": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Basalt.mat",
+      "guid": "d5461f9c7085c7a47a739af7e3a6ad88"
+    },
+    "Volcanic_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Concrete.mat",
+      "guid": "a2c77f342c1526a4e841d80312e5bb26"
+    },
+    "Volcanic_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Armor.mat",
+      "guid": "991d1ccef4fb5c84a9dda63ca07d0a7b"
+    },
+    "Volcanic_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Steel.mat",
+      "guid": "3f02dac12a8bff340823613a592b80d6"
+    },
+    "Volcanic_Copper": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Copper.mat",
+      "guid": "3b32daba158a81341bd9988eb9a4b68c"
+    },
+    "Volcanic_Glass": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Glass.mat",
+      "guid": "9c9378ca67e21b94e89b4feb55135559"
+    },
+    "Volcanic_Emit_Ember": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Emit_Ember.mat",
+      "guid": "6685483dc0009de41ab015f075be2cc9"
+    },
+    "Emit_CyanWhite": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Emit_CyanWhite.mat",
+      "guid": "a2695598ee0c8504887d51100db4bbe7"
+    }
+  },
+  "beacon": {
+    "material": "Emit_CyanWhite",
+    "color": "cyan-white",
+    "hex": "#8FEAFF",
+    "integratedInto": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab",
+    "sharedPrefabWith": "target.volcanic_canyon.magma_stronghold",
+    "budgetAmendedTo": "target_capital",
+    "emissionColorLinear": [
+      0.28,
+      1.295,
+      1.75
+    ],
+    "emissionTint": [
+      0.16,
+      0.74,
+      1.0
+    ],
+    "emissionIntensity": 1.75,
+    "emissionMaxChannel": 1.75,
+    "beam": {
+      "material": "Emit_CyanWhite",
+      "geometry": "authored tapered emissive column (collar + lower flare + upper taper) joined into the target mesh",
+      "integratedIntoTargetMesh": true,
+      "preservedThroughLodsByVertexGroup": "BeaconKeep",
+      "extendsAboveHitboxTop": true,
+      "topLocalY": 36.00000762939453,
+      "note": "Beam column starts at the command lamp (local y ~20.45, Blender z) and rises to the recorded top; structural body (excluding beam) still fits inside the 70x42x51 hitbox. Replaces the legacy HardCutCourse beacon beam concept (legacy beam extended to local y ~80-94) for final 80-120 m approach readability; no collision geometry is added."
+    }
+  },
+  "assets": {
+    "MagmaStronghold": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStronghold.fbx",
+      "fbxSha256": "34349a2cff974f7d739d4c177804cfed75355d9ba2e6ec01334db3df55b9d8ef",
+      "fbxGuid": "6960f4f8a082bec448ef224b8247ab28",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/MagmaStronghold.blend",
+      "sourceBlendSha256": "e992210e828e001902916266b0c1693ad96511e644a004317152a22f540a50e9",
+      "triangles": 38140,
+      "vertices": 21030,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        38140,
+        22120,
+        6864
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD1.fbx",
+          "fbxSha256": "ea0c8a78ef030bfa22198c3ce30682d96c6615b92c1ba0e16d1dd3fe84171a74",
+          "fbxGuid": "0651b8c1c748b4846891a1918591daf5",
+          "triangles": 22120,
+          "vertices": 13020,
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "ratio": 0.58,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD2.fbx",
+          "fbxSha256": "8a7ff0906f874f8afa4b4a62230bec0d4200e2db0082441908f4f54f1944ad55",
+          "fbxGuid": "44e818b2a8c10514eb96539731af66fd",
+          "triangles": 6864,
+          "vertices": 5392,
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "ratio": 0.18,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        38140,
+        22120,
+        6864
+      ],
+      "unityLodMaterialSlots": [
+        8,
+        8,
+        8
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ]
+      ],
+      "unityBoundsSize": [
+        69.34776306152344,
+        56.600013732910156,
+        49.86529541015625
+      ],
+      "unityBoundsCenter": [
+        -0.001499176025390625,
+        7.700000762939453,
+        -0.026315689086914062
+      ],
+      "unityBoundsMin": [
+        -34.67538070678711,
+        -20.600006103515625,
+        -24.95896339416504
+      ],
+      "unityBoundsMax": [
+        34.67238235473633,
+        36.00000762939453,
+        24.90633201599121
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab"
+      ],
+      "prefabGuids": [
+        "b5f7ef823c88da445bb9c0df09173a92"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterialSlotCounts": [
+        8,
+        8,
+        8
+      ],
+      "unityMaterials": [
+        "Emit_CyanWhite",
+        "Volcanic_Armor",
+        "Volcanic_Basalt",
+        "Volcanic_Concrete",
+        "Volcanic_Copper",
+        "Volcanic_Emit_Ember",
+        "Volcanic_Glass",
+        "Volcanic_Steel"
+      ],
+      "containsCollider": false,
+      "shadowLod2Off": true,
+      "prefabSha256": "56299372f1617dd7f8bc73f655d3f49cf5c8a80928e165ddf3be4b1fd2ea40c9",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender/phase2_target_lib.py + build_volcanic_targets.py under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 2"
+    },
+    "MagmaStrongholdDebris": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStrongholdDebris.fbx",
+      "fbxSha256": "7ed497e596aff7ce3f49d9f26afa5bb197d6cc21926576ba9226af6215fff16f",
+      "fbxGuid": "172f5c2cfd7b3d1409596960da662025",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/MagmaStrongholdDebris.blend",
+      "sourceBlendSha256": "dc4d3390d8555c4c2b9ae8830b4576484f8525f550a62081b30183f28a489ddc",
+      "triangles": 1688,
+      "vertices": 926,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        1688,
+        978,
+        472
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD1.fbx",
+          "fbxSha256": "ac5190e4b03dc3ad6889b56474bcc58a9703936e16ffdc95fd201daae2e19292",
+          "fbxGuid": "3c2bbb6b77cf8b64c8cfedadeb644107",
+          "triangles": 978,
+          "vertices": 571,
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "ratio": 0.58,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD2.fbx",
+          "fbxSha256": "d140d8089ce0adfa9bb47974f68de1ed36986c88e3d7729ac6694331ee0504f4",
+          "fbxGuid": "d2b999414a0a4ce4681f9a7c53eed59e",
+          "triangles": 472,
+          "vertices": 318,
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "ratio": 0.28,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1688,
+        978,
+        472
+      ],
+      "unityLodMaterialSlots": [
+        8,
+        8,
+        8
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ]
+      ],
+      "unityBoundsSize": [
+        58.801368713378906,
+        15.382551193237305,
+        34.749908447265625
+      ],
+      "unityBoundsCenter": [
+        0.8361129760742188,
+        5.790323734283447,
+        -0.5589122772216797
+      ],
+      "unityBoundsMin": [
+        -28.564571380615234,
+        -1.900951862335205,
+        -17.933866500854492
+      ],
+      "unityBoundsMax": [
+        30.236797332763672,
+        13.481599807739258,
+        16.816041946411133
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStrongholdDebris.prefab"
+      ],
+      "prefabGuids": [
+        "5a980b2f41e4efb439da640dcd5adec7"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterialSlotCounts": [
+        8,
+        8,
+        8
+      ],
+      "unityMaterials": [
+        "Emit_CyanWhite",
+        "Volcanic_Armor",
+        "Volcanic_Basalt",
+        "Volcanic_Concrete",
+        "Volcanic_Copper",
+        "Volcanic_Emit_Ember",
+        "Volcanic_Glass",
+        "Volcanic_Steel"
+      ],
+      "containsCollider": false,
+      "shadowLod2Off": true,
+      "prefabSha256": "b018f5b551fd45cfe8351dda0a6769da271c5b2ff1c42ec06c4ff2a6f3dd7be6",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender/phase2_target_lib.py + build_volcanic_targets.py under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 2"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
+    "prefabGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+    "prefabSha256": "3a9aab818275133931860756f2537c5ce2737bbca91f3583e598cd9cb6ee2cf7",
+    "presenterFields": {
+      "targetPrefab": "b5f7ef823c88da445bb9c0df09173a92",
+      "debrisPrefab": "5a980b2f41e4efb439da640dcd5adec7",
+      "scriptGuid": "1996b86119222284aa9d3c661a670368"
+    },
+    "presenterScriptGuidMatches": true,
+    "colliderFree": true,
+    "usesStageHardwarePresenter": true
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+    "configSha256": "0063db0564dfd9059cbe75dd11c8374f43970c336430f25f69c5731d83eaf111",
+    "rocketPrefabGuids": [
+      "17126025ec38e914fb86fd5cc88fe478",
+      "df4139630368537438fed1026278ccec",
+      "e802769275fc8d547a8a4f159b11a596",
+      "fd35a9da194a01b438624aca71dae30b"
+    ],
+    "launcherPrefabGuids": [
+      "b42af5f6274189442b2c2339cb065d91",
+      "cb918bc3e34d44a44b92b6d864441872",
+      "fc5326233b38cbc4f8b36b322ed20a0d",
+      "e3eefd3ac00fa974db50b391c8a93b13"
+    ],
+    "targetPrefabGuid": "b5f7ef823c88da445bb9c0df09173a92",
+    "debrisPrefabGuid": "5a980b2f41e4efb439da640dcd5adec7",
+    "overlayGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+    "environmentHardwareGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+    "configReferencesAll": true,
+    "configFields": {
+      "Id": "2",
+      "Distance": "4500",
+      "LaunchPitch": "18",
+      "TargetHeight": "24",
+      "LaunchPosition": "{x: 0, y: 12, z: 0}",
+      "environmentHardwareValue": "{fileID: 4592400824213992774, guid: 5aa0a888fdde2224c968c87ea141c4c8, type: 3}",
+      "environmentHardwareGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+      "environmentHardwareNull": false
+    }
+  }
+}

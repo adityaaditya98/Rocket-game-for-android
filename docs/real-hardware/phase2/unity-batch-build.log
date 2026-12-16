@@ -1,0 +1,1010 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.22f1 (1c726e1fb402) revision 1864302'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-rockz doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 24355 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-16T03:09:35Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 22632)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.22f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+D:\Android development\rocket-game-for-android
+-executeMethod
+RocketGame.Editor.HardwareBuilder.BuildPhase2Targets
+-quit
+-logFile
+D:\Android development\rocket-game-for-android\docs\real-hardware\phase2\unity-batch-build.log
+Successfully changed project path to: D:\Android development\rocket-game-for-android
+D:/Android development/rocket-game-for-android
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [23412]  Target information:
+
+Player connection [23412]  * "[IP] 192.168.1.11 [Port] 55504 [Flags] 2 [Guid] 2409137748 [EditorId] 2409137748 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-QNBPBSS) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23412] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23412] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rockz" at "2026-12-16T03:09:36.3815308Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22632, path: "C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Package Manager] Connected to IPC stream "Upm-17108" after 0.5 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              9dff2e95b658477d99a8998045208016
+  Correlation Id:          61e71a636dc0561d8a6a36ade6cb3e13
+  External correlation Id: 5704474916696465349
+  Machine Id:              wPb5uGmPBpJ3ZpskMGqV855F9hs=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rockz" (connect: 0.57s, validation: 0.08s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rockz-notifications" at "2026-12-16T03:09:36.5191473Z"
+[Licensing::Module] Connected to LicensingClient (PId: 22632, launch time: 0.01, total connection time: 0.70s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13470015398345-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.75s
+[Licensing::Module] Licensing is initialized (took 0.07s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 0.11 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.22f1 (1c726e1fb402)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Android development/rocket-game-for-android/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56108
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.22f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003068 seconds.
+- Loaded All Assemblies, in  0.550 seconds
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.423 seconds
+Domain Reload Profiling: 969ms
+	BeginReloadAssembly (149ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (281ms)
+		LoadAssemblies (143ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (277ms)
+			TypeCache.Refresh (274ms)
+				TypeCache.ScanAssembly (252ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (423ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (372ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (63ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (84ms)
+			ProcessInitializeOnLoadAttributes (137ms)
+			ProcessInitializeOnLoadMethodAttributes (84ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 30 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.addressables@2.10.3 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.addressables@c0978d16db5d)
+    com.unity.inputsystem@1.20.2 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.inputsystem@9d7289d89f9f)
+    com.unity.profiling.core@1.0.3 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.scriptablebuildpipeline@2.6.2 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.scriptablebuildpipeline@97537e3e823b)
+    com.unity.searcher@4.9.5 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.burst@1.8.30 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.mathematics@1.3.3 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.8 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.collections@84e8eb3fc12e)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.3.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.render-pipelines.universal@de1a320b3ed3)
+    com.unity.test-framework@1.6.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ugui@2.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.ugui@20629863fcab)
+    com.unity.modules.audio@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.ui@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.imgui@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.render-pipelines.core@202510c2d2a2)
+    com.unity.shadergraph@17.3.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.shadergraph@aa8306cf39d6)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.terrain@1.0.0 (location: D:\Android development\rocket-game-for-android\Library\PackageCache\com.unity.modules.terrain)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.22f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Android development/rocket-game-for-android
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s157ms
+[579/737    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[733/737    0s] Csc Library/Bee/artifacts/1300b0aE.dag/RocketGame.Editor.dll (+2 others)
+Assets\Game\Editor\ProjectSetup.cs(440,31): warning CS0618: 'PlayerSettings.GetIconSizesForTargetGroup(BuildTargetGroup)' is obsolete: 'Use GetIconSizes(NamedBuildTarget) instead'
+
+Assets\Game\Editor\ProjectSetup.cs(442,17): warning CS0618: 'PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup, Texture2D[])' is obsolete: 'Use SetIcons(NamedBuildTarget, Texture2D[], IconKind) instead'
+[734/737    0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/RocketGame.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/RocketGame.Editor.dll, with 148 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[735/737    0s] CopyFiles Library/ScriptAssemblies/RocketGame.Editor.pdb
+[736/737    0s] CopyFiles Library/ScriptAssemblies/RocketGame.Editor.dll
+*** Tundra build success (1.12 seconds), 5 items updated, 737 evaluated
+Assets\Game\Editor\ProjectSetup.cs(440,31): warning CS0618: 'PlayerSettings.GetIconSizesForTargetGroup(BuildTargetGroup)' is obsolete: 'Use GetIconSizes(NamedBuildTarget) instead'
+Assets\Game\Editor\ProjectSetup.cs(442,17): warning CS0618: 'PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup, Texture2D[])' is obsolete: 'Use SetIcons(NamedBuildTarget, Texture2D[], IconKind) instead'
+AssetDatabase: script compilation time: 1.626129s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.114 seconds
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.549 seconds
+Domain Reload Profiling: 3660ms
+	BeginReloadAssembly (358ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (43ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (159ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (660ms)
+		LoadAssemblies (607ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (162ms)
+			TypeCache.Refresh (115ms)
+				TypeCache.ScanAssembly (103ms)
+			BuildScriptInfoCaches (34ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2550ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2362ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (29ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (140ms)
+			ProcessInitializeOnLoadAttributes (2017ms)
+			ProcessInitializeOnLoadMethodAttributes (163ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceRays.urtshader using Guid(1142bbad8b9e8c44c83a9775ff120d37) (ScriptedImporter)Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+ -> (artifact id: 'a935e0b58b0d13b4df40e791381fc341') in 0.0470504 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/RisEstimation.urtshader using Guid(713f6141bd66a134383b787f2eaa7c11) (ScriptedImporter) -> (artifact id: '34da84b3bbc796b7a9ac3764db6cd16a') in 0.0107641 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader using Guid(94a070d33e408384bafc1dea4a565df9) (ScriptedImporter) -> (artifact id: '8bb470ced3a4bee9d2e048d6950e3adf') in 0.0146369 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/UniformEstimation.urtshader using Guid(94a39d12848d8d64ca962a72b74e7c50) (ScriptedImporter) -> (artifact id: '9b3e119e27df5b850ab1efa38bb7e58c') in 0.0070864 seconds
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceTransparentRays.urtshader using Guid(6513c3b892e933c4f8d00c19d5c47532) (ScriptedImporter) -> (artifact id: '8fbb2ef0c9a529fd9d4edaf5f7d6674b') in 0.0055327 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader using Guid(5a2a534753fbdb44e96c3c78b5a6999d) (ScriptedImporter) -> (artifact id: '6853ee87340daaea6fabc1f00e72c7c3') in 0.0066489 seconds
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceRaysAndFetchAttributes.urtshader using Guid(fbc59f55df2416344b008dc23753cae2) (ScriptedImporter) -> (artifact id: '9b0e99da797903afa50630d48ca830f3') in 0.0048031 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/RestirCandidateTemporal.urtshader using Guid(ad3a9f9982f8c4f4a839a78955e78458) (ScriptedImporter) -> (artifact id: 'b774796902cae3c9c291a25b7bdca493') in 0.0069562 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader using Guid(ff2cbab5da58bf04d82c5f34037ed123) (ScriptedImporter) -> (artifact id: 'b7d9109baddaab08fd526f1e36ed8c7d') in 0.0087407 seconds
+Refreshing native plugins compatible for Editor in 0.53 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=21265f1bf3d95f9439a1383b6c896088): Total: 6.055 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=9 (actual=9, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=3007 ms
+		Asset DB Callback time: managed=194 ms, native=74 ms
+		Scripting: domain reloads=1, domain reload time=1114 ms, compile time=1628 ms, other=32 ms
+		Project Asset Count: scripts=1003, non-scripts=3387
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 15.341ms
+	ApplyChangesToAssetFolders: 0.743ms
+	Scan: 90.039ms
+	OnSourceAssetsModified: 0.946ms
+	CategorizeAssetsWithTransientArtifact: 22.312ms
+	ProcessAssetsWithTransientArtifactChanges: 48.754ms
+	CategorizeAssets: 53.407ms
+	ImportOutOfDateAssets: 2680.178ms (928.499ms without children)
+		ImportManagerImport: 118.833ms (3.614ms without children)
+			ImportInProcess: 114.692ms
+			UpdateCategorizedAssets: 0.528ms
+		CompileScripts: 1627.768ms
+		ReloadNativeAssets: 0.064ms
+		UnloadImportedAssets: 2.946ms
+		ReloadImportedAssets: 0.963ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.616ms
+		InitializingProgressBar: 0.009ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.478ms
+	PostProcessAllAssets: 252.970ms
+	Hotreload: 1.772ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.003ms
+	UnloadStreamsBegin: 2.275ms
+	PersistCurrentRevisions: 0.290ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 3.688ms
+	Untracked: 2886.396ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.712ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Rocket Arcade
+Unloading 51 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4321 unused Assets / (6.1 MB). Loaded Objects now: 5164.
+Memory consumption went from 175.3 MB to 169.2 MB.
+Total: 16.201200 ms (FindLiveObjects: 0.684400 ms CreateObjectMapping: 0.869600 ms MarkObjects: 9.116100 ms  DeleteObjects: 5.528600 ms)
+
+Asset Pipeline Refresh (id=0236723091e416a4590145c1d2577e87): Total: 0.111 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Glass.mat using Guid(c3a43acb612b5054bb8e38e5b4679929) (NativeFormatImporter) -> (artifact id: 'edd79699d07d5624a6e488eba072a1b8') in 0.0038457 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Ice.mat using Guid(f375b1fe7137539408e97362101edd19) (NativeFormatImporter) -> (artifact id: '841a57f33e47d9ac72194db679385fab') in 0.0035862 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Warm.mat using Guid(8645477f97fdb3346b4913ed4beb50c9) (NativeFormatImporter) -> (artifact id: 'ebf11237e5d3204486c40c69a570138c') in 0.0029785 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Cool.mat using Guid(b62a67c32f74a1044b7bf2a178c34189) (NativeFormatImporter) -> (artifact id: '7fab0d69a110935d7a9973d7f8927883') in 0.0030706 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Steel.mat using Guid(27d559a4165eb1842ac298523ec7cfa1) (NativeFormatImporter) -> (artifact id: 'b06a40713c015a2d10c501ebc086c50c') in 0.0027284 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Armor.mat using Guid(9aa683863906e4f4cb1028bfb83f3787) (NativeFormatImporter) -> (artifact id: '41c639d0a3a12aeea7276c86dea3a298') in 0.002421 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Concrete.mat using Guid(1b600891fddd3e6448829b0cc44aa6d5) (NativeFormatImporter) -> (artifact id: '6dffd856f02c78bc4f4ff59f9a13e23d') in 0.0032319 seconds
+Start importing Assets/Game/Content/Hardware/Arctic/Materials/Emit_Gold.mat using Guid(bf5b6984ed060a845b6e060a38ba8680) (NativeFormatImporter) -> (artifact id: 'ef7cbed29f9cadb8929bd0c8dff9d8ec') in 0.0033759 seconds
+Refreshing native plugins compatible for Editor in 1.88 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=dfc94fb832f98f041a7f4f10c0898de8): Total: 0.130 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortress.fbx using Guid(1ac4a273afa5a3e488de195655db356d) (FBXImporter) -> (artifact id: '4f5fcbca68acb91cd95f201212d75e48') in 0.2283425 seconds
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b107aae44faab7441a6bcc6a62ce4326): Total: 0.252 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortress.fbx using Guid(1ac4a273afa5a3e488de195655db356d) (FBXImporter) -> (artifact id: 'f1af9704fc2d0b3821e076bdd959132e') in 0.168819 seconds
+Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=56a9b4d1ec21a5348b15cc374902eb94): Total: 0.231 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortress.fbx using Guid(1ac4a273afa5a3e488de195655db356d) (FBXImporter) -> (artifact id: '4f5fcbca68acb91cd95f201212d75e48') in 0.1595743 seconds
+Refreshing native plugins compatible for Editor in 0.45 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8fd40964aae385c4487ca196a04ae18a): Total: 0.209 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD1.fbx using Guid(a4c3d576de24acc4db76c6007d2a9388) (FBXImporter)File 'IceboundFortress_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'df39bed2495d01a2d0d8f8820f070860') in 0.0994561 seconds
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=41592de67771f3343b6b419c141e4104): Total: 0.120 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD1.fbx using Guid(a4c3d576de24acc4db76c6007d2a9388) (FBXImporter)File 'IceboundFortress_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '287b6425d88d35e1f15b9be50da8571b') in 0.0743202 seconds
+Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1a773eb282715294999258714543eb51): Total: 0.128 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD1.fbx using Guid(a4c3d576de24acc4db76c6007d2a9388) (FBXImporter)File 'IceboundFortress_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'df39bed2495d01a2d0d8f8820f070860') in 0.0727201 seconds
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c72f04c9b67aa4a4fb962b99e1a8dd1d): Total: 0.126 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD2.fbx using Guid(fc3524c68eb194d4bbef934329d893e5) (FBXImporter)File 'IceboundFortress_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: '588b661f72e02e15e421ebe88a4ecb45') in 0.0723049 seconds
+Refreshing native plugins compatible for Editor in 0.63 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c29869deb2ccfa04db03a4a3463f68ee): Total: 0.099 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD2.fbx using Guid(fc3524c68eb194d4bbef934329d893e5) (FBXImporter)File 'IceboundFortress_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '28d5a612b556bf69b3e72e5dc9f26b5d') in 0.0453435 seconds
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6e409ba58d65b384f983807acf318982): Total: 0.139 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD2.fbx using Guid(fc3524c68eb194d4bbef934329d893e5) (FBXImporter)File 'IceboundFortress_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: '588b661f72e02e15e421ebe88a4ecb45') in 0.0419941 seconds
+Refreshing native plugins compatible for Editor in 0.50 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e78632aebe26d2c479561a9c0209ca9d): Total: 0.095 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=050d038966751944e9b794e1713831e9): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortressDebris.fbx using Guid(4ed373413530b3149b0f47e4d9a61916) (FBXImporter) -> (artifact id: '64c6024f45d5ee6141eee052acc75510') in 0.0270203 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4c4fd6228e4f184459ca3fd80d64f0cb): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortressDebris.fbx using Guid(4ed373413530b3149b0f47e4d9a61916) (FBXImporter) -> (artifact id: '7e2885aff346c1f4d0ae41c578ae3793') in 0.0256261 seconds
+Refreshing native plugins compatible for Editor in 0.36 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=cf4cb3a2e58ad1a43b784ea70ee8c99f): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortressDebris.fbx using Guid(4ed373413530b3149b0f47e4d9a61916) (FBXImporter) -> (artifact id: '64c6024f45d5ee6141eee052acc75510') in 0.0304839 seconds
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=abaf44eba9c5d154f98984cbe45646a7): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD1.fbx using Guid(280eb896bcd01dd458b9bfcbd2c2b292) (FBXImporter)File 'IceboundFortressDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: '9dab3edb2e8e2752feb9508b98721528') in 0.025172 seconds
+Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ef0b542e874f0874d9320804c0c7dae6): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD1.fbx using Guid(280eb896bcd01dd458b9bfcbd2c2b292) (FBXImporter)File 'IceboundFortressDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '759e87c35d461883799050e8a99ddee5') in 0.0238938 seconds
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3e5ab031e5c0aa34b821233d8a331127): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD1.fbx using Guid(280eb896bcd01dd458b9bfcbd2c2b292) (FBXImporter)File 'IceboundFortressDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: '9dab3edb2e8e2752feb9508b98721528') in 0.0284512 seconds
+Refreshing native plugins compatible for Editor in 0.43 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=05831684ff16fe945baa78d2f31a915b): Total: 0.090 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD2.fbx using Guid(df4e04e263878454a816d5aad3081b1b) (FBXImporter)File 'IceboundFortressDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: '0ad9ae74ed13655cfe7d3d6bf3f62e6e') in 0.0188657 seconds
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f9662cc69aff2514a95338c0b1bf92f3): Total: 0.037 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD2.fbx using Guid(df4e04e263878454a816d5aad3081b1b) (FBXImporter)File 'IceboundFortressDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '2213b9ee23dca923a432639cbcc3b826') in 0.0203363 seconds
+Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9c9c3493dfa49214794a79486eb02d40): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD2.fbx using Guid(df4e04e263878454a816d5aad3081b1b) (FBXImporter)File 'IceboundFortressDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: '0ad9ae74ed13655cfe7d3d6bf3f62e6e') in 0.0187653 seconds
+Refreshing native plugins compatible for Editor in 0.37 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3effb9d114da17d49a42c449d1c45138): Total: 0.060 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=32ecd77490ee3f9479cd8107796fe86c): Total: 0.012 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d63b02eb11a5a2f46bdb6304ee82a72e): Total: 0.007 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset using Guid(8469e46f0ae2097498bb35ee8b3afb2f) (NativeFormatImporter) -> (artifact id: 'a9e9be56d1b4f12897ee71f029085962') in 0.0021368 seconds
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5a9ca5802f0d04a4b92370c5ddeb7298): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Concrete.mat using Guid(a2c77f342c1526a4e841d80312e5bb26) (NativeFormatImporter) -> (artifact id: '278eb03ba1f65c95e18b2158fcb8bd40') in 0.0022237 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Emit_CyanWhite.mat using Guid(a2695598ee0c8504887d51100db4bbe7) (NativeFormatImporter) -> (artifact id: '8f027a7a7a878278a09e36f1b5b4bb2d') in 0.0013691 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Basalt.mat using Guid(d5461f9c7085c7a47a739af7e3a6ad88) (NativeFormatImporter) -> (artifact id: 'e61786ee0be6536b0147b940818b786e') in 0.0012521 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Emit_Ember.mat using Guid(6685483dc0009de41ab015f075be2cc9) (NativeFormatImporter) -> (artifact id: '48dcaa972605611a3311b0248183f09b') in 0.001167 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Armor.mat using Guid(991d1ccef4fb5c84a9dda63ca07d0a7b) (NativeFormatImporter) -> (artifact id: '28b87ac1d2403cb7949619de93b7dd1d') in 0.0018709 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Copper.mat using Guid(3b32daba158a81341bd9988eb9a4b68c) (NativeFormatImporter) -> (artifact id: 'b3448cb2838515e6e5cd18bc99e56703') in 0.0016878 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Glass.mat using Guid(9c9378ca67e21b94e89b4feb55135559) (NativeFormatImporter) -> (artifact id: 'cdcd53bcdf7f5c68532c5fafe3697882') in 0.0013823 seconds
+Start importing Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Steel.mat using Guid(3f02dac12a8bff340823613a592b80d6) (NativeFormatImporter) -> (artifact id: '383ad4e99a3ed4868b5b4633d01bcfa4') in 0.0012544 seconds
+Refreshing native plugins compatible for Editor in 0.26 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fc4dcfd64f195fb47a5ee947221f29be): Total: 0.051 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStronghold.fbx using Guid(6960f4f8a082bec448ef224b8247ab28) (FBXImporter) -> (artifact id: 'fae30516de6789b785bc28d99d3829fe') in 0.0817227 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=51d7fbc5db0f73744b671a70e9fc4db5): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStronghold.fbx using Guid(6960f4f8a082bec448ef224b8247ab28) (FBXImporter) -> (artifact id: '33e298c9013883cbc3c59a921eaeced4') in 0.0878602 seconds
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d96152128093adf4d9d2a188fcccc9ed): Total: 0.133 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStronghold.fbx using Guid(6960f4f8a082bec448ef224b8247ab28) (FBXImporter) -> (artifact id: 'fae30516de6789b785bc28d99d3829fe') in 0.0774488 seconds
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=63c2a464be823504fad643f6d00dfa6a): Total: 0.118 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD1.fbx using Guid(0651b8c1c748b4846891a1918591daf5) (FBXImporter)File 'MagmaStronghold_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'e01e4a80fad7a56b406331920bb46fbd') in 0.0596696 seconds
+Refreshing native plugins compatible for Editor in 0.24 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0b748d3725b20b448a23212d63af875c): Total: 0.073 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD1.fbx using Guid(0651b8c1c748b4846891a1918591daf5) (FBXImporter)File 'MagmaStronghold_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '752cbf6b31626f4c698e7007943f3b60') in 0.0607407 seconds
+Refreshing native plugins compatible for Editor in 0.32 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4ed16a49d458b3c4f86b139d5fa94c8a): Total: 0.104 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD1.fbx using Guid(0651b8c1c748b4846891a1918591daf5) (FBXImporter)File 'MagmaStronghold_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'e01e4a80fad7a56b406331920bb46fbd') in 0.0624214 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=12b223c2011a36143b679ded898fe620): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD2.fbx using Guid(44e818b2a8c10514eb96539731af66fd) (FBXImporter)File 'MagmaStronghold_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: '84e574d07ddb5a670475bfb0cebb657f') in 0.0309541 seconds
+Refreshing native plugins compatible for Editor in 0.31 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=385ca0a399f679c49a66e17bcc7fffc1): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD2.fbx using Guid(44e818b2a8c10514eb96539731af66fd) (FBXImporter)File 'MagmaStronghold_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '16fa4a7f2abe34991b5a2ccf6340ad06') in 0.0322123 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=adf251340fe7dea428373c656a4834a5): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD2.fbx using Guid(44e818b2a8c10514eb96539731af66fd) (FBXImporter)File 'MagmaStronghold_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: '84e574d07ddb5a670475bfb0cebb657f') in 0.0300675 seconds
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ed7ea098b6b17c040bf386ba61c44f7a): Total: 0.070 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=5b7045ac3744b1449b4f8d705e669166): Total: 0.011 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStrongholdDebris.fbx using Guid(172f5c2cfd7b3d1409596960da662025) (FBXImporter) -> (artifact id: 'b44d0555e7c8be5a669a6c55b0cf695b') in 0.0204269 seconds
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=65c5d9fccfd9d3b45a95385395b2808b): Total: 0.036 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStrongholdDebris.fbx using Guid(172f5c2cfd7b3d1409596960da662025) (FBXImporter) -> (artifact id: '2dc6c627017c79c481a2ae91bbf12986') in 0.0218953 seconds
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5eb674859d3cac543b075797a72801ae): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/Targets/MagmaStrongholdDebris.fbx using Guid(172f5c2cfd7b3d1409596960da662025) (FBXImporter) -> (artifact id: 'b44d0555e7c8be5a669a6c55b0cf695b') in 0.0216682 seconds
+Refreshing native plugins compatible for Editor in 0.29 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2348445913fc8ff4bb8f39f5519f9e78): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD1.fbx using Guid(3c2bbb6b77cf8b64c8cfedadeb644107) (FBXImporter)File 'MagmaStrongholdDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'a8b8a53f93e718aced5924606462027e') in 0.0197554 seconds
+Refreshing native plugins compatible for Editor in 0.30 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=69e31bee2fa28d84693536c9e8a4b3d7): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD1.fbx using Guid(3c2bbb6b77cf8b64c8cfedadeb644107) (FBXImporter)File 'MagmaStrongholdDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '38fcda91d82644b085e6651ce9c90c90') in 0.0200987 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=67fa819810b717b47bbd728b3e0eea2b): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD1.fbx using Guid(3c2bbb6b77cf8b64c8cfedadeb644107) (FBXImporter)File 'MagmaStrongholdDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'a8b8a53f93e718aced5924606462027e') in 0.018999 seconds
+Refreshing native plugins compatible for Editor in 0.32 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=71fb05bacc427ea488ba2f4abfc57fe8): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD2.fbx using Guid(d2b999414a0a4ce4681f9a7c53eed59e) (FBXImporter)File 'MagmaStrongholdDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: '7d33919fee4d373855456479145bc449') in 0.0199457 seconds
+Refreshing native plugins compatible for Editor in 0.26 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=64f07d0ce84567e4abf2451274cda76c): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD2.fbx using Guid(d2b999414a0a4ce4681f9a7c53eed59e) (FBXImporter)File 'MagmaStrongholdDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '3e88d7fa2c258218c68ca0216139d25e') in 0.0194601 seconds
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3595db054ab567740b6052c7336716d6): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD2.fbx using Guid(d2b999414a0a4ce4681f9a7c53eed59e) (FBXImporter)File 'MagmaStrongholdDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: '7d33919fee4d373855456479145bc449') in 0.0183044 seconds
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=58d50b049b0bbd14ca17f1e53f2cd25d): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f65974f7a1dab944aa681aff2b0cb48a): Total: 0.012 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=dfae795919bbe9846b20dbb834ccdfeb): Total: 0.007 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset using Guid(0dcbd7d3ce411b64cb204bc454c521d3) (NativeFormatImporter) -> (artifact id: 'f29774222f1dd8072a345f789af05d16') in 0.0018307 seconds
+Refreshing native plugins compatible for Editor in 0.29 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0c0d6186631efc54d96633a196d649e6): Total: 0.016 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Glass.mat using Guid(9023e62eb87135d4d828c688c5d44d81) (NativeFormatImporter) -> (artifact id: '9f873bc09a04d02fb8b29d5f7539283c') in 0.0017339 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DeckSteel.mat using Guid(d24114dce5927c74caa221370f78137a) (NativeFormatImporter) -> (artifact id: 'fa9faf97ff0546f2a35e4dcff198a831') in 0.0012505 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DarkSteel.mat using Guid(f3a86fc484cde314fa4352bc65c59f1c) (NativeFormatImporter) -> (artifact id: '378995ec8cafcb153f965a403db0d13d') in 0.0013186 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Emit_Gold.mat using Guid(e602eeb804ff45844853f5472953e089) (NativeFormatImporter) -> (artifact id: '39f28be0bdab737933a5849d52d3d7d5') in 0.0011609 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Warm.mat using Guid(17fa9fc4202687e4b98082d18ae16530) (NativeFormatImporter) -> (artifact id: '49d2dd3b109351900cecff15593ce1d2') in 0.0011586 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Cool.mat using Guid(1d965656df4ecee47b6d00a6aa970b15) (NativeFormatImporter) -> (artifact id: 'b35c7fde1404d52db2fb09a317177dc9') in 0.0017506 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Armor.mat using Guid(be11321561e71b14cbcc454dd440d2e4) (NativeFormatImporter) -> (artifact id: '4781a7e71a96b446e54ac39002593a48') in 0.0015847 seconds
+Start importing Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Concrete.mat using Guid(1f58a77bfba771e4d9e21192e6a87194) (NativeFormatImporter) -> (artifact id: '25536a64cf9d04a642548e8778c640fa') in 0.0014307 seconds
+Refreshing native plugins compatible for Editor in 0.42 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e99202c92e7a95a42b9a863b461416be): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadel.fbx using Guid(a1d81e846a4f14c4b8c36a398787605c) (FBXImporter) -> (artifact id: 'ac726727b342f36b0b61379330c078ce') in 0.0979143 seconds
+Refreshing native plugins compatible for Editor in 0.27 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=50dd771d153244e4397a0de204abdcc9): Total: 0.113 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadel.fbx using Guid(a1d81e846a4f14c4b8c36a398787605c) (FBXImporter) -> (artifact id: '1ff89ba7285f92ac7c02ad85f2957f39') in 0.1065085 seconds
+Refreshing native plugins compatible for Editor in 0.30 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d32d47b492657e74484926ed9190e0b2): Total: 0.150 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadel.fbx using Guid(a1d81e846a4f14c4b8c36a398787605c) (FBXImporter) -> (artifact id: 'ac726727b342f36b0b61379330c078ce') in 0.098269 seconds
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=772a1d8883e32ae42b9e8dc255f3357a): Total: 0.139 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD1.fbx using Guid(a419411779ae40549a990bbd62129e94) (FBXImporter)File 'OffshoreCommandCitadel_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'eec7cb596c94505817fddbbc8b36a515') in 0.0795127 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bc1d22b1287d6d841a6c4737fd5ac6d5): Total: 0.097 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD1.fbx using Guid(a419411779ae40549a990bbd62129e94) (FBXImporter)File 'OffshoreCommandCitadel_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '90aa343c2097173f99482113cad18d88') in 0.0755144 seconds
+Refreshing native plugins compatible for Editor in 0.32 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4657be19b3bdced46b6220aa01ef8d19): Total: 0.121 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD1.fbx using Guid(a419411779ae40549a990bbd62129e94) (FBXImporter)File 'OffshoreCommandCitadel_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'eec7cb596c94505817fddbbc8b36a515') in 0.0835763 seconds
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b95b27a8a8fb3254ab266dbe82ce1597): Total: 0.126 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD2.fbx using Guid(2ba7f5aed87dc9e45aefa3d9208c2b50) (FBXImporter)File 'OffshoreCommandCitadel_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'd75c9aef6793f669b3a4ab131ea02ee6') in 0.0322117 seconds
+Refreshing native plugins compatible for Editor in 0.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=aee490a6e8976a74fb58900d64fcceb8): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD2.fbx using Guid(2ba7f5aed87dc9e45aefa3d9208c2b50) (FBXImporter)File 'OffshoreCommandCitadel_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: 'c9962cbf1cebff805204b854e5e2fd6e') in 0.0325018 seconds
+Refreshing native plugins compatible for Editor in 0.41 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0f76fbb90069e4245803a27d05dba5c2): Total: 0.079 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD2.fbx using Guid(2ba7f5aed87dc9e45aefa3d9208c2b50) (FBXImporter)File 'OffshoreCommandCitadel_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:299)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'd75c9aef6793f669b3a4ab131ea02ee6') in 0.0359357 seconds
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a33e32ab8a296ed409aec8504bedd3c1): Total: 0.081 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=c5bf7677471dd5a4cbd6e70c4feb5834): Total: 0.014 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadelDebris.fbx using Guid(8f45a19c6af47ea419235ddc7d8cbdaf) (FBXImporter) -> (artifact id: 'c3628fc7a6ea32d1f2d4cf06200ab283') in 0.02327 seconds
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a6e6e3f51e26a3f47a7bea20f2a4e66a): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadelDebris.fbx using Guid(8f45a19c6af47ea419235ddc7d8cbdaf) (FBXImporter) -> (artifact id: 'aa0e54437e654ed6bf533f7e39a35c47') in 0.0219209 seconds
+Refreshing native plugins compatible for Editor in 0.35 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=55c9bb48957573446a69f83a0f71983f): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadelDebris.fbx using Guid(8f45a19c6af47ea419235ddc7d8cbdaf) (FBXImporter) -> (artifact id: 'c3628fc7a6ea32d1f2d4cf06200ab283') in 0.0199845 seconds
+Refreshing native plugins compatible for Editor in 0.44 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b4a28aaede5a39a48a6d2446dfa26cd4): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD1.fbx using Guid(2098ebc8b722d8849aeeecb861f10f55) (FBXImporter)File 'OffshoreCommandCitadelDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'fa32d7c4f0889959480821db01abf140') in 0.0199982 seconds
+Refreshing native plugins compatible for Editor in 0.27 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=96fded93aebc8a54c82e88e31aae77dd): Total: 0.037 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD1.fbx using Guid(2098ebc8b722d8849aeeecb861f10f55) (FBXImporter)File 'OffshoreCommandCitadelDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: '80ac24466e4498281402fc940c6fb3e7') in 0.0205713 seconds
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=639158d2d1c1458428ee24e2650aaca9): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD1.fbx using Guid(2098ebc8b722d8849aeeecb861f10f55) (FBXImporter)File 'OffshoreCommandCitadelDebris_LOD1' has inconsistent LOD naming (_LOD1 found but no _LOD0).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'fa32d7c4f0889959480821db01abf140') in 0.0187977 seconds
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=613bd4b72f97f7943a6721c971a0d3a7): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD2.fbx using Guid(6ccd74f1ca4e35d4caa1776dda817188) (FBXImporter)File 'OffshoreCommandCitadelDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:156)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 156]
+
+ -> (artifact id: 'ce1fe2bf2d4bffaf77c6685ec66d27b1') in 0.0187636 seconds
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=73cc7c1720a4a8d4fb626371380e929b): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD2.fbx using Guid(6ccd74f1ca4e35d4caa1776dda817188) (FBXImporter)File 'OffshoreCommandCitadelDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:ImportModel (string) (at Assets/Game/Editor/HardwareBuilder.cs:166)
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:163)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.cs line 166]
+
+ -> (artifact id: 'd16d0373b3f9a47bd4a3bf5b40869944') in 0.0183545 seconds
+Refreshing native plugins compatible for Editor in 0.34 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=98237019dfafad3409b34b0de2f20b84): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD2.fbx using Guid(6ccd74f1ca4e35d4caa1776dda817188) (FBXImporter)File 'OffshoreCommandCitadelDebris_LOD2' has inconsistent LOD naming (_LOD2 found but no _LOD1).
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+RocketGame.Editor.HardwareBuilder:CreateStageTargetPrefab (RocketGame.Editor.HardwareBuilder/StageContext,string,string,string,System.Collections.Generic.List`1<RocketGame.Editor.HardwareBuilder/Phase2ModelStats>) (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:169)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:300)
+
+[Assets/Game/Editor/HardwareBuilder.Phase2.cs line 169]
+
+ -> (artifact id: 'ce1fe2bf2d4bffaf77c6685ec66d27b1') in 0.0209569 seconds
+Refreshing native plugins compatible for Editor in 0.31 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=05179fc7dbf27624888774fb00fe829b): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f9580b5d4016d6d49a3bfea3103e733d): Total: 0.012 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=33923b9596657264e8718db6c9d84758): Total: 0.007 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset using Guid(7255d15e0af2e7a4ea527596e3cc5f44) (NativeFormatImporter) -> (artifact id: '21441ba41f2369c5f926d5e174033378') in 0.0017335 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b2316512843843541bedbad030ce4909): Total: 0.016 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+HardwareBuilder: Phase 2 targets build completed. Log: docs/real-hardware/phase2/unity-build-log.txt
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RocketGame.Editor.HardwareBuilder:BuildPhase2Targets () (at Assets/Game/Editor/HardwareBuilder.Phase2.cs:326)
+
+(Filename: Assets/Game/Editor/HardwareBuilder.Phase2.cs Line: 326)
+
+Batchmode quit successfully invoked - shutting down!
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com

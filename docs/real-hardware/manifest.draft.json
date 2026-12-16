@@ -1,10 +1,10 @@
 {
   "schemaVersion": "0.1-draft",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "owner": "Rocket Arcade human owner",
   "lead": "Lead Engineer & Technical Art Director",
   "supervisor": "gpt-6.3-astra (Codex, high reasoning)",
-  "status": "phase1-vehicles-exhaust-gate1-technical-approved-pending-human-signoff",
+  "status": "phase2-targets-beacons-awaiting-gate2",
   "definitionOfReal": "Manifest-approved authored hardware; zero unapproved primitive/low-detail stand-ins at final acceptance; original or license-cleared; readable at real portrait gameplay distance.",
   "exemptionPolicy": {
     "categories": [
@@ -1299,7 +1299,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase2",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1308,6 +1308,71 @@
         "height": 42,
         "length": 51,
         "basis": "exact current target hitbox envelope"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab",
+          "prefabGuid": "df632c9409daae9429fcbbfff99640d0",
+          "meshSubassets": [
+            {
+              "fileID": 4597074044502834007,
+              "fbxGuid": "a4c3d576de24acc4db76c6007d2a9388"
+            },
+            {
+              "fileID": 6077054656775260910,
+              "fbxGuid": "1ac4a273afa5a3e488de195655db356d"
+            },
+            {
+              "fileID": 6246759885726053582,
+              "fbxGuid": "fc3524c68eb194d4bbef934329d893e5"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortressDebris.prefab",
+          "prefabGuid": "00a913e06ae5cb54fac39b443d97754c",
+          "meshSubassets": [
+            {
+              "fileID": -1042428107744908463,
+              "fbxGuid": "280eb896bcd01dd458b9bfcbd2c2b292"
+            },
+            {
+              "fileID": -3562152855644120588,
+              "fbxGuid": "4ed373413530b3149b0f47e4d9a61916"
+            },
+            {
+              "fileID": 6468779010156204471,
+              "fbxGuid": "df4e04e263878454a816d5aad3081b1b"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "beacon": {
+        "material": "Emit_Gold",
+        "color": "gold",
+        "integratedInto": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab"
       }
     },
     {
@@ -1862,7 +1927,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase2",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1871,6 +1936,71 @@
         "height": 42,
         "length": 51,
         "basis": "exact current target hitbox envelope"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab",
+          "prefabGuid": "b5f7ef823c88da445bb9c0df09173a92",
+          "meshSubassets": [
+            {
+              "fileID": -6306975265107440000,
+              "fbxGuid": "44e818b2a8c10514eb96539731af66fd"
+            },
+            {
+              "fileID": -7867787479850321338,
+              "fbxGuid": "6960f4f8a082bec448ef224b8247ab28"
+            },
+            {
+              "fileID": 7326747642626036087,
+              "fbxGuid": "0651b8c1c748b4846891a1918591daf5"
+            }
+          ],
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStrongholdDebris.prefab",
+          "prefabGuid": "5a980b2f41e4efb439da640dcd5adec7",
+          "meshSubassets": [
+            {
+              "fileID": -5584017694677186678,
+              "fbxGuid": "3c2bbb6b77cf8b64c8cfedadeb644107"
+            },
+            {
+              "fileID": -7396308320026798029,
+              "fbxGuid": "172f5c2cfd7b3d1409596960da662025"
+            },
+            {
+              "fileID": -8667647886831514632,
+              "fbxGuid": "d2b999414a0a4ce4681f9a7c53eed59e"
+            }
+          ],
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "beacon": {
+        "material": "Emit_CyanWhite",
+        "color": "cyan-white",
+        "integratedInto": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab"
       }
     },
     {
@@ -2425,7 +2555,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase2",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -2434,6 +2564,71 @@
         "height": 42,
         "length": 51,
         "basis": "exact current target hitbox envelope"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab",
+          "prefabGuid": "9d55b7219a8ba8b4a8c0f01c9b9966e4",
+          "meshSubassets": [
+            {
+              "fileID": -1698217312350823941,
+              "fbxGuid": "2ba7f5aed87dc9e45aefa3d9208c2b50"
+            },
+            {
+              "fileID": 8324844319637170691,
+              "fbxGuid": "a1d81e846a4f14c4b8c36a398787605c"
+            },
+            {
+              "fileID": 862984550415207996,
+              "fbxGuid": "a419411779ae40549a990bbd62129e94"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadelDebris.prefab",
+          "prefabGuid": "15e767297bea2a7489f7b235359820b8",
+          "meshSubassets": [
+            {
+              "fileID": -3467389247593775499,
+              "fbxGuid": "6ccd74f1ca4e35d4caa1776dda817188"
+            },
+            {
+              "fileID": -872043158445682813,
+              "fbxGuid": "8f45a19c6af47ea419235ddc7d8cbdaf"
+            },
+            {
+              "fileID": 156006476669364376,
+              "fbxGuid": "2098ebc8b722d8849aeeecb861f10f55"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "beacon": {
+        "material": "Emit_Gold",
+        "color": "gold",
+        "integratedInto": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab"
       }
     },
     {
@@ -3985,20 +4180,20 @@
       "current_metrics": {
         "geometry": "flat primitives / procedural boxes"
       },
-      "target": "Gold beacon on Icebound Fortress; clear final approach.",
+      "target": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab",
       "budget": {
-        "lods": 2,
-        "lod0_tris": 8000,
-        "lod1_tris": 1500,
-        "lod2_tris": 0,
-        "materials_max": 3,
-        "primary_texture_px": 1024,
-        "shadow_lod_max": 0
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
       },
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase2",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -4007,7 +4202,42 @@
         "length": 7,
         "height": 48,
         "basis": "mast/beacon assembly within target envelope"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab",
+          "prefabGuid": "df632c9409daae9429fcbbfff99640d0",
+          "meshSubassets": [
+            {
+              "fileID": 4597074044502834007,
+              "fbxGuid": "a4c3d576de24acc4db76c6007d2a9388"
+            },
+            {
+              "fileID": 6077054656775260910,
+              "fbxGuid": "1ac4a273afa5a3e488de195655db356d"
+            },
+            {
+              "fileID": 6246759885726053582,
+              "fbxGuid": "fc3524c68eb194d4bbef934329d893e5"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "sharedPrefabWith": "target.arctic_harbor.icebound_fortress",
+      "beaconMaterial": "Emit_Gold",
+      "beaconColor": "gold",
+      "budgetAmendment": "phase2:pickup.target_beacon.arctic_harbor"
     },
     {
       "id": "pickup.target_beacon.volcanic_canyon",
@@ -4019,20 +4249,20 @@
       "current_metrics": {
         "geometry": "flat primitives / procedural boxes"
       },
-      "target": "Cyan-white beacon on Magma Stronghold; preserve stage-specific contrast.",
+      "target": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab",
       "budget": {
-        "lods": 2,
-        "lod0_tris": 8000,
-        "lod1_tris": 1500,
-        "lod2_tris": 0,
-        "materials_max": 3,
-        "primary_texture_px": 1024,
-        "shadow_lod_max": 0
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
       },
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase2",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -4041,7 +4271,42 @@
         "length": 7,
         "height": 48,
         "basis": "mast/beacon assembly within target envelope"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Targets/MagmaStronghold.prefab",
+          "prefabGuid": "b5f7ef823c88da445bb9c0df09173a92",
+          "meshSubassets": [
+            {
+              "fileID": -6306975265107440000,
+              "fbxGuid": "44e818b2a8c10514eb96539731af66fd"
+            },
+            {
+              "fileID": -7867787479850321338,
+              "fbxGuid": "6960f4f8a082bec448ef224b8247ab28"
+            },
+            {
+              "fileID": 7326747642626036087,
+              "fbxGuid": "0651b8c1c748b4846891a1918591daf5"
+            }
+          ],
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Glass",
+            "Volcanic_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "sharedPrefabWith": "target.volcanic_canyon.magma_stronghold",
+      "beaconMaterial": "Emit_CyanWhite",
+      "beaconColor": "cyan-white",
+      "budgetAmendment": "phase2:pickup.target_beacon.volcanic_canyon"
     },
     {
       "id": "pickup.target_beacon.megapolis_atoll",
@@ -4053,20 +4318,20 @@
       "current_metrics": {
         "geometry": "flat primitives / procedural boxes"
       },
-      "target": "Gold beacon on citadel; readable against dusk skyline.",
+      "target": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab",
       "budget": {
-        "lods": 2,
-        "lod0_tris": 8000,
-        "lod1_tris": 1500,
-        "lod2_tris": 0,
-        "materials_max": 3,
-        "primary_texture_px": 1024,
-        "shadow_lod_max": 0
+        "lods": 3,
+        "lod0_tris": 90000,
+        "lod1_tris": 30000,
+        "lod2_tris": 8000,
+        "materials_max": 8,
+        "primary_texture_px": 2048,
+        "shadow_lod_max": 1
       },
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase2",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -4075,7 +4340,42 @@
         "length": 7,
         "height": 48,
         "basis": "mast/beacon assembly within target envelope"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab",
+          "prefabGuid": "9d55b7219a8ba8b4a8c0f01c9b9966e4",
+          "meshSubassets": [
+            {
+              "fileID": -1698217312350823941,
+              "fbxGuid": "2ba7f5aed87dc9e45aefa3d9208c2b50"
+            },
+            {
+              "fileID": 8324844319637170691,
+              "fbxGuid": "a1d81e846a4f14c4b8c36a398787605c"
+            },
+            {
+              "fileID": 862984550415207996,
+              "fbxGuid": "a419411779ae40549a990bbd62129e94"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3
+        }
+      ],
+      "sharedPrefabWith": "target.megapolis_atoll.offshore_command_citadel",
+      "beaconMaterial": "Emit_Gold",
+      "beaconColor": "gold",
+      "budgetAmendment": "phase2:pickup.target_beacon.megapolis_atoll"
     },
     {
       "id": "fx.exhaust.desert_outpost",
@@ -5055,8 +5355,39 @@
         "from": "pickup profile (3 mats / 8000 tris)",
         "to": "target_capital profile",
         "reason": "Beacon is implemented inside CoastalCommandShip.prefab and shares its 7 slots / 8,014-8,278 tris."
+      },
+      {
+        "id": "phase2:pickup.target_beacon.arctic_harbor",
+        "phase": "2",
+        "date": "2026-12-16",
+        "entries": "pickup.target_beacon.arctic_harbor",
+        "field": "budget",
+        "from": "pickup profile (lods 2 / lod0 8000 tris / lod1 1500 tris / materials_max 3)",
+        "to": "target_capital profile (lods 3 / lod0 90000 / lod1 30000 / lod2 8000 tris / materials_max 8 / primary_texture_px 2048)",
+        "reason": "Arctic command beacon (Emit_Gold, gold) is an integrated mast/lamp/housing assembly inside IceboundFortress.prefab sharing its 3 LODs and 8 material slots, exactly like Desert's pickup.target_beacon.desert_outpost inside CoastalCommandShip.prefab. Triangle/material budgets were not increased for the beacon; only the profile binding is reconciled."
+      },
+      {
+        "id": "phase2:pickup.target_beacon.volcanic_canyon",
+        "phase": "2",
+        "date": "2026-12-16",
+        "entries": "pickup.target_beacon.volcanic_canyon",
+        "field": "budget",
+        "from": "pickup profile (lods 2 / lod0 8000 tris / lod1 1500 tris / materials_max 3)",
+        "to": "target_capital profile (lods 3 / lod0 90000 / lod1 30000 / lod2 8000 tris / materials_max 8 / primary_texture_px 2048)",
+        "reason": "Volcanic command beacon (Emit_CyanWhite, cyan-white) is an integrated mast/lamp/housing assembly inside MagmaStronghold.prefab sharing its 3 LODs and 8 material slots, exactly like Desert's pickup.target_beacon.desert_outpost inside CoastalCommandShip.prefab. Triangle/material budgets were not increased for the beacon; only the profile binding is reconciled."
+      },
+      {
+        "id": "phase2:pickup.target_beacon.megapolis_atoll",
+        "phase": "2",
+        "date": "2026-12-16",
+        "entries": "pickup.target_beacon.megapolis_atoll",
+        "field": "budget",
+        "from": "pickup profile (lods 2 / lod0 8000 tris / lod1 1500 tris / materials_max 3)",
+        "to": "target_capital profile (lods 3 / lod0 90000 / lod1 30000 / lod2 8000 tris / materials_max 8 / primary_texture_px 2048)",
+        "reason": "Megapolis command beacon (Emit_Gold, gold) is an integrated mast/lamp/housing assembly inside OffshoreCommandCitadel.prefab sharing its 3 LODs and 8 material slots, exactly like Desert's pickup.target_beacon.desert_outpost inside CoastalCommandShip.prefab. Triangle/material budgets were not increased for the beacon; only the profile binding is reconciled."
       }
-    ]
+    ],
+    "phase2Note": "Phase 2 target beacons are integrated into their target prefabs and inherit the target_capital profile (same reconciliation as Desert's pickup.target_beacon.desert_outpost); recorded per entry below."
   },
   "phase1_scope": {
     "required": 27,
@@ -5099,10 +5430,58 @@
   },
   "scopeSummary": {
     "total": 94,
-    "implemented_total": 57,
+    "implemented_total": 63,
     "phase0_5_implemented": 30,
     "phase1_implemented": 27,
-    "legacy_remaining": 37,
-    "note": "Phase 0.5 (Desert Outpost, 30 entries) + Phase 1 (Arctic/Volcanic/Megapolis vehicles + stage exhaust, 27 entries) implemented; remaining 37 entries are legacy_placeholder for Phases 2-4."
+    "phase2_implemented": 6,
+    "legacy_remaining": 31,
+    "note": "Phase 0.5 (Desert Outpost, 30 entries) + Phase 1 (Arctic/Volcanic/Megapolis vehicles + stage exhaust, 27 entries) + Phase 2 (Arctic/Volcanic/Megapolis targets, integrated beacons and authored debris, 6 entries) implemented; remaining 31 entries are legacy_placeholder for Phase 3 (27) and Phase 4 (4)."
+  },
+  "phase2_scope": {
+    "required": 6,
+    "implemented_hardware": 6,
+    "implemented_total": 6,
+    "pending": [],
+    "stages": {
+      "arctic_harbor": {
+        "required": 2,
+        "implemented": 2,
+        "target": "target.arctic_harbor.icebound_fortress",
+        "beacon": "pickup.target_beacon.arctic_harbor",
+        "beaconColor": "gold",
+        "beaconMaterial": "Emit_Gold",
+        "provenance": "docs/real-hardware/phase2/provenance-arctic.json"
+      },
+      "volcanic_canyon": {
+        "required": 2,
+        "implemented": 2,
+        "target": "target.volcanic_canyon.magma_stronghold",
+        "beacon": "pickup.target_beacon.volcanic_canyon",
+        "beaconColor": "cyan-white",
+        "beaconMaterial": "Emit_CyanWhite",
+        "provenance": "docs/real-hardware/phase2/provenance-volcanic.json"
+      },
+      "megapolis_atoll": {
+        "required": 2,
+        "implemented": 2,
+        "target": "target.megapolis_atoll.offshore_command_citadel",
+        "beacon": "pickup.target_beacon.megapolis_atoll",
+        "beaconColor": "gold",
+        "beaconMaterial": "Emit_Gold",
+        "provenance": "docs/real-hardware/phase2/provenance-megapolis.json"
+      }
+    },
+    "provenance": [
+      "docs/real-hardware/phase2/provenance-arctic.json",
+      "docs/real-hardware/phase2/provenance-volcanic.json",
+      "docs/real-hardware/phase2/provenance-megapolis.json"
+    ],
+    "unityMeshStats": "docs/real-hardware/phase2/unity-mesh-stats.json",
+    "budgetAmendments": [
+      "phase2:pickup.target_beacon.arctic_harbor",
+      "phase2:pickup.target_beacon.volcanic_canyon",
+      "phase2:pickup.target_beacon.megapolis_atoll"
+    ],
+    "note": "Phase 2 covers the 3 remaining capital targets (Arctic Icebound Fortress, Volcanic Magma Stronghold, Megapolis Offshore Command Citadel) with authored debris and the 3 integrated target beacon assemblies (Arctic gold, Volcanic cyan-white, Megapolis gold)."
   }
 }

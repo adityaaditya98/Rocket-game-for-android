@@ -1,0 +1,8 @@
+Phase 2 real-device Unity logcat exception check (Redmi Note 8 Pro cmkr6px47pugmzlv, final round-2 APK 174,983,304 bytes, SHA-256 3D87BCC8...)
+Each file below was captured with: adb logcat -d -s Unity:V after the named device run on the round-2 APK.
+
+logcat_unity_arctic_auto.txt lines=29 exceptions_or_nullrefs=0
+logcat_unity_arctic_low.txt lines=29 exceptions_or_nullrefs=0
+logcat_unity_volcanic.txt lines=34 exceptions_or_nullrefs=0
+logcat_unity_volcanic_perf.txt lines=29 exceptions_or_nullrefs=0
+logcat_unity_megapolis.txt lines=34 exceptions_or_nullrefs=0
