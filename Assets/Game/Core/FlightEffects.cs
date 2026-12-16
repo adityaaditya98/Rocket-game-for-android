@@ -8,6 +8,7 @@ namespace RocketGame
     public sealed class FlightEffects : IDisposable
     {
         private readonly Material softMat, exhaustMat, launchDustMat, fireMat, smokeMat, splashMat, sparkMat, ringMat;
+        private readonly Material arcticExhaustMat, launchVaporMat, volcanicExhaustMat, ionExhaustMat;
         private readonly Texture2D fallbackPuff;
         private readonly bool ownsFallback;
         private readonly ParticleSystem[] fire = new ParticleSystem[3];
@@ -43,13 +44,18 @@ namespace RocketGame
             splashMat = MakeMaterial(particleShader, "Vfx/WaterSplash", 3005);
             sparkMat = MakeMaterial(particleShader, "Vfx/Spark", 3006);
             ringMat = MakeMaterial(particleShader, "Vfx/ShockwaveRing", 3007);
+            // Phase 1 stage-authored exhaust / launch vapor sheets (original procedural textures in Resources/Vfx).
+            arcticExhaustMat = MakeMaterial(particleShader, "Vfx/ArcticExhaust", 3008);
+            launchVaporMat = MakeMaterial(particleShader, "Vfx/ArcticLaunchVapor", 3009);
+            volcanicExhaustMat = MakeMaterial(particleShader, "Vfx/VolcanicExhaust", 3010);
+            ionExhaustMat = MakeMaterial(particleShader, "Vfx/MegapolisIonExhaust", 3011);
 
             dust = Create(parent, "Desert liftoff dust", false, 34, launchDustMat, new Color(.88f, .67f, .46f, .58f),
                 1.0f, 2.9f, .40f, 1.25f, 1.4f, 4.4f, ParticleSystemShapeType.Sphere, 1.1f, 18f, .10f, 1.55f);
             sandSpray = Create(parent, "Desert sand spray", false, 28, launchDustMat, new Color(.93f, .76f, .52f, .46f),
                 1.5f, 3.8f, .75f, 1.75f, 3.2f, 8.5f, ParticleSystemShapeType.Cone, .55f, 26f, .42f, 1.35f);
-            vapor = Create(parent, "Arctic launch vapor", false, 14, softMat, new Color(.80f, .94f, 1f, .58f),
-                .85f, 2.1f, .38f, 1.2f, 1.8f, 4.3f, ParticleSystemShapeType.Sphere, 1.4f, 15f, 0f, 1.25f);
+            vapor = Create(parent, "Arctic launch vapor", false, 48, launchVaporMat, new Color(.86f, .97f, 1f, .82f),
+                1.4f, 3.2f, 1.0f, 2.6f, 1.4f, 3.6f, ParticleSystemShapeType.Sphere, 1.9f, 15f, 0f, 1.25f);
             embers = Create(parent, "Volcanic ignition embers", false, 18, sparkMat, new Color(1f, .46f, .12f),
                 .22f, .55f, .32f, .85f, 2.8f, 5.5f, ParticleSystemShapeType.Sphere, 1.0f, 25f, .55f, 1f);
             launchSmoke = Create(parent, "Volcanic launch smoke", false, 12, smokeMat, new Color(.23f, .19f, .18f, .58f),
@@ -105,25 +111,26 @@ namespace RocketGame
             var main = effect.main;
             Color tint = stage switch
             {
-                1 => new Color(.41f, .88f, 1f),
-                2 => new Color(1f, .48f, .16f),
-                3 => new Color(.35f, .73f, 1f),
+                1 => new Color(.44f, .90f, 1f),
+                2 => new Color(1f, .93f, .84f),
+                3 => new Color(1f, .99f, .97f),
                 _ => new Color(1f, .66f, .17f)
             };
             Color plume = stage switch
             {
                 1 => Color.white,
-                2 => new Color32(255, 243, 196, 255),
-                3 => new Color32(215, 243, 255, 255),
+                2 => new Color(1f, .98f, .92f),
+                3 => Color.white,
                 _ => new Color32(255, 209, 102, 255)
             };
+            // Cyan exhaust cosmetic is a clean independent override on every stage (neutral white texture + cyan tint).
             main.startColor = cosmetic ? new ParticleSystem.MinMaxGradient(new Color(.22f, .88f, 1f))
                 : new ParticleSystem.MinMaxGradient(tint, plume);
             main.startSize = stage switch
             {
-                1 => new ParticleSystem.MinMaxCurve(.42f, 1.09f),
+                1 => new ParticleSystem.MinMaxCurve(.44f, 1.14f),
                 2 => new ParticleSystem.MinMaxCurve(.86f, 2.32f),
-                3 => new ParticleSystem.MinMaxCurve(.31f, .80f),
+                3 => new ParticleSystem.MinMaxCurve(.42f, 1.05f),
                 _ => new ParticleSystem.MinMaxCurve(.76f, 1.85f)
             };
             var shape = effect.shape;
@@ -131,8 +138,15 @@ namespace RocketGame
             shape.radius = stage == 3 ? .19f : .32f;
             if (effect.TryGetComponent(out ParticleSystemRenderer renderer))
             {
-                Texture2D desertTexture = Resources.Load<Texture2D>("Vfx/DesertExhaust");
-                renderer.sharedMaterial = stage == 0 && desertTexture != null ? exhaustMat : softMat;
+                Material stageMaterial = stage switch
+                {
+                    1 => arcticExhaustMat,
+                    2 => volcanicExhaustMat,
+                    3 => ionExhaustMat,
+                    _ => exhaustMat
+                };
+                // Cosmetic cyan keeps using the neutral Desert exhaust sheet so the tint stays pure cyan on stage 3.
+                renderer.sharedMaterial = cosmetic ? exhaustMat : (stageMaterial != null ? stageMaterial : softMat);
             }
         }
 
@@ -147,18 +161,19 @@ namespace RocketGame
                 EmitRing(pad + Vector3.up * .25f, new Color(.96f, .82f, .58f, .34f), 9.5f, 0f);
                 return;
             }
-            ParticleSystem burst = stage.Id switch { 1 => vapor, 2 => embers, _ => null };
-            if (burst == null) return;
-            burst.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
-            burst.transform.position = stage.Id == 0 ? pad : nozzlePosition;
-            burst.Play();
-            burst.Emit(Mathf.RoundToInt(burst.main.maxParticles * strength));
-            if (stage.Id == 2)
+            if (stage.Id == 1)
             {
-                launchSmoke.transform.position = nozzlePosition;
-                launchSmoke.Play();
-                launchSmoke.Emit(Mathf.RoundToInt(launchSmoke.main.maxParticles * strength));
+                // Steep Arctic launch buries the nozzle anchor below the apron plane; emit the authored frost condensation
+                // vapor at the visible launch bay / deck height around the crawler so ignition vapor reads in flight framing.
+                Vector3 vent = stage.LaunchPosition + new Vector3(0f, 0.25f, -0.35f);
+                EmitAt(vapor, vent, Mathf.RoundToInt(vapor.main.maxParticles * Mathf.Max(.65f, strength)), 0f);
+                return;
             }
+            if (stage.Id != 2) return;
+            EmitAt(embers, nozzlePosition, Mathf.RoundToInt(embers.main.maxParticles * strength), 0f);
+            launchSmoke.transform.position = nozzlePosition;
+            launchSmoke.Play();
+            launchSmoke.Emit(Mathf.RoundToInt(launchSmoke.main.maxParticles * strength));
         }
 
         public void Burst(Vector3 position, bool victory, float strength, int stageId = 0)
@@ -293,13 +308,22 @@ namespace RocketGame
             return effect;
         }
 
+        private static void Release(UnityEngine.Object obj)
+        {
+            if (obj == null) return;
+            if (Application.isPlaying) UnityEngine.Object.Destroy(obj);
+            else UnityEngine.Object.DestroyImmediate(obj);
+        }
+
         public void Dispose()
         {
-            UnityEngine.Object.Destroy(softMat); UnityEngine.Object.Destroy(exhaustMat);
-            UnityEngine.Object.Destroy(launchDustMat); UnityEngine.Object.Destroy(fireMat);
-            UnityEngine.Object.Destroy(smokeMat); UnityEngine.Object.Destroy(splashMat);
-            UnityEngine.Object.Destroy(sparkMat); UnityEngine.Object.Destroy(ringMat);
-            if (ownsFallback) UnityEngine.Object.Destroy(fallbackPuff);
+            Release(softMat); Release(exhaustMat);
+            Release(launchDustMat); Release(fireMat);
+            Release(smokeMat); Release(splashMat);
+            Release(sparkMat); Release(ringMat);
+            Release(arcticExhaustMat); Release(launchVaporMat);
+            Release(volcanicExhaustMat); Release(ionExhaustMat);
+            if (ownsFallback) Release(fallbackPuff);
         }
     }
 }

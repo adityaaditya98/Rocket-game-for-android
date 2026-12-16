@@ -1,0 +1,13 @@
+PASS Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs and 27 canonical Phase 1 IDs
+PASS Provenance hashes match for 29 FBX, 49 LOD FBX, 12 scripts and overlay prefab
+PASS UI icon, thumbnail, VFX texture and audio artifact files verified
+PASS Checked 29 hardware prefabs, LOD groups, material slots and triangle budgets against per-entry manifest budgets
+PASS Prefab mesh bindings, collider-free/placeholder rules and reconciled budget compliance verified
+PASS Stage01 wiring, audio clip references, thumbnail sprite, overlay presenter bindings and empty legacy exemption list verified
+SCOPE required_phase0.5=30 implemented_total=30 (hardware=18 artifacts=12) pending=0
+PASS Phase 1 [arctic] provenance hashes, 8 FBX + 16 LOD FBX, fx artifacts and config wiring verified
+PASS Phase 1 [volcanic] provenance hashes, 8 FBX + 16 LOD FBX, fx artifacts and config wiring verified
+PASS Phase 1 [megapolis] provenance hashes, 8 FBX + 16 LOD FBX, fx artifacts and config wiring verified
+SCOPE required_phase1=27 implemented_total=27 (hardware=24 artifacts=3) pending=0 legacy_remaining=37
+PASS Checked 24 Phase 1 vehicle prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, nozzle anchors) against per-entry manifest budgets
+RESULT: PASS (Phase 0.5 Desert + Phase 1 vehicles/exhaust implemented and budget-verified)

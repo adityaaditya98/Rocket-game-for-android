@@ -1,0 +1,1035 @@
+{
+  "phase": "1",
+  "stage": "volcanic",
+  "stageKey": "volcanic_canyon",
+  "stageTitle": "Volcanic",
+  "generated": "2026-12-16",
+  "scope": "Volcanic Phase 1 vehicles (4 rocket tiers + 4 launcher tiers, 3 LODs each) and stage exhaust FX artifacts",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Volcanic",
+    "exportDir": "Assets/Game/Content/Hardware/Volcanic/Models",
+    "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase1.cs; wrapper prefabs under Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles",
+    "scriptsSha256": {
+      "build_arctic_vehicles.py": "692af2c888230959eadbc3744b610d674247466a0d1d727f91f3d3576b211ccb",
+      "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
+      "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
+      "build_lods.py": "6aa19d8f02d4dcc36d80b530b3d243ac70395f189cc1f17c552b623fddb1704b",
+      "build_megapolis_vehicles.py": "9cc5d85650049d6b7e5063767d47d60956ce7286b13330ce99cc1bbd9276a886",
+      "build_volcanic_vehicles.py": "0e1a8be4e6716ab6d3b55dfd5a6af90afd92b9bbf42b08a3c3b3fce5f00e485c",
+      "check_arctic_clearance.py": "73b0cea438f7367a5ad2b95cfdcb4bf7abe9bca6717f8505fe5d02eaeebfc4cc",
+      "collect_stats.py": "596ddbe47d5ffcb241158da40dcc3806f2391939507512f6fd7b840ba11a3b3c",
+      "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e",
+      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6"
+    },
+    "contentScriptsSha256": {
+      "build_phase1_artifacts.py": "f99d3fc498af3a480c01c244073eb4b11858a1da5dbf1025207af2ccb7bac984",
+      "build_phase1_fx_textures.py": "cbf285ef84e6d90f062fd1d6609b49126791c340deb9d56f997c96921a5572ae",
+      "run_validator_negative_tests.py": "ae4336edd1ee08ddb0e7431d205669dca7ddae3aea9d0c7d986cab4df528a28f"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/FlightEffects.cs": "75431e1a913ea7c3342d9137c61619b2cf6f640dc8a0c5de45ba87ed349ba57a",
+      "Assets/Game/Core/GameBootstrap.cs": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
+      "Assets/Game/Core/StageDefinition.cs": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
+      "Assets/Game/Editor/HardwareBuilder.cs": "e49252355710c138d58a31c5d40cd09be0bfd7c59a31146d6b0b92d66329015d",
+      "Assets/Game/Editor/HardwareBuilder.Phase1.cs": "be79dc91b4894203bf43086bb5941f185b5a7d7157e57c7965f40eae668ed12c",
+      "Assets/Game/Editor/Phase1PreviewCapture.cs": "cf70d367dbcfb2fe0ff049ed4149437a2f14d075ec1b33c592817871e8c397b0"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase1/blender-mesh-stats-volcanic.json",
+    "blenderMeshStatsSha256": "28a84aa66187ad16dbcbbafd1f33b3b2e67c2119a49eb9af4679fc4e52b98ea3",
+    "lodMeshStats": "docs/real-hardware/phase1/lod-mesh-stats-volcanic.json",
+    "lodMeshStatsSha256": "9e0244a22283332618b5ae256ed2685356d4eaeaed4fc48d9841f3dcb3affa96",
+    "unityMeshStats": "docs/real-hardware/phase1/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "7de5add8ef3afebad5f9d52a8d65bd0d3dda7d639af0e65795d2dd0cb73e026e",
+    "lodGenerator": "Tools/RealHardware/blender/build_lods.py --stage volcanic"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 1 meshes, LOD derivatives and stage exhaust/vapor VFX textures are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS, Python numpy/Pillow synthesis). Materials reuse existing license-cleared Resources/Surfaces PBR sets and original procedural VFX textures. No third-party meshes, textures or audio were added."
+  },
+  "materials": {
+    "Emit_Ember": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Emit_Ember.mat",
+      "guid": "1280c045f81b98e4d83ea2913bfd99fe"
+    },
+    "Glass_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Glass_Dark.mat",
+      "guid": "284f21fe6e97fa148b96a4ff6bc83bea"
+    },
+    "Hull_Ivory": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Hull_Ivory.mat",
+      "guid": "66e426470b8081e4aa9f6bbd65272b48"
+    },
+    "Hull_Orange": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Hull_Orange.mat",
+      "guid": "5159814d9d47c7846b94624c0ab1e639"
+    },
+    "Launcher_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Launcher_Dark.mat",
+      "guid": "66eb7e4fa9208e540be47aafafad3151"
+    },
+    "Launcher_Emit": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Launcher_Emit.mat",
+      "guid": "086f39dc1128e414aa550e8dfe5a5914"
+    },
+    "Launcher_Olive": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Launcher_Olive.mat",
+      "guid": "b694060cd9f9aa641be718d3cb64cacb"
+    },
+    "Launcher_Sand": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Launcher_Sand.mat",
+      "guid": "916da5122311ca342a4dbbdd52a5bacf"
+    },
+    "Metal_Copper": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Metal_Copper.mat",
+      "guid": "126781d85b8b374479cb55a02784c26d"
+    },
+    "Metal_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Metal_Dark.mat",
+      "guid": "ec44273f0e58502469f49f9eabee19a1"
+    },
+    "Soot_Ash": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Soot_Ash.mat",
+      "guid": "a90ef12eadf8e3741af0bc661d5cbd5e"
+    },
+    "Soot_Charred": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Soot_Charred.mat",
+      "guid": "03b6aee6d02a6ab46a51b2e42354a552"
+    }
+  },
+  "assets": {
+    "CinderHauler_Tier0": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/CinderHauler_Tier0.fbx",
+      "fbxSha256": "6e1c442ee32660a4fe9a1f1c39012196ade66b04b1dbbf223e2f5147565ab2f4",
+      "fbxGuid": "a4cd3007bcd3fc1489401bfc51ea20ba",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/CinderHauler_Tier0.blend",
+      "sourceBlendSha256": "d757f6573cda610fa7af3c73da362eeff544f7533ce93b3db8e80b15ac441169",
+      "triangles": 8108,
+      "vertices": 4518,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        8108,
+        4702,
+        2270
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier0_LOD1.fbx",
+          "fbxSha256": "5b1c84b551ce7161d9d0639825742b5892ef976f5561c55f02e157fb56f2593e",
+          "fbxGuid": "4ac8f275e90605a48bdd3f339eaf0b8f",
+          "triangles": 4702,
+          "vertices": 2815,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier0_LOD2.fbx",
+          "fbxSha256": "c4fa45d2f7c5d1c33c2d07bd70889f6086f73e05d49e5fdbaa58652fd6611c84",
+          "fbxGuid": "60c8d83ca745e1f478634bc607cf05aa",
+          "triangles": 2270,
+          "vertices": 1599,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        8108,
+        4702,
+        2270
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.5288071632385254,
+        2.835000514984131,
+        5.359999656677246
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.1174999475479126,
+        -0.28999996185302734
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier0.prefab"
+      ],
+      "prefabGuids": [
+        "17126025ec38e914fb86fd5cc88fe478"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ember",
+        "Glass_Dark",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Copper",
+        "Metal_Dark",
+        "Soot_Charred"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "6444cd5bb6c88bc60ce94e0169b6fc87208dbfb70f847784541381cdfa9ccf87",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "VolcanicLauncher_Tier0": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/VolcanicLauncher_Tier0.fbx",
+      "fbxSha256": "a67c751199f10db2f0c1a8c165ced753bde295b4cbed539ffa4d07b937451a33",
+      "fbxGuid": "569dd2acb59831b478ae9ea038cf1081",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicLauncher_Tier0.blend",
+      "sourceBlendSha256": "d880bb7e9dc346974a0d99b6ae354b67c69b8feb239d929a184be9aa59dcc729",
+      "triangles": 18664,
+      "vertices": 10416,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        18664,
+        10800,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier0_LOD1.fbx",
+          "fbxSha256": "44ede5fd0fc2f48129730dc1f9633b6a5ec32552b6c9775bbac72a5a58524410",
+          "fbxGuid": "13f20f225d75cb746902fa6754e73367",
+          "triangles": 10800,
+          "vertices": 6484,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.5787
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier0_LOD2.fbx",
+          "fbxSha256": "b2a70d78a696696ff3a20f240cf772ebebd12e5e299cc2cd2f2c267ba9553faf",
+          "fbxGuid": "2bd4fb6107dd4424eb71628fe6fa7b5f",
+          "triangles": 3600,
+          "vertices": 2884,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.1929
+        }
+      ],
+      "unityLodTris": [
+        18664,
+        10800,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.180000305175781,
+        4.5320024490356445,
+        6.39088773727417
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.21400046348571777,
+        -0.058000802993774414
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier0.prefab"
+      ],
+      "prefabGuids": [
+        "b42af5f6274189442b2c2339cb065d91"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Copper",
+        "Soot_Ash"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "896f33429a1ad107de201166d2b4238c418f502e2d40e58cb05ab18f354f767b",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "CinderHauler_Tier1": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/CinderHauler_Tier1.fbx",
+      "fbxSha256": "ffcce56da7bfd1eec2f881680623d2d933fa7ad6461f510ef09bc359a1698c31",
+      "fbxGuid": "035d7ba03f7a1f142a1b99d755955ea3",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/CinderHauler_Tier1.blend",
+      "sourceBlendSha256": "6794bb4635c48163aefaf6899328411ce39bed299e0d83e7621fb4ba7dfe4ca9",
+      "triangles": 9132,
+      "vertices": 5150,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        9132,
+        5296,
+        2556
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier1_LOD1.fbx",
+          "fbxSha256": "e445d466fe2f8ca2a046f3366c383a187280828e217b78e36d87f4aad044f23c",
+          "fbxGuid": "24462494720edc942bdf780da6ecea9a",
+          "triangles": 5296,
+          "vertices": 3232,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier1_LOD2.fbx",
+          "fbxSha256": "bc6c2b54c59e462fb9307694eb79e52a299f2bf3d9e2ab54952f4aad60cd79dc",
+          "fbxGuid": "3b7aef6063a57e14aabc81bfaa3a2a3f",
+          "triangles": 2556,
+          "vertices": 1836,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        9132,
+        5296,
+        2556
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.5288071632385254,
+        2.835000514984131,
+        5.359999656677246
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.1174999475479126,
+        -0.28999996185302734
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier1.prefab"
+      ],
+      "prefabGuids": [
+        "df4139630368537438fed1026278ccec"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ember",
+        "Glass_Dark",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Copper",
+        "Metal_Dark",
+        "Soot_Charred"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "2cbacca8cf73f8e8d95474e70cc1cb0d147455c463882eb55558f27ea3e8333c",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "VolcanicLauncher_Tier1": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/VolcanicLauncher_Tier1.fbx",
+      "fbxSha256": "f7a550aae287d7a61d6eda7e3708b98087ea428955ec3c42b908a60469ed4c96",
+      "fbxGuid": "8328918c7d052004a9b01ed02090e567",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicLauncher_Tier1.blend",
+      "sourceBlendSha256": "6afbc81eb8ff66455a0323bde454b46892f116452d3b467ce1f6c4fcaf791c6c",
+      "triangles": 20204,
+      "vertices": 11264,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        20204,
+        10800,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier1_LOD1.fbx",
+          "fbxSha256": "1eb770c814312d9b202df35598523a2e39655d582dca76dda681c1a08ec121c4",
+          "fbxGuid": "bb13044afcfc161408541cf6b23c0f36",
+          "triangles": 10800,
+          "vertices": 6562,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.5345
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier1_LOD2.fbx",
+          "fbxSha256": "b6c9fe86dae3326439135ab22e1aae523da47e3ee05bfb987c5be63e37ee0bee",
+          "fbxGuid": "d2e93785b5900754e9a459e327707c6d",
+          "triangles": 3600,
+          "vertices": 2962,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.1782
+        }
+      ],
+      "unityLodTris": [
+        20204,
+        10800,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.24399995803833,
+        4.5320024490356445,
+        6.39088773727417
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.21400046348571777,
+        -0.058000802993774414
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier1.prefab"
+      ],
+      "prefabGuids": [
+        "cb918bc3e34d44a44b92b6d864441872"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Copper",
+        "Soot_Ash"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "b8ab0edd1c12084abab7b9179d7a3759fd56161fd30bb874b811e43c41cc6044",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "CinderHauler_Tier2": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/CinderHauler_Tier2.fbx",
+      "fbxSha256": "fa679850a5c4f6b8e901cfcd21442d8673411c694377594b5ffe025e50a9292f",
+      "fbxGuid": "91e4aaa1419677445a0a0cdd9bc68265",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/CinderHauler_Tier2.blend",
+      "sourceBlendSha256": "a690ad3e88c2ba9af2a09cdf0cb81d8019f0524e6039e7b0d600ca4dbb7be1ae",
+      "triangles": 9792,
+      "vertices": 5546,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        9792,
+        5678,
+        2740
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier2_LOD1.fbx",
+          "fbxSha256": "72ee4e4bcb829df24bd4ceb65beaaf543c513c4e62394117c6a7c1bc4fd9b785",
+          "fbxGuid": "41c7b7c5463f1eb48ba09d3d56dae638",
+          "triangles": 5678,
+          "vertices": 3489,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier2_LOD2.fbx",
+          "fbxSha256": "b8f348f892d19f31126d73cb4fd785249a11a71927c48b36231a688ee93874a2",
+          "fbxGuid": "fe64436dbb2fb8241b066e65eec0b180",
+          "triangles": 2740,
+          "vertices": 1994,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        9792,
+        5678,
+        2740
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.5288071632385254,
+        2.835000514984131,
+        5.359999656677246
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.1174999475479126,
+        -0.28999996185302734
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier2.prefab"
+      ],
+      "prefabGuids": [
+        "e802769275fc8d547a8a4f159b11a596"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ember",
+        "Glass_Dark",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Copper",
+        "Metal_Dark",
+        "Soot_Charred"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "7af9ebcd1db13041c25b93b9bbf7069c8db3236edf468ae9b11b2e129e49e271",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "VolcanicLauncher_Tier2": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/VolcanicLauncher_Tier2.fbx",
+      "fbxSha256": "1061e09af085d00884e360ad87e7848d278e587b3d626a2e475399cd8fe916e9",
+      "fbxGuid": "825ba6e0c796d774f8877616f75102ae",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicLauncher_Tier2.blend",
+      "sourceBlendSha256": "46f41dea85e9bb5c4813cb25827a7480d887c0c1a34c645338e22ec61f49189d",
+      "triangles": 21508,
+      "vertices": 11980,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        21508,
+        10800,
+        3598
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier2_LOD1.fbx",
+          "fbxSha256": "a545558898e6136765ce9a736a62e001e498cd8bcb1db72bbbcb367b9cf67e1d",
+          "fbxGuid": "156c436b348ee66428f7d79195d8a450",
+          "triangles": 10800,
+          "vertices": 6626,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.5021
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier2_LOD2.fbx",
+          "fbxSha256": "49d38382204a3309cbddb528186c50f1aed72f93d142eb7d4b8b5b53990e8512",
+          "fbxGuid": "1f0af58703a6236458b9b0201ed8f1b8",
+          "triangles": 3598,
+          "vertices": 3025,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.1674
+        }
+      ],
+      "unityLodTris": [
+        21508,
+        10800,
+        3598
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.24399995803833,
+        4.5320024490356445,
+        6.39088773727417
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.21400046348571777,
+        -0.058000802993774414
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier2.prefab"
+      ],
+      "prefabGuids": [
+        "fc5326233b38cbc4f8b36b322ed20a0d"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Copper",
+        "Soot_Ash"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "2f5587eb45728b46a256b478efb55dbed5ab1c79f0b3fc240e8847f90e74aac6",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "CinderHauler_Tier3": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/CinderHauler_Tier3.fbx",
+      "fbxSha256": "a99110f30b467e08c6764758c03a4149a78a0f98d7dcb46f53bfd4a7c634d802",
+      "fbxGuid": "d0515bf82539cc34c9462daca1f1e6ad",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/CinderHauler_Tier3.blend",
+      "sourceBlendSha256": "4473875a3d99944fcc2c1dccf4e601359e21a788bb413073168697d3e757fb51",
+      "triangles": 11376,
+      "vertices": 6450,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        11376,
+        6598,
+        3184
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier3_LOD1.fbx",
+          "fbxSha256": "5b66611a27bb0b8d2b343c84866fa30f7796b55a2aeb9e66b73dc03a137c3405",
+          "fbxGuid": "015e545daa2ba544182a36356722d172",
+          "triangles": 6598,
+          "vertices": 4061,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CinderHauler_Tier3_LOD2.fbx",
+          "fbxSha256": "5c8645e52f1095b53d53a377abfeccae06e81548d95090015bc9b5c1b5adc9c8",
+          "fbxGuid": "a5438588e0247e64891d2ed2f77a3204",
+          "triangles": 3184,
+          "vertices": 2328,
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        11312,
+        6534,
+        3120
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.5288071632385254,
+        2.835000514984131,
+        5.359999656677246
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.1174999475479126,
+        -0.28999996185302734
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier3.prefab"
+      ],
+      "prefabGuids": [
+        "fd35a9da194a01b438624aca71dae30b"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ember",
+        "Glass_Dark",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Copper",
+        "Metal_Dark",
+        "Soot_Charred"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "496e46412d36a594992ac0c0c7f4b647815ed7aef405bdfb437a3a2a0cd1452b",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "VolcanicLauncher_Tier3": {
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/Vehicles/VolcanicLauncher_Tier3.fbx",
+      "fbxSha256": "44d49d3546ded0ad6c4839c39ac52976a8e9733809b92b455caa7c4f47eeff00",
+      "fbxGuid": "0d2305bdfc7423443bec14944b9031ba",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicLauncher_Tier3.blend",
+      "sourceBlendSha256": "e17538c1c3ba3be73299c544a8213943d707b1e4d67ec97876bfc5a1cacecd0a",
+      "triangles": 23388,
+      "vertices": 13008,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        23388,
+        10800,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier3_LOD1.fbx",
+          "fbxSha256": "666b2bb1a6ebd96121e53678c2622bc8774acd7c5a84c078711ff912377a17db",
+          "fbxGuid": "ab114cb56c5ad8a4ca5f7a892d297b86",
+          "triangles": 10800,
+          "vertices": 6714,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.4618
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLauncher_Tier3_LOD2.fbx",
+          "fbxSha256": "6240436e1ce2c68928e452b3bc02652224ae4fb5efeea2a263b08b0e52e10bd0",
+          "fbxGuid": "978a7a9fd46bafe4992498c79b75de49",
+          "triangles": 3600,
+          "vertices": 3114,
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "ratio": 0.1539
+        }
+      ],
+      "unityLodTris": [
+        23388,
+        10800,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.24399995803833,
+        4.5320024490356445,
+        6.39088773727417
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.21400046348571777,
+        -0.058000802993774414
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier3.prefab"
+      ],
+      "prefabGuids": [
+        "e3eefd3ac00fa974db50b391c8a93b13"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Copper",
+        "Soot_Ash"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "494574fdfaf2231883fc34e96d1e66060fda783246cbfeb8fb25292effb531e8",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    }
+  },
+  "fx": {
+    "VolcanicExhaust": {
+      "path": "Assets/Game/Resources/Vfx/VolcanicExhaust.png",
+      "sha256": "92aa49ede1a99083a17ff1b6d25b2623ca7258755bde5637ddd06c17eb49bb7f",
+      "bytes": 49565,
+      "role": "vfx_texture",
+      "guid": "a488a215c0784544b9230534cd72eba9",
+      "width": 256,
+      "height": 256
+    }
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+    "configSha256": "1252889d136c80981f598a8cc5f134b48365afcfe9378f4d088fee151c4599bd",
+    "rocketPrefabGuids": [
+      "17126025ec38e914fb86fd5cc88fe478",
+      "df4139630368537438fed1026278ccec",
+      "e802769275fc8d547a8a4f159b11a596",
+      "fd35a9da194a01b438624aca71dae30b"
+    ],
+    "launcherPrefabGuids": [
+      "b42af5f6274189442b2c2339cb065d91",
+      "cb918bc3e34d44a44b92b6d864441872",
+      "fc5326233b38cbc4f8b36b322ed20a0d",
+      "e3eefd3ac00fa974db50b391c8a93b13"
+    ],
+    "configReferencesAll": true,
+    "configFields": {
+      "Id": "2",
+      "Distance": "4500",
+      "LaunchPitch": "18",
+      "TargetHeight": "24",
+      "LaunchPosition": "x: 0, y: 12, z: 0",
+      "environmentHardwareValue": "{fileID: 0}",
+      "environmentHardwareNull": true
+    },
+    "environmentHardwarePhase1Legacy": true
+  }
+}

@@ -11,11 +11,16 @@
     "exportDir": "Assets/Game/Content/Hardware/Desert/Models",
     "import": "Unity built-in FBX ModelImporter (.fbx), material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.cs; wrapper prefabs under Assets/Game/Content/Hardware/Desert/Prefabs",
     "scriptsSha256": {
+      "build_arctic_vehicles.py": "692af2c888230959eadbc3744b610d674247466a0d1d727f91f3d3576b211ccb",
       "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
       "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
-      "build_lods.py": "8169d920d38c85b670ed0b44e3e0c553e252caf4c234231e0c61af4940353175",
-      "collect_stats.py": "101f87c9a6d90b90e7303589daf95e4faf39afcf81460939c6ca5e5df5e0845b",
-      "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e"
+      "build_lods.py": "6aa19d8f02d4dcc36d80b530b3d243ac70395f189cc1f17c552b623fddb1704b",
+      "build_megapolis_vehicles.py": "9cc5d85650049d6b7e5063767d47d60956ce7286b13330ce99cc1bbd9276a886",
+      "build_volcanic_vehicles.py": "0e1a8be4e6716ab6d3b55dfd5a6af90afd92b9bbf42b08a3c3b3fce5f00e485c",
+      "check_arctic_clearance.py": "73b0cea438f7367a5ad2b95cfdcb4bf7abe9bca6717f8505fe5d02eaeebfc4cc",
+      "collect_stats.py": "596ddbe47d5ffcb241158da40dcc3806f2391939507512f6fd7b840ba11a3b3c",
+      "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e",
+      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6"
     },
     "blenderMeshStats": "docs/real-hardware/phase0.5/blender-mesh-stats.json",
     "lodMeshStats": "docs/real-hardware/phase0.5/lod-mesh-stats.json",
@@ -2371,8 +2376,8 @@
     },
     "flightEffects": {
       "path": "Assets/Game/Core/FlightEffects.cs",
-      "sha256": "82b064b768b5462ef7b194bbb7a3afbba5531501bf9b07366d6703437048ff1d",
-      "bytes": 17098,
+      "sha256": "75431e1a913ea7c3342d9137c61619b2cf6f640dc8a0c5de45ba87ed349ba57a",
+      "bytes": 18829,
       "role": "runtime_fx"
     },
     "gameBootstrap": {

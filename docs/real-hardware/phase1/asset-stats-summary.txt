@@ -1,0 +1,41 @@
+Phase 1 asset statistics (Blender-authored source stats + Unity-imported actual mesh stats)
+Budgets: rockets LOD0<=45000 LOD1<=15000 LOD2<=5000 slots<=8; launchers LOD0<=40000 LOD1<=12000 LOD2<=4000 slots<=6
+
+[Arctic] Material palette slots: 13 materials created (Emit_Cyan, Glass_Dark, Glass_Ice, Hull_Cyan, Hull_Ivory, Hull_Orange, Ice_Frost, Launcher_Dark, Launcher_Emit, Launcher_Ice, Launcher_Olive, Launcher_Sand, Metal_Dark)
+Rockets: 4 tiers; Unity LOD0 tris 7,776-10,716 (Blender 7,776-10,716); LOD1 4,510-6,214; LOD2 2,176-3,000; material slots 7-7 (Unity per-LOD [7])
+  FrostPike_Tier0: LOD tris 7776/4510/2176 slots 7 bounds [3.0, 2.32, 5.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend FrostPike_Tier0.blend sha 2edd66f45e7b..
+  FrostPike_Tier1: LOD tris 9152/5308/2562 slots 7 bounds [3.0, 2.32, 5.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend FrostPike_Tier1.blend sha 1a249bd951cd..
+  FrostPike_Tier2: LOD tris 9784/5674/2738 slots 7 bounds [3.0, 2.32, 5.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend FrostPike_Tier2.blend sha b5cf81d2cab4..
+  FrostPike_Tier3: LOD tris 10716/6214/3000 slots 7 bounds [3.0, 2.32, 5.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend FrostPike_Tier3.blend sha 99143644ea71..
+Launchers: 4 tiers; Unity LOD0 tris 14,760-20,884 (Blender 14,824-20,948); LOD1 8,532-10,736; LOD2 3,534-3,536; material slots 6-6 (Unity per-LOD [6])
+  ArcticLauncher_Tier0: LOD tris 14760/8532/3536 slots 6 bounds [4.23, 4.52, 6.54] mats 6 anchor [] blend ArcticLauncher_Tier0.blend sha b5579ea5bc4f..
+  ArcticLauncher_Tier1: LOD tris 15896/9192/3536 slots 6 bounds [4.23, 4.52, 6.54] mats 6 anchor [] blend ArcticLauncher_Tier1.blend sha ce50b68c533c..
+  ArcticLauncher_Tier2: LOD tris 18448/10672/3536 slots 6 bounds [4.23, 4.52, 6.54] mats 6 anchor [] blend ArcticLauncher_Tier2.blend sha cca3e5f8b202..
+  ArcticLauncher_Tier3: LOD tris 20884/10736/3534 slots 6 bounds [4.23, 4.52, 6.54] mats 6 anchor [] blend ArcticLauncher_Tier3.blend sha cb4e5a9f604e..
+FX textures: ArcticExhaust (256x256 20833B), ArcticLaunchVapor (256x256 17592B)
+
+[Volcanic] Material palette slots: 12 materials created (Emit_Ember, Glass_Dark, Hull_Ivory, Hull_Orange, Launcher_Dark, Launcher_Emit, Launcher_Olive, Launcher_Sand, Metal_Copper, Metal_Dark, Soot_Ash, Soot_Charred)
+Rockets: 4 tiers; Unity LOD0 tris 8,108-11,312 (Blender 8,108-11,376); LOD1 4,702-6,534; LOD2 2,270-3,120; material slots 7-7 (Unity per-LOD [7])
+  CinderHauler_Tier0: LOD tris 8108/4702/2270 slots 7 bounds [3.53, 2.84, 5.36] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend CinderHauler_Tier0.blend sha d757f6573cda..
+  CinderHauler_Tier1: LOD tris 9132/5296/2556 slots 7 bounds [3.53, 2.84, 5.36] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend CinderHauler_Tier1.blend sha 6794bb4635c4..
+  CinderHauler_Tier2: LOD tris 9792/5678/2740 slots 7 bounds [3.53, 2.84, 5.36] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend CinderHauler_Tier2.blend sha a690ad3e88c2..
+  CinderHauler_Tier3: LOD tris 11312/6534/3120 slots 7 bounds [3.53, 2.84, 5.36] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend CinderHauler_Tier3.blend sha 4473875a3d99..
+Launchers: 4 tiers; Unity LOD0 tris 18,664-23,388 (Blender 18,664-23,388); LOD1 10,800-10,800; LOD2 3,598-3,600; material slots 6-6 (Unity per-LOD [6])
+  VolcanicLauncher_Tier0: LOD tris 18664/10800/3600 slots 6 bounds [4.18, 4.53, 6.39] mats 6 anchor [] blend VolcanicLauncher_Tier0.blend sha d880bb7e9dc3..
+  VolcanicLauncher_Tier1: LOD tris 20204/10800/3600 slots 6 bounds [4.24, 4.53, 6.39] mats 6 anchor [] blend VolcanicLauncher_Tier1.blend sha 6afbc81eb8ff..
+  VolcanicLauncher_Tier2: LOD tris 21508/10800/3598 slots 6 bounds [4.24, 4.53, 6.39] mats 6 anchor [] blend VolcanicLauncher_Tier2.blend sha 46f41dea85e9..
+  VolcanicLauncher_Tier3: LOD tris 23388/10800/3600 slots 6 bounds [4.24, 4.53, 6.39] mats 6 anchor [] blend VolcanicLauncher_Tier3.blend sha e17538c1c3ba..
+FX textures: VolcanicExhaust (256x256 49565B)
+
+[Megapolis] Material palette slots: 12 materials created (Concrete_Base, Emit_Ion, Glass_Blue, Hull_Ivory, Hull_Orange, Launcher_Dark, Launcher_Emit, Launcher_Olive, Launcher_Sand, Metal_Dark, Metal_Race, Metal_Steel)
+Rockets: 4 tiers; Unity LOD0 tris 8,604-11,112 (Blender 8,604-11,176); LOD1 4,990-6,418; LOD2 2,408-3,064; material slots 7-7 (Unity per-LOD [7])
+  SkylineDart_Tier0: LOD tris 8604/4990/2408 slots 7 bounds [3.6, 2.19, 6.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend SkylineDart_Tier0.blend sha cea0ffa3ca99..
+  SkylineDart_Tier1: LOD tris 9628/5584/2694 slots 7 bounds [3.6, 2.19, 6.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend SkylineDart_Tier1.blend sha acbf043554d8..
+  SkylineDart_Tier2: LOD tris 10176/5902/2848 slots 7 bounds [3.6, 2.19, 6.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend SkylineDart_Tier2.blend sha fb46825c8b61..
+  SkylineDart_Tier3: LOD tris 11112/6418/3064 slots 7 bounds [3.6, 2.19, 6.1] mats 7 anchor [0.0, 0.019999999552965164, -2.9700000286102295] blend SkylineDart_Tier3.blend sha b3e087180f0f..
+Launchers: 4 tiers; Unity LOD0 tris 13,148-17,544 (Blender 13,148-17,544); LOD1 7,624-10,174; LOD2 3,600-3,600; material slots 6-6 (Unity per-LOD [6])
+  MegapolisLauncher_Tier0: LOD tris 13148/7624/3600 slots 6 bounds [4.2, 4.52, 6.36] mats 6 anchor [] blend MegapolisLauncher_Tier0.blend sha db27abc3a87d..
+  MegapolisLauncher_Tier1: LOD tris 14060/8154/3600 slots 6 bounds [4.2, 4.52, 6.36] mats 6 anchor [] blend MegapolisLauncher_Tier1.blend sha 23be3c45b7bc..
+  MegapolisLauncher_Tier2: LOD tris 15332/8892/3600 slots 6 bounds [4.2, 4.52, 6.36] mats 6 anchor [] blend MegapolisLauncher_Tier2.blend sha eb7d7eeb486d..
+  MegapolisLauncher_Tier3: LOD tris 17544/10174/3600 slots 6 bounds [4.2, 4.52, 6.36] mats 6 anchor [] blend MegapolisLauncher_Tier3.blend sha 24285535f287..
+FX textures: MegapolisIonExhaust (256x256 24492B)

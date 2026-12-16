@@ -25,6 +25,9 @@ MonoBehaviour:
   Gravity: 14
   AmbientLoop: {fileID: 8300000, guid: 4a4525d03e85a9c48bbd0cf76f2d1a62, type: 3}
   VictoryCue: {fileID: 8300000, guid: cdb3d2bcecfea45469ac30daf2c987ca, type: 3}
+  EngineLoop: {fileID: 0}
+  LaunchServo: {fileID: 0}
+  ImpactClip: {fileID: 0}
   Sky: {r: 0.9019608, g: 0.6039216, b: 0.4392157, a: 1}
   LightColor: {r: 1, g: 0.9490196, b: 0.85490197, a: 1}
   Water: {r: 0.8862745, g: 0.29803923, b: 0.09803922, a: 1}
@@ -32,3 +35,14 @@ MonoBehaviour:
   TerrainAccent: {r: 0.44705883, g: 0.30588236, b: 0.28235295, a: 1}
   Structure: {r: 0.3764706, g: 0.2509804, b: 0.29411766, a: 1}
   Skybox: {fileID: 2100000, guid: a7e5e94b6d69ec14aa76362c8a44ba92, type: 2}
+  RocketModels:
+  - {fileID: 7000844954162042578, guid: 17126025ec38e914fb86fd5cc88fe478, type: 3}
+  - {fileID: 4027920270054474402, guid: df4139630368537438fed1026278ccec, type: 3}
+  - {fileID: 1700637858615772667, guid: e802769275fc8d547a8a4f159b11a596, type: 3}
+  - {fileID: 2200443342814282923, guid: fd35a9da194a01b438624aca71dae30b, type: 3}
+  LauncherModels:
+  - {fileID: 1208673550874196004, guid: b42af5f6274189442b2c2339cb065d91, type: 3}
+  - {fileID: 8043155216687929781, guid: cb918bc3e34d44a44b92b6d864441872, type: 3}
+  - {fileID: 8892795037123430130, guid: fc5326233b38cbc4f8b36b322ed20a0d, type: 3}
+  - {fileID: 5491650594310902316, guid: e3eefd3ac00fa974db50b391c8a93b13, type: 3}
+  EnvironmentHardware: {fileID: 0}
