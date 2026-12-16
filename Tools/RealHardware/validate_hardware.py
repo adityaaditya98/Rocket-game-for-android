@@ -26,6 +26,8 @@ P1 = os.path.join(DOCS, "phase1")
 P2 = os.path.join(DOCS, "phase2")
 P3 = os.path.join(DOCS, "phase3")
 P4 = os.path.join(DOCS, "phase4")
+P5 = os.path.join(DOCS, "phase5")
+FINAL_MANIFEST_STATUS = "phase5-release-candidate-awaiting-gate5"
 CONTENT3 = os.path.join(ROOT, "Assets", "Game", "Content", "Hardware")
 REPORT = os.path.join(P05, "validation-report.txt")
 P1_STAGES = {
@@ -346,13 +348,16 @@ def validate_manifest_membership(manifest):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gate", default=None, choices=["0.5", "1", "2", "3", "4"])
+    ap.add_argument("--gate", default=None, choices=["0.5", "1", "2", "3", "4", "5"])
     ap.add_argument("--stage", default=None, choices=["arctic", "volcanic", "megapolis"])
     ap.add_argument("--report", default=None)
     args = ap.parse_args()
     global REPORT
     if args.report:
         REPORT = args.report
+    elif args.gate == "5":
+        os.makedirs(P5, exist_ok=True)
+        REPORT = os.path.join(P5, "validation-report-final.txt")
     elif args.gate == "4":
         REPORT = os.path.join(P4, "validation-report.txt")
     elif args.gate == "3":
@@ -625,7 +630,7 @@ def main():
         out("PENDING " + ", ".join(pending_recomputed))
     if args.gate == "0.5" and pending_recomputed:
         fail("Gate 0.5 final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
-    if args.gate in ("1", "2", "3", "4") and pending_recomputed:
+    if args.gate in ("1", "2", "3", "4", "5") and pending_recomputed:
         fail(f"Gate {args.gate} final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
 
     # 6. Phase 1: Arctic / Volcanic / Megapolis vehicles + stage exhaust FX (generalized stage-scoped checks).
@@ -642,11 +647,21 @@ def main():
     # and four-stage PickupClip wiring (cumulative Gate 4; 94/94 manifest closure).
     validate_phase4(manifest, args.gate, args.stage)
 
+    # 10. Phase 5: final release-candidate gate. Strict manifest closure, four-stage live wiring,
+    # Addressables local isolation, development-only diagnostic guards, release evidence record + hashes,
+    # test results and negative-test log. Only active for --gate 5; earlier gates stay unchanged.
+    if args.gate == "5":
+        validate_phase5(manifest, args.gate, args.stage)
+
     if failures:
         out("RESULT: FAIL (%d issues)" % len(failures))
         code = 1
     else:
-        if args.gate == "4":
+        if args.gate == "5":
+            suffix = (" (FINAL GATE 5 release candidate: 94/94 manifest entries implemented, 0 legacy placeholders, "
+                      "zero legacy exemptions, approved budget amendments unchanged, four-stage live wiring and Addressables "
+                      "local groups verified, development-only diagnostics guarded, release evidence + hashes + test results verified)")
+        elif args.gate == "4":
             suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust + Phase 2 targets/beacons + Phase 3 world landmarks/hazards/environments/FX/audio/thumbnails + Phase 4 Cash Core variants/shared pickup audio implemented and budget-verified; 94/94 manifest entries implemented, 0 legacy placeholders)"
         elif args.gate == "3":
             suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust + Phase 2 targets/beacons + Phase 3 world landmarks/hazards/environments/FX/audio/thumbnails implemented and budget-verified)"
@@ -1051,7 +1066,7 @@ def validate_phase1(manifest, gate, stage_filter):
             stage_key, required, impl_total, impl_hw, impl_art, len(pending_recomputed)))
     if pending_recomputed:
         out("PENDING_PHASE1 " + ", ".join(pending_recomputed))
-    if gate in ("1", "2", "3", "4") and pending_recomputed:
+    if gate in ("1", "2", "3", "4", "5") and pending_recomputed:
         fail(f"Gate {gate} final mode: %d required Phase 1 entries are still pending" % len(pending_recomputed))
     if checked_prefabs:
         ok("Checked %d Phase 1 vehicle prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, nozzle anchors) against per-entry manifest budgets" % checked_prefabs)
@@ -1478,7 +1493,7 @@ def validate_phase2(manifest, gate, stage_filter):
             required, impl_total, impl_hw, len(pending), legacy))
         if pending:
             out("PENDING_PHASE2 " + ", ".join(pending))
-        if gate in ("2", "3", "4") and pending:
+        if gate in ("2", "3", "4", "5") and pending:
             fail("Gate %s final mode: %d required Phase 2 entries are still pending" % (gate, len(pending)))
     else:
         stage_key = P2_STAGES[stage_filter]["stageKey"]
@@ -1488,7 +1503,7 @@ def validate_phase2(manifest, gate, stage_filter):
         if len(st_entries) != 2 or st.get("required") != 2 or st.get("implemented") != st_impl:
             fail(f"phase2_scope.stages.{stage_key} counts do not match actual manifest entries")
         pending_stage = [a.get("id") for a in st_entries if a.get("status") != "implemented_phase2"]
-        if gate in ("2", "3") and pending_stage:
+        if gate in ("2", "3", "4", "5") and pending_stage:
             fail(f"Gate {gate} final mode [{stage_key}]: {len(pending_stage)} required Phase 2 entries are still pending")
         out("SCOPE stage=%s required_phase2=2 implemented_total=%d pending=%d" % (stage_key, st_impl, len(pending_stage)))
     if checked_prefabs:
@@ -2029,16 +2044,16 @@ def validate_phase3(manifest, gate, stage_filter):
         out("SCOPE required_phase3=27 implemented_total=%d (hardware=%d artifacts=%d) pending=%d legacy_remaining=%d" % (len(impl_entries), impl_hw, impl_art, len(pending), legacy))
         if pending:
             out("PENDING_PHASE3 " + ", ".join(pending))
-        if gate == "3" and pending:
-            fail(f"Gate 3 final mode: {len(pending)} required Phase 3 entries are still pending")
+        if gate in ("3", "4", "5") and pending:
+            fail(f"Gate {gate} final mode: {len(pending)} required Phase 3 entries are still pending")
         if checked_models:
             ok(f"Checked {checked_models} Phase 3 world prefabs (LODGroup levels, serialized material slots incl. duplicates, triangle budgets, mesh bindings, shadow policy, collider-free) against per-entry manifest budgets")
     else:
         stage_key = P3_STAGES[stage_filter]["stageKey"]
         st_entries = [a for a in p3_entries if a.get("stage") == stage_key]
         pending_stage = [a.get("id") for a in st_entries if a.get("status") != "implemented_phase3"]
-        if gate == "3" and pending_stage:
-            fail(f"Gate 3 final mode [{stage_key}]: {len(pending_stage)} required Phase 3 entries are still pending")
+        if gate in ("3", "4", "5") and pending_stage:
+            fail(f"Gate {gate} final mode [{stage_key}]: {len(pending_stage)} required Phase 3 entries are still pending")
         out("SCOPE stage=%s required_phase3=%d implemented_total=%d pending=%d" % (stage_key, P3_STAGES[stage_filter]["required"], len(st_entries) - len(pending_stage), len(pending_stage)))
 
 
@@ -2635,19 +2650,503 @@ def validate_phase4(manifest, gate, stage_filter):
             scbad(f"legacy_placeholder entries remain: {legacy}")
         if manifest.get("exemptionPolicy", {}).get("legacyExemptions"):
             scbad("legacyExemptions must be empty")
-        if manifest.get("status") != "phase4-complete-awaiting-gate4" and "phase4" not in str(manifest.get("status", "")):
-            scbad(f"manifest status {manifest.get('status')!r} not marked phase4")
+        manifest_status = str(manifest.get("status", ""))
+        if ("phase4" not in manifest_status and "phase5" not in manifest_status
+                and manifest_status != FINAL_MANIFEST_STATUS):
+            scbad(f"manifest status {manifest.get('status')!r} not marked phase4/phase5")
         out("SCOPE required_phase4=%d implemented_total=%d (hardware=%d artifacts=%d) pending=%d legacy_remaining=%d total_implemented=%d/94" % (
             required, impl_total, impl_hw, impl_art, len(pending), len(legacy), len(all_impl)))
         if pending:
             out("PENDING " + ", ".join(pending))
-        if gate == "4":
+        if gate in ("4", "5"):
             if pending:
-                scbad(f"Gate 4 final mode: {len(pending)} required Phase 4 entries are still pending")
+                scbad(f"Gate {gate} final mode: {len(pending)} required Phase 4 entries are still pending")
             if legacy or len(all_impl) != 94:
-                scbad("Gate 4 final mode: all 94 manifest entries must be implemented with zero legacy_placeholder entries")
+                scbad(f"Gate {gate} final mode: all 94 manifest entries must be implemented with zero legacy_placeholder entries")
         if len(failures) == before_scope:
             ok("Phase 4 scope reconciled: 4/4 Phase 4 entries (3 CashCore hardware + 1 shared pickup audio), 94/94 manifest entries implemented, 0 legacy_placeholder entries, zero budget amendments")
+
+
+P5_STAGE_WIRING = [
+    {
+        "key": "desert", "title": "Desert", "stageId": 0, "distance": 1200, "launchY": 12,
+        "catalogId": "Stage01_DesertOutpost", "catalogName": "Desert Outpost", "catalogTarget": "Coastal Command Ship",
+        "config": "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset",
+        "scene": "Assets/Game/Levels/Stage01_DesertOutpost/Scene_Stage01_DesertOutpost.unity",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage01_DesertOutpost.png",
+        "overlay": "Assets/Game/Content/Hardware/Desert/Prefabs/Environment/DesertHardwareOverlay.prefab",
+        "rocketPrefix": "DuneRunner", "launcherPrefix": "DesertLauncher",
+        "content": "Assets/Game/Content/Hardware/Desert",
+    },
+    {
+        "key": "arctic", "title": "Arctic", "stageId": 1, "distance": 2500, "launchY": 9,
+        "catalogId": "Stage02_ArcticHarbor", "catalogName": "Arctic Harbor", "catalogTarget": "Icebound Fortress",
+        "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+        "scene": "Assets/Game/Levels/Stage02_ArcticHarbor/Scene_Stage02_ArcticHarbor.unity",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage02_ArcticHarbor.png",
+        "overlay": "Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab",
+        "rocketPrefix": "FrostPike", "launcherPrefix": "ArcticLauncher",
+        "content": "Assets/Game/Content/Hardware/Arctic",
+    },
+    {
+        "key": "volcanic", "title": "Volcanic", "stageId": 2, "distance": 4500, "launchY": 12,
+        "catalogId": "Stage03_VolcanicCanyon", "catalogName": "Volcanic Canyon", "catalogTarget": "Magma Stronghold",
+        "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+        "scene": "Assets/Game/Levels/Stage03_VolcanicCanyon/Scene_Stage03_VolcanicCanyon.unity",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage03_VolcanicCanyon.png",
+        "overlay": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
+        "rocketPrefix": "CinderHauler", "launcherPrefix": "VolcanicLauncher",
+        "content": "Assets/Game/Content/Hardware/Volcanic",
+    },
+    {
+        "key": "megapolis", "title": "Megapolis", "stageId": 3, "distance": 7000, "launchY": 12,
+        "catalogId": "Stage04_MegapolisAtoll", "catalogName": "Megapolis Atoll", "catalogTarget": "Offshore Command Citadel",
+        "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+        "scene": "Assets/Game/Levels/Stage04_MegapolisAtoll/Scene_Stage04_MegapolisAtoll.unity",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage04_MegapolisAtoll.png",
+        "overlay": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
+        "rocketPrefix": "SkylineDart", "launcherPrefix": "MegapolisLauncher",
+        "content": "Assets/Game/Content/Hardware/Megapolis",
+    },
+]
+# Exactly the 7 budget amendments approved at Gates 0.5 and 2 (4 Phase 0.5 + 3 Phase 2). Phase 5 must not add/alter budgets.
+P5_APPROVED_AMENDMENTS = [
+    ("launcher.desert_outpost.t0..t3", "materials_max", 11),
+    ("landmark.desert.shipwrecks", "materials_max", 6),
+    ("landmark.desert.launch_site", "materials_max", 10),
+    ("pickup.target_beacon.desert_outpost", "budget", "target_capital profile"),
+    ("pickup.target_beacon.arctic_harbor", "budget", "target_capital profile (lods 3 / lod0 90000 / lod1 30000 / lod2 8000 tris / materials_max 8 / primary_texture_px 2048)"),
+    ("pickup.target_beacon.volcanic_canyon", "budget", "target_capital profile (lods 3 / lod0 90000 / lod1 30000 / lod2 8000 tris / materials_max 8 / primary_texture_px 2048)"),
+    ("pickup.target_beacon.megapolis_atoll", "budget", "target_capital profile (lods 3 / lod0 90000 / lod1 30000 / lod2 8000 tris / materials_max 8 / primary_texture_px 2048)"),
+]
+P5_REQUIRED_EVIDENCE = [
+    "perf-matrix.txt", "soak_20flights.txt", "thermal_soak_samples.txt", "transition_memory.txt",
+    "save_compatibility.txt", "apk-info.txt", "release-build-info.txt", "addressables-validation.txt",
+]
+
+
+def _guid_map(folder):
+    result = {}
+    base = os.path.join(ROOT, folder)
+    if not os.path.isdir(base):
+        return result
+    for root_dir, _dirs, files in os.walk(base):
+        for name in files:
+            if not name.endswith(".meta"):
+                continue
+            meta = os.path.join(root_dir, name)
+            g = guid_of(meta)
+            if g:
+                result[g] = os.path.join(root_dir, name[:-5]).replace("\\", "/")
+    return result
+
+
+def _xml_test_summary(path):
+    if not os.path.exists(path):
+        return None
+    txt = read(path)
+    m = re.search(r"<test-run\b[^>]*>", txt)
+    if not m:
+        return None
+    tag = m.group(0)
+    out = {}
+    for key in ("result", "total", "passed", "failed", "skipped"):
+        km = re.search(r'\b%s="([^"]*)"' % key, tag)
+        if not km:
+            return None
+        out[key] = km.group(1)
+    return {
+        "result": out["result"], "total": int(out["total"]), "passed": int(out["passed"]),
+        "failed": int(out["failed"]), "skipped": int(out["skipped"]),
+    }
+
+
+def validate_phase5(manifest, gate, stage_filter):
+    """Final Gate 5 release-candidate mode (only runs for --gate 5). Cumulatively re-verifies the closed
+    94-entry manifest, four-stage live wiring, Addressables local per-stage groups, development-only
+    diagnostic guards, save schema, approved budget amendments and the hashed release evidence record."""
+    if gate != "5":
+        return
+    before = len(failures)
+
+    def bad(msg):
+        fail("[phase5] " + msg)
+
+    # ---------------- A. Strict manifest closure recomputed from actual entries (never cached counters)
+    assets = manifest.get("assets", [])
+    expected_status = {"0.5": "implemented_phase0.5", "1": "implemented_phase1", "2": "implemented_phase2",
+                       "3": "implemented_phase3", "4": "implemented_phase4"}
+    recomputed = {k: 0 for k in expected_status}
+    wrong_status = []
+    unbound = []
+    for a in assets:
+        ph = a.get("phase")
+        if ph not in expected_status or a.get("status") != expected_status.get(ph):
+            wrong_status.append((a.get("id"), ph, a.get("status")))
+        else:
+            recomputed[ph] += 1
+        if not a.get("hardwareBindings") and not a.get("artifacts"):
+            unbound.append(a.get("id"))
+    if len(assets) != 94 or manifest.get("assetCount") != 94:
+        bad(f"manifest closure failed: {len(assets)} entries / assetCount {manifest.get('assetCount')} (expected 94)")
+    if wrong_status:
+        bad(f"entries not implemented with their canonical phase status: {wrong_status[:6]}")
+    if recomputed != {"0.5": 30, "1": 27, "2": 6, "3": 27, "4": 4}:
+        bad(f"recomputed phase implementation counts {recomputed} differ from approved 30/27/6/27/4")
+    legacy = [a.get("id") for a in assets if a.get("status") == "legacy_placeholder"]
+    pending = [a.get("id") for a in assets if str(a.get("status", "")) not in expected_status.values()]
+    if legacy:
+        bad(f"legacy_placeholder entries remain: {legacy}")
+    if pending:
+        bad(f"pending/unimplemented entries remain: {pending}")
+    if unbound:
+        bad(f"implemented entries without hardwareBindings/artifacts: {unbound}")
+    exemptions = manifest.get("exemptionPolicy", {}).get("legacyExemptions") or []
+    if exemptions:
+        bad(f"legacyExemptions must be empty at Gate 5: {exemptions}")
+    if manifest.get("status") != FINAL_MANIFEST_STATUS:
+        bad(f"manifest status {manifest.get('status')!r} != {FINAL_MANIFEST_STATUS!r}")
+
+    summary = manifest.get("scopeSummary", {})
+    expected_summary = {
+        "total": 94, "implemented_total": sum(recomputed.values()),
+        "phase0_5_implemented": recomputed["0.5"], "phase1_implemented": recomputed["1"],
+        "phase2_implemented": recomputed["2"], "phase3_implemented": recomputed["3"],
+        "phase4_implemented": recomputed["4"], "legacy_remaining": len(legacy),
+    }
+    for k, v in expected_summary.items():
+        if summary.get(k) != v:
+            bad(f"scopeSummary.{k}={summary.get(k)!r} != recomputed {v!r}")
+    for label, key, status_key in (("phase0_5_scope", "0.5", "implemented_phase0.5"),
+                                   ("phase1_scope", "1", "implemented_phase1"),
+                                   ("phase2_scope", "2", "implemented_phase2"),
+                                   ("phase3_scope", "3", "implemented_phase3"),
+                                   ("phase4_scope", "4", "implemented_phase4")):
+        scope = manifest.get(label, {})
+        actual_ids = [a.get("id") for a in assets if a.get("phase") == key]
+        actual_n = sum(1 for a in assets if a.get("phase") == key and a.get("status") == status_key)
+        if scope.get("required") != len(actual_ids) or scope.get("implemented_total") != actual_n:
+            bad(f"{label} counts stale: required={scope.get('required')} implemented_total={scope.get('implemented_total')} actual={actual_n}/{len(actual_ids)}")
+        if scope.get("pending") not in ([], None):
+            bad(f"{label}.pending must be empty: {scope.get('pending')}")
+    changes = manifest.get("budgetAmendments", {}).get("changes", [])
+    actual_amend = [(c.get("entries", ""), c.get("field"), c.get("to")) for c in changes]
+    if len(changes) != 7 or sorted(map(str, actual_amend)) != sorted(map(str, P5_APPROVED_AMENDMENTS)):
+        bad(f"budget amendments differ from the 7 approved amendments (found {len(changes)}): {actual_amend}")
+
+    # ---------------- B. Live four-stage config / overlay / presenter / prefab / audio / thumbnail wiring
+    catalog_path = os.path.join(ROOT, "Assets", "Game", "GeneratedCore", "StageCatalog.asset")
+    catalog_txt = read(catalog_path) if os.path.exists(catalog_path) else ""
+    catalog_blocks = re.split(r"(?m)^\s*-\s*Id:\s*", catalog_txt)[1:]
+    catalog_by_id = {}
+    for block in catalog_blocks:
+        lines = block.splitlines()
+        catalog_by_id[lines[0].strip()] = block
+    pickup_guid = guid_of(os.path.join(ROOT, "Assets", "Game", "Content", "Hardware", "Shared", "Audio", "ui_pickup.wav.meta"))
+    if not pickup_guid:
+        bad("shared ui_pickup.wav meta missing (cannot verify PickupClip wiring)")
+    seen_thumbs = set()
+    for cfg in P5_STAGE_WIRING:
+        label = cfg["key"]
+        config_path = os.path.join(ROOT, cfg["config"])
+        scene_path = os.path.join(ROOT, cfg["scene"])
+        thumb_path = os.path.join(ROOT, cfg["thumbnail"])
+        overlay_path = os.path.join(ROOT, cfg["overlay"])
+        missing = False
+        for needed, what in ((config_path, "config"), (scene_path, "scene"), (thumb_path, "thumbnail"), (overlay_path, "overlay")):
+            if not os.path.exists(needed):
+                bad(f"[{label}] missing stage {what}: {os.path.basename(needed)}")
+                missing = True
+        if missing or not (os.path.exists(config_path) and os.path.exists(overlay_path)):
+            continue
+        ctxt = read(config_path)
+        fields = p2.parse_config_fields(ctxt)
+        try:
+            if int(fields.get("Id", "-1")) != cfg["stageId"]:
+                bad(f"[{label}] config Id {fields.get('Id')} != {cfg['stageId']}")
+            if int(fields.get("Distance", "-1")) != cfg["distance"]:
+                bad(f"[{label}] config Distance {fields.get('Distance')} != {cfg['distance']}")
+        except ValueError:
+            bad(f"[{label}] config Id/Distance not numeric")
+        expected_launch = "{x: 0, y: %d, z: 0}" % cfg["launchY"]
+        if (fields.get("LaunchPosition") or "").strip() != expected_launch:
+            bad(f"[{label}] config LaunchPosition {fields.get('LaunchPosition')!r} != {expected_launch!r}")
+        overlay_guid = guid_of(overlay_path + ".meta")
+        if not overlay_guid or fields.get("environmentHardwareGuid") != overlay_guid:
+            bad(f"[{label}] config EnvironmentHardware does not reference {os.path.basename(overlay_path)}")
+        for field in ("AmbientLoop", "VictoryCue", "PickupClip"):
+            m = re.search(r"^\s*%s:\s*(\{[^}]*\})?\s*$" % field, ctxt, re.M)
+            val = m.group(1) if m and m.group(1) else ""
+            gu = re.search(r"guid: ([0-9a-f]{32})", val)
+            if not m or "fileID: 0" in val or not gu or gu.group(1) == "0" * 32:
+                bad(f"[{label}] config {field} missing/null")
+            if field == "PickupClip" and gu and pickup_guid and gu.group(1) != pickup_guid:
+                bad(f"[{label}] config PickupClip GUID {gu.group(1)} != shared ui_pickup {pickup_guid}")
+        vehicle_guids = _guid_map(os.path.join(cfg["content"], "Prefabs", "Vehicles"))
+        for array_name, prefix in (("RocketModels", cfg["rocketPrefix"]), ("LauncherModels", cfg["launcherPrefix"])):
+            gm = re.search(r"^(\s*)%s:\s*\n((?:\s*-\s*\{[^\n]+\}\n)+)" % array_name, ctxt, re.M)
+            guids = re.findall(r"guid: ([0-9a-f]{32})", gm.group(2)) if gm else []
+            if len(guids) != 4:
+                bad(f"[{label}] config {array_name} must list 4 prefabs (found {len(guids)})")
+            for idx, g in enumerate(guids):
+                vp = vehicle_guids.get(g)
+                if not vp:
+                    bad(f"[{label}] {array_name}[{idx}] GUID {g} does not resolve to a stage vehicle prefab")
+                elif not os.path.basename(vp).startswith(prefix):
+                    bad(f"[{label}] {array_name}[{idx}] resolves to {os.path.basename(vp)}, expected prefix {prefix}")
+        # Overlay presenter live fields
+        ov_txt = read(overlay_path)
+        if "Collider:" in ov_txt:
+            bad(f"[{label}] overlay prefab contains a collider")
+        for pfield in ("targetPrefab", "debrisPrefab"):
+            m = re.search(pfield + r": \{fileID: (\d+), guid: ([0-9a-f]{32})", ov_txt)
+            if not m or m.group(1) == "0" or m.group(2) == "0" * 32:
+                bad(f"[{label}] overlay presenter {pfield} missing/null")
+        mcore = re.search(r"hardwareCore: \{fileID: (\d+)\}", ov_txt)
+        if not mcore or mcore.group(1) == "0" or ("&" + mcore.group(1)) not in ov_txt:
+            bad(f"[{label}] overlay presenter hardwareCore missing or not a local object reference")
+        # StageCatalog live entry: id/name/target/thumbnail
+        block = catalog_by_id.get(cfg["catalogId"])
+        if not block:
+            bad(f"[{label}] StageCatalog missing entry {cfg['catalogId']}")
+        else:
+            for field, expected in (("Name", cfg["catalogName"]), ("Target", cfg["catalogTarget"])):
+                fm = re.search(r"^\s*%s:\s*(.+?)\s*$" % field, block, re.M)
+                if not fm or fm.group(1) != expected:
+                    bad(f"[{label}] StageCatalog {field} {fm.group(1) if fm else None!r} != {expected!r}")
+            tm = re.search(r"^\s*Thumbnail:\s*\{fileID: (\d+), guid: ([0-9a-f]{32})", block, re.M)
+            if not tm or tm.group(2) == "0" * 32:
+                bad(f"[{label}] StageCatalog entry has no thumbnail reference")
+            else:
+                if tm.group(2) in seen_thumbs:
+                    bad(f"[{label}] thumbnail GUID {tm.group(2)} duplicated across stages")
+                seen_thumbs.add(tm.group(2))
+                if not os.path.exists(thumb_path + ".meta") or guid_of(thumb_path + ".meta") != tm.group(2):
+                    bad(f"[{label}] StageCatalog thumbnail GUID does not match live {os.path.basename(thumb_path)} meta")
+                if not os.path.exists(thumb_path):
+                    bad(f"[{label}] thumbnail file missing")
+    if len(seen_thumbs) != 4:
+        bad(f"expected 4 distinct live stage thumbnails, found {len(seen_thumbs)}")
+
+    # ---------------- C. Addressables local-only per-stage groups + built bundles
+    aa_settings_path = os.path.join(ROOT, "Assets", "AddressableAssetsData", "AddressableAssetSettings.asset")
+    if not os.path.exists(aa_settings_path):
+        bad("AddressableAssetSettings.asset missing")
+    else:
+        aa_txt = read(aa_settings_path)
+        if not re.search(r"^\s*m_BuildRemoteCatalog:\s*0\s*$", aa_txt, re.M):
+            bad("Addressables remote catalog must stay disabled (m_BuildRemoteCatalog: 0)")
+        if not re.search(r"^\s*m_CCDEnabled:\s*0\s*$", aa_txt, re.M):
+            bad("Addressables CCD must stay disabled (m_CCDEnabled: 0)")
+        if re.search(r"https?://", aa_txt):
+            bad("Addressables settings contain a remote URL")
+        for pid, pname in (("3d2031a1f32a24f4c89031c7e8ac880f", "Local.LoadPath"), ("888ffe297e3faff49b11560e7c86077f", "Local.BuildPath")):
+            m = re.search(r"- m_Id: %s\s*\n\s*m_Value: ([^\n]+)" % pid, aa_txt)
+            if not m or ("RuntimePath" not in m.group(1) and "BuildPath" not in m.group(1)):
+                bad(f"Addressables profile value {pname} is not a local project path")
+            if m and re.search(r"https?://", m.group(1)):
+                bad(f"Addressables profile value {pname} points to a remote URL")
+    catalog_dir = os.path.join(ROOT, "Library", "com.unity.addressables", "aa", "Android")
+    for catalog_name in ("catalog.bin", "catalog.hash", "settings.json"):
+        cp = os.path.join(catalog_dir, catalog_name)
+        if not os.path.isfile(cp) or os.path.getsize(cp) <= 0:
+            bad(f"built Addressables local catalog file missing/empty: Library/com.unity.addressables/aa/Android/{catalog_name}")
+    bundle_dir = os.path.join(ROOT, "Library", "com.unity.addressables", "aa", "Android", "Android")
+    if not os.path.isdir(bundle_dir):
+        bad("built Addressables Android output directory missing (expected Library/com.unity.addressables/aa/Android/Android)")
+    else:
+        bundle_names = os.listdir(bundle_dir)
+        for cfg in P5_STAGE_WIRING:
+            cid = cfg["catalogId"].lower()
+            assets_bundles = [n for n in bundle_names if n.startswith(cid + "_assets_all_") and n.endswith(".bundle")]
+            scene_bundles = [n for n in bundle_names if n.startswith(cid + "_scenes_all_") and n.endswith(".bundle")]
+            if len(assets_bundles) != 1 or len(scene_bundles) != 1:
+                bad(f"expected exactly 1 assets + 1 scenes Addressables bundle for {cfg['catalogId']} (found {len(assets_bundles)}/{len(scene_bundles)})")
+            for bname in assets_bundles + scene_bundles:
+                if os.path.getsize(os.path.join(bundle_dir, bname)) <= 0:
+                    bad(f"empty Addressables bundle {bname}")
+        for cfg in P5_STAGE_WIRING:
+            group_path = os.path.join(ROOT, "Assets", "AddressableAssetsData", "AssetGroups", cfg["catalogId"] + ".asset")
+            schema_path = os.path.join(ROOT, "Assets", "AddressableAssetsData", "AssetGroups", "Schemas", cfg["catalogId"] + "_BundledAssetGroupSchema.asset")
+            if not os.path.exists(group_path) or not os.path.exists(schema_path):
+                bad(f"[{cfg['key']}] Addressables group/schema missing")
+                continue
+            group_txt = read(group_path)
+            schema_txt = read(schema_path)
+            if not re.search(r"^\s*m_GroupName:\s*%s\s*$" % cfg["catalogId"], group_txt, re.M):
+                bad(f"[{cfg['key']}] Addressables group name mismatch")
+            entries = re.findall(r"- m_GUID: ([0-9a-f]{32})\s*\n\s*m_Address: (\S+)", group_txt)
+            expected_entries = {
+                cfg["catalogId"] + "/scene": guid_of(os.path.join(ROOT, cfg["scene"] + ".meta")),
+                cfg["catalogId"] + "/config": guid_of(os.path.join(ROOT, cfg["config"] + ".meta")),
+            }
+            if dict((addr, guid) for guid, addr in entries) != expected_entries:
+                bad(f"[{cfg['key']}] Addressables group entries {entries} != live scene/config GUIDs {expected_entries}")
+            if not re.search(r"m_BuildPath:\s*\n\s*m_Id: 888ffe297e3faff49b11560e7c86077f", schema_txt):
+                bad(f"[{cfg['key']}] Addressables build path is not the local build path")
+            if not re.search(r"m_LoadPath:\s*\n\s*m_Id: 3d2031a1f32a24f4c89031c7e8ac880f", schema_txt):
+                bad(f"[{cfg['key']}] Addressables load path is not the local load path")
+            if not re.search(r"^\s*m_IncludeInBuild:\s*1\s*$", schema_txt, re.M):
+                bad(f"[{cfg['key']}] Addressables stage group must be included in build")
+            if re.search(r"https?://", schema_txt):
+                bad(f"[{cfg['key']}] Addressables schema contains a remote URL")
+
+    # ---------------- D. Development-only diagnostic guard, save schema, build/quality config
+    probe_path = os.path.join(ROOT, "Assets", "Game", "Core", "Phase0FrameProbe.cs")
+    probe_txt = read(probe_path) if os.path.exists(probe_path) else ""
+    probe_lines = [ln.strip() for ln in probe_txt.splitlines() if ln.strip()]
+    if not probe_lines or probe_lines[0] != "#if DEVELOPMENT_BUILD" or probe_lines[-1] != "#endif" or "#else" in probe_txt:
+        bad("Phase0FrameProbe.cs must be fully wrapped in a single #if DEVELOPMENT_BUILD ... #endif guard")
+    project_setup = read(os.path.join(ROOT, "Assets", "Game", "Editor", "ProjectSetup.cs"))
+    for token, label in (
+        ("(bundle ? BuildOptions.None : BuildOptions.Development)", "dev APK Development / AAB release BuildOptions split"),
+        ('(bundle ? "/RocketGame-Release.aab" : "/RocketGame-Development.apk")', "APK/AAB output paths"),
+        ("ScriptingImplementation.IL2CPP", "IL2CPP backend"),
+        ("ManagedStrippingLevel.Medium", "Medium managed stripping"),
+        ("AndroidArchitecture.ARM64", "ARM64 architecture"),
+        ("(AndroidSdkVersions)36", "target API 36"),
+        ("AndroidApiLevel26", "minimum API 26"),
+    ):
+        if token not in project_setup:
+            bad(f"ProjectSetup.cs missing {label}")
+    campaign_src = read(os.path.join(ROOT, "Assets", "Game", "Core", "Rules", "Campaign.cs"))
+    if not re.search(r"\bLatestVersion\s*=\s*1\s*;", campaign_src) or not re.search(r"\bStageCount\s*=\s*4\s*;", campaign_src):
+        bad("Campaign save schema version or stage count changed (LatestVersion must remain 1, StageCount 4)")
+    save_src = read(os.path.join(ROOT, "Assets", "Game", "Core", "SaveManager.cs"))
+    for token in ("header.Version > CampaignData.LatestVersion", "IsReadOnly", "JsonUtility.FromJsonOverwrite"):
+        if token not in save_src:
+            bad(f"SaveManager.cs missing expected compatibility guard: {token}")
+    ps_txt = read(os.path.join(ROOT, "ProjectSettings", "ProjectSettings.asset"))
+    if not re.search(r"^\s*AndroidTargetSdkVersion:\s*36\s*$", ps_txt, re.M):
+        bad("ProjectSettings target SDK is not 36")
+    if not re.search(r"^\s*AndroidTargetArchitectures:\s*2\s*$", ps_txt, re.M):
+        bad("ProjectSettings Android target architectures is not ARM64")
+
+    # ---------------- E. Phase 5 release evidence record, immutable hashes and test outputs
+    for doc in ("report.md", "gate5-packet.md", "release-checklist.md"):
+        p = os.path.join(P5, doc)
+        if not os.path.exists(p) or os.path.getsize(p) < 500:
+            bad(f"phase5 {doc} missing or too small")
+    record_path = os.path.join(P5, "phase5-release.json")
+    record = None
+    if not os.path.exists(record_path):
+        bad("phase5-release.json missing (run Tools/RealHardware/build_phase5_release.py)")
+    else:
+        try:
+            record = json.load(open(record_path, encoding="utf-8"))
+        except Exception as exc:
+            bad(f"phase5-release.json unreadable: {exc}")
+    if record:
+        if record.get("phase") != "5":
+            bad("phase5-release.json phase != 5")
+        if record.get("manifestStatus") != FINAL_MANIFEST_STATUS:
+            bad(f"phase5-release.json manifestStatus {record.get('manifestStatus')!r} != {FINAL_MANIFEST_STATUS!r}")
+        ms = record.get("manifest", {})
+        for k, v in expected_summary.items():
+            if ms.get(k) != v:
+                bad(f"phase5-release.json manifest.{k}={ms.get(k)!r} != recomputed {v!r}")
+        if ms.get("legacyExemptions") != 0 or ms.get("budgetAmendments") != 7:
+            bad("phase5-release.json must record legacyExemptions=0 and budgetAmendments=7")
+        max_bytes = 220 * 1024 * 1024
+        for key, label in (("apk", "final development APK"), ("releaseAab", "release AAB")):
+            art = record.get(key, {})
+            rel = art.get("path", "")
+            full = os.path.join(ROOT, rel)
+            if not rel.startswith("Builds/Android/") or not os.path.exists(full):
+                bad(f"phase5-release.json {key} missing: {rel!r}")
+                continue
+            size = os.path.getsize(full)
+            if art.get("bytes") != size or art.get("sha256") != sha256(full):
+                bad(f"phase5-release.json {key} bytes/sha256 stale or tampered: {rel}")
+            if size > max_bytes:
+                bad(f"{label} {size} bytes exceeds 220 MiB budget")
+        tests = record.get("tests", {})
+        for key, minexpected in (("editMode", 134), ("playMode", 42)):
+            t = tests.get(key, {})
+            xml_rel = t.get("file", "")
+            xml_path = os.path.join(ROOT, xml_rel)
+            live = _xml_test_summary(xml_path)
+            if not xml_rel.startswith("docs/real-hardware/phase5/") or live is None:
+                bad(f"phase5 test evidence {key} XML missing/unreadable: {xml_rel!r}")
+                continue
+            if t.get("sha256") != sha256(xml_path):
+                bad(f"phase5 test evidence {key} XML sha256 stale or tampered")
+            for f in ("result", "total", "passed", "failed", "skipped"):
+                if t.get(f) != live[f]:
+                    bad(f"phase5 test evidence {key}.{f}={t.get(f)!r} differs from live XML {live[f]!r}")
+            if live["failed"] != 0 or live["skipped"] != 0 or live["result"] != "Passed" or live["passed"] != live["total"]:
+                bad(f"{key} tests not green: {live}")
+            if live["total"] < minexpected:
+                bad(f"{key} test count {live['total']} < required minimum {minexpected}")
+        camp = tests.get("campaign", {})
+        camp_rel = camp.get("file", "")
+        camp_path = os.path.join(ROOT, camp_rel)
+        if not camp_rel.startswith("docs/real-hardware/phase5/") or not os.path.exists(camp_path):
+            bad("phase5 campaign test log missing")
+        else:
+            if camp.get("sha256") != sha256(camp_path):
+                bad("phase5 campaign test log sha256 stale or tampered")
+            camp_txt = read(camp_path)
+            passed_lines = re.findall(r"(?m)^PASS\s+.+$", camp_txt)
+            bad_lines = re.findall(r"(?m)^(?:FAIL|ERROR|Exception|.*Unhandled).*$", camp_txt)
+            if bad_lines:
+                bad(f"campaign test log contains failures: {bad_lines[:3]}")
+            if camp.get("passed") != len(passed_lines) or camp.get("total") != len(passed_lines) or len(passed_lines) < 36:
+                bad(f"campaign test log PASS count {len(passed_lines)} != record {camp.get('passed')}/{camp.get('total')} or < 36")
+        syn = tests.get("syntax", {})
+        syn_rel = syn.get("file", "")
+        syn_path = os.path.join(ROOT, syn_rel)
+        if not syn_rel.startswith("docs/real-hardware/phase5/") or not os.path.exists(syn_path):
+            bad("phase5 syntax log missing")
+        else:
+            if syn.get("sha256") != sha256(syn_path):
+                bad("phase5 syntax log sha256 stale or tampered")
+            if "C# syntax check passed." not in read(syn_path) or syn.get("result") != "passed":
+                bad("phase5 syntax check did not pass")
+        evidence = record.get("evidence", [])
+        ev_names = set()
+        if not isinstance(evidence, list) or not evidence:
+            bad("phase5-release.json evidence list missing/empty")
+        else:
+            for item in evidence:
+                rel = item.get("path", "")
+                full = os.path.join(ROOT, rel)
+                if not rel.startswith("docs/real-hardware/phase5/") or not os.path.exists(full):
+                    bad(f"phase5 evidence missing/outside phase5 folder: {rel!r}")
+                    continue
+                if item.get("bytes") != os.path.getsize(full) or item.get("sha256") != sha256(full):
+                    bad(f"phase5 evidence hash/bytes stale or tampered: {rel}")
+                ev_names.add(os.path.basename(rel))
+            for req in P5_REQUIRED_EVIDENCE:
+                if req not in ev_names:
+                    bad(f"phase5 required evidence file not hashed in release record: {req}")
+            device_pngs = [n for n in ev_names if n.startswith("device_") and n.endswith(".png")]
+            if len(device_pngs) < 20:
+                bad(f"phase5 real-device screenshot evidence too small: {len(device_pngs)} device_*.png (need >= 20)")
+        neg_path = os.path.join(P5, "validator-negative-test.txt")
+        if not os.path.exists(neg_path):
+            bad("validator-negative-test.txt missing (run run_phase5_negative_tests.py)")
+        else:
+            neg_txt = read(neg_path)
+            codes = re.findall(r"(?m)^=== .+ === exit=(\d+)\s*$", neg_txt)
+            if len(codes) < 10:
+                bad(f"validator-negative-test.txt records only {len(codes)} negative cases (need >= 10)")
+            if any(code == "0" for code in codes):
+                bad("validator-negative-test.txt contains a negative case that unexpectedly passed (exit=0)")
+            if "[UNEXPECTED RESULT]" in neg_txt or "ALL_OK" not in neg_txt:
+                bad("validator-negative-test.txt marks an unexpected result or lacks ALL_OK summary")
+            if record.get("validation", {}).get("negativeCases") != len(codes):
+                bad("phase5-release.json validation.negativeCases does not match validator-negative-test.txt")
+
+    if len(failures) == before:
+        ok("Phase 5 final release gate: 94/94 manifest entries implemented (30/27/6/27/4), zero legacy_placeholder, zero legacy exemptions, 7 approved budget amendments unchanged, manifest status %s" % FINAL_MANIFEST_STATUS)
+        ok("Phase 5 live four-stage wiring verified: configs (id/distance/launch/rocket+launcher models/EnvironmentHardware/AmbientLoop/VictoryCue/PickupClip), overlays (collider-free, target/debris/local hardwareCore), presenters, StageCatalog names/targets/thumbnails (4 distinct live sprites)")
+        ok("Phase 5 Addressables verified: local-only build/load paths, remote catalog/CCD disabled, per-stage local group entries match live scene/config GUIDs, exactly one assets + one scenes bundle per stage under Library/com.unity.addressables/aa/Android/Android")
+        ok("Phase 5 release guards verified: Phase0FrameProbe fully development-build-guarded, dev APK/AAB build options split, IL2CPP/ARM64/API 36/stripping config, save schema LatestVersion=1/StageCount=4 with legacy/newer-save guards")
+        if record:
+            ok("Phase 5 release evidence verified: APK/AAB hashes+sizes under 220 MiB budget, %d hashed evidence files, EditMode/PlayMode XML + campaign + syntax test logs green, negative regression log (%d cases) all failing as expected" % (len(record.get("evidence", [])), record.get("validation", {}).get("negativeCases", 0)))
+        else:
+            ok("Phase 5 release evidence verified")
 
 
 if __name__ == "__main__":

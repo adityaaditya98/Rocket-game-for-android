@@ -1,0 +1,26 @@
+PHASE 5 REAL DEVICE INFORMATION
+Device: Redmi Note 8 Pro (ro.product.device=begonia, ro.product.model=Redmi Note 8 Pro)
+Serial (adb): cmkr6px47pugmzlv
+Android: 16 / API 36 (ro.build.version.release=16, ro.build.version.sdk=36, ro.build.display.id=BP4A.251205.006)
+SoC: MediaTek MT6785 / MT6785V/CC (ro.board.platform=mt6785)
+RAM: MemTotal 5,762,176 kB (6 GB class)
+Display: Physical size 1080x2340, density 440 dpi (ro.sf.lcd_density=440)
+EGL: meow (Mali-G76 class); Vulkan API reported by OS
+Package: com.RocketArcade.RocketArcade (minSdk 26, targetSdk 36)
+ADC path: C:\Users\rockz\AppData\Local\Android\Sdk\platform-tools\adb.exe
+Unity editor: C:\Program Files\Unity\Hub\Editor\6000.3.22f1\Editor\Unity.exe (6000.3.22f1)
+
+Test environment notes:
+- Screen brightness was raised from 255 (max) at the start of Phase 5 to 15/255 during automated device
+  testing via `settings put system screen_brightness 15` to limit backlight heat/battery draw; framebuffer
+  screenshots are unaffected by panel brightness. Restored to 255 at the end of testing.
+- Device remained AC-powered (dumpsys battery AC powered=true, status=2) throughout; battery level was low
+  (13-20%) and charging slowly (~1.8 W reported by lock screen), so long runs were ordered to guard battery
+  (>10% before each step). Thermal/battery samples in each evidence file record exact levels/temperatures.
+- Gallery/Library/screenshot captures are raw 1080x2340 `adb exec-out screencap -p` PNGs from the installed APK;
+  Unity preview renders and simulator predictions are labelled separately and are not device evidence.
+- Offline flight-input profiles were designed with an offline Python port of RocketController + live-exported
+  stage colliders (Tools/RealHardware/phase5_sim.py + course-colliders-*.json from
+  RocketGame.Editor.Phase5CourseProbe.Dump) and executed as real `adb shell input tap/swipe` touch input.
+  No gameplay code, physics, colliders, hazards, HUD, save schema or capture hooks were added for automation;
+  the only runtime diagnostics are inside the development-build-only Phase0FrameProbe.

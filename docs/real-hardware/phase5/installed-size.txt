@@ -1,0 +1,46 @@
+PHASE 5 INSTALLED STORAGE MEASUREMENT (final development APK installed on Redmi Note 8 Pro cmkr6px47pugmzlv, Android 16/API 36)
+measured_on=2026-12-16 after final device test pass; package=com.RocketArcade.RocketArcade versionName=0.1.0 versionCode=1
+
+Commands (adb -s cmkr6px47pugmzlv shell):
+$ pm path com.RocketArcade.RocketArcade
+  package:/data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==/base.apk
+$ stat -c '%s %n' /data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==/base.apk
+  200071496 /data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==/base.apk
+$ ls -l /data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==/lib/arm64
+total 92776
+-rwxr-xr-x 1 system system   356664 1981-01-01 01:01 lib_burst_generated.so
+-rwxr-xr-x 1 system system  1292904 1981-01-01 01:01 libc++_shared.so
+-rwxr-xr-x 1 system system   252008 1981-01-01 01:01 libgame.so
+-rwxr-xr-x 1 system system 57543024 1981-01-01 01:01 libil2cpp.so
+-rwxr-xr-x 1 system system     8720 1981-01-01 01:01 libmain.so
+-rwxr-xr-x 1 system system   227040 1981-01-01 01:01 libswappywrapper.so
+-rwxr-xr-x 1 system system 35212536 1981-01-01 01:01 libunity.so
+$ du -sk /data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==
+288367	/data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==
+$ cmd package get-package-storage-stats --user 0 com.RocketArcade.RocketArcade
+code: 295290880 bytes (281.61 Mb)
+data: 6668289 bytes (6.36 Mb)
+cache: 12288 bytes (12.00 Kb)
+apk: 200071496 bytes (190.80 Mb)
+lib: 94892896 bytes (90.50 Mb)
+dm: 0 bytes
+Failure [failed to get storage stats], reason: java.lang.SecurityException: Package android.uid.shell:2000 from UID 2000 blocked by mode 1
+  note: command emitted the stats above then returned shell UID restriction warning: Failed to get storage stats, reason: java.lang.SecurityException: Package android.uid.shell:2000 from UID 2000 blocked by mode 1
+
+Parsed Android package storage stats:
+  apk (base.apk bytes on disk) = 200071496 bytes = 190.80 MiB = 200.07 MB (decimal)
+  lib (extracted native libs under /data/app/.../lib/arm64; sum of 7 .so files) = 94892896 bytes = 90.50 MiB = 94.89 MB
+  apk + lib file sizes = 200071496 + 94892896 = 294964392 bytes = 281.30 MiB = 294.96 MB
+  code (pm reported code footprint) = 295290880 bytes = 281.61 MiB = 295.29 MB. Note: code differs from apk+lib file sizes by 326488 bytes (295290880 - 294964392); pm code includes package code accounting beyond the two raw file-size sums (e.g. dex/oat/profile metadata). Do not conflate the two figures.
+  data (Android StorageStats dataBytes; INCLUDES cache) = 6668289 bytes = 6.36 MiB = 6.67 MB
+  cache (subset of data already included in dataBytes) = 12288 bytes = 0.01 MiB. NOT additive.
+  total installed = code + data = 295290880 + 6668289 = 301959169 bytes = 287.97 MiB = 301.96 MB (decimal). (Earlier provisional total 301971457 B / 287.98 MiB double-counted cache; corrected.)
+  cross-check: du -sk /data/app/... = 288367 KiB (block allocation incl. directory metadata) ~= 288370 KiB code.
+
+Comparison with Phase 5 release budget (docs/real-hardware/budget-sheet.md: Installed size = 300 MB total; base APK/AAB ideally = 220 MB):
+  - Code footprint (pm reported APK+lib+code accounting; APK contains all Addressables local bundles): 281.61 MiB (295.29 MB decimal) <= 300.
+  - Total installed = code + data (cache included as subset): 287.97 MiB (301.96 MB decimal). Under 300 MiB (300 MiB = 314,572,800 bytes) -> PASS under MiB convention consistent with validator 220 MiB base check. If "300 MB" is read strictly as 300,000,000 decimal bytes, total is over by 1.96 MB while the code footprint (295.29 MB decimal) is under 300 MB -> unit caveat disclosed explicitly.
+  - Base APK 200,071,496 bytes = 190.80 MiB <= 220 MiB base target; all 10 Addressables bundles (8 stage bundles = 4 stages x assets+scenes, plus monoscripts and Unity built-in assets) are packaged inside base.apk (no separate Play Asset Delivery/OBB download).
+  - Android Settings storage display will show approx. app size 282 MB + user data 6.4 MB (MiB convention).
+
+STATUS: measured on device (was previously unverified). Code footprint PASS vs 300-unit target. Total installed 287.97 MiB PASS under MiB convention (same convention as validator's 220 MiB base check); strict decimal-MB total with user data is +1.96 MB over 300.0 MB, disclosed. Cache is included in Android data and is NOT added again. pm code 295290880 B is distinct from raw apk+lib file-size sum 294964392 B by 326488 B.

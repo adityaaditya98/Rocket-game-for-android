@@ -1,0 +1,32 @@
+PHASE 5 REPEAT-GENERATION / STALE-ASSET CHECK
+Generators re-run twice (each pass): RocketGame.Editor.HardwareBuilder.BuildPhase4CashCores then RocketGame.Editor.Phase4ContentBuilder.BatchPhase4AssetsOnly
+Inventory scope: generated hardware prefabs/materials/FBX/WAV, stage levels/configs/scenes, thumbnails, StageCatalog, UI art, Addressables groups/settings (1202 files, ~79.9 MB).
+
+PASS 1 (before -> pass 1):
+PHASE 5 GENERATED-ARTIFACT INVENTORY COMPARISON
+before files=1202 after files=1202
+unchanged=1190 changed=12 added=0 removed=0
+change groups: Assets/Game/Content/Hardware/Arctic=4, Assets/Game/Content/Hardware/Megapolis=4, Assets/Game/Content/Hardware/Volcanic=4
+changed files:
+  Assets/Game/Content/Hardware/Arctic/Materials/Core_Dark.mat
+
+PASS 2 (pass 1 -> pass 2):
+PHASE 5 GENERATED-ARTIFACT INVENTORY COMPARISON
+before files=1202 after files=1202
+unchanged=1199 changed=3 added=0 removed=0
+change groups: Assets/Game/Content/Hardware/Arctic=1, Assets/Game/Content/Hardware/Megapolis=1, Assets/Game/Content/Hardware/Volcanic=1
+changed files:
+  Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab
+
+Finding: no files added/removed in either pass (no stale duplicates, missing catalogs/thumbnails or broken references). Pass 1 normalised 9 CashCore material assets (Core_Dark/Gold/Emit x3 stages) plus the 3 stage overlays; pass 2 changed only the 3 overlay YAML files due to Unity's local fileID churn on re-save (prefabs, configs, scenes, thumbnails, StageCatalog, Addressables settings byte-identical).
+After repeat-generation the provenance chain (phase 0.5 -> 1 -> 2 -> 3 -> 4) was regenerated and validate_hardware.py --gate 0.5/1/2/3/4 all PASS; EditMode 142/142, PlayMode 42/42, campaign 36/36, syntax PASS on the resulting tree. Final clean APK/AAB were built after repeat-generation/provenance regeneration so the shipped candidate matches repository state.
+
+Builder pass 1/2 log markers:
+  phase5-repeat-builder1.log: RocketGame.Editor.HardwareBuilder:BuildPhase4CashCores () (at Assets/Game/Editor/HardwareBuilder.Phase4.cs:481)
+  phase5-repeat-builder1.log: (Filename: Assets/Game/Editor/HardwareBuilder.Phase4.cs Line: 481)
+  phase5-repeat-content1.log: RocketGame.Editor.Phase4ContentBuilder:BatchPhase4AssetsOnly () (at Assets/Game/Editor/Phase4ContentBuilder.cs:78)
+  phase5-repeat-content1.log: (Filename: Assets/Game/Editor/Phase4ContentBuilder.cs Line: 78)
+  phase5-repeat-builder2.log: RocketGame.Editor.HardwareBuilder:BuildPhase4CashCores () (at Assets/Game/Editor/HardwareBuilder.Phase4.cs:481)
+  phase5-repeat-builder2.log: (Filename: Assets/Game/Editor/HardwareBuilder.Phase4.cs Line: 481)
+  phase5-repeat-content2.log: RocketGame.Editor.Phase4ContentBuilder:BatchPhase4AssetsOnly () (at Assets/Game/Editor/Phase4ContentBuilder.cs:78)
+  phase5-repeat-content2.log: (Filename: Assets/Game/Editor/Phase4ContentBuilder.cs Line: 78)

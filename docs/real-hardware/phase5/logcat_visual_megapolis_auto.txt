@@ -1,0 +1,55 @@
+--- probe logcat (scripted flight) ---
+--------- beginning of main
+12-16 19:32:35.374 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=state t=11.95 state=Countdown stage=3
+12-16 19:32:35.374 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:35.374 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:35.374 25506 25534 I Unity   : 
+12-16 19:32:37.125 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=flight_start t=13.70
+12-16 19:32:37.125 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:37.125 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:37.125 25506 25534 I Unity   : 
+12-16 19:32:37.125 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=state t=13.70 state=Powered stage=3
+12-16 19:32:37.125 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:37.125 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:37.125 25506 25534 I Unity   : 
+12-16 19:32:38.423 25506 25534 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=15.00 context=mixed flightPct=26.3 dtAvg=16.67 jank17=2.3 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.5 cpuN=300 cpu=16.6/17.8/18.6 stage=3 tier=1 rate=60 draw=78/117 setpass=49/65 tris=104282/188943 texMB=50.0 gfxMB=142.7 unityMB=129.3 reservedMB=253.7 spikes=none
+12-16 19:32:38.423 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:38.423 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:32:38.423 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:38.423 25506 25534 I Unity   : 
+12-16 19:32:43.426 25506 25534 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=20.01 context=flight flightPct=100.0 dtAvg=16.67 jank17=2.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.5 cpuN=300 cpu=16.7/17.8/20.5 stage=3 tier=1 rate=60 draw=83/97 setpass=49/55 tris=169095/189479 texMB=50.0 gfxMB=143.7 unityMB=129.3 reservedMB=253.7 spikes=none
+12-16 19:32:43.426 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:43.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:32:43.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:43.426 25506 25534 I Unity   : 
+12-16 19:32:48.426 25506 25534 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=25.01 context=flight flightPct=100.0 dtAvg=17.13 jank17=4.8 jank33=1.0 jank50=0.0 frameN=292 frame=16.7/16.8/33.4 cpuN=292 cpu=16.7/17.8/32.9 stage=3 tier=1 rate=60 draw=74/88 setpass=46/52 tris=161075/220089 texMB=50.0 gfxMB=143.7 unityMB=129.3 reservedMB=253.7 spikes=33@20.60|33@20.81|33@20.96|33@23.17|33@23.24|33@23.31|33@23.37|33@23.44
+12-16 19:32:48.426 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:48.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:32:48.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:48.426 25506 25534 I Unity   : 
+12-16 19:32:53.426 25506 25534 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=30.01 context=flight flightPct=100.0 dtAvg=16.89 jank17=6.4 jank33=0.7 jank50=0.0 frameN=296 frame=16.7/16.8/33.3 cpuN=296 cpu=16.7/18.0/32.1 stage=3 tier=1 rate=60 draw=71/84 setpass=46/53 tris=131963/166433 texMB=50.0 gfxMB=143.7 unityMB=129.3 reservedMB=253.7 spikes=33@25.57|33@28.42|33@28.49|33@28.56
+12-16 19:32:53.426 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:53.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:32:53.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:53.426 25506 25534 I Unity   : 
+12-16 19:32:58.426 25506 25534 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=35.01 context=flight flightPct=100.0 dtAvg=16.72 jank17=2.3 jank33=0.0 jank50=0.0 frameN=299 frame=16.7/16.8/17.6 cpuN=299 cpu=16.7/17.8/20.3 stage=3 tier=1 rate=60 draw=58/79 setpass=38/50 tris=110228/151397 texMB=50.0 gfxMB=143.7 unityMB=129.3 reservedMB=255.7 spikes=33@31.89
+12-16 19:32:58.426 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:58.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:32:58.426 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:58.426 25506 25534 I Unity   : 
+12-16 19:32:59.691 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=flight_end t=36.27
+12-16 19:32:59.691 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:59.691 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:59.691 25506 25534 I Unity   : 
+12-16 19:32:59.691 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=state t=36.27 state=Victory stage=3
+12-16 19:32:59.691 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:32:59.691 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:32:59.691 25506 25534 I Unity   : 
+12-16 19:33:00.859 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=state t=37.44 state=Reward stage=3
+12-16 19:33:00.859 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:33:00.859 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:33:00.859 25506 25534 I Unity   : 
+12-16 19:33:02.959 25506 25534 I Unity   : ROCKET_FRAME_PROBE event=state t=39.54 state=Hangar stage=3
+12-16 19:33:02.959 25506 25534 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:33:02.959 25506 25534 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:33:02.959 25506 25534 I Unity   : 

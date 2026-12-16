@@ -20,13 +20,13 @@
     "contentScriptsSha256": {
       "build_phase4_audio.py": "98480023835cbb30c7c939ffbe72e547fbc68863dd84e015f0e48b14b4ff6215",
       "build_phase4_artifacts.py": "7249b09a6e2957f4559a4e7176969ea6c921b603db961e410643a6c2112a2d09",
-      "validate_hardware.py": "4499c5ac8f83084ec3b872b2565db681dc0e6bc1abf2ceb6ca69d84b595f01d6"
+      "validate_hardware.py": "b1da09b48df8e3e5e42cb417517ed187de04f651194c5e0acae36eb82f7fbb86"
     },
     "runtimeSha256": {
-      "Assets/Game/Core/StageHardwarePresenter.cs": "50a0858777b381957318a440041b90b61cab21f5fe07726ba4ee1158479c26fc",
+      "Assets/Game/Core/StageHardwarePresenter.cs": "534d0ab6b48dfac095b81837dcd005767124ce592f816f751e1865ae5fea5049",
       "Assets/Game/Core/StageWorld.cs": "000b5f0c8e6d18b514be33eb59e388d6048faba958702d9a6fe9ee41cf3b82fb",
       "Assets/Game/Core/ArcadeAudio.cs": "b7943a6c2e1ca3f067145c139b9d0ffed4abd054fd384190d34469f606338f4a",
-      "Assets/Game/Core/GameBootstrap.cs": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "Assets/Game/Core/GameBootstrap.cs": "0e9cbf0aea77969178cd2a18d416057f93aa804bd574ce1a093bb70e0576d210",
       "Assets/Game/Core/StageDefinition.cs": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306"
     },
     "editorSha256": {
@@ -60,7 +60,7 @@
     "Core_Dark": {
       "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Core_Dark.mat",
       "guid": "583aa21a28f4dae4e93e83d5d4568633",
-      "sha256": "0668810fbfbfb729fd140ac65e29cf7817ec8d233765f9d25c1ca510738bc770",
+      "sha256": "8a97fa666e06e7d82da93e07052e6231945c0afb38f1fb1fbc143b4ae2125b13",
       "shaderGuid": "933532a4fcc9baf4fa0491de14d08ed7",
       "baseColor": [
         0.38,
@@ -98,7 +98,7 @@
     "Core_Gold": {
       "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Core_Gold.mat",
       "guid": "cde6ad1edc3ab8f41aeb96641eb6616e",
-      "sha256": "233521879506a39b030de3f2e50caee6a12c13b8f61c19a4040f88c739eb1795",
+      "sha256": "10d90eccd796a041ca7b26385e3817350595d2bd9d3f0c32ab2f4343c14fa31e",
       "shaderGuid": "933532a4fcc9baf4fa0491de14d08ed7",
       "baseColor": [
         1.0,
@@ -242,7 +242,7 @@
   "overlay": {
     "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
     "prefabGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
-    "prefabSha256": "3c539cf6a519e1af6a6c973526668c6692db591eac58ca73575c21c5d05e52c2",
+    "prefabSha256": "694e3c47913baf075ddbd1f185ad0d0f1719a383606f9f384da3d9d07c605784",
     "colliderFree": true,
     "childCount": 332,
     "movingHazardChildren": 2,
@@ -588,7 +588,7 @@
       "debrisPrefab": "15e767297bea2a7489f7b235359820b8",
       "scriptGuid": "1996b86119222284aa9d3c661a670368",
       "scriptGuidMatches": true,
-      "hardwareCoreFileId": "867786620273425024",
+      "hardwareCoreFileId": "2887510004801454205",
       "hardwareCoreIsLocalObject": true,
       "hardwareCoreIsCashCoreInstance": true
     },
@@ -632,7 +632,7 @@
     "configSha256": "15350fdff6a9cf83547c5cea0b37c45ea0e28fae603f14fe0547110a13d7fb15",
     "environmentHardwareGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
     "overlayGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
-    "overlaySha256": "3c539cf6a519e1af6a6c973526668c6692db591eac58ca73575c21c5d05e52c2",
+    "overlaySha256": "694e3c47913baf075ddbd1f185ad0d0f1719a383606f9f384da3d9d07c605784",
     "pickupClipGuid": "bc1557f1f249382469f53bc3cdb55fd4",
     "pickupClipAsset": "Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav",
     "pickupClipMatchesShared": true,

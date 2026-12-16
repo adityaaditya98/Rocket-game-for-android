@@ -1,0 +1,133 @@
+{
+  "desert_victory": {
+    "stage": 0,
+    "description": "Neutral launch through both sandstone arches, then one 2.0 s downward glide swipe (dy +40 px from 540,1800) to descend into the Coastal Command Ship hitbox. Simulator predicts victory at ~10.94 s, y=30.3 m at z=1171 m; robust to +/-0.5 s timing shift.",
+    "swipes": [
+      {
+        "start": 3.5,
+        "dur": 2.0,
+        "dx": 0,
+        "dy": 40
+      }
+    ],
+    "max_wait": 22.0,
+    "expected_s": 10.94,
+    "simulated_outcome": "victory"
+  },
+  "arctic_victory": {
+    "stage": 1,
+    "description": "Neutral climb past the slalom icebergs, then one 5.0 s downward swipe (dy +80 px) starting at 8.0 s to dive through the Icebound Fortress hitbox. Simulator predicts victory at ~14.60 s, y=33.4 m at z=2474 m; robust to +/-0.5 s timing shift.",
+    "swipes": [
+      {
+        "start": 8.0,
+        "dur": 5.0,
+        "dx": 0,
+        "dy": 80
+      }
+    ],
+    "max_wait": 26.0,
+    "expected_s": 14.6,
+    "simulated_outcome": "victory"
+  },
+  "volcanic_victory": {
+    "stage": 2,
+    "description": "Neutral launch over the basalt arches/plug, then one 3.0 s downward swipe (dy +60 px) starting at 14.0 s to descend into the Magma Stronghold hitbox. Simulator predicts victory at ~18.14 s, y=24.0 m at z=4474 m; robust to +/-0.5 s timing shift.",
+    "swipes": [
+      {
+        "start": 14.0,
+        "dur": 3.0,
+        "dx": 0,
+        "dy": 60
+      }
+    ],
+    "max_wait": 30.0,
+    "expected_s": 18.14,
+    "simulated_outcome": "victory"
+  },
+  "megapolis_victory": {
+    "stage": 3,
+    "description": "Four 2.0 s downward pulses (dy +40 px) at 2.65, 7.65, 12.65 and 17.65 s hold altitude ~45 m below every bridge/skybridge span and clear the cargo gantry, then fly into the Offshore Command Citadel hitbox. Simulator predicts victory at ~22.54 s, y=17.8 m at z=6974 m; robust to +/-0.5 s timing shift.",
+    "swipes": [
+      {
+        "start": 2.65,
+        "dur": 2.0,
+        "dx": 0,
+        "dy": 40
+      },
+      {
+        "start": 7.65,
+        "dur": 2.0,
+        "dx": 0,
+        "dy": 40
+      },
+      {
+        "start": 12.65,
+        "dur": 2.0,
+        "dx": 0,
+        "dy": 40
+      },
+      {
+        "start": 17.65,
+        "dur": 2.0,
+        "dx": 0,
+        "dy": 40
+      }
+    ],
+    "max_wait": 34.0,
+    "expected_s": 22.54,
+    "simulated_outcome": "victory"
+  },
+  "megapolis_early_crash": {
+    "stage": 3,
+    "description": "Neutral launch (no touch input): climbs into the Finance skybridge overhead span at ~6.4 s (real crash / Impact outcome used for mix in soak flights).",
+    "swipes": [],
+    "max_wait": 18.0,
+    "expected_s": 6.44,
+    "simulated_outcome": "crash"
+  },
+  "desert_miss": {
+    "stage": 0,
+    "description": "Neutral launch (no touch input): overflies the Coastal Command Ship and leaves the course bounds at ~13.4 s (non-victory auto-return/miss outcome for soak mix).",
+    "swipes": [],
+    "max_wait": 22.0,
+    "expected_s": 13.44,
+    "simulated_outcome": "out_of_bounds"
+  },
+  "arctic_miss": {
+    "stage": 1,
+    "description": "Neutral launch (no touch input): climbs over the Icebound Fortress and leaves the course bounds at ~16.0 s (non-victory auto-return/miss outcome for soak mix).",
+    "swipes": [],
+    "max_wait": 24.0,
+    "expected_s": 16.0,
+    "simulated_outcome": "out_of_bounds"
+  },
+  "volcanic_miss": {
+    "stage": 2,
+    "description": "Neutral launch (no touch input): overflies the Magma Stronghold and leaves the course bounds at ~19.2 s (non-victory auto-return/miss outcome for soak mix).",
+    "swipes": [],
+    "max_wait": 28.0,
+    "expected_s": 19.24,
+    "simulated_outcome": "out_of_bounds"
+  },
+  "megapolis_victory2": {
+    "stage": 3,
+    "description": "Two real swipe holds: 0.6 s pitch pulse at 2.4 s then a 14 s gentle downward hold from 8.0 s (dy +30 px) holding altitude below bridge spans into the citadel hitbox. Sim predicts victory ~22.50 s y=18.5 m; robust +/-0.4 s.",
+    "swipes": [
+      {
+        "start": 2.4,
+        "dur": 0.6,
+        "dx": 0,
+        "dy": 45
+      },
+      {
+        "start": 8.0,
+        "dur": 14.0,
+        "dx": 0,
+        "dy": 30
+      }
+    ],
+    "max_wait": 34.0,
+    "expected_s": 22.5,
+    "simulated_outcome": "victory"
+  }
+}

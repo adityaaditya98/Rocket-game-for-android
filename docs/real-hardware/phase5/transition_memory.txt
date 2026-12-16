@@ -1,0 +1,31 @@
+PHASE 5 STAGE-TRANSITION MEMORY TEST (20 counted transitions, Redmi Note 8 Pro cmkr6px47pugmzlv, AUTO/AUTO)
+warm-up round trip through all four stages completed before baseline (steady-state pre-transition baseline)
+sequence=arctic->volcanic->megapolis->desert->arctic->volcanic->megapolis->desert->arctic->volcanic->megapolis->desert->arctic->volcanic->megapolis->desert->arctic->volcanic->megapolis->desert
+baseline Desert hangar PSS=483945 KB RSS=624786 KB Graphics=180378 KB
+steady Desert flight PSS=492566 KB (file meminfo__transition_warmflight_flight_5s.txt)
+pre-transition hangar PSS=499756 KB (after warm-up round trip + steady flight returned to hangar)
+peak PSS=539381 KB at transition 19 (megapolis); peak increase vs steady flight=+9.50% (threshold <= +15%)
+final Desert hangar PSS=508545 KB; final vs pre-transition baseline=+1.76% (threshold within 5%)
+counted_transitions_completed=20; hangar_state_events_logged=20; unity_exceptions=0
+PASS/FAIL: 20 transitions completed: PASS; peak<=15%: PASS; final within 5%: PASS; exceptions==0: PASS; no OOM: PASS
+
+transition=01 target=arctic    PSS=498040 RSS=640290 Graphics=190526 elapsed=4.66s
+transition=02 target=volcanic  PSS=497260 RSS=639510 Graphics=188606 elapsed=4.20s
+transition=03 target=megapolis PSS=538552 RSS=680802 Graphics=212878 elapsed=4.53s
+transition=04 target=desert    PSS=498784 RSS=641034 Graphics=188458 elapsed=4.19s
+transition=05 target=arctic    PSS=508496 RSS=650746 Graphics=197666 elapsed=3.55s
+transition=06 target=volcanic  PSS=506711 RSS=648962 Graphics=195398 elapsed=3.57s
+transition=07 target=megapolis PSS=529497 RSS=671750 Graphics=201786 elapsed=3.56s
+transition=08 target=desert    PSS=506025 RSS=648278 Graphics=194134 elapsed=3.55s
+transition=09 target=arctic    PSS=499369 RSS=641622 Graphics=187486 elapsed=3.56s
+transition=10 target=volcanic  PSS=499221 RSS=641474 Graphics=187270 elapsed=3.55s
+transition=11 target=megapolis PSS=530081 RSS=672334 Graphics=202050 elapsed=3.56s
+transition=12 target=desert    PSS=500177 RSS=642430 Graphics=188622 elapsed=3.57s
+transition=13 target=arctic    PSS=500037 RSS=642290 Graphics=188534 elapsed=3.57s
+transition=14 target=volcanic  PSS=499113 RSS=641366 Graphics=187370 elapsed=3.58s
+transition=15 target=megapolis PSS=528886 RSS=671139 Graphics=201043 elapsed=3.58s
+transition=16 target=desert    PSS=499289 RSS=641542 Graphics=187314 elapsed=3.56s
+transition=17 target=arctic    PSS=505209 RSS=647462 Graphics=194050 elapsed=3.57s
+transition=18 target=volcanic  PSS=503445 RSS=645698 Graphics=192094 elapsed=3.56s
+transition=19 target=megapolis PSS=539381 RSS=681634 Graphics=212002 elapsed=3.58s
+transition=20 target=desert    PSS=500145 RSS=642398 Graphics=189518 elapsed=3.56s

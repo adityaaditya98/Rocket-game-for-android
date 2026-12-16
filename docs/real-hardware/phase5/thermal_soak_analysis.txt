@@ -1,0 +1,14 @@
+PHASE 5 10-MINUTE THERMAL SOAK ANALYSIS
+window starts reconstructed from previous periodic flush timestamp (Phase0FrameProbe t = flush/window END)
+windows: total_clean=74 warmup(0-3min)=20 early(3-6min)=23 intervening(6-7min)=7 late(7-10min)=22 post(>=10min)=2
+  warmup p50=[16.7, 16.7] p90=[16.8, 17.0] p90mean=16.82 p99=[17.3, 33.3] dtAvg=[16.66, 16.84] fpsMin=59.4 jank33max=0.3 jank50max=0.0
+  early  p50=[16.7, 16.7] p90=[16.8, 16.9] p90mean=16.82 p99=[17.4, 33.3] dtAvg=[16.67, 16.84] fpsMin=59.4 jank33max=0.7 jank50max=0.0
+  late   p50=[16.7, 16.7] p90=[16.8, 17.0] p90mean=16.82 p99=[17.4, 33.3] dtAvg=[16.67, 16.84] fpsMin=59.4 jank33max=0.7 jank50max=0.0
+  per-minute bucket avg fps (display only, clean flight windows): 0:60.0, 1:59.8, 2:60.0, 3:59.9, 4:59.9, 5:60.0, 6:60.0, 7:59.9, 8:60.0, 9:59.9, 10:59.8
+  sliding 60s min avg fps (clean flight windows with reconstructed window START in [s,s+60), 1s step): 59.761 fps at s=66s (6 windows)
+  CHECK late_p90_max<=1.10*early_p90_max         PASS (value=1.006)
+  CHECK late_p90_mean<=1.10*early_p90_mean       PASS (value=1.000)
+  CHECK min_rolling_60s_fps>=27                  PASS (value=59.761)
+  CHECK min_window_fps>=30 (±0.5)                PASS (value=59.382)
+  CHECK unity_exceptions==0                      PASS (value=0)
+THERMAL_RESULT: PASS

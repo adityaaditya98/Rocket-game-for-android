@@ -1,0 +1,379 @@
+--- probe logcat (scripted flight) ---
+--------- beginning of kernel
+12-16 18:48:17.864     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7145 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+--------- beginning of main
+12-16 18:48:17.516  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:17.633   931   943 D ccci_mdinit: (1):monitor_time_update_thread round:5476 ########
+12-16 18:48:18.140     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7148 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:18.204     0     0 E mtk_charger_alarm_timer_func: not suspend, wake up charger
+12-16 18:48:18.207     0     0 W mt635x_auxadc_read_raw: 3 callbacks suppressed
+12-16 18:48:18.207     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4af2, adc_result=3688
+12-16 18:48:18.237     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f7, adc_result=552
+12-16 18:48:18.238     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9ff, adc_result=2811
+12-16 18:48:18.238     0     0 E Vbat=3688,Ibat=-5108,I=0,VChr=4881,T=39,Soc=11: 14,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 18:48:18.240     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 18:48:18.240     0     0 E mtk_charger_start_timer: alarm timer start:172745 761919676
+12-16 18:48:18.242     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f8, adc_result=553
+12-16 18:48:18.243     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fb, adc_result=2807
+12-16 18:48:18.245     0     0 E         : [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-16 18:48:18.246     0     0 E [SW_JEITA]preState: 3 newState:3 tmp:39 cv:0 jeita_enable_dual_chg: 1
+12-16 18:48:18.288     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:18.398     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7151 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:18.418     0     0 E tmp     : 39 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-16 18:48:18.548     0     0 E [mtk_pe40_get_ibus] chg2_watt: 0 ibat2:0 ibat1:0 ibat:0 ibus1:420000 ibus2:0 ibus:420000
+12-16 18:48:18.549     0     0 E pe40_ready: 1 hv:1 thermal:-1,1600000 tmp:39,39,16 pps:0 en:1 ibus:0 80
+12-16 18:48:18.550     0     0 E mtk_pe20_start_algorithm: stop, PE+20 is not connected
+12-16 18:48:18.550     0     0 E mtk_pe_start_algorithm: stop, PE+ is not connected
+12-16 18:48:18.574     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7154 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:18.600     0     0 E mtk_pe_start_algorithm: vchr_org = 5000, vchr_after = 4881, delta = -119
+12-16 18:48:18.601     0     0 E mt6360_pmu_chg.2.auto: mt6360_run_aicc: mivr stat not act
+12-16 18:48:18.603     0     0 I mt6360_pmu_chg.2.auto: mt6360_enable_te: en = 1
+12-16 18:48:18.603     0     0 E chg1    : 1 chg2:0 chg2_chip_en:0
+12-16 18:48:18.604     0     0 E safety_check state: 1 en:0 thermal:-1
+12-16 18:48:18.844     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7157 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:18.910     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4330mV
+12-16 18:48:18.910     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4881mV, IBUS = 420mA, VSYS = 3705mV, VBAT = 3696mV, IBAT = 67mA
+12-16 18:48:18.910     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-16 18:48:18.910     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-16 18:48:19.129     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7160 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:19.138     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 18:48:19.147     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7476 us
+12-16 18:48:19.466     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7163 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:19.018  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:19.113  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:19.113  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:19.113  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:19.113  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:19.113  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:19.148  1067  1067 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  3, 47, -50, 0, 32767, 9456
+12-16 18:48:19.964     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+--------- beginning of system
+12-16 18:48:19.793  1697  1881 D ActivityManager: Skipping freeze for TOP process 31167 com.android.settings
+12-16 18:48:20.521     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7172 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:20.875     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7175 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:20.518  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:20.629  6929  6957 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=20.01 context=hangar flightPct=0.0 dtAvg=16.67 jank17=1.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/16.9 cpuN=300 cpu=16.7/16.9/17.3 stage=1 tier=1 rate=60 draw=79/79 setpass=26/26 tris=64717/64717 texMB=50.9 gfxMB=126.9 unityMB=100.0 reservedMB=217.0 spikes=none
+12-16 18:48:20.629  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:20.629  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 18:48:20.629  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:20.629  6929  6957 I Unity   : 
+12-16 18:48:21.200     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7178 n tail=60 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:21.934     0     0 E         : [fgauge_read_boot_battery_plug_out_status] rtc_invalid 0 plugout 0 bat_plug_out_time 0 sp3:0xe4 pl:1 0
+12-16 18:48:21.938     0     0 W mt635x_auxadc_read_raw: 3 callbacks suppressed
+12-16 18:48:21.938     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4b0f, adc_result=3694
+12-16 18:48:21.969     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f4, adc_result=549
+12-16 18:48:21.970     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fc, adc_result=2808
+12-16 18:48:21.970     0     0 E         : lbat 0 0 0 0
+12-16 18:48:21.970     0     0 E car[-16122,-15919,-16355,-16050,-16180, cycle_car:-16266,ncar:14043] c: 1 677 vbat:3694 vbus:4881 soc:11 14 gm3:0 0 0 0
+12-16 18:48:21.972     0     0 E tmp     : 40 65535 65535 hcar2:216 lcar2:43 time:172739 sw_iavg:960 695 1 nafg_m:7 0 0
+12-16 18:48:21.973     0     0 E         : GM3log-nint-nafg 172739 157701 36919 37008 125909 7 -1661
+12-16 18:48:21.974     0     0 E MTK_FG  : get_kernel_cmd:1 0
+12-16 18:48:21.976     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4b5b, adc_result=3708
+12-16 18:48:21.977     0     0 E         : [FGADC_intr_end][FG_INTR_INIT][read_fg_hw_info] curr_1 -2471 curr_2 -769 Iavg 695 sign 0 car -16122 ncar -14788 time 82381
+12-16 18:48:21.979     0     0 E         : [FGADC_intr_end][FG_INTR_INIT][read_fg_hw_info] curr_1 -1715 curr_2 -769 Iavg 695 sign 0 car -16122 ncar -14788 time 82381
+12-16 18:48:21.982     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f3, adc_result=548
+12-16 18:48:21.988     0     0 E MTK_FG  : {FGADC}soc:1146 fg_c_soc:6314 fg_v_soc:1146 ui_soc:1355 vc_diff:5168 vc_mode 0 VBAT 36610 T:[39 V 39 C 36] D0_C 10000 D0_V 9998 CAR[c:-16137 v:-38696]Q:[43714 43714 43771 43771] aging 10000 bat_cycle 977 Trk[0:0:0] UI[0:0] Chr[0:0:0] pseudo1 -10 DC_ratio 100 vboot:34054 33997 dod_init[10]
+12-16 18:48:21.817  1697  1731 V PowerManagerService: FrozenStateChangeCallback was already unregistered
+12-16 18:48:22.020  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:22.116  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:22.117  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:22.117  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:22.117  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:22.117  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:22.858     0     0 W [name:spm&]Power/swap CNT(IdleBus26m): [0] = (4303), [1] = (846), [2] = (325), [3] = (159), [4] = (108), [5] = (122), [6] = (3570), [7] = (1315),
+12-16 18:48:22.858     0     0 W [name:spm&]Power/swap IdleBus26m_block_cnt: [BY_SSR] = 189,
+12-16 18:48:22.858     0     0 W [name:spm&]Power/swap IdleBus26m_block_mask: 0x00000000, 0x00000000, 0x00040000, 0x00000800, 0x00000000, 0x00000000, 0x00000000, 0x00000000, idle_pll_block_mask: 0x00000005
+12-16 18:48:22.858     0     0 W [name:spm&][resource_req_block] user: 0xc, 0x0
+12-16 18:48:23.522  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:24.036     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:23.763  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=state t=23.14 state=Countdown stage=1
+12-16 18:48:23.763  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:23.763  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:23.763  6929  6957 I Unity   : 
+12-16 18:48:24.405     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7187 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:24.609     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7190 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:24.899     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7193 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:24.965     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 18:48:24.609 12204 12267 W ScanManager: Moving filtered scan to downgraded scan for ScanClient(scannerId=1, scanModeApp=SCAN_MODE_BALANCED, scanModeUsed=SCAN_MODE_BALANCED, appScanStats.appName=com.google.android.gms)
+12-16 18:48:24.610 12204 12267 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer stopped
+12-16 18:48:24.610 12204 12255 I bluetooth: system/gd/hci/le_address_manager.cc:277 unregister_client: Client unregistered
+12-16 18:48:24.610 12204 12267 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:319 SetScanParameters: in shim layer, scannerId1m=1, scannerIdCoded=0
+12-16 18:48:24.610 12204 12267 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:150 Scan: in shim layer started
+12-16 18:48:24.611   883   883 D [BT]    : mtk_bt_op: BT_VND_OP_LPM_WAKE_SET_STATE
+12-16 18:48:24.611 12204 12255 I bluetooth: system/gd/hci/le_scanning_manager_impl.cc:627 stop_scan: Scanning already stopped, return!
+12-16 18:48:24.611 12204 12255 I bluetooth: system/gd/hci/le_address_manager.cc:262 register_client: Client registered
+12-16 18:48:25.116     0     0 I [STP-PSM] [I]stp_psm_disable_by_tx_rx_density: STP speed rx:0 tx:32
+12-16 18:48:25.116     0     0 I [STP-PSM] [I]stp_psm_disable_by_tx_rx_density: Low speed,Enable monitor
+12-16 18:48:25.117     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 18:48:25.118     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 18:48:25.119     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 18:48:25.135     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7196 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:25.178     0     0 I MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl: enter deep idle
+12-16 18:48:25.387     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7199 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:25.023  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:25.538     0     0 I         : [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-16 18:48:25.538     0     0 I [ccci1/net]to: clr(699:0)
+12-16 18:48:25.538     0     0 I         : [ccci1/net]ccmni0(1,1), irat_MD1, rx=(829,397717,2832), tx=(759,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 18:48:25.538     0     0 I [ccci1/net]to: clr(699:0)
+12-16 18:48:25.538     0     0 I         : [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,2832), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 18:48:25.538     0     0 I [ccci1/net]to: clr(699:0)
+12-16 18:48:25.538     0     0 I         : [ccci1/net]ccmni2(1,1), irat_MD1, rx=(3101,3848111,2832), tx=(363,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 18:48:25.538     0     0 I         : [ccci1/cif]total cnt=60934;rxq0 isr_cnt=5;rxq1 isr_cnt=1332;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3170;rxq5 isr_cnt=56147;rxq6 isr_cnt=280;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-16 18:48:25.123  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:25.123  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:25.123  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:25.123  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:25.123  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:25.631     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7202 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:25.903     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7205 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:25.514  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=flight_start t=24.89
+12-16 18:48:25.514  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:25.514  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:25.514  6929  6957 I Unity   : 
+12-16 18:48:25.514  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=state t=24.89 state=Powered stage=1
+12-16 18:48:25.514  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:25.514  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:25.514  6929  6957 I Unity   : 
+12-16 18:48:25.631  6929  6957 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=25.01 context=mixed flightPct=2.7 dtAvg=16.67 jank17=0.3 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/16.8 cpuN=300 cpu=16.7/16.9/17.3 stage=1 tier=1 rate=60 draw=91/194 setpass=28/40 tris=68562/100459 texMB=50.9 gfxMB=127.0 unityMB=100.1 reservedMB=217.0 spikes=none
+12-16 18:48:25.631  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:25.631  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 18:48:25.631  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:25.631  6929  6957 I Unity   : 
+12-16 18:48:26.142     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7208 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:26.525  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:28.240     0     0 E mtk_charger_alarm_timer_func: not suspend, wake up charger
+12-16 18:48:28.243     0     0 W mt635x_auxadc_read_raw: 4 callbacks suppressed
+12-16 18:48:28.243     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4bf5, adc_result=3738
+12-16 18:48:28.274     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f9, adc_result=554
+12-16 18:48:28.275     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-16 18:48:28.275     0     0 E Vbat=3738,Ibat=-3991,I=0,VChr=4881,T=39,Soc=11: 14,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 18:48:28.276     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 18:48:28.277     0     0 E mtk_charger_start_timer: alarm timer start:172755 798370985
+12-16 18:48:28.279     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1fe, adc_result=560
+12-16 18:48:28.280     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fb, adc_result=2807
+12-16 18:48:28.282     0     0 E         : [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-16 18:48:28.282     0     0 E [SW_JEITA]preState: 3 newState:3 tmp:39 cv:0 jeita_enable_dual_chg: 1
+12-16 18:48:28.324     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:28.454     0     0 E tmp     : 39 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-16 18:48:28.026  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:28.585     0     0 E [mtk_pe40_get_ibus] chg2_watt: 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-16 18:48:28.586     0     0 E pe40_ready: 1 hv:1 thermal:-1,1600000 tmp:40,39,16 pps:0 en:1 ibus:0 80
+12-16 18:48:28.587     0     0 E mtk_pe20_start_algorithm: stop, PE+20 is not connected
+12-16 18:48:28.588     0     0 E mtk_pe_start_algorithm: stop, PE+ is not connected
+12-16 18:48:28.128  6929  6934 W de.RocketArcade: userfaultfd: MOVE ioctl seems unsupported: Connection timed out
+12-16 18:48:28.131  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:28.131  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:28.131  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:28.131  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:28.132  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:28.636     0     0 E mtk_pe_start_algorithm: vchr_org = 5000, vchr_after = 4881, delta = -119
+12-16 18:48:28.637     0     0 E mt6360_pmu_chg.2.auto: mt6360_run_aicc: mivr stat not act
+12-16 18:48:28.137  6929  6936 E System  : Uncaught exception thrown by finalizer
+12-16 18:48:28.639     0     0 I mt6360_pmu_chg.2.auto: mt6360_enable_te: en = 1
+12-16 18:48:28.639     0     0 E chg1    : 1 chg2:0 chg2_chip_en:0
+12-16 18:48:28.138  6929  6936 E System  : java.lang.AssertionError: Failed to close dex file in finalizer.
+12-16 18:48:28.138  6929  6936 E System  : 	at dalvik.system.DexFile.finalize(DexFile.java:388)
+12-16 18:48:28.138  6929  6936 E System  : 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:389)
+12-16 18:48:28.138  6929  6936 E System  : 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:369)
+12-16 18:48:28.138  6929  6936 E System  : 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:341)
+12-16 18:48:28.138  6929  6936 E System  : 	at java.lang.Daemons$Daemon.run(Daemons.java:135)
+12-16 18:48:28.138  6929  6936 E System  : 	at java.lang.Thread.run(Thread.java:1563)
+12-16 18:48:28.640     0     0 E safety_check state: 1 en:0 thermal:-1
+12-16 18:48:28.719     0     0 W mt6360_pmu_chg.2.auto: mt6360_pmu_chg_tmri_handler
+12-16 18:48:28.720     0     0 I mt6360_pmu_chg.2.auto: mt6360_pmu_chg_tmri_handler: chg_stat4 = 0x08
+12-16 18:48:28.720     0     0 E         : charger_dev_event 4
+12-16 18:48:28.947     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4330mV
+12-16 18:48:28.947     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4900mV, IBUS = 360mA, VSYS = 3940mV, VBAT = 3685mV, IBAT = 10mA
+12-16 18:48:28.947     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0x80
+12-16 18:48:28.947     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-16 18:48:29.002     0     0 E Vbat=3702,Ibat=-708,I=0,VChr=4906,T=40,Soc=11: 14,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 18:48:29.003     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 18:48:29.004     0     0 E mtk_charger_start_timer: alarm timer start:172756 525594139
+12-16 18:48:29.009     0     0 E         : [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-16 18:48:29.010     0     0 E [SW_JEITA]preState: 3 newState:3 tmp:39 cv:0 jeita_enable_dual_chg: 1
+12-16 18:48:29.050     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:29.126     0     0 I ufshcd-mtk bootdevice: rr,ret 0,4008 us
+12-16 18:48:29.179     0     0 E tmp     : 39 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:0 c:0 s:1 ov:0 1 0
+12-16 18:48:29.180     0     0 E _charger_manager_enable_charging: dev:charger idx:0 en:0
+12-16 18:48:29.181     0     0 E mtk_pe20_set_is_enable: enable = 0
+12-16 18:48:29.182     0     0 E mtk_pe_set_is_enable: enable = 0
+12-16 18:48:29.183     0     0 E battery_callback: 3
+12-16 18:48:29.187     0     0 E charger_psy_event: 0 battery tmp:40 39 chr:3
+12-16 18:48:29.188     0     0 E         : [mtk_dual_switch_charging_do_charging] CHARGER_NOTIFY_ERROR
+12-16 18:48:29.188     0     0 I         : ///PD dbg info 123d
+12-16 18:48:29.189     0     0 E _charger_manager_enable_charging: dev:charger idx:0 en:0 cnt:1
+12-16 18:48:29.190     0     0 I <157708.310>TCPC-TCPC: bat_update_work_func battery update soc = 14
+12-16 18:48:29.190     0     0 I <157708.310>TCPC-TCPC: bat_update_work_func Battery Idle
+12-16 18:48:29.193     0     0 W healthd : battery l=14 v=3645 t=40.2 h=2 st=4 c=457700 fc=4371400 cc=977 chg=a
+12-16 18:48:28.690  2038  6222 D PowerUI : can't show warning due to - plugged: true status unknown: false
+12-16 18:48:29.569     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4330mV
+12-16 18:48:29.569     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4912mV, IBUS = 352mA, VSYS = 3860mV, VBAT = 3691mV, IBAT = 10mA
+12-16 18:48:29.569     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 0, CHG_STATUS = ready, CHG_STAT1 = 0xA0
+12-16 18:48:29.569     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1A
+12-16 18:48:29.578     0     0 W mt635x_auxadc_read_raw: 12 callbacks suppressed
+12-16 18:48:29.578     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4b44, adc_result=3704
+12-16 18:48:29.621     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f7, adc_result=552
+12-16 18:48:29.622     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fc, adc_result=2808
+12-16 18:48:29.622     0     0 E Vbat=3704,Ibat=-2941,I=0,VChr=4931,T=39,Soc=11: 14,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 18:48:29.623     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 18:48:29.624     0     0 E mtk_charger_start_timer: alarm timer start:172757 145443369
+12-16 18:48:29.626     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f3, adc_result=548
+12-16 18:48:29.627     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-16 18:48:29.628     0     0 E         : [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-16 18:48:29.629     0     0 E [SW_JEITA]preState: 3 newState:3 tmp:39 cv:0 jeita_enable_dual_chg: 1
+12-16 18:48:29.160  1067  1067 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  3, 47, -50, 0, 32767, 9456
+12-16 18:48:29.671     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:29.191 17342 17342 I NearbyPresence: (REDACTED) %s: Charging state changed: %b
+12-16 18:48:29.191 17342 20070 I NearbyPresence: (REDACTED) %s verified [==] new request %s equals to the old request
+12-16 18:48:29.802     0     0 E tmp     : 39 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:0 c:0 s:1 ov:0 0 0
+12-16 18:48:29.317  1697  1881 D ActivityManager: freezing 32020 com.android.providers.calendar
+12-16 18:48:29.320  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 18:48:29.320  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 18:48:29.320  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10091} in 2ms
+12-16 18:48:29.966     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 18:48:29.528  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:30.164     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4330mV
+12-16 18:48:30.164     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4943mV, IBUS = 365mA, VSYS = 3922mV, VBAT = 3682mV, IBAT = 10mA
+12-16 18:48:30.164     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 0, CHG_STATUS = ready, CHG_STAT1 = 0x80
+12-16 18:48:30.164     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1A
+12-16 18:48:30.631  6929  6957 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=30.01 context=flight flightPct=100.0 dtAvg=16.67 jank17=1.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/16.8 cpuN=300 cpu=16.7/16.8/17.1 stage=1 tier=1 rate=60 draw=133/262 setpass=31/60 tris=51856/99469 texMB=50.9 gfxMB=128.0 unityMB=100.1 reservedMB=217.0 spikes=none
+12-16 18:48:30.631  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:30.631  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 18:48:30.631  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:30.631  6929  6957 I Unity   : 
+12-16 18:48:31.030  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:31.138  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:31.138  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:31.138  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:31.138  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:31.138  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:32.246     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 18:48:32.255     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7594 us
+12-16 18:48:32.626     0     0 W [name:spm&]Power/swap CNT(IdleSyspll): [0] = (312247), [1] = (29943), [2] = (12973), [3] = (7077), [4] = (5140), [5] = (10375), [6] = (108263), [7] = (392063),
+12-16 18:48:32.626     0     0 W [name:spm&]Power/swap IdleSyspll_block_cnt: [BY_SSR] = 141,
+12-16 18:48:32.626     0     0 W [name:spm&]Power/swap IdleSyspll_block_mask: 0x00000000, 0x00000000, 0x00040000, 0x00000800, 0x00000000, 0x00000000, 0x00000000, 0x00000000, idle_pll_block_mask: 0x00000000
+12-16 18:48:32.626     0     0 W [name:spm&][resource_req_block] user: 0xc, 0x0
+12-16 18:48:32.532  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:34.188     0     0 I         : ///PD dbg info 30d
+12-16 18:48:34.188     0     0 I <157713.310>TCPC-PE-EVT: timer
+12-16 18:48:34.275     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:34.034  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:34.146  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:34.147  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:34.147  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:34.147  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:34.148  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:34.967     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 18:48:34.621   883 12258 D [BT]    : mtk_bt_op: BT_VND_OP_LPM_WAKE_SET_STATE
+12-16 18:48:35.271     0     0 I ufshcd-mtk bootdevice: rr,ret 0,4048 us
+12-16 18:48:35.778     0     0 I         : [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-16 18:48:35.778     0     0 I [ccci1/net]to: clr(699:0)
+12-16 18:48:35.778     0     0 I         : [ccci1/net]ccmni0(1,1), irat_MD1, rx=(829,397717,2832), tx=(759,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 18:48:35.778     0     0 I [ccci1/net]to: clr(699:0)
+12-16 18:48:35.778     0     0 I         : [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,2832), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 18:48:35.778     0     0 I [ccci1/net]to: clr(699:0)
+12-16 18:48:35.778     0     0 I         : [ccci1/net]ccmni2(1,1), irat_MD1, rx=(3101,3848111,2832), tx=(363,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 18:48:35.778     0     0 I         : [ccci1/cif]total cnt=60936;rxq0 isr_cnt=5;rxq1 isr_cnt=1332;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3170;rxq5 isr_cnt=56149;rxq6 isr_cnt=280;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-16 18:48:35.536  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:35.632  6929  6957 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=35.01 context=flight flightPct=100.0 dtAvg=16.67 jank17=1.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/16.8 cpuN=300 cpu=16.7/16.9/17.2 stage=1 tier=1 rate=60 draw=86/111 setpass=30/37 tris=37471/42799 texMB=50.9 gfxMB=128.0 unityMB=100.1 reservedMB=217.0 spikes=none
+12-16 18:48:35.632  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:35.632  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 18:48:35.632  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:35.632  6929  6957 I Unity   : 
+12-16 18:48:37.278     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 18:48:37.287     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7520 us
+12-16 18:48:37.038  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:37.154  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:37.154  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:37.154  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:37.154  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:37.154  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:38.540  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:38.780  1697  1731 W libbinder.Binder: Binder transaction to android.hardware.input.IInputManager code 1598246212 took 5002ms. Data bytes: 220 Reply bytes: 4 Flags: 16
+12-16 18:48:39.624     0     0 E mtk_charger_alarm_timer_func: not suspend, wake up charger
+12-16 18:48:39.627     0     0 W mt635x_auxadc_read_raw: 1 callbacks suppressed
+12-16 18:48:39.627     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4b40, adc_result=3703
+12-16 18:48:39.657     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f8, adc_result=553
+12-16 18:48:39.658     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-16 18:48:39.658     0     0 E Vbat=3703,Ibat=-3784,I=0,VChr=4943,T=39,Soc=11: 14,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 18:48:39.659     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 18:48:39.660     0     0 E mtk_charger_start_timer: alarm timer start:172767 181609216
+12-16 18:48:39.662     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1f9, adc_result=554
+12-16 18:48:39.663     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fc, adc_result=2808
+12-16 18:48:39.665     0     0 E         : [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-16 18:48:39.665     0     0 E [SW_JEITA]preState: 3 newState:3 tmp:39 cv:0 jeita_enable_dual_chg: 1
+12-16 18:48:39.170  1067  1067 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  3, 47, -50, 0, 32767, 9456
+12-16 18:48:39.708     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 43
+12-16 18:48:39.838     0     0 E tmp     : 39 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:0 c:0 s:1 ov:0 0 0
+12-16 18:48:39.969     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 18:48:40.201     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4330mV
+12-16 18:48:40.201     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4925mV, IBUS = 377mA, VSYS = 3861mV, VBAT = 3691mV, IBAT = 10mA
+12-16 18:48:40.201     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 0, CHG_STATUS = ready, CHG_STAT1 = 0xA0
+12-16 18:48:40.201     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1A
+12-16 18:48:40.378     0     0 W [name:spm&]Power/swap CNT(IdleDram): [0] = (1171), [1] = (567), [2] = (469), [3] = (76), [4] = (85), [5] = (74), [6] = (2564), [7] = (997),
+12-16 18:48:40.378     0     0 W [name:spm&]Power/swap IdleDram_block_cnt: [BY_SSR] = 49,
+12-16 18:48:40.378     0     0 W [name:spm&]Power/swap IdleDram_block_mask: 0x00000000, 0x00000000, 0x00040000, 0x00000800, 0x00000000, 0x00000000, 0x00000000, 0x00000000, idle_pll_block_mask: 0x00000000
+12-16 18:48:40.378     0     0 W [name:spm&][resource_req_block] user: 0xc, 0x0
+12-16 18:48:40.042  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:40.558     0     0 I ufshcd-mtk bootdevice: rr,ret 0,3884 us
+12-16 18:48:40.049  6929  6929 W UnityMain: type=1400 audit(0.0:8261): avc:  denied  { link } for  name="campaign.json" dev="fuse" ino=48521 scontext=u:r:untrusted_app:s0:c197,c256,c512,c768 tcontext=u:object_r:fuse:s0 tclass=file permissive=0 app=com.RocketArcade.RocketArcade
+12-16 18:48:40.565     0     0 I vibrator_drv vibrator_enable(94): [vibrator]cancel hrtimer, cust:25ms, value:550, activate:1, shutdown:0
+12-16 18:48:40.565     0     0 I vibrator_drv on_vibrator(77): update vibrator enable, ldo=0
+12-16 18:48:40.099  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=flight_end t=39.48
+12-16 18:48:40.099  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:40.099  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:40.099  6929  6957 I Unity   : 
+12-16 18:48:40.100  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=state t=39.48 state=Victory stage=1
+12-16 18:48:40.100  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:40.100  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:40.100  6929  6957 I Unity   : 
+12-16 18:48:40.163  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:40.163  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:40.163  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:40.163  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:40.165  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:40.565     0     0 I vibrator_drv vibr_Enable(50): vibr enable
+12-16 18:48:41.115     0     0 I vibrator_drv vibrator_timer_func(131): [vibrator]set vibr_state 0
+12-16 18:48:41.115     0     0 I vibrator_drv off_vibrator(83): update vibrator disable, ldo=1
+12-16 18:48:41.115     0     0 I vibrator_drv vibr_Disable(64): vibr disable
+12-16 18:48:41.116     0     0 I vibrator_drv vibrator_enable(94): [vibrator]cancel hrtimer, cust:25ms, value:550, activate:0, shutdown:0
+12-16 18:48:40.632  6929  6957 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=40.01 context=mixed flightPct=89.0 dtAvg=16.67 jank17=1.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/16.8 cpuN=300 cpu=16.7/16.9/17.1 stage=1 tier=1 rate=60 draw=47/61 setpass=24/28 tris=47366/114385 texMB=50.9 gfxMB=128.0 unityMB=100.2 reservedMB=217.1 spikes=none
+12-16 18:48:40.632  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:40.632  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 18:48:40.632  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:40.632  6929  6957 I Unity   : 
+12-16 18:48:41.266  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=state t=40.65 state=Reward stage=1
+12-16 18:48:41.266  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:41.266  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:41.266  6929  6957 I Unity   : 
+12-16 18:48:41.543  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:41.116     0     0 I vibrator_drv off_vibrator(83): update vibrator disable, ldo=0
+12-16 18:48:42.919     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7219 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:43.232     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7222 n tail=120 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:42.971  6929  6929 D gti.InputConnection: onKey: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=157722090000000, downTime=157722090000000, deviceId=-1, source=0x0, displayId=-1 }
+12-16 18:48:42.972  6929  6929 D gti.InputConnection: onKey: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=1, eventTime=157722094000000, downTime=157722094000000, deviceId=-1, source=0x101, displayId=-1 }
+12-16 18:48:42.972  6929  6929 D gti.InputConnection: onKey: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=1, eventTime=157722095000000, downTime=157722094000000, deviceId=-1, source=0x101, displayId=-1 }
+12-16 18:48:42.973  6929  6929 D gti.InputConnection: onKey: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x20, repeatCount=0, eventTime=157722093000000, downTime=157722090000000, deviceId=-1, source=0x0, displayId=-1 }
+12-16 18:48:42.982  6929  6929 D GameActivity: ************** mainWorkCallback *********
+12-16 18:48:42.982  6929  6929 D gti.InputConnection: setSoftKeyboardActive, active: false
+12-16 18:48:42.982  6929  6929 I ImeTracker: com.RocketArcade.RocketArcade:f87d94a3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-16 18:48:42.983  6929  6929 D InsetsController: hide(ime())
+12-16 18:48:42.983  6929  6929 I ImeTracker: com.RocketArcade.RocketArcade:f87d94a3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-16 18:48:42.983  6929  6929 D GameActivity: ************** mainWorkCallback *********
+12-16 18:48:42.983  6929  6929 D gti.InputConnection: setSoftKeyboardActive, active: false
+12-16 18:48:42.984  6929  6929 I ImeTracker: com.RocketArcade.RocketArcade:ea137768: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-16 18:48:42.984  6929  6929 D InsetsController: hide(ime())
+12-16 18:48:42.984  6929  6929 I ImeTracker: com.RocketArcade.RocketArcade:ea137768: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-16 18:48:43.016  6929  6957 I Unity   : ROCKET_FRAME_PROBE event=state t=42.40 state=Hangar stage=1
+12-16 18:48:43.016  6929  6957 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 18:48:43.016  6929  6957 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 18:48:43.016  6929  6957 I Unity   : 
+12-16 18:48:43.044  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 18:48:43.170  2004  2004 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 18:48:43.170  2004  2004 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 18:48:43.170  2004  2004 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 18:48:43.170  2004  2004 I WifiHAL : feature_set=0x8488141a
+12-16 18:48:43.170  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 18:48:44.048     0     0 I logd    : logdr: UID=2000 GID=2000 PID=7230 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 18:48:44.130     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 18:48:44.139     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7536 us

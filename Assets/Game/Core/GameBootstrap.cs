@@ -21,6 +21,8 @@ namespace RocketGame
         public bool TemporaryProgress => saves.IsReadOnly;
         public bool CanReturnToPreviousStage => requestedStage != Data.CurrentStage;
         public string LastFlightNotice => lastFlightNotice;
+        /// <summary>Read-only diagnostic view of the current game state (used by the development-build probe/tests).</summary>
+        public GameState State => states.Current;
 
         private readonly StageLoader loader = new StageLoader();
         private readonly FlightStateMachine states = new FlightStateMachine();
