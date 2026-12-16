@@ -415,7 +415,9 @@ namespace RocketGame.Tests
             Assert.That(presenter.targetPrefab, Is.EqualTo(targetPrefab), spec.Stage + " presenter targetPrefab mismatch");
             Assert.That(presenter.debrisPrefab, Is.EqualTo(debrisPrefab), spec.Stage + " presenter debrisPrefab mismatch");
             Assert.That(config.EnvironmentHardware.GetComponentsInChildren<Collider>(true), Is.Empty, "Overlay must be collider-free");
-            Assert.That(config.EnvironmentHardware.GetComponentsInChildren<MeshRenderer>(true), Is.Empty, "Overlay must not carry geometry in Phase 2");
+            // Phase 3 extends the per-stage overlay with authored landmark/environment/hazard hardware children,
+            // while the Phase 2 presenter targetPrefab/debrisPrefab contract and collider-free overlay remain.
+            Assert.That(config.EnvironmentHardware.GetComponentsInChildren<Renderer>(true).Length, Is.GreaterThan(0), "Phase 3 overlay must carry authored world hardware children");
             Assert.That(config.Id, Is.EqualTo(Specs[stage].Stage == "Arctic" ? 1 : Specs[stage].Stage == "Volcanic" ? 2 : 3));
             Assert.That(config.TargetHeight, Is.EqualTo(24f));
             Assert.That(config.Distance, Is.EqualTo(stage == "Arctic" ? 2500 : stage == "Volcanic" ? 4500 : 7000));
@@ -483,11 +485,46 @@ namespace RocketGame.Tests
 
                 foreach (Renderer r in legacyTargetRenderers) Assert.That(r.enabled, Is.False, "Legacy target/beacon renderer still enabled: " + r.name);
                 foreach (Renderer r in legacyDebrisRenderers) Assert.That(r.enabled, Is.False, "Legacy debris renderer still enabled: " + r.name);
+                // Presenter contract (Phase 4): helpers, hazard warning telegraphs and kept hazard visuals stay
+                // visible while every replaced legacy landmark/environment/hazard-body/city renderer and the
+                // legacy Cash Core renderers (replaced by the authored hardware Cash Core in the overlay) are hidden.
+                var phase3KeptNames = new HashSet<string> { "Open water", "Lava basin", "Launch apron", "Painted apron stripe", "Gold dotted route", "Orange risk route" };
+                var warningRoots = world.Hazards.Where(h => h != null && h.Warning != null).Select(h => h.Warning.transform).ToArray();
+                int keptCount = 0, warningCount = 0, legacyCashCoreHidden = 0, keptHazardVisualCount = 0, hiddenReplacedCount = 0;
                 foreach (Renderer r in outside)
-                    Assert.That(r.enabled, Is.EqualTo(enabledBefore[r]), "Presenter must not hide non-target legacy environment renderer: " + r.name);
-                Assert.That(outside.Any(r => r.enabled && (r.name == "Open water" || r.name == "Lava basin")), Is.True, "Water/lava basin must stay visible in Phase 2");
-                Assert.That(outside.Any(r => r.enabled && r.name == "Launch apron"), Is.True, "Launch apron must stay visible in Phase 2");
-                Assert.That(outside.Any(r => r.enabled && r.name == "Gold dotted route"), Is.True, "Route guides must stay visible in Phase 2");
+                {
+                    bool isHelper = phase3KeptNames.Contains(r.name);
+                    bool isWarning = warningRoots.Any(w => r.transform.IsChildOf(w));
+                    bool isCashCore = world.CashCore != null && r.transform.IsChildOf(world.CashCore);
+                    bool isKeptHazardVisual = r.name == "Falling ice";
+                    if (isCashCore)
+                    {
+                        Assert.That(r.enabled, Is.False, "Phase 4 presenter must hide legacy Cash Core renderer (replaced by hardware Cash Core): " + r.name);
+                        legacyCashCoreHidden++;
+                    }
+                    else if (isHelper || isWarning || isKeptHazardVisual)
+                    {
+                        Assert.That(r.enabled, Is.EqualTo(enabledBefore[r]), "Presenter must not hide kept helper/warning/Falling ice renderer: " + r.name);
+                        if (isHelper) keptCount++;
+                        if (isWarning) warningCount++;
+                        if (isKeptHazardVisual) keptHazardVisualCount++;
+                    }
+                    else
+                    {
+                        Assert.That(r.enabled, Is.False, "Presenter must hide replaced legacy environment renderer: " + r.name);
+                        hiddenReplacedCount++;
+                    }
+                }
+                Assert.That(keptCount, Is.GreaterThanOrEqualTo(4), "Helpers should remain visible");
+                Assert.That(warningCount, Is.GreaterThan(0), "Hazard warning telegraph renderers must stay visible");
+                Assert.That(legacyCashCoreHidden, Is.GreaterThan(0), "Legacy Cash Core renderers should be hidden now that the hardware Cash Core exists");
+                Assert.That(presenter.HardwareCore, Is.Not.Null, "Presenter must reference the local overlay hardware Cash Core");
+                Assert.That(presenter.HardwareCore.GetComponentsInChildren<Renderer>(true).Any(r => r.enabled), Is.True, "Hardware Cash Core renderers should be visible");
+                Assert.That(keptHazardVisualCount, Is.EqualTo(stage == "Arctic" ? 3 : 0), "Arctic Calving chunks Falling ice visuals must stay visible");
+                Assert.That(hiddenReplacedCount, Is.GreaterThan(10), "Replaced legacy landmark/environment renderers should be hidden");
+                Assert.That(outside.Any(r => r.enabled && (r.name == "Open water" || r.name == "Lava basin")), Is.True, "Water/lava basin must stay visible");
+                Assert.That(outside.Any(r => r.enabled && r.name == "Launch apron"), Is.True, "Launch apron must stay visible");
+                Assert.That(outside.Any(r => r.enabled && r.name == "Gold dotted route"), Is.True, "Route guides must stay visible");
 
                 Transform hwTarget = world.Target.Cast<Transform>().FirstOrDefault(t => t.name == "Hardware target");
                 Assert.That(hwTarget, Is.Not.Null, "Hardware target not instantiated under world.Target");

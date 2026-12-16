@@ -1,0 +1,912 @@
+{
+  "CargoDock": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CargoDock.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoDock_LOD1.fbx",
+        "triangles": 7636,
+        "vertices": 4528,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_ShipHull"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoDock_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 2000,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_ShipHull"
+        ],
+        "budget": 3000,
+        "ratio": 0.1959,
+        "shadows": false
+      }
+    ]
+  },
+  "BridgeDeck_1": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/BridgeDeck_1.blend",
+    "category": "mid",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_1_LOD1.fbx",
+        "triangles": 4300,
+        "vertices": 2532,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 5000,
+        "ratio": 0.537,
+        "shadows": true
+      }
+    ]
+  },
+  "BridgeDeck_2": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/BridgeDeck_2.blend",
+    "category": "mid",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_2_LOD1.fbx",
+        "triangles": 4300,
+        "vertices": 2646,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 5000,
+        "ratio": 0.461,
+        "shadows": true
+      }
+    ]
+  },
+  "BridgeDeck_3": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/BridgeDeck_3.blend",
+    "category": "mid",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_3_LOD1.fbx",
+        "triangles": 4300,
+        "vertices": 2562,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 5000,
+        "ratio": 0.5462,
+        "shadows": true
+      }
+    ]
+  },
+  "BridgeDeck_4": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/BridgeDeck_4.blend",
+    "category": "mid",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_4_LOD1.fbx",
+        "triangles": 4300,
+        "vertices": 2532,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 5000,
+        "ratio": 0.537,
+        "shadows": true
+      }
+    ]
+  },
+  "BridgeDeck_5": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/BridgeDeck_5.blend",
+    "category": "mid",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_5_LOD1.fbx",
+        "triangles": 4300,
+        "vertices": 2646,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 5000,
+        "ratio": 0.461,
+        "shadows": true
+      }
+    ]
+  },
+  "BridgeDeck_6": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/BridgeDeck_6.blend",
+    "category": "mid",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 20000,
+      "lod1_tris": 5000,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_6_LOD1.fbx",
+        "triangles": 4300,
+        "vertices": 2670,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel"
+        ],
+        "budget": 5000,
+        "ratio": 0.3962,
+        "shadows": true
+      }
+    ]
+  },
+  "DowntownHeroTower": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/DowntownHeroTower.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownHeroTower_LOD1.fbx",
+        "triangles": 9996,
+        "vertices": 5816,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownHeroTower_LOD2.fbx",
+        "triangles": 2584,
+        "vertices": 2110,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.15,
+        "shadows": false
+      }
+    ]
+  },
+  "SkylineCluster1": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/SkylineCluster1.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster1_LOD1.fbx",
+        "triangles": 8086,
+        "vertices": 4711,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster1_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1958,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.185,
+        "shadows": false
+      }
+    ]
+  },
+  "SkylineCluster3": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/SkylineCluster3.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster3_LOD1.fbx",
+        "triangles": 8494,
+        "vertices": 4947,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster3_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1990,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.1761,
+        "shadows": false
+      }
+    ]
+  },
+  "SkylineCluster4": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/SkylineCluster4.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster4_LOD1.fbx",
+        "triangles": 5948,
+        "vertices": 3470,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster4_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1786,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.2516,
+        "shadows": false
+      }
+    ]
+  },
+  "SkylineCluster5": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/SkylineCluster5.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster5_LOD1.fbx",
+        "triangles": 5922,
+        "vertices": 3455,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster5_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1784,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.2526,
+        "shadows": false
+      }
+    ]
+  },
+  "FinanceSkybridge": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/FinanceSkybridge.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/FinanceSkybridge_LOD1.fbx",
+        "triangles": 7484,
+        "vertices": 4382,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/FinanceSkybridge_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1930,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.1999,
+        "shadows": false
+      }
+    ]
+  },
+  "DowntownSkybridge": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/DowntownSkybridge.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownSkybridge_LOD1.fbx",
+        "triangles": 5686,
+        "vertices": 3329,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownSkybridge_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1776,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.2632,
+        "shadows": false
+      }
+    ]
+  },
+  "CargoAirship": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CargoAirship.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoAirship_LOD1.fbx",
+        "triangles": 2454,
+        "vertices": 1429,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoAirship_LOD2.fbx",
+        "triangles": 1268,
+        "vertices": 836,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "MaglevTrain": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/MaglevTrain.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MaglevTrain_LOD1.fbx",
+        "triangles": 3430,
+        "vertices": 2013,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MaglevTrain_LOD2.fbx",
+        "triangles": 1774,
+        "vertices": 1185,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "CityQuay": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityQuay.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityQuay_LOD1.fbx",
+        "triangles": 922,
+        "vertices": 561,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityQuay_LOD2.fbx",
+        "triangles": 476,
+        "vertices": 338,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "CityTower_A": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityTower_A.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_A_LOD1.fbx",
+        "triangles": 5148,
+        "vertices": 2980,
+        "materials": [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_A_LOD2.fbx",
+        "triangles": 2580,
+        "vertices": 1696,
+        "materials": [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.2907,
+        "shadows": false
+      }
+    ]
+  },
+  "CityTower_B": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityTower_B.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_B_LOD1.fbx",
+        "triangles": 4964,
+        "vertices": 2874,
+        "materials": [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_B_LOD2.fbx",
+        "triangles": 2568,
+        "vertices": 1676,
+        "materials": [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "CityLaunchOperations": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityLaunchOperations.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLaunchOperations_LOD1.fbx",
+        "triangles": 1138,
+        "vertices": 685,
+        "materials": [
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLaunchOperations_LOD2.fbx",
+        "triangles": 588,
+        "vertices": 410,
+        "materials": [
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "CityRadarArray": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityRadarArray.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityRadarArray_LOD1.fbx",
+        "triangles": 804,
+        "vertices": 482,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityRadarArray_LOD2.fbx",
+        "triangles": 416,
+        "vertices": 288,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "CityLookoutTower": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityLookoutTower.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLookoutTower_LOD1.fbx",
+        "triangles": 2090,
+        "vertices": 1329,
+        "materials": [
+          "Megapolis_Armor",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLookoutTower_LOD2.fbx",
+        "triangles": 1080,
+        "vertices": 824,
+        "materials": [
+          "Megapolis_Armor",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  },
+  "CityBaseProps": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/CityBaseProps.blend",
+    "category": "hero",
+    "budget": {
+      "lods": 3,
+      "lod0_tris": 45000,
+      "lod1_tris": 12000,
+      "lod2_tris": 3000,
+      "materials_max": 4,
+      "shadow_lod_max": 1
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityBaseProps_LOD1.fbx",
+        "triangles": 760,
+        "vertices": 462,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 12000,
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityBaseProps_LOD2.fbx",
+        "triangles": 392,
+        "vertices": 278,
+        "materials": [
+          "Megapolis_Concrete",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        "budget": 3000,
+        "ratio": 0.3,
+        "shadows": false
+      }
+    ]
+  }
+}

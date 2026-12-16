@@ -9,12 +9,14 @@ namespace RocketGame
     {
         private readonly Material softMat, exhaustMat, launchDustMat, fireMat, smokeMat, splashMat, sparkMat, ringMat;
         private readonly Material arcticExhaustMat, launchVaporMat, volcanicExhaustMat, ionExhaustMat;
+        private readonly Material iceCrackMat, iceDustMat, iceSprayMat, geyserSteamMat, geyserLavaMat, geyserEmberMat;
         private readonly Texture2D fallbackPuff;
         private readonly bool ownsFallback;
         private readonly ParticleSystem[] fire = new ParticleSystem[3];
         private readonly ParticleSystem[] smoke = new ParticleSystem[3];
         private readonly ParticleSystem dust, sandSpray, vapor, embers, launchSmoke;
         private readonly ParticleSystem splash, splashMist, sparks, shockwave;
+        private readonly ParticleSystem iceCrack, iceDust, iceSpray, geyserSteam, geyserLava, geyserEmber;
         private int next;
 
         public FlightEffects(Transform parent, Shader shader)
@@ -49,6 +51,13 @@ namespace RocketGame
             launchVaporMat = MakeMaterial(particleShader, "Vfx/ArcticLaunchVapor", 3009);
             volcanicExhaustMat = MakeMaterial(particleShader, "Vfx/VolcanicExhaust", 3010);
             ionExhaustMat = MakeMaterial(particleShader, "Vfx/MegapolisIonExhaust", 3011);
+            // Phase 3 authored hazard FX sheets (original procedural textures in Resources/Vfx).
+            iceCrackMat = MakeMaterial(particleShader, "Vfx/IceCrack", 3012);
+            iceDustMat = MakeMaterial(particleShader, "Vfx/IceDust", 3013);
+            iceSprayMat = MakeMaterial(particleShader, "Vfx/IceSpray", 3014);
+            geyserSteamMat = MakeMaterial(particleShader, "Vfx/GeyserSteam", 3015);
+            geyserLavaMat = MakeMaterial(particleShader, "Vfx/GeyserLava", 3016);
+            geyserEmberMat = MakeMaterial(particleShader, "Vfx/GeyserEmber", 3017);
 
             dust = Create(parent, "Desert liftoff dust", false, 34, launchDustMat, new Color(.88f, .67f, .46f, .58f),
                 1.0f, 2.9f, .40f, 1.25f, 1.4f, 4.4f, ParticleSystemShapeType.Sphere, 1.1f, 18f, .10f, 1.55f);
@@ -76,6 +85,19 @@ namespace RocketGame
                 .45f, 1.35f, .42f, 1.05f, 4.5f, 12.5f, ParticleSystemShapeType.Cone, .75f, 32f, 1.35f, .8f);
             splashMist = Create(parent, "Water splash mist", false, 34, splashMat, new Color(.88f, .95f, 1f, .42f),
                 2.0f, 4.8f, .75f, 1.75f, 1.5f, 4.5f, ParticleSystemShapeType.Sphere, 1.3f, 20f, .12f, 1.45f);
+            // Phase 3 hazard FX: bounded particle counts keep them mobile-friendly and readable in Low quality.
+            iceCrack = Create(parent, "Ice calving crack sheets", false, 8, iceCrackMat, new Color(.82f, .97f, 1f, .95f),
+                4.5f, 9.0f, .40f, .75f, .2f, 1.1f, ParticleSystemShapeType.Sphere, 2.2f, 18f, .12f, 1.8f);
+            iceDust = Create(parent, "Ice calving dust cloud", false, 44, iceDustMat, new Color(.86f, .96f, 1f, .78f),
+                1.8f, 4.6f, .85f, 1.85f, .7f, 3.0f, ParticleSystemShapeType.Sphere, 2.6f, 16f, .10f, 2.1f);
+            iceSpray = Create(parent, "Ice calving falling spray", false, 36, iceSprayMat, new Color(.80f, .96f, 1f, .90f),
+                .55f, 1.55f, .50f, 1.05f, 3.6f, 8.5f, ParticleSystemShapeType.Cone, .85f, 30f, 1.15f, .85f);
+            geyserSteam = Create(parent, "Lava geyser pressure steam", false, 36, geyserSteamMat, new Color(.82f, .77f, .72f, .70f),
+                2.2f, 5.2f, 1.0f, 2.0f, 2.6f, 7.5f, ParticleSystemShapeType.Cone, 1.6f, 12f, -.16f, 2.0f);
+            geyserLava = Create(parent, "Lava geyser molten burst", false, 28, geyserLavaMat, new Color(1f, .72f, .34f, .95f),
+                1.4f, 3.2f, .70f, 1.35f, 4.0f, 10.5f, ParticleSystemShapeType.Cone, 1.1f, 14f, .70f, 1.55f);
+            geyserEmber = Create(parent, "Lava geyser ember spray", false, 40, geyserEmberMat, new Color(1f, .80f, .42f, .95f),
+                .35f, .82f, .55f, 1.25f, 3.8f, 10.5f, ParticleSystemShapeType.Cone, 1.3f, 20f, .78f, .85f);
         }
 
         private Material MakeMaterial(Shader shader, string texturePath, int queue)
@@ -223,6 +245,29 @@ namespace RocketGame
             EmitRing(position + Vector3.up * .15f, new Color(.86f, .96f, 1f, .42f), ringSize, 0f);
         }
 
+        /// <summary>fx.ice_calving: authored crack sheets, falling spray/dust and water splash emitted when the
+        /// legacy Calving chunks hazard becomes active. Cosmetic only (timing/collider untouched).</summary>
+        public void CalvingBurst(Vector3 chunkPosition, Vector3 basePosition)
+        {
+            EmitAt(iceCrack, chunkPosition, 6, 0f);
+            EmitAt(iceDust, chunkPosition + Vector3.down * .6f, 38, .05f);
+            EmitAt(iceSpray, chunkPosition + Vector3.down * 1.0f, 30, .08f);
+            Vector3 splashPoint = new Vector3(basePosition.x, .8f, basePosition.z + 3.0f);
+            WaterSplash(splashPoint, .95f, 22f);
+            EmitRing(basePosition + new Vector3(0f, 1.0f, 0f), new Color(.78f, .94f, 1f, .58f), 19f, 0f);
+        }
+
+        /// <summary>fx.lava_geyser: authored pressure steam, molten lava burst and ember spray emitted when a
+        /// legacy Lava geyser hazard becomes active. Cosmetic only; warning telegraph and active timing untouched.</summary>
+        public void GeyserBurst(Vector3 basePosition)
+        {
+            Vector3 mid = basePosition + Vector3.up * 7.0f;
+            EmitAt(geyserSteam, mid + Vector3.up * 4.0f, 30, .04f);
+            EmitAt(geyserLava, basePosition + Vector3.up * 1.5f, 24, .08f);
+            EmitAt(geyserEmber, basePosition + Vector3.up * 3.0f, 34, .10f);
+            EmitRing(basePosition + Vector3.up * .7f, new Color(1f, .52f, .16f, .58f), 21f, 0f);
+        }
+
         private static void EmitAt(ParticleSystem system, Vector3 position, int count, float delay)
         {
             if (system == null || count <= 0) return;
@@ -257,6 +302,12 @@ namespace RocketGame
             splashMist.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             sparks.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
             shockwave.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            iceCrack.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            iceDust.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            iceSpray.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            geyserSteam.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            geyserLava.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+            geyserEmber.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
         }
 
         private ParticleSystem Create(Transform parent, string name, bool loop, int max, Material material, Color color,
@@ -323,6 +374,8 @@ namespace RocketGame
             Release(sparkMat); Release(ringMat);
             Release(arcticExhaustMat); Release(launchVaporMat);
             Release(volcanicExhaustMat); Release(ionExhaustMat);
+            Release(iceCrackMat); Release(iceDustMat); Release(iceSprayMat);
+            Release(geyserSteamMat); Release(geyserLavaMat); Release(geyserEmberMat);
             if (ownsFallback) Release(fallbackPuff);
         }
     }

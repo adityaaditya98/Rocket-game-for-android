@@ -1,0 +1,9 @@
+APK: Builds/Android/RocketGame-Development.apk
+Bytes: 200304694
+SHA256: BCE667B8E36B2C5D27B16A7B35A3A0E206B81434BE7BD274C2EF5DA4395175A9
+Built: 2026-12-16 local (post-REVISE build: Arctic Falling ice visuals kept; log TestResults/phase3-apk-build3.log, copy apk-build-console.txt)
+Package: com.RocketArcade.RocketArcade
+Installed: adb -s cmkr6px47pugmzlv install -r -> Success (over existing save, campaign-complete all four maps unlocked)
+Device: Redmi Note 8 Pro cmkr6px47pugmzlv (1080x2340, API 36)
+Base target: 220 MB; final APK 191.02 MiB (+25,321,390 B vs Phase 2 174,983,304 B)
+Evidence on final APK: 48 device_*.png files (46 full captures + 2 labeled crops), 8 logcat_unity_*.txt (0 Unity exceptions; incl. warning capture logcat), meminfo_*.txt, megapolis_thermal_soak.txt + thermal_megapolis_*.txt, test-summary.txt, validator reports

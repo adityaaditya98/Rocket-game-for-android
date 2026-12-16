@@ -1,0 +1,25 @@
+Phase 4 Cash Core build (Arctic / Volcanic / Megapolis)
+[arctic] Phase 4 core material: Core_Dark (Assets/Game/Content/Hardware/Arctic/Materials/Core_Dark.mat)
+[arctic] Phase 4 core material: Core_Gold (Assets/Game/Content/Hardware/Arctic/Materials/Core_Gold.mat)
+[arctic] Phase 4 core material: Core_Emit (Assets/Game/Content/Hardware/Arctic/Materials/Core_Emit.mat)
+[arctic] Phase 4 CashCore material palette resolved: 3 materials
+[arctic] CashCore: bounds c=(0.00, 0.00, 0.00) s=(3.76, 3.58, 3.76) lods=2 tris=3732/1260 slots=3/3 mats=Core_Dark,Core_Emit,Core_Gold
+[arctic] CashCore fitted: target center=(5.00, 43.00, 1458.00) size=(7.02, 7.02, 4.12) scale=1.864 rawSize=(3.76, 3.58, 3.76) fittedCenterErr=0.000
+[arctic] Overlay updated Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab: children=43 movingHazard=0 detailsOnly=2 cashCore=local presenter.hardwareCore wired colliderFree=true
+[volcanic] Phase 4 core material: Core_Dark (Assets/Game/Content/Hardware/Volcanic/Materials/Core_Dark.mat)
+[volcanic] Phase 4 core material: Core_Gold (Assets/Game/Content/Hardware/Volcanic/Materials/Core_Gold.mat)
+[volcanic] Phase 4 core material: Core_Emit (Assets/Game/Content/Hardware/Volcanic/Materials/Core_Emit.mat)
+[volcanic] Phase 4 CashCore material palette resolved: 3 materials
+[volcanic] CashCore: bounds c=(0.00, 0.00, 0.00) s=(3.72, 3.56, 3.72) lods=2 tris=5012/1260 slots=3/3 mats=Core_Dark,Core_Emit,Core_Gold
+[volcanic] CashCore fitted: target center=(0.00, 24.00, 2060.00) size=(6.53, 6.53, 3.83) scale=1.755 rawSize=(3.72, 3.56, 3.72) fittedCenterErr=0.000
+[volcanic] Overlay updated Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab: children=67 movingHazard=3 detailsOnly=0 cashCore=local presenter.hardwareCore wired colliderFree=true
+[megapolis] Phase 4 core material: Core_Dark (Assets/Game/Content/Hardware/Megapolis/Materials/Core_Dark.mat)
+[megapolis] Phase 4 core material: Core_Gold (Assets/Game/Content/Hardware/Megapolis/Materials/Core_Gold.mat)
+[megapolis] Phase 4 core material: Core_Emit (Assets/Game/Content/Hardware/Megapolis/Materials/Core_Emit.mat)
+[megapolis] Phase 4 CashCore material palette resolved: 3 materials
+[megapolis] CashCore: bounds c=(0.00, 0.00, 0.00) s=(3.81, 3.62, 3.81) lods=2 tris=4684/1260 slots=3/3 mats=Core_Dark,Core_Emit,Core_Gold
+[megapolis] CashCore fitted: target center=(0.00, 90.00, 4420.00) size=(7.99, 7.99, 4.68) scale=2.097 rawSize=(3.81, 3.62, 3.81) fittedCenterErr=0.000
+[megapolis] Overlay updated Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab: children=332 movingHazard=2 detailsOnly=0 cashCore=local presenter.hardwareCore wired colliderFree=true
+Updated Phase 3 overlay stats (childCount/childNames with CashCore child) in docs/real-hardware/phase3/unity-mesh-stats.json
+Wrote docs/real-hardware/phase4/unity-mesh-stats.json (3 models, 3 overlays)
+RESULT: PASS

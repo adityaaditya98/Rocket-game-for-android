@@ -1,0 +1,2706 @@
+{
+  "phase": "3",
+  "stage": "arctic",
+  "stageKey": "arctic_harbor",
+  "stageTitle": "Arctic",
+  "generated": "2026-12-16",
+  "scope": "Arctic Phase 3 authored world landmarks/repeat props, moving-hazard hardware, launch environment/backdrop, hazard FX, ambience loop and map thumbnail",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Arctic",
+    "exportDir": "Assets/Game/Content/Hardware/Arctic/Models/World",
+    "scriptsSha256": {
+      "phase3_world_lib.py": "ad9ccdb9a0cf080ef315af510ab221e372123b5a855b208b967ca33779bb469c",
+      "phase3_arctic_models.py": "fc7f79b2c69095b56a71e92eb850a46a8c2e074651589ed5bb9f09297776c9ac",
+      "phase3_volcanic_models.py": "0bf99020d4b882326333aeb4a90e3aa5dbac0b8e3bc28f6601f604fbeb46b6b0",
+      "phase3_megapolis_models.py": "6a182e85bd301586c93c91f8ea216f0a616ca4f68fe9a9b5630722de2bd60219",
+      "build_arctic_world.py": "1991cf8e3a984318771dccd4e87884c83bae30af59781a22b95611418d965838",
+      "build_volcanic_world.py": "b2941cbfccfd55a93cfaf1cbea0c30e68608f8fd04feeb89b9e6231a3243f6b5",
+      "build_megapolis_world.py": "049ec62cf10c912406c13379865572d35da90f41dc8911438426c550822e5e39",
+      "build_phase3_lods.py": "134880f77a00a04e1dc3dc91504bdd6b0d33730f1a3d5cb4558e7fc194cdb09d"
+    },
+    "contentScriptsSha256": {
+      "build_phase3_audio.py": "9ae0288c429b1ea538e0c53dd58cd23b4cf0e33fb8c1f390d6299d0ce3f38537",
+      "build_phase3_fx_textures.py": "06bfa13b90cc054573d4b543307f15b0bccc42be3aa95eaf11b77dd27ed4feb4",
+      "build_phase3_artifacts.py": "c89ee6ca913512248e60a9edbc5583c0e339601b02cb6a064ccb0c8299c857c3",
+      "validate_hardware.py": "4499c5ac8f83084ec3b872b2565db681dc0e6bc1abf2ceb6ca69d84b595f01d6"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "50a0858777b381957318a440041b90b61cab21f5fe07726ba4ee1158479c26fc",
+      "Assets/Game/Core/FlightEffects.cs": "ef3af56ba2af0ffaa6f9552ffe98f792f93657dd1520cb5694df69d3763d9249",
+      "Assets/Game/Core/GameBootstrap.cs": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "Assets/Game/Core/StageWorld.cs": "000b5f0c8e6d18b514be33eb59e388d6048faba958702d9a6fe9ee41cf3b82fb",
+      "Assets/Game/Core/StageDefinition.cs": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306"
+    },
+    "editorSha256": {
+      "Assets/Game/Editor/HardwareBuilder.Phase3.cs": "8173157d92689b90dadecb993a5cd38d4abcadafa117d09a8bf540d1a1c0e96e",
+      "Assets/Game/Editor/Phase3ContentBuilder.cs": "9dfb81dd7071613a4819599b3091966fa107072997969f0939a061858397eabe"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase3/blender-mesh-stats-arctic.json",
+    "blenderMeshStatsSha256": "388a1bad8029c1d0bb6bba76df4653a0328054629f533e99e9c2bcbba86c52a2",
+    "lodMeshStats": "docs/real-hardware/phase3/lod-mesh-stats-arctic.json",
+    "lodMeshStatsSha256": "beaf9a8af73aeb3199e93acfb05e8bc90982d2d6a82c38a9e036da724c3b0d1f",
+    "unityMeshStats": "docs/real-hardware/phase3/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "618cf44c370c5991ea4b23d26b4d18709bd332a4db01236efc54306677afb0de",
+    "blenderBuildLog": "docs/real-hardware/phase3/blender-build-arctic.log",
+    "blenderBuildLogSha256": "25990d12c89450d6e069b6def6f38e621c925907cf8c7de63bda3f2eda1235e1",
+    "unityBuildLog": "docs/real-hardware/phase3/unity-build-log.txt",
+    "unityBuildLogSha256": "108af5730fc3ecbe8d9fe34b84ab4394e4fdfe6ca937b69551bf9d841598098c",
+    "contentBuildLog": "docs/real-hardware/phase3/content-build-log.txt",
+    "contentBuildLogSha256": "375643791e98a61891f7f6fbf26d6d606e6afdca85d721ce88fc5b0e3cad016c",
+    "lodGenerator": "Tools/RealHardware/blender/build_phase3_lods.py --stage all",
+    "worldAuthoringScript": "Tools/RealHardware/blender/build_arctic_world.py",
+    "builder": "RocketGame.Editor.HardwareBuilder.BuildPhase3Worlds + RocketGame.Editor.Phase3ContentBuilder.BuildPhase3Content"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [
+      "IceCrack.png",
+      "IceDust.png",
+      "IceSpray.png"
+    ],
+    "notes": "All Phase 3 world meshes/LODs, hazard FX textures, ambience WAV loops and map thumbnail renders are original project work generated/captured with project-owned scripts and Unity (no third-party meshes, textures, audio samples or paid packs). Materials reuse existing license-cleared Resources/Surfaces PBR sets via stage palettes; VictoryCue audio untouched."
+  },
+  "materials": {
+    "Arctic_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Armor.mat",
+      "guid": "9aa683863906e4f4cb1028bfb83f3787",
+      "sha256": "92ae575cff6ea50d197f68bf4122257f9b002e152dca7ec4fd485b5bf48590e2"
+    },
+    "Arctic_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Concrete.mat",
+      "guid": "1b600891fddd3e6448829b0cc44aa6d5",
+      "sha256": "bd97fcd6d6050f35a32073730945806084bc05e047de74984664d1095d0ecbad"
+    },
+    "Arctic_Emit_Cool": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Cool.mat",
+      "guid": "b62a67c32f74a1044b7bf2a178c34189",
+      "sha256": "06b331efb0784213dc843640fd307b8bba0f49d9c7a02a8c7ecf0dc0f87bb4cd"
+    },
+    "Arctic_Emit_Warm": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Warm.mat",
+      "guid": "8645477f97fdb3346b4913ed4beb50c9",
+      "sha256": "f375b23f5ab146ee436d19566b76cb988cdfe92c26e77a813aff1f4f46e30a41"
+    },
+    "Arctic_Ice": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Ice.mat",
+      "guid": "f375b1fe7137539408e97362101edd19",
+      "sha256": "994338e0f9afcb46682d2b61774cc5177ab5796e3f084d5a726d2df4042c8bad"
+    },
+    "Arctic_IceBlue": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_IceBlue.mat",
+      "guid": "4c05fa59bc725b443a2bcefea4fb8e15",
+      "sha256": "55fb8b9d8a6adc613db2924e12271bae67c66f2bf20cf0c9936f4d17316b77bf"
+    },
+    "Arctic_IceDeep": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_IceDeep.mat",
+      "guid": "8f11edc647e9cb7449baa35ec9f293d3",
+      "sha256": "493dcdd9b62457fd8a966ae98284f57c844d687185cf6b7087fc80387e8c5103"
+    },
+    "Arctic_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Steel.mat",
+      "guid": "27d559a4165eb1842ac298523ec7cfa1",
+      "sha256": "a8f57edb97f0cd23592a5a590d958e1ee3c8d6a7e6b719ce05eb9c3ccc558520"
+    },
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Emit_Gold.mat",
+      "guid": "bf5b6984ed060a845b6e060a38ba8680",
+      "sha256": "28859492c0746710be20a6ca6b4bf1bb2cd516c37df7d05ad26ff65db070bc5e"
+    }
+  },
+  "models": {
+    "IceNeedle_A": {
+      "entry": "landmark.arctic.ice_needles",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IceNeedle_A.fbx",
+      "fbxSha256": "47520550ed097495132f7090dbe1837eba205d8b4f048a84da531a5a022e7745",
+      "fbxGuid": "05250ba74921a884a8a7674d916eff0b",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceNeedle_A.blend",
+      "sourceBlendSha256": "870956dc495c58d0d27e05ff8d543aeb2553ed50607dc71e0ad40de5f30ce108",
+      "triangles": 620,
+      "vertices": 370,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        620,
+        358,
+        186
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceNeedle_A_LOD1.fbx",
+          "fbxSha256": "364d22fbb2fd3b8fac85ff30fda24e456a5537b2c5e071d7c4aa3a30b6e8c0a6",
+          "fbxGuid": "12d8914717dcb5f4799139fdb023a389",
+          "triangles": 358,
+          "vertices": 239,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceNeedle_A_LOD2.fbx",
+          "fbxSha256": "d3a24e1d2919c05c8b4e4220817d666b65dc176b9ce898f9792732ed98f74bba",
+          "fbxGuid": "93eab9e9999d53e458ca207c79c9ca6d",
+          "triangles": 186,
+          "vertices": 153,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        620,
+        358,
+        186
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.4537372589111328,
+        15.610689163208008,
+        -0.22310447692871094
+      ],
+      "unityBoundsSize": [
+        19.60181427001953,
+        37.22138214111328,
+        19.790151596069336
+      ],
+      "unityBoundsMin": [
+        -9.347169876098633,
+        -3.000001907348633,
+        -10.118180274963379
+      ],
+      "unityBoundsMax": [
+        10.254644393920898,
+        34.22138214111328,
+        9.671971321105957
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_A.prefab",
+      "prefabGuid": "3acdd5a3f11428a41a0f983eae62b40a",
+      "prefabSha256": "30f4cd5c8048426c0eebcf5df7a5541e509ee1e13ecc832adacaa5e8298c5b78",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -6429704015532632337,
+          "fbxGuid": "12d8914717dcb5f4799139fdb023a389"
+        },
+        {
+          "fileID": -6712156404554865915,
+          "fbxGuid": "05250ba74921a884a8a7674d916eff0b"
+        },
+        {
+          "fileID": 5684946811062512924,
+          "fbxGuid": "93eab9e9999d53e458ca207c79c9ca6d"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IceNeedle_B": {
+      "entry": "landmark.arctic.ice_needles",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IceNeedle_B.fbx",
+      "fbxSha256": "d5ea3405b262b56587291006ab7dbf330b1f3e7f80691d24e59cffd6921c7804",
+      "fbxGuid": "5cf5df835451d254eabdabc7c5603157",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceNeedle_B.blend",
+      "sourceBlendSha256": "6767ace535f8e6947f761fc41378c30fdbdb7d82b8bd3496f53256adbcc9c647",
+      "triangles": 620,
+      "vertices": 370,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        620,
+        358,
+        186
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceNeedle_B_LOD1.fbx",
+          "fbxSha256": "5867dce1533c0f12374e9c8b79490c17f5241ab2ced9f5367eda3e90cb153f27",
+          "fbxGuid": "aea92071ec116004d9e7e26486ea2b12",
+          "triangles": 358,
+          "vertices": 239,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceNeedle_B_LOD2.fbx",
+          "fbxSha256": "5111ed0e2e116165b49ded4613fe28fe675ea4df52d8d6956773e32329051e09",
+          "fbxGuid": "1e76bb027b37de54fa31f88f043d3e47",
+          "triangles": 186,
+          "vertices": 153,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        620,
+        358,
+        186
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.19580745697021484,
+        14.119004249572754,
+        -0.37148284912109375
+      ],
+      "unityBoundsSize": [
+        19.01943016052246,
+        34.238014221191406,
+        18.480764389038086
+      ],
+      "unityBoundsMin": [
+        -9.313907623291016,
+        -3.000002861022949,
+        -9.611865043640137
+      ],
+      "unityBoundsMax": [
+        9.705522537231445,
+        31.23801040649414,
+        8.86889934539795
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_B.prefab",
+      "prefabGuid": "82735f5d05224f14aa4ab355f9970667",
+      "prefabSha256": "c6a5018ccce370e649534af8713928c3fd6a655cb455a584fcd9225dcc2faff9",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -7008074157655758591,
+          "fbxGuid": "1e76bb027b37de54fa31f88f043d3e47"
+        },
+        {
+          "fileID": 2045106566797893056,
+          "fbxGuid": "5cf5df835451d254eabdabc7c5603157"
+        },
+        {
+          "fileID": 342311754227053931,
+          "fbxGuid": "aea92071ec116004d9e7e26486ea2b12"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IceNeedle_C": {
+      "entry": "landmark.arctic.ice_needles",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IceNeedle_C.fbx",
+      "fbxSha256": "ac28b950bddadba4d83f8187b0448a7301d1d6cc69e3f50641396e4c73d2e303",
+      "fbxGuid": "b0d75723061475c44b998a052189a02a",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceNeedle_C.blend",
+      "sourceBlendSha256": "7d00ef817f60a95ba431838297cea986b02b91128e2853203d664c261793bbc1",
+      "triangles": 676,
+      "vertices": 400,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        676,
+        392,
+        202
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceNeedle_C_LOD1.fbx",
+          "fbxSha256": "8c67e156b1c2543b6ca4a2b97156fd055a315aafd42b332e06ede6c530870652",
+          "fbxGuid": "696462949cefdbf499e51faf154a3f99",
+          "triangles": 392,
+          "vertices": 258,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceNeedle_C_LOD2.fbx",
+          "fbxSha256": "af7994e3f0759a1182d8e2dbdb49f5956db2283a4d88676b3f61a91927f696ac",
+          "fbxGuid": "9dc8badc39808c9448299b2447fbedf5",
+          "triangles": 202,
+          "vertices": 163,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        676,
+        392,
+        202
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.4689483642578125,
+        17.14023780822754,
+        -0.0837545394897461
+      ],
+      "unityBoundsSize": [
+        21.022464752197266,
+        40.280479431152344,
+        20.518775939941406
+      ],
+      "unityBoundsMin": [
+        -10.04228401184082,
+        -3.000001907348633,
+        -10.34314250946045
+      ],
+      "unityBoundsMax": [
+        10.980180740356445,
+        37.280479431152344,
+        10.175633430480957
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_C.prefab",
+      "prefabGuid": "e3ed80215786e40488cd2336064ce69f",
+      "prefabSha256": "53fe7b20df1787abf8f42ef52f5beb49d6ebb5175857114952af0daa1d156ee2",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": 375290988106293657,
+          "fbxGuid": "9dc8badc39808c9448299b2447fbedf5"
+        },
+        {
+          "fileID": 4755781084790206025,
+          "fbxGuid": "b0d75723061475c44b998a052189a02a"
+        },
+        {
+          "fileID": 8818550112349720083,
+          "fbxGuid": "696462949cefdbf499e51faf154a3f99"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IcebergSlalom_A": {
+      "entry": "landmark.arctic.iceberg_slalom",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IcebergSlalom_A.fbx",
+      "fbxSha256": "26b5e1e0b9c6413fc24b48726d07c587c2fd8c6263e10c60797cd4a07d14f4cb",
+      "fbxGuid": "5cc19b59da6df044a8c419e6c45a6f08",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IcebergSlalom_A.blend",
+      "sourceBlendSha256": "3ed4807a93a728479e4d5f6e478a2a4bd3ec22635e40883c0c351e1d60a05bff",
+      "triangles": 1266,
+      "vertices": 725,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        1266,
+        734,
+        378
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IcebergSlalom_A_LOD1.fbx",
+          "fbxSha256": "5d26c1108e6ec67ee6c04ae643cf4d87a39e328ead38d812a8c87374762f2b3e",
+          "fbxGuid": "2f8cb767bb835d54084d60e5ce23be03",
+          "triangles": 734,
+          "vertices": 459,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IcebergSlalom_A_LOD2.fbx",
+          "fbxSha256": "4cc794bbd9a6215e3cf173775877f60ffb6555d88f91e6511641d974680599a9",
+          "fbxGuid": "8dec9f35ca33f2e4e855b2a94267f2d5",
+          "triangles": 378,
+          "vertices": 281,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1266,
+        734,
+        378
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.14849853515625,
+        30.20737075805664,
+        -0.35298728942871094
+      ],
+      "unityBoundsSize": [
+        36.73640441894531,
+        68.41474914550781,
+        33.36716842651367
+      ],
+      "unityBoundsMin": [
+        -18.219703674316406,
+        -4.000003814697266,
+        -17.036571502685547
+      ],
+      "unityBoundsMax": [
+        18.516700744628906,
+        64.41474914550781,
+        16.330596923828125
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IcebergSlalom_A.prefab",
+      "prefabGuid": "3acec34eb2aa594459b0a26d2b99685e",
+      "prefabSha256": "3ee8f3e4ed7d59a761644552c8c01eb5b7fe934823c715e0ba1f24cf6a9afd9a",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -3976979321273582873,
+          "fbxGuid": "2f8cb767bb835d54084d60e5ce23be03"
+        },
+        {
+          "fileID": 6148386400081532129,
+          "fbxGuid": "5cc19b59da6df044a8c419e6c45a6f08"
+        },
+        {
+          "fileID": 7702564238533892993,
+          "fbxGuid": "8dec9f35ca33f2e4e855b2a94267f2d5"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IcebergSlalom_B": {
+      "entry": "landmark.arctic.iceberg_slalom",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IcebergSlalom_B.fbx",
+      "fbxSha256": "828bc64e1318c3ed0fce55052c03145290698ca5a7ffd1b9a244498eb0b2bd51",
+      "fbxGuid": "e4b9293ecdffb4f4c86b43288ceac14c",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IcebergSlalom_B.blend",
+      "sourceBlendSha256": "13958c582029f2496543dd6d611ea64014b36566f56527237af6d09c50957b4c",
+      "triangles": 1326,
+      "vertices": 761,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        1326,
+        768,
+        396
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IcebergSlalom_B_LOD1.fbx",
+          "fbxSha256": "bbf7584a33849d566bce80ebcaf8d523739ddeb04a04d8007d99fb1752aed432",
+          "fbxGuid": "55749695dd9280a4fb91b4740c0b1450",
+          "triangles": 768,
+          "vertices": 482,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IcebergSlalom_B_LOD2.fbx",
+          "fbxSha256": "434c3484270599501f69b77ee3c67f91856f29b878e1a15c0ec56902ccf830f6",
+          "fbxGuid": "63e5ddc667ac4de4bb2264ce07bd8b40",
+          "triangles": 396,
+          "vertices": 296,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1326,
+        768,
+        396
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.26013755798339844,
+        33.20749282836914,
+        -0.42430877685546875
+      ],
+      "unityBoundsSize": [
+        36.90049743652344,
+        74.42361450195312,
+        32.57965087890625
+      ],
+      "unityBoundsMin": [
+        -18.19011116027832,
+        -4.004314422607422,
+        -16.714134216308594
+      ],
+      "unityBoundsMax": [
+        18.710386276245117,
+        70.41929626464844,
+        15.865516662597656
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IcebergSlalom_B.prefab",
+      "prefabGuid": "edd40eef638930e49b0975c94cc55716",
+      "prefabSha256": "a6ad9113df4db6c89e5480bcb4f883a4d1a611434fb2fb7a7f7ee10aafb7af22",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -5015290684971047429,
+          "fbxGuid": "63e5ddc667ac4de4bb2264ce07bd8b40"
+        },
+        {
+          "fileID": -645399034777711585,
+          "fbxGuid": "e4b9293ecdffb4f4c86b43288ceac14c"
+        },
+        {
+          "fileID": 1966676038295083605,
+          "fbxGuid": "55749695dd9280a4fb91b4740c0b1450"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IcebergSlalom_C": {
+      "entry": "landmark.arctic.iceberg_slalom",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IcebergSlalom_C.fbx",
+      "fbxSha256": "8cb733c35c7ec1b006538930772ad53a9c04a560f828baf5a01fd0c40efa8e74",
+      "fbxGuid": "9e5deee90a66e164ea5f8ec631ce064f",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IcebergSlalom_C.blend",
+      "sourceBlendSha256": "c4a12d2ea8e72022eb8c364eb017cb91d056720f1c4d242ee282b1ba6ace4c7e",
+      "triangles": 1386,
+      "vertices": 797,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        1386,
+        802,
+        414
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IcebergSlalom_C_LOD1.fbx",
+          "fbxSha256": "b7449cff49f15fbcf22b429c6d5ebb310f5ef01a4f0255203d246f2fe6ea8817",
+          "fbxGuid": "6a162753ab6fb5449a5f4b8e2c2f7bc3",
+          "triangles": 802,
+          "vertices": 505,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IcebergSlalom_C_LOD2.fbx",
+          "fbxSha256": "eb1d48ee3253dd52c0ddb908442ebbb5e42c31a630036a905120e09a7acfa590",
+          "fbxGuid": "0491bc7147f1a8945aaa3aaf96597230",
+          "triangles": 414,
+          "vertices": 311,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1386,
+        802,
+        414
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.6571693420410156,
+        36.22311019897461,
+        -0.1964893341064453
+      ],
+      "unityBoundsSize": [
+        35.87268829345703,
+        80.45079040527344,
+        35.014915466308594
+      ],
+      "unityBoundsMin": [
+        -17.2791748046875,
+        -4.002285003662109,
+        -17.703947067260742
+      ],
+      "unityBoundsMax": [
+        18.59351348876953,
+        76.44850158691406,
+        17.31096839904785
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IcebergSlalom_C.prefab",
+      "prefabGuid": "b7a664afa3abf004f8e4dab1938038e1",
+      "prefabSha256": "27e334c23f3bc0fc3086c98e8dc036232580310542d0704b61b86c7a43041528",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -1935810649469741629,
+          "fbxGuid": "6a162753ab6fb5449a5f4b8e2c2f7bc3"
+        },
+        {
+          "fileID": 4533758940626008940,
+          "fbxGuid": "0491bc7147f1a8945aaa3aaf96597230"
+        },
+        {
+          "fileID": 5056459871834962197,
+          "fbxGuid": "9e5deee90a66e164ea5f8ec631ce064f"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CalvingArch": {
+      "entry": "landmark.arctic.calving_arch",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/CalvingArch.fbx",
+      "fbxSha256": "2a68f5db7add5e699425cd96b59a3a8dcb8c872fadbffe55e29afad9009d3dfa",
+      "fbxGuid": "0101f9e31835d0d4ebd7b08bd6f8507a",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/CalvingArch.blend",
+      "sourceBlendSha256": "dfad6794f7be9b9e7f0a45362d3a744c47f4ebb2563ce74019c9143799929ee8",
+      "triangles": 5300,
+      "vertices": 2948,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_Steel"
+      ],
+      "lodTris": [
+        5300,
+        3074,
+        1590
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/CalvingArch_LOD1.fbx",
+          "fbxSha256": "13e8f00cd8696bcb7a0aa2f6f3665ca9ab60ae148dab1b5cbd856ce9406f591f",
+          "fbxGuid": "c1330f73041e82c4ba3c1137d5fc0d26",
+          "triangles": 3074,
+          "vertices": 1835,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/CalvingArch_LOD2.fbx",
+          "fbxSha256": "a3aa4b28b8289e702845cde80c03edbfa879d2f82293cf6b856eae4ed48cabc8",
+          "fbxGuid": "2933319e0851d0842acc0e925b929f14",
+          "triangles": 1590,
+          "vertices": 1093,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        5300,
+        3074,
+        1590
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        42.97529220581055,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        125.63999938964844,
+        85.9505844116211,
+        19.08001136779785
+      ],
+      "unityBoundsMin": [
+        -62.81999969482422,
+        0.0,
+        -9.540010452270508
+      ],
+      "unityBoundsMax": [
+        62.81999969482422,
+        85.9505844116211,
+        9.540000915527344
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/CalvingArch.prefab",
+      "prefabGuid": "8d16a990e932f35489ec103d42f7571c",
+      "prefabSha256": "085b5f15ef07170cd53e81858655912b276ea976da23dbabb17d690bcea9065d",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -2248610532248023207,
+          "fbxGuid": "0101f9e31835d0d4ebd7b08bd6f8507a"
+        },
+        {
+          "fileID": -5341951638821623520,
+          "fbxGuid": "c1330f73041e82c4ba3c1137d5fc0d26"
+        },
+        {
+          "fileID": 9096246971274217438,
+          "fbxGuid": "2933319e0851d0842acc0e925b929f14"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "FrozenTrawler": {
+      "entry": "landmark.arctic.frozen_trawler",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/FrozenTrawler.fbx",
+      "fbxSha256": "efac7f98eea0986038947d7dbd32f7a3501b75e80b6e975de697c636cc8d90f2",
+      "fbxGuid": "734253e788348ec4782b6528d7ad314b",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/FrozenTrawler.blend",
+      "sourceBlendSha256": "86316c7ca7ef33711d28092c67f2b7e77465938be10776044af786a5dea600e7",
+      "triangles": 4158,
+      "vertices": 2400,
+      "sourceMaterials": [
+        "Arctic_Armor",
+        "Arctic_Ice",
+        "Arctic_Steel"
+      ],
+      "lodTris": [
+        4142,
+        2410
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/FrozenTrawler_LOD1.fbx",
+          "fbxSha256": "9d5e78adba88d39d4f3c2e9b4087307a166f0f60ff5873cb9fd2a0beaddb7fae",
+          "fbxGuid": "75242477a4dbfbc45b9f196f40e4a40b",
+          "triangles": 2410,
+          "vertices": 1520,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        4142,
+        2394
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Armor",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.7165927886962891,
+        17.590002059936523,
+        -0.4712257385253906
+      ],
+      "unityBoundsSize": [
+        14.773185729980469,
+        48.72001647949219,
+        50.731136322021484
+      ],
+      "unityBoundsMin": [
+        -6.670000076293945,
+        -6.77000617980957,
+        -25.836793899536133
+      ],
+      "unityBoundsMax": [
+        8.103185653686523,
+        41.95001220703125,
+        24.89434242248535
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/FrozenTrawler.prefab",
+      "prefabGuid": "11393f61829e80340a2db73b37c82583",
+      "prefabSha256": "422597e566112a7e753550b650fcf8d21892615aa143893a02ac9acb2fd34de6",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -6008817932385446791,
+          "fbxGuid": "734253e788348ec4782b6528d7ad314b"
+        },
+        {
+          "fileID": -8358206062822723110,
+          "fbxGuid": "75242477a4dbfbc45b9f196f40e4a40b"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Arctic_Armor",
+        "Arctic_Ice",
+        "Arctic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "TwinBerg_A": {
+      "entry": "landmark.arctic.twin_bergs",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/TwinBerg_A.fbx",
+      "fbxSha256": "af93e2e6f619d282f805e47a4fd112091142a8abdebbc96c49f4e89ce2f4e6ac",
+      "fbxGuid": "4d10084b84b21fd489664d16d5ec7811",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/TwinBerg_A.blend",
+      "sourceBlendSha256": "d955e92b1f971406547dfc5a42cb4d40b0471a5364a2d0e830a5763145049081",
+      "triangles": 990,
+      "vertices": 569,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        990,
+        574,
+        296
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/TwinBerg_A_LOD1.fbx",
+          "fbxSha256": "5eac5722b514513ad01d85dd80c778f34e544d4bca37d5dfb58a2f37f2939acc",
+          "fbxGuid": "2d8d5cb3caf8da345a182ef19c2b07f6",
+          "triangles": 574,
+          "vertices": 361,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/TwinBerg_A_LOD2.fbx",
+          "fbxSha256": "f51a498349fa0003f49e6a9a299e48f3f4b6abdc64b6300d72c99f029766ed73",
+          "fbxGuid": "1bd1a9d18d631014c9bc008b9b2953d7",
+          "triangles": 296,
+          "vertices": 222,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        990,
+        574,
+        296
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.022220611572265625,
+        22.107778549194336,
+        -0.5243453979492188
+      ],
+      "unityBoundsSize": [
+        38.638031005859375,
+        52.442386627197266,
+        33.451324462890625
+      ],
+      "unityBoundsMin": [
+        -19.296794891357422,
+        -4.113414764404297,
+        -17.25000762939453
+      ],
+      "unityBoundsMax": [
+        19.341236114501953,
+        48.32897186279297,
+        16.201316833496094
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/TwinBerg_A.prefab",
+      "prefabGuid": "c07c03d44b263c343b8b3cc8a2de1f73",
+      "prefabSha256": "bec9118c79c378c086f97f792096aaf79cf64e61ea85ea1042196c16f8dd26c9",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": 385245947729106029,
+          "fbxGuid": "2d8d5cb3caf8da345a182ef19c2b07f6"
+        },
+        {
+          "fileID": 63240180884526720,
+          "fbxGuid": "1bd1a9d18d631014c9bc008b9b2953d7"
+        },
+        {
+          "fileID": 7802388033956645138,
+          "fbxGuid": "4d10084b84b21fd489664d16d5ec7811"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "TwinBerg_B": {
+      "entry": "landmark.arctic.twin_bergs",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/TwinBerg_B.fbx",
+      "fbxSha256": "458c44611163c5cc42e8c1270a203e11093e1139146904be8f7d39d730a1b9d4",
+      "fbxGuid": "03cef76fa8c21f14c9061534c5f66316",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/TwinBerg_B.blend",
+      "sourceBlendSha256": "82738517f0b440bcead0ebaa4e29abcea16752289b4dab0f8c1fb2670f48ced9",
+      "triangles": 1020,
+      "vertices": 584,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        1020,
+        590,
+        306
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/TwinBerg_B_LOD1.fbx",
+          "fbxSha256": "cc465f3971d0212e1d7715d4d728b3bece65ea2f576a72111bd022d9b026b32f",
+          "fbxGuid": "cbe99f216777bf54c86acdd77c7a54a3",
+          "triangles": 590,
+          "vertices": 369,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/TwinBerg_B_LOD2.fbx",
+          "fbxSha256": "f92b8225a5f4facf8677e4fcf60252278d22e7377ce160fa86f85e80a65f10c3",
+          "fbxGuid": "6804aceab518ff54ca87add43b1aaa10",
+          "triangles": 306,
+          "vertices": 227,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1020,
+        590,
+        306
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.5638504028320312,
+        26.11015510559082,
+        0.38440895080566406
+      ],
+      "unityBoundsSize": [
+        43.73534393310547,
+        60.647064208984375,
+        41.194847106933594
+      ],
+      "unityBoundsMin": [
+        -21.303821563720703,
+        -4.213376998901367,
+        -20.213014602661133
+      ],
+      "unityBoundsMax": [
+        22.431522369384766,
+        56.433685302734375,
+        20.98183250427246
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/TwinBerg_B.prefab",
+      "prefabGuid": "3d38fdf76d877f74e9053259e5646d96",
+      "prefabSha256": "377337ccd2c7ea769f0f2c41002a25bfa764e3eb466ac2367743a8e9617c995c",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -1278427261624773500,
+          "fbxGuid": "03cef76fa8c21f14c9061534c5f66316"
+        },
+        {
+          "fileID": -4155386604094731805,
+          "fbxGuid": "cbe99f216777bf54c86acdd77c7a54a3"
+        },
+        {
+          "fileID": -684847385863317706,
+          "fbxGuid": "6804aceab518ff54ca87add43b1aaa10"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "GuideBuoy": {
+      "entry": "landmark.arctic.guide_buoys",
+      "category": "repeat",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/GuideBuoy.fbx",
+      "fbxSha256": "d449a0944b6342c582b6f3975beb131b3ea23ab872b33ddba1674f4af54d94a2",
+      "fbxGuid": "df6375557c1f10942a361ad9296053fb",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/GuideBuoy.blend",
+      "sourceBlendSha256": "89330a4a6bb2dd4706d95d0cc632f9302262618dccefbf20be19eb8ee6a94cbf",
+      "triangles": 716,
+      "vertices": 420,
+      "sourceMaterials": [
+        "Arctic_Ice",
+        "Emit_Gold"
+      ],
+      "lodTris": [
+        716,
+        414
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/GuideBuoy_LOD1.fbx",
+          "fbxSha256": "e756ba193ae7092a3747d04b99e1f524eeac81bd17f526caa8db9dc1910c009d",
+          "fbxGuid": "e8cc255d9a49a6c4699fc54650656ce2",
+          "triangles": 414,
+          "vertices": 269,
+          "materials": [
+            "Arctic_Ice",
+            "Emit_Gold"
+          ],
+          "budget": 2000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        716,
+        414
+      ],
+      "unityLodMaterialSlots": [
+        2,
+        2
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Ice",
+          "Emit_Gold"
+        ],
+        [
+          "Arctic_Ice",
+          "Emit_Gold"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        5.703512668609619,
+        -4.76837158203125e-07
+      ],
+      "unityBoundsSize": [
+        10.926580429077148,
+        11.444751739501953,
+        9.882582664489746
+      ],
+      "unityBoundsMin": [
+        -5.463290214538574,
+        -0.018863201141357422,
+        -4.941291809082031
+      ],
+      "unityBoundsMax": [
+        5.463290214538574,
+        11.425888061523438,
+        4.941290855407715
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/GuideBuoy.prefab",
+      "prefabGuid": "93467943e9c19a34299075160b008dd6",
+      "prefabSha256": "368f3f6bc026e8d5c54ce8d0cc5d5df3c164a5091073c277c2556f43d2fdecc1",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": 4101365750024979713,
+          "fbxGuid": "e8cc255d9a49a6c4699fc54650656ce2"
+        },
+        {
+          "fileID": 5176970688442174099,
+          "fbxGuid": "df6375557c1f10942a361ad9296053fb"
+        }
+      ],
+      "materialSlots": 2,
+      "materialSlotCounts": [
+        2,
+        2
+      ],
+      "materials": [
+        "Arctic_Ice",
+        "Emit_Gold"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "ChannelBeacon": {
+      "entry": "landmark.arctic.guide_buoys",
+      "category": "repeat",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/ChannelBeacon.fbx",
+      "fbxSha256": "7cc65c4b72d1afde77f5f60bcbff1bcd4e2dff3975dbb70e24edc5776ca8f78a",
+      "fbxGuid": "c27dbb3290323c240a64e924e6147cdb",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/ChannelBeacon.blend",
+      "sourceBlendSha256": "9e2649260b50500be4fab4ce99cb08c1172c758e929d1cec3d397447d907cb8b",
+      "triangles": 1352,
+      "vertices": 808,
+      "sourceMaterials": [
+        "Arctic_Ice",
+        "Emit_Gold"
+      ],
+      "lodTris": [
+        1352,
+        784
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/ChannelBeacon_LOD1.fbx",
+          "fbxSha256": "e765172419cfbc30e8eb3af7d53604bb1771f4bed885d876c1f04c36004420a9",
+          "fbxGuid": "1eb7529b701be8c488c6dce10d369077",
+          "triangles": 784,
+          "vertices": 524,
+          "materials": [
+            "Arctic_Ice",
+            "Emit_Gold"
+          ],
+          "budget": 2000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1352,
+        784
+      ],
+      "unityLodMaterialSlots": [
+        2,
+        2
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Ice",
+          "Emit_Gold"
+        ],
+        [
+          "Arctic_Ice",
+          "Emit_Gold"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.2341461181640625,
+        14.487324714660645,
+        -0.31683921813964844
+      ],
+      "unityBoundsSize": [
+        36.22112274169922,
+        33.174652099609375,
+        35.83368682861328
+      ],
+      "unityBoundsMin": [
+        -17.876415252685547,
+        -2.100001335144043,
+        -18.23368263244629
+      ],
+      "unityBoundsMax": [
+        18.344707489013672,
+        31.074649810791016,
+        17.600004196166992
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/ChannelBeacon.prefab",
+      "prefabGuid": "f9c643cb0956ac54b89766e6fc1f7043",
+      "prefabSha256": "407e768d74d4307cb9e062826e038a939a779c4181f6ee2b738dfb52c057984a",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -4116171295079264109,
+          "fbxGuid": "c27dbb3290323c240a64e924e6147cdb"
+        },
+        {
+          "fileID": 9154472753914189728,
+          "fbxGuid": "1eb7529b701be8c488c6dce10d369077"
+        }
+      ],
+      "materialSlots": 2,
+      "materialSlotCounts": [
+        2,
+        2
+      ],
+      "materials": [
+        "Arctic_Ice",
+        "Emit_Gold"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IceCliff_A": {
+      "entry": "landmark.arctic.environment",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IceCliff_A.fbx",
+      "fbxSha256": "7fa8c428fea4a623c7e4bd66b5f4c58fc18b41126bff51b3591809b6bfda2e7b",
+      "fbxGuid": "e07610181a8fc4140ac09f92199b5918",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceCliff_A.blend",
+      "sourceBlendSha256": "7a5608b61d550462db24c6f9335f3d65a65d452b2ba513a67d10354c9cb47a5d",
+      "triangles": 1552,
+      "vertices": 900,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        1552,
+        900,
+        464
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceCliff_A_LOD1.fbx",
+          "fbxSha256": "ed5c90d492ca5bcaba58418b272643509c31341d9241ae7879d04fe0722853a8",
+          "fbxGuid": "b99c54f1500e7e445861e5d0cba7088b",
+          "triangles": 900,
+          "vertices": 574,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceCliff_A_LOD2.fbx",
+          "fbxSha256": "0d664f1c29c6a868717ef416b5dab8be11fe99961b5eafabe86852fcbac9af5e",
+          "fbxGuid": "fe644ebf5454f794db2d35a0f8d069a4",
+          "triangles": 464,
+          "vertices": 356,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1552,
+        900,
+        464
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.8646926879882812,
+        36.01900100708008,
+        0.9027442932128906
+      ],
+      "unityBoundsSize": [
+        106.2926025390625,
+        84.14518737792969,
+        60.062564849853516
+      ],
+      "unityBoundsMin": [
+        -54.01099395751953,
+        -6.053592681884766,
+        -29.128538131713867
+      ],
+      "unityBoundsMax": [
+        52.28160858154297,
+        78.09159851074219,
+        30.93402671813965
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceCliff_A.prefab",
+      "prefabGuid": "37fa264422f122648abb3fb204e8eeac",
+      "prefabSha256": "a48b3e2b51750a9be20431e7b762af042c0b45dd102e635e339a27490f4781ee",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4275013174624287822,
+          "fbxGuid": "fe644ebf5454f794db2d35a0f8d069a4"
+        },
+        {
+          "fileID": 8040816245865576383,
+          "fbxGuid": "b99c54f1500e7e445861e5d0cba7088b"
+        },
+        {
+          "fileID": 8420211761570374630,
+          "fbxGuid": "e07610181a8fc4140ac09f92199b5918"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "IceCliff_B": {
+      "entry": "landmark.arctic.environment",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/IceCliff_B.fbx",
+      "fbxSha256": "0bc29902bd8112ddd03fbcc5e6f2c03d5da68585e75c2a07ca04d9938906dcda",
+      "fbxGuid": "f97bf87bdbb5b9745b8ce78c4f526ba5",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceCliff_B.blend",
+      "sourceBlendSha256": "4a1a90af7b04257b433aebc69b6f36858bc33dcf342a29bfef2e3c924e8de2da",
+      "triangles": 1552,
+      "vertices": 900,
+      "sourceMaterials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "lodTris": [
+        1552,
+        900,
+        464
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceCliff_B_LOD1.fbx",
+          "fbxSha256": "45a31573350eb93363ee59360937b0bca096f27e8e4ab00991c54cabcef10e6a",
+          "fbxGuid": "62d5f84591641dd489aa8978a8024311",
+          "triangles": 900,
+          "vertices": 574,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceCliff_B_LOD2.fbx",
+          "fbxSha256": "1218068f5d3d59c7406d6afa6aa31651ecaf51f891d5a7ff33822987565379ef",
+          "fbxGuid": "8f0f57f26ac96fd4f9e5d73d9ad86ab9",
+          "triangles": 464,
+          "vertices": 356,
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1552,
+        900,
+        464
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ],
+        [
+          "Arctic_Emit_Cool",
+          "Arctic_Ice",
+          "Arctic_IceBlue",
+          "Arctic_IceDeep"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -1.9482421875,
+        40.17570877075195,
+        2.4653377532958984
+      ],
+      "unityBoundsSize": [
+        107.9786148071289,
+        92.64459228515625,
+        57.35894012451172
+      ],
+      "unityBoundsMin": [
+        -55.93754959106445,
+        -6.146587371826172,
+        -26.21413230895996
+      ],
+      "unityBoundsMax": [
+        52.04106521606445,
+        86.49800109863281,
+        31.144807815551758
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceCliff_B.prefab",
+      "prefabGuid": "3614ca2a587cbc9449343ca2d2f5b876",
+      "prefabSha256": "41aa1092e67f92c494de2ba4db7c60497b60fe06bca57d0e803ba66feb8a40a8",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4224680216118406737,
+          "fbxGuid": "62d5f84591641dd489aa8978a8024311"
+        },
+        {
+          "fileID": -7606544768934880551,
+          "fbxGuid": "f97bf87bdbb5b9745b8ce78c4f526ba5"
+        },
+        {
+          "fileID": 4022733485042709973,
+          "fbxGuid": "8f0f57f26ac96fd4f9e5d73d9ad86ab9"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Emit_Cool",
+        "Arctic_Ice",
+        "Arctic_IceBlue",
+        "Arctic_IceDeep"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "LaunchOperations": {
+      "entry": "landmark.arctic.environment",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/LaunchOperations.fbx",
+      "fbxSha256": "d943ae03a6d452cbc49e69c71c45c9252d77b78ce99051cddf6d254724ad2b5a",
+      "fbxGuid": "1769ad2376854d448a66c105936b699d",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/LaunchOperations.blend",
+      "sourceBlendSha256": "dcaf638adaa3d34cd2c299808429f3e9fee59dcb66e37cb36a7eb609f0084b10",
+      "triangles": 2020,
+      "vertices": 1168,
+      "sourceMaterials": [
+        "Arctic_Armor",
+        "Arctic_Concrete",
+        "Arctic_Emit_Warm",
+        "Arctic_Ice"
+      ],
+      "lodTris": [
+        1924,
+        1170,
+        606
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/LaunchOperations_LOD1.fbx",
+          "fbxSha256": "3de2d92fd419b191c4dc51a96d411f291683fbeb91185cfb656507273ab74c23",
+          "fbxGuid": "d6646e6583ff9854a8b2c633a9f15cee",
+          "triangles": 1170,
+          "vertices": 743,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/LaunchOperations_LOD2.fbx",
+          "fbxSha256": "9ece16306e666582a1af82d224ed28b438d56b95584b507771626d9aea515b71",
+          "fbxGuid": "c67d42386da83d04fb1dc0604a44a8c0",
+          "triangles": 606,
+          "vertices": 461,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1924,
+        1074,
+        510
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.04030776023864746,
+        -0.059999942779541016
+      ],
+      "unityBoundsSize": [
+        18.099998474121094,
+        7.080618381500244,
+        13.160003662109375
+      ],
+      "unityBoundsMin": [
+        -9.049999237060547,
+        -3.5000014305114746,
+        -6.6400017738342285
+      ],
+      "unityBoundsMax": [
+        9.049999237060547,
+        3.5806169509887695,
+        6.5200018882751465
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/LaunchOperations.prefab",
+      "prefabGuid": "211518ec55168b5469c09860b5b6d09e",
+      "prefabSha256": "a769af8b8422133c053703b10d6eb89c9b13380ba3216dbd9c98fbb41c1ada6b",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4631435677116518861,
+          "fbxGuid": "c67d42386da83d04fb1dc0604a44a8c0"
+        },
+        {
+          "fileID": 3420497566827478491,
+          "fbxGuid": "d6646e6583ff9854a8b2c633a9f15cee"
+        },
+        {
+          "fileID": 4795233031233130709,
+          "fbxGuid": "1769ad2376854d448a66c105936b699d"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Armor",
+        "Arctic_Concrete",
+        "Arctic_Emit_Warm",
+        "Arctic_Ice"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "RadarArray": {
+      "entry": "landmark.arctic.environment",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/RadarArray.fbx",
+      "fbxSha256": "c784bbd591bbf532c34d0870f560ad255b4369b704344236b7dd7ee98aff47b0",
+      "fbxGuid": "274d2820fd5dc344e959cb312c352443",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/RadarArray.blend",
+      "sourceBlendSha256": "f220f420ad9fe5572e23f433574bdcbac4b7e329b61736e946e1664ea6bc633c",
+      "triangles": 1300,
+      "vertices": 726,
+      "sourceMaterials": [
+        "Arctic_Concrete",
+        "Arctic_Emit_Cool",
+        "Arctic_Steel"
+      ],
+      "lodTris": [
+        1284,
+        754,
+        390
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/RadarArray_LOD1.fbx",
+          "fbxSha256": "096dec77a045ed57db0a16186a6022197495008881b05ffa7f5884eef2d87f9d",
+          "fbxGuid": "cefd6d63370cea24d8ade10581e337ca",
+          "triangles": 754,
+          "vertices": 453,
+          "materials": [
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/RadarArray_LOD2.fbx",
+          "fbxSha256": "cf5ea2819cf24fdb5476935e2c0e49a14945d09c79ed665050c4becebb96b7ea",
+          "fbxGuid": "2be9cc966fda3384eae7488723b350fe",
+          "triangles": 390,
+          "vertices": 271,
+          "materials": [
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1284,
+        738,
+        374
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        3.00008487701416,
+        -0.7525005340576172
+      ],
+      "unityBoundsSize": [
+        6.400000095367432,
+        15.60017204284668,
+        5.645002365112305
+      ],
+      "unityBoundsMin": [
+        -3.200000047683716,
+        -4.80000114440918,
+        -3.5750017166137695
+      ],
+      "unityBoundsMax": [
+        3.200000047683716,
+        10.8001708984375,
+        2.070000648498535
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/RadarArray.prefab",
+      "prefabGuid": "27d227e5f4f5abe4d8aa8e288d0f378e",
+      "prefabSha256": "87e824de76db1cdc7d53d7a671554645e4c01afb88a5741214d29ab28d27afe1",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -9027769690112405580,
+          "fbxGuid": "2be9cc966fda3384eae7488723b350fe"
+        },
+        {
+          "fileID": 5895771588657064123,
+          "fbxGuid": "274d2820fd5dc344e959cb312c352443"
+        },
+        {
+          "fileID": 7847024679170798897,
+          "fbxGuid": "cefd6d63370cea24d8ade10581e337ca"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3,
+        3
+      ],
+      "materials": [
+        "Arctic_Concrete",
+        "Arctic_Emit_Cool",
+        "Arctic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "LookoutTower": {
+      "entry": "landmark.arctic.environment",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/LookoutTower.fbx",
+      "fbxSha256": "4b2a251627281bd7019956daed59def6b9f92991af1d7a466b9c939ec5d71c8e",
+      "fbxGuid": "63d4ac9df52b47a48920b6788dbcdc2e",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/LookoutTower.blend",
+      "sourceBlendSha256": "dd126610e3bda6255594c9c5f3af89988c4379f33d5650b37f37e713fc46b524",
+      "triangles": 3428,
+      "vertices": 1990,
+      "sourceMaterials": [
+        "Arctic_Armor",
+        "Arctic_Emit_Warm",
+        "Arctic_Ice",
+        "Arctic_Steel"
+      ],
+      "lodTris": [
+        3428,
+        1988,
+        1028
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/LookoutTower_LOD1.fbx",
+          "fbxSha256": "47f6309e823a59918ad2f145dd70c7b6e0f69052f4d720d4005e25e40910ee23",
+          "fbxGuid": "9624fad9274c15341ada95eb757646dc",
+          "triangles": 1988,
+          "vertices": 1270,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/LookoutTower_LOD2.fbx",
+          "fbxSha256": "1c7768678cc1d88a87fe7b0728901506cc3cd8771b4fa7a1805c596c2bc2f6a1",
+          "fbxGuid": "a1b1242f9c2ff714cad966331db1863a",
+          "triangles": 1028,
+          "vertices": 790,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        3428,
+        1988,
+        1028
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Armor",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        -11.09000015258789,
+        1.430511474609375e-06
+      ],
+      "unityBoundsSize": [
+        7.5,
+        31.920005798339844,
+        7.500004768371582
+      ],
+      "unityBoundsMin": [
+        -3.75,
+        -27.050003051757812,
+        -3.7500009536743164
+      ],
+      "unityBoundsMax": [
+        3.75,
+        4.870002746582031,
+        3.7500038146972656
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/LookoutTower.prefab",
+      "prefabGuid": "c0d7e9b86827a3241b97deb67616ec18",
+      "prefabSha256": "38e80863461db52c5a3b9f8b356b8ec82fd56231e31cd6f615f2ac4db421b940",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -1887810432106410359,
+          "fbxGuid": "63d4ac9df52b47a48920b6788dbcdc2e"
+        },
+        {
+          "fileID": -2449619943071224294,
+          "fbxGuid": "a1b1242f9c2ff714cad966331db1863a"
+        },
+        {
+          "fileID": 8928368962906374778,
+          "fbxGuid": "9624fad9274c15341ada95eb757646dc"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Armor",
+        "Arctic_Emit_Warm",
+        "Arctic_Ice",
+        "Arctic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BaseProps": {
+      "entry": "landmark.arctic.environment",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/World/BaseProps.fbx",
+      "fbxSha256": "ca41ef57f18d1fa188c97d00b22488f36f6f1701d812fcd171f18d7b7fa6c17b",
+      "fbxGuid": "c021fbb1a5ccca544af49e72c25636c6",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/BaseProps.blend",
+      "sourceBlendSha256": "071432b15eee9dbee84e347207066a1d76739bd854edd4046f911be94e4cef7d",
+      "triangles": 1312,
+      "vertices": 738,
+      "sourceMaterials": [
+        "Arctic_Armor",
+        "Arctic_Emit_Warm",
+        "Arctic_Ice",
+        "Arctic_Steel"
+      ],
+      "lodTris": [
+        1312,
+        760,
+        392
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/BaseProps_LOD1.fbx",
+          "fbxSha256": "7044078a653731bc7cdbbe0798dc8fda6ae9ef645089c35169f21c96dfec9cbc",
+          "fbxGuid": "e7020369e57777d478c6fdb2347ac333",
+          "triangles": 760,
+          "vertices": 462,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/BaseProps_LOD2.fbx",
+          "fbxSha256": "0a81ba439acb7e4487d12abb92f5d2d14fd7585249750758f8501b4115a18e96",
+          "fbxGuid": "8dc95cbd6a5e0e14c9269ea4f8e0280f",
+          "triangles": 392,
+          "vertices": 278,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1312,
+        760,
+        392
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Armor",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Emit_Warm",
+          "Arctic_Ice",
+          "Arctic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.9215888977050781,
+        2.3271408081054688,
+        0.21249961853027344
+      ],
+      "unityBoundsSize": [
+        18.837310791015625,
+        5.285719871520996,
+        9.82500171661377
+      ],
+      "unityBoundsMin": [
+        -10.34024429321289,
+        -0.3157191276550293,
+        -4.700001239776611
+      ],
+      "unityBoundsMax": [
+        8.497066497802734,
+        4.970000743865967,
+        5.125000476837158
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/BaseProps.prefab",
+      "prefabGuid": "85a859bdb0b9a174291afa5b30609294",
+      "prefabSha256": "09d99ca7ae1a13aaaa9a29bde3fee45b283f47fa3db51f90b1616cde6c3be3bb",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -3596816906134690564,
+          "fbxGuid": "c021fbb1a5ccca544af49e72c25636c6"
+        },
+        {
+          "fileID": -426696295564692583,
+          "fbxGuid": "e7020369e57777d478c6fdb2347ac333"
+        },
+        {
+          "fileID": 7011646724485166094,
+          "fbxGuid": "8dc95cbd6a5e0e14c9269ea4f8e0280f"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Arctic_Armor",
+        "Arctic_Emit_Warm",
+        "Arctic_Ice",
+        "Arctic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab",
+    "prefabGuid": "96c167b416caa9e4491ad8ee4abe7075",
+    "prefabSha256": "161ab3809ef49f16a2443b7ea74ae796202be053236b3f674ac45852f888ecf2",
+    "childCount": 43,
+    "movingHazardChildren": 0,
+    "detailsChildren": 2,
+    "colliderFree": true,
+    "presenter": {
+      "targetPrefab": "df632c9409daae9429fcbbfff99640d0",
+      "debrisPrefab": "00a913e06ae5cb54fac39b443d97754c",
+      "scriptGuid": "1996b86119222284aa9d3c661a670368",
+      "scriptGuidMatches": true
+    },
+    "childNames": [
+      "IceNeedle_1",
+      "IceNeedle_2",
+      "IceNeedle_3",
+      "IcebergSlalom_1",
+      "IcebergSlalom_2",
+      "IcebergSlalom_3",
+      "IcebergSlalom_4",
+      "IcebergSlalom_5",
+      "IcebergSlalom_6",
+      "CalvingArch",
+      "FrozenTrawler",
+      "TwinBerg_1",
+      "TwinBerg_2",
+      "GuideBuoy_1",
+      "GuideBuoy_2",
+      "ToDetails::ChannelBeacon_1",
+      "ToDetails::ChannelBeacon_2",
+      "IceCliff_1",
+      "IceCliff_2",
+      "IceCliff_3",
+      "IceCliff_4",
+      "IceCliff_5",
+      "IceCliff_6",
+      "IceCliff_7",
+      "IceCliff_8",
+      "IceCliff_9",
+      "IceCliff_10",
+      "IceCliff_11",
+      "IceCliff_12",
+      "IceCliff_13",
+      "IceCliff_14",
+      "IceCliff_15",
+      "IceCliff_16",
+      "LaunchOperations",
+      "RadarArray",
+      "LookoutTower_1",
+      "LookoutTower_2",
+      "LookoutTower_3",
+      "LookoutTower_4",
+      "BaseProps_1",
+      "BaseProps_2",
+      "BaseProps_3",
+      "CashCore"
+    ]
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+    "configSha256": "55514eed7150629754bdf1a61b8c53c103c9668cae0ef7a7f195a2f33dba0660",
+    "rocketPrefabGuids": [
+      "59e5765d31d27e5438ffc3e6d30b291b",
+      "9b29dedbc1cd8de43b4872c7b404e0dd",
+      "7ac79c66d72e52847912461edaa354df",
+      "e090d48f400e59f4e945e6a546060a78"
+    ],
+    "launcherPrefabGuids": [
+      "fa857e442e52db343b1cfb063ed758f2",
+      "e82f4c1337bd18b4da0d9f1f8bd06284",
+      "6e2126c25da760c488e7a82c161e5d27",
+      "a9542a311c304314186052b59e9e305b"
+    ],
+    "environmentHardwareGuid": "96c167b416caa9e4491ad8ee4abe7075",
+    "overlayGuid": "96c167b416caa9e4491ad8ee4abe7075",
+    "ambientLoopGuid": "fe7d5fd385c8952478725c4061615c55",
+    "ambientLoopAsset": "Assets/Game/Content/Hardware/Arctic/Audio/ambience_arctic_harbor.wav",
+    "ambientLoopSha256": "64673a8d49638464a5e0785e42b77f3e8b6e2c258c910f57786047867670a996",
+    "victoryCueGuid": "3dfc6dbeb2beb8642954997196ae4cdc",
+    "victoryCuePreserved": true,
+    "configReferencesAll": true,
+    "fields": {
+      "Id": "1",
+      "Distance": "2500",
+      "LaunchPitch": "82",
+      "TargetHeight": "24",
+      "LaunchPosition": "{x: 0, y: 9, z: 0}",
+      "environmentHardwareValue": "{fileID: 8079574796713068804, guid: 96c167b416caa9e4491ad8ee4abe7075, type: 3}",
+      "environmentHardwareGuid": "96c167b416caa9e4491ad8ee4abe7075",
+      "environmentHardwareNull": false,
+      "AmbientLoopGuid": "fe7d5fd385c8952478725c4061615c55",
+      "AmbientLoopNull": false,
+      "VictoryCueGuid": "3dfc6dbeb2beb8642954997196ae4cdc",
+      "VictoryCueNull": false,
+      "EngineLoopGuid": null,
+      "EngineLoopNull": true,
+      "LaunchServoGuid": null,
+      "LaunchServoNull": true,
+      "ImpactClipGuid": null,
+      "ImpactClipNull": true,
+      "rocketGuids": [
+        "59e5765d31d27e5438ffc3e6d30b291b",
+        "9b29dedbc1cd8de43b4872c7b404e0dd",
+        "7ac79c66d72e52847912461edaa354df",
+        "e090d48f400e59f4e945e6a546060a78"
+      ],
+      "launcherGuids": [
+        "fa857e442e52db343b1cfb063ed758f2",
+        "e82f4c1337bd18b4da0d9f1f8bd06284",
+        "6e2126c25da760c488e7a82c161e5d27",
+        "a9542a311c304314186052b59e9e305b"
+      ]
+    }
+  },
+  "artifacts": {
+    "fx": {
+      "IceCrack.png": {
+        "path": "Assets/Game/Resources/Vfx/IceCrack.png",
+        "sha256": "736d189092a1bc7f26b243dc721aea2ea6f2d7d9561a6e12aec30687d136e0a3",
+        "bytes": 29217,
+        "width": 256,
+        "height": 256,
+        "guid": "37f083ce8218b614e82988dc60ad1131",
+        "kind": "vfx_texture",
+        "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+        "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+      },
+      "IceDust.png": {
+        "path": "Assets/Game/Resources/Vfx/IceDust.png",
+        "sha256": "99fcb4e0a1bce6f971856f4d3bd3c5320244aab4fb5f3366df101cd66d36d289",
+        "bytes": 23753,
+        "width": 256,
+        "height": 256,
+        "guid": "ea6baeb65bbcf4743ab68ec7470acffb",
+        "kind": "vfx_texture",
+        "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+        "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+      },
+      "IceSpray.png": {
+        "path": "Assets/Game/Resources/Vfx/IceSpray.png",
+        "sha256": "5dfaf28dea9eefe31070b03ade3989ae600930b0d27ea7e1433283f9b7765220",
+        "bytes": 16435,
+        "width": 256,
+        "height": 256,
+        "guid": "cf549ef96f71a814f91032cc42a04d1b",
+        "kind": "vfx_texture",
+        "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+        "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+      },
+      "fx.ice_calving": [
+        {
+          "path": "Assets/Game/Resources/Vfx/IceCrack.png",
+          "sha256": "736d189092a1bc7f26b243dc721aea2ea6f2d7d9561a6e12aec30687d136e0a3",
+          "bytes": 29217,
+          "width": 256,
+          "height": 256,
+          "guid": "37f083ce8218b614e82988dc60ad1131",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/IceDust.png",
+          "sha256": "99fcb4e0a1bce6f971856f4d3bd3c5320244aab4fb5f3366df101cd66d36d289",
+          "bytes": 23753,
+          "width": 256,
+          "height": 256,
+          "guid": "ea6baeb65bbcf4743ab68ec7470acffb",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/IceSpray.png",
+          "sha256": "5dfaf28dea9eefe31070b03ade3989ae600930b0d27ea7e1433283f9b7765220",
+          "bytes": 16435,
+          "width": 256,
+          "height": 256,
+          "guid": "cf549ef96f71a814f91032cc42a04d1b",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+        }
+      ]
+    },
+    "audio": {
+      "audio.ambience.arctic_harbor": {
+        "path": "Assets/Game/Content/Hardware/Arctic/Audio/ambience_arctic_harbor.wav",
+        "sha256": "64673a8d49638464a5e0785e42b77f3e8b6e2c258c910f57786047867670a996",
+        "bytes": 352844,
+        "guid": "fe7d5fd385c8952478725c4061615c55",
+        "kind": "audio_ambience",
+        "rate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "frames": 176400,
+        "durationSeconds": 8.0,
+        "sourceScript": "Tools/RealHardware/build_phase3_audio.py",
+        "assignedConfig": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+        "field": "AmbientLoop",
+        "victoryCuePreserved": true
+      }
+    },
+    "thumbnail": {
+      "ui.map_thumbnail.arctic_harbor": {
+        "path": "Assets/Game/GeneratedCore/Thumbnails/Stage02_ArcticHarbor.png",
+        "sha256": "2c92a204a1028b10ed5804548409bcac48c6312c4b7a2ba8de0891997bf1ba68",
+        "bytes": 706111,
+        "width": 1280,
+        "height": 720,
+        "guid": "cfac5f6dfc6229c42b0c7676dce3adff",
+        "kind": "ui_map_thumbnail",
+        "previewPath": "docs/real-hardware/phase3/preview-arctic-thumbnail.png",
+        "previewSha256": "2c92a204a1028b10ed5804548409bcac48c6312c4b7a2ba8de0891997bf1ba68",
+        "catalogEntry": "Stage02_ArcticHarbor",
+        "renderSource": "Unity graphics-enabled batch render of the actual Generated_Environment prefab + Phase 3 HardwareOverlay presenter + authored rocket/launcher; not a device capture"
+      }
+    }
+  },
+  "catalog": {
+    "asset": "Assets/Game/GeneratedCore/StageCatalog.asset",
+    "sha256": "76c63177e9da91d113856f8d5b477693b05feb989b9da6549fa0ec51a082e70e",
+    "entryId": "Stage02_ArcticHarbor",
+    "thumbnailPath": "Assets/Game/GeneratedCore/Thumbnails/Stage02_ArcticHarbor.png",
+    "thumbnailGuid": "cfac5f6dfc6229c42b0c7676dce3adff",
+    "thumbnailLiveInCatalog": true
+  }
+}

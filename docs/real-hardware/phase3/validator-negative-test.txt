@@ -1,0 +1,74 @@
+=== Phase 3 hero landmark LOD0 triangle budget violation (landmark.arctic.iceberg_slalom lod0_tris lowered to 800 < actual 1266) === exit=1
+FAIL [phase3:arctic] landmark.arctic.iceberg_slalom: manifest budget.lod0_tris=800 differs from canonical hero profile 45000
+FAIL [phase3:arctic] IcebergSlalom_A: LOD0 has 1266 tris > budget 800 (landmark.arctic.iceberg_slalom)
+FAIL [phase3:arctic] IcebergSlalom_A: source LOD0 has 1266 tris > budget 800 (landmark.arctic.iceberg_slalom)
+FAIL [phase3:arctic] landmark.arctic.iceberg_slalom: manifest budget.lod0_tris=800 differs from canonical hero profile 45000
+FAIL [phase3:arctic] IcebergSlalom_B: LOD0 has 1326 tris > budget 800 (landmark.arctic.iceberg_slalom)
+FAIL [phase3:arctic] IcebergSlalom_B: source LOD0 has 1326 tris > budget 800 (landmark.arctic.iceberg_slalom)
+FAIL [phase3:arctic] landmark.arctic.iceberg_slalom: manifest budget.lod0_tris=800 differs from canonical hero profile 45000
+FAIL [phase3:arctic] IcebergSlalom_C: LOD0 has 1386 tris > budget 800 (landmark.arctic.iceberg_slalom)
+FAIL [phase3:arctic] IcebergSlalom_C: source LOD0 has 1386 tris > budget 800 (landmark.arctic.iceberg_slalom)
+
+=== Phase 3 LOD count violation (TwinBerg_A prefab loses one LOD -> 2 LODs < budget lods=3) === exit=1
+FAIL [phase3:arctic] TwinBerg_A: prefab missing/hash/guid mismatch (Assets/Game/Content/Hardware/Arctic/Prefabs/World/TwinBerg_A.prefab)
+FAIL [phase3:arctic] TwinBerg_A: live LOD level count 2 != provenance 3
+FAIL [phase3:arctic] TwinBerg_A: 2 LODs violates landmark.arctic.twin_bergs budget lods=3
+FAIL [phase3:arctic] TwinBerg_A: binding lodLevels 3 != live 2
+
+=== Phase 3 duplicate material slots in landmark prefab (IceNeedle_A gains 2 duplicate slots -> 6 > budget 4) === exit=1
+FAIL [phase3:arctic] IceNeedle_A: prefab missing/hash/guid mismatch (Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_A.prefab)
+FAIL [phase3:arctic] IceNeedle_A: live material slots 6 != provenance 4
+FAIL [phase3:arctic] IceNeedle_A: 6 material slots exceeds landmark.arctic.ice_needles budget 4
+
+=== Phase 3 missing ambience audio GUID reference (Stage02 AmbientLoop GUID zeroed) === exit=1
+FAIL [arctic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase2:arctic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase3:arctic] config sha differs from provenance
+FAIL [phase3:arctic] stage config does not reference authored ambience GUID
+FAIL [phase3:arctic] config AmbientLoop does not reference the authored ambience clip
+FAIL [phase4:shared] Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset: config sha differs from shared provenance
+FAIL [phase4:arctic] config sha differs from provenance
+FAIL [phase4:arctic] config AmbientLoop missing/changed from provenance
+
+=== Phase 3 stale/wrong map thumbnail reference in live StageCatalog (Stage03 thumbnail GUID replaced) === exit=1
+FAIL StageCatalog asset changed since provenance generation (stale thumbnail validation)
+FAIL [phase3:arctic] ui.map_thumbnail.arctic_harbor: StageCatalog asset hash differs from provenance (stale catalog snapshot)
+FAIL [phase3:volcanic] ui.map_thumbnail.volcanic_canyon: StageCatalog asset hash differs from provenance (stale catalog snapshot)
+FAIL [phase3:volcanic] ui.map_thumbnail.volcanic_canyon: live StageCatalog entry Stage03_VolcanicCanyon does not reference thumbnail GUID 51a4ff4f4531c4e43b5e3e828a59ec97 (found 11111111111111111111111111111111)
+FAIL [phase3:megapolis] ui.map_thumbnail.megapolis_atoll: StageCatalog asset hash differs from provenance (stale catalog snapshot)
+
+=== Phase 3 overlay/presenter mismatch (ArcticHardwareOverlay debrisPrefab mutated to target prefab GUID) === exit=1
+FAIL [phase2:arctic] overlay prefab missing/hash/guid mismatch: Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab
+FAIL [phase2:arctic] live overlay debrisPrefab reference differs from canonical debris prefab
+FAIL [phase3:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase3:arctic] overlay presenter targetPrefab/debrisPrefab GUIDs do not preserve Phase 2 target/debris prefabs
+FAIL [phase4:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] overlay presenter targetPrefab/debrisPrefab do not preserve Phase 2 target/debris prefabs
+FAIL [phase4:arctic] stageWiring overlay hash stale
+
+=== Phase 3 missing hazard FX texture artifact (IceSpray.png removed from fx.ice_calving artifacts) === exit=1
+FAIL [phase3:arctic] fx.ice_calving: artifacts ['IceCrack.png', 'IceDust.png'] do not match required FX texture set ['IceCrack.png', 'IceDust.png', 'IceSpray.png']
+FAIL [phase3:arctic] fx.ice_calving: manifest artifact differs from provenance FX record for Assets/Game/Resources/Vfx/IceSpray.png
+
+=== Phase 3 pending entry with reconciled scope counters (fx.lava_geyser left legacy_placeholder) fails Gate 3 === exit=1
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL [phase3:volcanic] fx.lava_geyser: status is 'legacy_placeholder' (expected implemented_phase3)
+FAIL [phase3:volcanic] fx.lava_geyser: artifacts [] do not match required FX texture set ['GeyserEmber.png', 'GeyserLava.png', 'GeyserSteam.png']
+FAIL [phase3:volcanic] fx.lava_geyser: manifest artifact differs from provenance FX record for Assets/Game/Resources/Vfx/GeyserSteam.png
+FAIL [phase3:volcanic] fx.lava_geyser: manifest artifact differs from provenance FX record for Assets/Game/Resources/Vfx/GeyserLava.png
+FAIL [phase3:volcanic] fx.lava_geyser: manifest artifact differs from provenance FX record for Assets/Game/Resources/Vfx/GeyserEmber.png
+FAIL Phase 3 canonical split must be 19 hardware + 8 artifacts, got 19 + 7
+FAIL phase3_scope.stages.volcanic_canyon hardware/artifact split differs from canonical 5+3
+FAIL scopeSummary.implemented_total=89 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=5 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 30, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 26, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL Gate 3 final mode: 1 required Phase 3 entries are still pending
+FAIL [phase4:scope] scopeSummary.implemented_total 89 != actual 93
+FAIL [phase4:scope] actual implemented_phase3 count 26 != expected 27
+FAIL [phase4:scope] scopeSummary.legacy_remaining 5 != actual 1
+FAIL [phase4:scope] legacy_placeholder entries remain: ['fx.lava_geyser']
+
+=== Phase 3 provenance LOD1 triangle budget violation (CargoDock LOD1 99999 > budget 12000) === exit=1
+FAIL [phase3:megapolis] CargoDock: LOD1 has 99999 tris > budget 12000 (landmark.megapolis.cargo_dock)
+FAIL [phase3:megapolis] CargoDock: unity-mesh-stats row differs from provenance

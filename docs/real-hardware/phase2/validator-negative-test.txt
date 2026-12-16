@@ -16,6 +16,8 @@ FAIL pickup.target_beacon.arctic_harbor: target prefab 11 material slots exceeds
 FAIL target.arctic_harbor.icebound_fortress: hardwareBindings must be exactly [targetPrefab, debrisPrefab]=['Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab', 'Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortressDebris.prefab'], found ['Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab']
 FAIL [phase2:arctic] Provenance prefab not bound in manifest Phase 2 entries: IceboundFortress
 FAIL [phase2:arctic] Provenance prefab not bound in manifest Phase 2 entries: IceboundFortressDebris
+FAIL [phase3:arctic] overlay presenter targetPrefab/debrisPrefab GUIDs do not preserve Phase 2 target/debris prefabs
+FAIL [phase4:arctic] overlay presenter targetPrefab/debrisPrefab do not preserve Phase 2 target/debris prefabs
 
 === Phase 2 wrong beacon prefab binding (pickup.target_beacon.arctic_harbor bound to debris prefab) === exit=1
 FAIL pickup.target_beacon.arctic_harbor: beacon entry must bind exactly the integrated target prefab Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab
@@ -24,6 +26,12 @@ FAIL pickup.target_beacon.arctic_harbor: beacon entry must bind exactly the inte
 FAIL [volcanic] Stage config changed since provenance generation (stale wiring)
 FAIL [phase2:volcanic] Stage config changed since provenance generation (stale wiring)
 FAIL [phase2:volcanic] Stage config EnvironmentHardware GUID 00000000000000000000000000000000 differs from overlay prefab GUID 5aa0a888fdde2224c968c87ea141c4c8
+FAIL [phase3:volcanic] config sha differs from provenance
+FAIL [phase3:volcanic] config EnvironmentHardware GUID is missing or does not match overlay
+FAIL [phase3:volcanic] live config EnvironmentHardware GUID differs from overlay
+FAIL [phase4:shared] Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset: config sha differs from shared provenance
+FAIL [phase4:volcanic] config sha differs from provenance
+FAIL [phase4:volcanic] config EnvironmentHardware GUID missing/mismatch overlay
 
 === Phase 2 stale scope/pending mismatch (pickup.target_beacon.megapolis_atoll legacy_placeholder, counters untouched) === exit=1
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
@@ -33,6 +41,15 @@ FAIL phase2_scope.pending differs from actual unimplemented Phase 2 entries
 FAIL phase2_scope.stages.megapolis_atoll counts do not match actual manifest entries
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 FAIL Gate 2 final mode: 1 required Phase 2 entries are still pending
+FAIL scopeSummary.implemented_total=94 differs from recomputed 93
+FAIL scopeSummary.phase2_implemented=6 differs from recomputed 5
+FAIL scopeSummary.legacy_remaining=0 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 30, 'phase1_implemented': 27, 'phase2_implemented': 5, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 94 != actual 93
+FAIL [phase4:scope] actual implemented_phase2 count 5 != expected 6
+FAIL [phase4:scope] scopeSummary.phase2_implemented=6 differs from actual 5
+FAIL [phase4:scope] scopeSummary.legacy_remaining 0 != actual 1
+FAIL [phase4:scope] legacy_placeholder entries remain: ['pickup.target_beacon.megapolis_atoll']
 
 === Phase 2 wrong beacon color/material metadata (pickup.target_beacon.volcanic_canyon declared gold) === exit=1
 FAIL pickup.target_beacon.volcanic_canyon: beaconMaterial/beaconColor must be Emit_CyanWhite/cyan-white
@@ -53,6 +70,11 @@ FAIL pickup.target_beacon.arctic_harbor: missing documented budget amendment to 
 === Phase 2 overlay presenter debrisPrefab mutated to target prefab GUID === exit=1
 FAIL [phase2:arctic] overlay prefab missing/hash/guid mismatch: Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab
 FAIL [phase2:arctic] live overlay debrisPrefab reference differs from canonical debris prefab
+FAIL [phase3:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase3:arctic] overlay presenter targetPrefab/debrisPrefab GUIDs do not preserve Phase 2 target/debris prefabs
+FAIL [phase4:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] overlay presenter targetPrefab/debrisPrefab do not preserve Phase 2 target/debris prefabs
+FAIL [phase4:arctic] stageWiring overlay hash stale
 
 === Phase 2 stale provenance beacon emission/intensity (Gate 2 finding 3: old 3.2/white values recorded, live material differs) === exit=1
 FAIL [phase2:volcanic] provenance beacon emissionColorLinear differs from live material Emit_CyanWhite

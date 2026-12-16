@@ -1,0 +1,2723 @@
+{
+  "phase": "3",
+  "stage": "volcanic",
+  "stageKey": "volcanic_canyon",
+  "stageTitle": "Volcanic",
+  "generated": "2026-12-16",
+  "scope": "Volcanic Phase 3 authored world landmarks/repeat props, moving-hazard hardware, launch environment/backdrop, hazard FX, ambience loop and map thumbnail",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Volcanic",
+    "exportDir": "Assets/Game/Content/Hardware/Volcanic/Models/World",
+    "scriptsSha256": {
+      "phase3_world_lib.py": "ad9ccdb9a0cf080ef315af510ab221e372123b5a855b208b967ca33779bb469c",
+      "phase3_arctic_models.py": "fc7f79b2c69095b56a71e92eb850a46a8c2e074651589ed5bb9f09297776c9ac",
+      "phase3_volcanic_models.py": "0bf99020d4b882326333aeb4a90e3aa5dbac0b8e3bc28f6601f604fbeb46b6b0",
+      "phase3_megapolis_models.py": "6a182e85bd301586c93c91f8ea216f0a616ca4f68fe9a9b5630722de2bd60219",
+      "build_arctic_world.py": "1991cf8e3a984318771dccd4e87884c83bae30af59781a22b95611418d965838",
+      "build_volcanic_world.py": "b2941cbfccfd55a93cfaf1cbea0c30e68608f8fd04feeb89b9e6231a3243f6b5",
+      "build_megapolis_world.py": "049ec62cf10c912406c13379865572d35da90f41dc8911438426c550822e5e39",
+      "build_phase3_lods.py": "134880f77a00a04e1dc3dc91504bdd6b0d33730f1a3d5cb4558e7fc194cdb09d"
+    },
+    "contentScriptsSha256": {
+      "build_phase3_audio.py": "9ae0288c429b1ea538e0c53dd58cd23b4cf0e33fb8c1f390d6299d0ce3f38537",
+      "build_phase3_fx_textures.py": "06bfa13b90cc054573d4b543307f15b0bccc42be3aa95eaf11b77dd27ed4feb4",
+      "build_phase3_artifacts.py": "c89ee6ca913512248e60a9edbc5583c0e339601b02cb6a064ccb0c8299c857c3",
+      "validate_hardware.py": "4499c5ac8f83084ec3b872b2565db681dc0e6bc1abf2ceb6ca69d84b595f01d6"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "50a0858777b381957318a440041b90b61cab21f5fe07726ba4ee1158479c26fc",
+      "Assets/Game/Core/FlightEffects.cs": "ef3af56ba2af0ffaa6f9552ffe98f792f93657dd1520cb5694df69d3763d9249",
+      "Assets/Game/Core/GameBootstrap.cs": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "Assets/Game/Core/StageWorld.cs": "000b5f0c8e6d18b514be33eb59e388d6048faba958702d9a6fe9ee41cf3b82fb",
+      "Assets/Game/Core/StageDefinition.cs": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306"
+    },
+    "editorSha256": {
+      "Assets/Game/Editor/HardwareBuilder.Phase3.cs": "8173157d92689b90dadecb993a5cd38d4abcadafa117d09a8bf540d1a1c0e96e",
+      "Assets/Game/Editor/Phase3ContentBuilder.cs": "9dfb81dd7071613a4819599b3091966fa107072997969f0939a061858397eabe"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase3/blender-mesh-stats-volcanic.json",
+    "blenderMeshStatsSha256": "623a84a323d9ae45af71a3734a8b9e76faaedff799b362038eb60081c0e96559",
+    "lodMeshStats": "docs/real-hardware/phase3/lod-mesh-stats-volcanic.json",
+    "lodMeshStatsSha256": "5ccdaf003d45af3f994a24a8c8a5b81fdac47d032655e29d12aba0484940cd42",
+    "unityMeshStats": "docs/real-hardware/phase3/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "618cf44c370c5991ea4b23d26b4d18709bd332a4db01236efc54306677afb0de",
+    "blenderBuildLog": "docs/real-hardware/phase3/blender-build-volcanic.log",
+    "blenderBuildLogSha256": "091fd8fa6df3870a4fa313d9d5d987f293016f8e6ec654bf0108c6cfb028e29b",
+    "unityBuildLog": "docs/real-hardware/phase3/unity-build-log.txt",
+    "unityBuildLogSha256": "108af5730fc3ecbe8d9fe34b84ab4394e4fdfe6ca937b69551bf9d841598098c",
+    "contentBuildLog": "docs/real-hardware/phase3/content-build-log.txt",
+    "contentBuildLogSha256": "375643791e98a61891f7f6fbf26d6d606e6afdca85d721ce88fc5b0e3cad016c",
+    "lodGenerator": "Tools/RealHardware/blender/build_phase3_lods.py --stage all",
+    "worldAuthoringScript": "Tools/RealHardware/blender/build_volcanic_world.py",
+    "builder": "RocketGame.Editor.HardwareBuilder.BuildPhase3Worlds + RocketGame.Editor.Phase3ContentBuilder.BuildPhase3Content"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [
+      "GeyserSteam.png",
+      "GeyserLava.png",
+      "GeyserEmber.png"
+    ],
+    "notes": "All Phase 3 world meshes/LODs, hazard FX textures, ambience WAV loops and map thumbnail renders are original project work generated/captured with project-owned scripts and Unity (no third-party meshes, textures, audio samples or paid packs). Materials reuse existing license-cleared Resources/Surfaces PBR sets via stage palettes; VictoryCue audio untouched."
+  },
+  "materials": {
+    "Emit_CyanWhite": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Emit_CyanWhite.mat",
+      "guid": "a2695598ee0c8504887d51100db4bbe7",
+      "sha256": "3d3ad8023af8176c04626dd4fa0ba996d3e69902670a1edeb9a7ffbdeb7762ac"
+    },
+    "Volcanic_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Armor.mat",
+      "guid": "991d1ccef4fb5c84a9dda63ca07d0a7b",
+      "sha256": "13baa1b25af5fe752d8195bfdf6fad483ff49435720fdd091c3b22b6167c2b5d"
+    },
+    "Volcanic_Basalt": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Basalt.mat",
+      "guid": "d5461f9c7085c7a47a739af7e3a6ad88",
+      "sha256": "626d71df74f29bc65ec5e3193b183fba68a68296f715ca9645d3e829f40579fa"
+    },
+    "Volcanic_Charred": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Charred.mat",
+      "guid": "bb2c5c0ff1ad0db438d664fd39fa9a88",
+      "sha256": "4c825ed00134c5e8d3361f52378cc0fb23e2e15964377a4983108b8f745d9399"
+    },
+    "Volcanic_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Concrete.mat",
+      "guid": "a2c77f342c1526a4e841d80312e5bb26",
+      "sha256": "88657f27f157bf32abe6a6a80497f5ef888ff6a50f8ceef5ef48eca560729545"
+    },
+    "Volcanic_Copper": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Copper.mat",
+      "guid": "3b32daba158a81341bd9988eb9a4b68c",
+      "sha256": "58c4baf30312dadbded724148ca52bdb45ff8fc8e38eaea83b8e2164f39f89c3"
+    },
+    "Volcanic_Emit_Ember": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Emit_Ember.mat",
+      "guid": "6685483dc0009de41ab015f075be2cc9",
+      "sha256": "e5239b5d2a8c5682a868fb5ff96d9ed8e2d9b535568dd030ba28d923a25e800a"
+    },
+    "Volcanic_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Volcanic_Steel.mat",
+      "guid": "3f02dac12a8bff340823613a592b80d6",
+      "sha256": "48c058d6cc3879a71d03af7a5310f34072613119e24cf00d7c91c6cc48ba130f"
+    }
+  },
+  "models": {
+    "BasaltArch_1": {
+      "entry": "landmark.volcanic.basalt_arches",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltArch_1.fbx",
+      "fbxSha256": "8377990bf0b24e8f57bf12f0910475f9e921c5b210c27d446578eac7cd24f9e6",
+      "fbxGuid": "5d1c7a16b3ec3e04ea84811ede95c44d",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltArch_1.blend",
+      "sourceBlendSha256": "60264c9caca6f734876bea4b7dd834d5aa647a730b955ab202f00592a24004b4",
+      "triangles": 4872,
+      "vertices": 2728,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_1_LOD1.fbx",
+          "fbxSha256": "8ae39adf6be1e6f380eca8d6dc9477d081d926ec8602951246aa5692128945ae",
+          "fbxGuid": "bf9f4f0f9e876024086001014a25f809",
+          "triangles": 2824,
+          "vertices": 1704,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_1_LOD2.fbx",
+          "fbxSha256": "7b8763072526c1541c34e8ec7ff89d291948af2613e3fbb14dc8a06fcf1c2326",
+          "fbxGuid": "c6f61a5fb61083b4f94a2ff9c9030c9a",
+          "triangles": 1460,
+          "vertices": 1022,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        49.82757568359375,
+        -5.7220458984375e-06
+      ],
+      "unityBoundsSize": [
+        132.32000732421875,
+        99.6551513671875,
+        26.080015182495117
+      ],
+      "unityBoundsMin": [
+        -66.16000366210938,
+        0.0,
+        -13.040013313293457
+      ],
+      "unityBoundsMax": [
+        66.16000366210938,
+        99.6551513671875,
+        13.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_1.prefab",
+      "prefabGuid": "3feb093df7758f74cb7d52155668ac3d",
+      "prefabSha256": "deb35e284d0ef52615186f6ac6f7ef28361184e9d9c76b070e41c57734e53211",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -520813673789931133,
+          "fbxGuid": "c6f61a5fb61083b4f94a2ff9c9030c9a"
+        },
+        {
+          "fileID": -8476270789967817704,
+          "fbxGuid": "5d1c7a16b3ec3e04ea84811ede95c44d"
+        },
+        {
+          "fileID": 3361786372438802115,
+          "fbxGuid": "bf9f4f0f9e876024086001014a25f809"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltArch_2": {
+      "entry": "landmark.volcanic.basalt_arches",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltArch_2.fbx",
+      "fbxSha256": "7d0dc768124dceef5186f8d19b728cd82dfe3439af1b424a77f6ee213630249d",
+      "fbxGuid": "5fbd6d596480168478e84c873844708c",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltArch_2.blend",
+      "sourceBlendSha256": "4dff9923bf3aef9ed2833f67fb8e5973b8d6ab36f755fb27b8ed26b5c2ce1fe7",
+      "triangles": 4872,
+      "vertices": 2728,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_2_LOD1.fbx",
+          "fbxSha256": "c76fd96d9eebaa3d8cffc69769680f886abf8f4fcc5cb9af6ab895411dfd8c3c",
+          "fbxGuid": "84f56c1b8b6f8c3459acad4810ce1acf",
+          "triangles": 2824,
+          "vertices": 1704,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_2_LOD2.fbx",
+          "fbxSha256": "f57ced3e31191841481e450026fd0585c4390ddaf5881c0e4b1f53d80a686334",
+          "fbxGuid": "0fb2b73dfa2356b428d5fa302e1a5550",
+          "triangles": 1460,
+          "vertices": 1022,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        42.418453216552734,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        141.55999755859375,
+        84.83690643310547,
+        27.080013275146484
+      ],
+      "unityBoundsMin": [
+        -70.77999877929688,
+        0.0,
+        -13.540011405944824
+      ],
+      "unityBoundsMax": [
+        70.77999877929688,
+        84.83690643310547,
+        13.54000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_2.prefab",
+      "prefabGuid": "df8ae6545de3fa04abe178429f6dc9d3",
+      "prefabSha256": "34541642035ec878b907fc90524d12836cc574d70f789829aede7d647c1f4583",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -7591194898593372411,
+          "fbxGuid": "5fbd6d596480168478e84c873844708c"
+        },
+        {
+          "fileID": 2321185193091464127,
+          "fbxGuid": "0fb2b73dfa2356b428d5fa302e1a5550"
+        },
+        {
+          "fileID": 4348214762655389045,
+          "fbxGuid": "84f56c1b8b6f8c3459acad4810ce1acf"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltArch_3": {
+      "entry": "landmark.volcanic.basalt_arches",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltArch_3.fbx",
+      "fbxSha256": "4fee1c69218284ea5353766b67e11729f73063d9fd5f04dcc9b7140ff1b5f5cc",
+      "fbxGuid": "9fdf767738cafd44d8e90c9433aefea6",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltArch_3.blend",
+      "sourceBlendSha256": "f6ca36967935be22c36a2d5f57c363ac143dd05d5dba2c7495746fbed0a4728d",
+      "triangles": 4872,
+      "vertices": 2728,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_3_LOD1.fbx",
+          "fbxSha256": "c3c6c4a1a5e793a66fcf5bedfe304a80637f71b66da0bd69d0a1e21a05030497",
+          "fbxGuid": "4aec2d81776dd3f4382f29d57cd974ad",
+          "triangles": 2824,
+          "vertices": 1704,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_3_LOD2.fbx",
+          "fbxSha256": "b92c6a42eb2d6c3664912af34c56a2cf8fd768e84f6ccd5958d37fd086600b5b",
+          "fbxGuid": "ab761036273d9fd4bab04190a0bf2487",
+          "triangles": 1460,
+          "vertices": 1022,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        56.36162567138672,
+        -6.67572021484375e-06
+      ],
+      "unityBoundsSize": [
+        148.8000030517578,
+        112.72325134277344,
+        28.08001708984375
+      ],
+      "unityBoundsMin": [
+        -74.4000015258789,
+        0.0,
+        -14.04001522064209
+      ],
+      "unityBoundsMax": [
+        74.4000015258789,
+        112.72325134277344,
+        14.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_3.prefab",
+      "prefabGuid": "013de33913316c14db27b9864dd5b1c7",
+      "prefabSha256": "752c2332701deb6c1c6a4a2027344fada062cbc6a510129cc7f4c7c290bd8276",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -7992567621420607638,
+          "fbxGuid": "9fdf767738cafd44d8e90c9433aefea6"
+        },
+        {
+          "fileID": 1180012894099103453,
+          "fbxGuid": "4aec2d81776dd3f4382f29d57cd974ad"
+        },
+        {
+          "fileID": 5901925918007538205,
+          "fbxGuid": "ab761036273d9fd4bab04190a0bf2487"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltArch_4": {
+      "entry": "landmark.volcanic.basalt_arches",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltArch_4.fbx",
+      "fbxSha256": "2e10a591b0ae9548cb5dd4a0d24a4eec26f25f2b5becef68b2d612921098ef4e",
+      "fbxGuid": "5efcc5e01fa819641ba1d1e1ebeaf694",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltArch_4.blend",
+      "sourceBlendSha256": "9a6ad25fe457903d12334967aab13aec981f3b64fa8d87095b672a0ae9d21efe",
+      "triangles": 4872,
+      "vertices": 2728,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_4_LOD1.fbx",
+          "fbxSha256": "9ea75a7b53ee5c544b11941ddb478e0be685674aef6edc7272874b15115e2c94",
+          "fbxGuid": "8f0867af4581c154e95b425f55aaf1bf",
+          "triangles": 2824,
+          "vertices": 1704,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_4_LOD2.fbx",
+          "fbxSha256": "6163fe3040f387762dba542d9a17b65c87413a949856f29af512266836f7ec58",
+          "fbxGuid": "4007aea1b2a59be43bcd858da2a23c97",
+          "triangles": 1460,
+          "vertices": 1022,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -7.62939453125e-06,
+        44.71390151977539,
+        -5.7220458984375e-06
+      ],
+      "unityBoundsSize": [
+        141.83998107910156,
+        89.42780303955078,
+        24.080015182495117
+      ],
+      "unityBoundsMin": [
+        -70.91999816894531,
+        0.0,
+        -12.040013313293457
+      ],
+      "unityBoundsMax": [
+        70.91998291015625,
+        89.42780303955078,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_4.prefab",
+      "prefabGuid": "d819e81186cce0c49a6fa35722b895e4",
+      "prefabSha256": "0f5cab97fa6d1f9c140aa8774dd89148429cc67a2b16d35a1841d84fb22de89e",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -8564373372662207267,
+          "fbxGuid": "4007aea1b2a59be43bcd858da2a23c97"
+        },
+        {
+          "fileID": 2414247569990252694,
+          "fbxGuid": "5efcc5e01fa819641ba1d1e1ebeaf694"
+        },
+        {
+          "fileID": 7652804613558371665,
+          "fbxGuid": "8f0867af4581c154e95b425f55aaf1bf"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltArch_5": {
+      "entry": "landmark.volcanic.basalt_arches",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltArch_5.fbx",
+      "fbxSha256": "d6cf5d7f0b55873fdc52cec4197ef8e9fd2fccdbd62c02f3533dd1bc4364b9c3",
+      "fbxGuid": "88a62fc7645606141abd9c5575c18293",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltArch_5.blend",
+      "sourceBlendSha256": "b67f48db0c6d82a46fff70079083285dc182f5b52a4f76b026b0bb78e53b9dcb",
+      "triangles": 4872,
+      "vertices": 2728,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_5_LOD1.fbx",
+          "fbxSha256": "cb9785859b25729472269bb2d6359241da4907f3c0cca4e9da2e4a3720a2c2a7",
+          "fbxGuid": "3313939cb3e3f494f82a500be61d3be7",
+          "triangles": 2824,
+          "vertices": 1704,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltArch_5_LOD2.fbx",
+          "fbxSha256": "69f2bdbd6ab5a73fc4ad60f99680f5614b138f471112743cd5a91a69222ec272",
+          "fbxGuid": "c34de51edd5a0f24bab58bc4ff2f6a40",
+          "triangles": 1460,
+          "vertices": 1022,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        4872,
+        2824,
+        1460
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -7.62939453125e-06,
+        43.5661735534668,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        139.83998107910156,
+        87.1323471069336,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -69.91999816894531,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        69.91998291015625,
+        87.1323471069336,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_5.prefab",
+      "prefabGuid": "e8063893ced4e9949b80c0f7e0767016",
+      "prefabSha256": "5b8e78b8fbb1f39f39cdf629eeac0adbab60ebf14d0151feb72b1a13d5b9f44e",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4666726811347456646,
+          "fbxGuid": "c34de51edd5a0f24bab58bc4ff2f6a40"
+        },
+        {
+          "fileID": -5971958541285773498,
+          "fbxGuid": "88a62fc7645606141abd9c5575c18293"
+        },
+        {
+          "fileID": 8544019482574536390,
+          "fbxGuid": "3313939cb3e3f494f82a500be61d3be7"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltTooth_1": {
+      "entry": "landmark.volcanic.basalt_teeth",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltTooth_1.fbx",
+      "fbxSha256": "950fb122a599d02b172c3bce2f8fb422183b7844bdbddc1797f2025b9d8c625a",
+      "fbxGuid": "3f849b7bf17f5e943a00117c1ee9c95b",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltTooth_1.blend",
+      "sourceBlendSha256": "914fee674bdbec54f7ae503721d99c8c968c83baaf9baa075c1a0a92918c2a40",
+      "triangles": 1276,
+      "vertices": 764,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        1276,
+        740
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltTooth_1_LOD1.fbx",
+          "fbxSha256": "bad56308470a35c375a2ec0ad821e3dd16da0494fa9cf7a5acf1b45a748d8d2d",
+          "fbxGuid": "5387b85566418a049b6427c533007c28",
+          "triangles": 740,
+          "vertices": 496,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        1276,
+        740
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.07000541687011719,
+        25.54343605041504,
+        0.6036586761474609
+      ],
+      "unityBoundsSize": [
+        33.842185974121094,
+        57.094451904296875,
+        36.92941665649414
+      ],
+      "unityBoundsMin": [
+        -16.991098403930664,
+        -3.0037899017333984,
+        -17.86104965209961
+      ],
+      "unityBoundsMax": [
+        16.85108757019043,
+        54.090660095214844,
+        19.06836700439453
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_1.prefab",
+      "prefabGuid": "7bf89841ca47b414c8016433a3d864ca",
+      "prefabSha256": "055bd9ec0b2845e07218aabd897de7bb077bb932148cfde8105a39997943de72",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -3078414369493288228,
+          "fbxGuid": "5387b85566418a049b6427c533007c28"
+        },
+        {
+          "fileID": 1278845463606149545,
+          "fbxGuid": "3f849b7bf17f5e943a00117c1ee9c95b"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltTooth_2": {
+      "entry": "landmark.volcanic.basalt_teeth",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltTooth_2.fbx",
+      "fbxSha256": "b2efd6c7737727de7ece03bcc2517000f1cf4992620f1b4b9e5ff8b79fb75408",
+      "fbxGuid": "13519bd5de1f77f4e99eac03cb741f0e",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltTooth_2.blend",
+      "sourceBlendSha256": "ba14d11f9dc202b97f644c290490ef9f775a5fa62a266412eadfcf1be260d4bc",
+      "triangles": 1344,
+      "vertices": 800,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        1344,
+        778
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltTooth_2_LOD1.fbx",
+          "fbxSha256": "49cde13955e8c1f6482e224ec5dcbce2f2db44ae1fd211dcffa1e1c011ac5237",
+          "fbxGuid": "45f089a44f3f656409f55daf337153f7",
+          "triangles": 778,
+          "vertices": 517,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        1344,
+        778
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.2648353576660156,
+        30.536022186279297,
+        0.39769744873046875
+      ],
+      "unityBoundsSize": [
+        36.96821594238281,
+        67.07205200195312,
+        37.98837661743164
+      ],
+      "unityBoundsMin": [
+        -18.748943328857422,
+        -3.0000038146972656,
+        -18.59649085998535
+      ],
+      "unityBoundsMax": [
+        18.21927261352539,
+        64.07205200195312,
+        19.39188575744629
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_2.prefab",
+      "prefabGuid": "b5e185f19734ec948b5792ad67c8dd84",
+      "prefabSha256": "2010bf5d9ef8d79a93a92add53c9d35d0b96b981415efe92aec713a44b382b8f",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -2842731983802786126,
+          "fbxGuid": "13519bd5de1f77f4e99eac03cb741f0e"
+        },
+        {
+          "fileID": 6134410084965541713,
+          "fbxGuid": "45f089a44f3f656409f55daf337153f7"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltTooth_3": {
+      "entry": "landmark.volcanic.basalt_teeth",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltTooth_3.fbx",
+      "fbxSha256": "46b9404f6d4ae197bdfb4852d87e9806e96f09e5b14cf8994be8241a621bd2c9",
+      "fbxGuid": "1434e9770966b574c98d3a84b2b34f04",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltTooth_3.blend",
+      "sourceBlendSha256": "77465b42a61ebf75a81c059222eb68dd73a92eb8699fd85c09dfaaea4121d1b8",
+      "triangles": 1344,
+      "vertices": 800,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        1344,
+        778
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltTooth_3_LOD1.fbx",
+          "fbxSha256": "ec282ea5f7feccd4ae31a0b5760fd773e5d2cdb45c421d4650886ac36376a927",
+          "fbxGuid": "c4ace1c8450ebc543b2198a579f7c0bb",
+          "triangles": 778,
+          "vertices": 517,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        1344,
+        778
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.5636215209960938,
+        35.5207405090332,
+        -0.1714153289794922
+      ],
+      "unityBoundsSize": [
+        37.475921630859375,
+        77.042236328125,
+        38.27106857299805
+      ],
+      "unityBoundsMin": [
+        -18.174339294433594,
+        -3.000377655029297,
+        -19.306949615478516
+      ],
+      "unityBoundsMax": [
+        19.30158233642578,
+        74.04185485839844,
+        18.96411895751953
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_3.prefab",
+      "prefabGuid": "b89e71facae61d243aea727e13b5cb2c",
+      "prefabSha256": "d522688bcd22410654459554822cec3c8ba4d529bb13aaabf3e6a8bdaadfdb9d",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": 3114066080895855134,
+          "fbxGuid": "c4ace1c8450ebc543b2198a579f7c0bb"
+        },
+        {
+          "fileID": 6322337567305062130,
+          "fbxGuid": "1434e9770966b574c98d3a84b2b34f04"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltTooth_4": {
+      "entry": "landmark.volcanic.basalt_teeth",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltTooth_4.fbx",
+      "fbxSha256": "db33abf4714b13ead9019c533bddf0cc7fb3c28374ccf3ed09a4cb543054fb56",
+      "fbxGuid": "33eb43f260c775742993deb183fdbb4e",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltTooth_4.blend",
+      "sourceBlendSha256": "20ae69f6f736c2c3b8020024b1c190517f02a15820110019f887a724726e0b15",
+      "triangles": 1276,
+      "vertices": 764,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        1276,
+        740
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltTooth_4_LOD1.fbx",
+          "fbxSha256": "a5ae6261758771bf6c46db1baacb00c7df9b1d9598872c2d096cd7d352a86e8c",
+          "fbxGuid": "81619adbc40372e4181d91864f212c01",
+          "triangles": 740,
+          "vertices": 496,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        1276,
+        740
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.4004936218261719,
+        21.904443740844727,
+        1.1561145782470703
+      ],
+      "unityBoundsSize": [
+        41.563377380371094,
+        50.41654586791992,
+        42.32809829711914
+      ],
+      "unityBoundsMin": [
+        -20.381195068359375,
+        -3.3038291931152344,
+        -20.0079345703125
+      ],
+      "unityBoundsMax": [
+        21.18218231201172,
+        47.11271667480469,
+        22.32016372680664
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_4.prefab",
+      "prefabGuid": "827ae3f3d573a1a40991a3e3937a8dec",
+      "prefabSha256": "b4b5d55c3e44e4dd7eff790e362540adcb5637295f9e0f81d7f0ac2fe934e6fd",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -5400621756465501853,
+          "fbxGuid": "33eb43f260c775742993deb183fdbb4e"
+        },
+        {
+          "fileID": -7394840405236499918,
+          "fbxGuid": "81619adbc40372e4181d91864f212c01"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltTooth_5": {
+      "entry": "landmark.volcanic.basalt_teeth",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltTooth_5.fbx",
+      "fbxSha256": "1381d6e561403ec01eed8e34cdab347661382b2201eb3aff7aaea159c4466f58",
+      "fbxGuid": "e387072bc33e44d4aa7670d2d043156c",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltTooth_5.blend",
+      "sourceBlendSha256": "ea3cabb0c6a2b7a3a947b0329cef249d4309137227d9d29dcb7905bb9565e52a",
+      "triangles": 1344,
+      "vertices": 800,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        1344,
+        778
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltTooth_5_LOD1.fbx",
+          "fbxSha256": "d083f67e808295b94269329e66a1b4d714f034be83254863d35ceab47a6db893",
+          "fbxGuid": "d105d254dc5c55c458030656a3902665",
+          "triangles": 778,
+          "vertices": 517,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        1344,
+        778
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        2.4165687561035156,
+        24.525285720825195,
+        0.7263717651367188
+      ],
+      "unityBoundsSize": [
+        42.287078857421875,
+        55.061973571777344,
+        42.192535400390625
+      ],
+      "unityBoundsMin": [
+        -18.726970672607422,
+        -3.0057010650634766,
+        -20.369895935058594
+      ],
+      "unityBoundsMax": [
+        23.560108184814453,
+        52.0562744140625,
+        21.82263946533203
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_5.prefab",
+      "prefabGuid": "f9ec41d395fd6bf469f12c150bedc056",
+      "prefabSha256": "71cde0ef1b4c937b0200ff3c3cd9720cda8162304e2d58e1359542f3c01fe770",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -5187764830109207225,
+          "fbxGuid": "d105d254dc5c55c458030656a3902665"
+        },
+        {
+          "fileID": -6306148516866283279,
+          "fbxGuid": "e387072bc33e44d4aa7670d2d043156c"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "VolcanicPlug": {
+      "entry": "landmark.volcanic.plug_tunnel",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/VolcanicPlug.fbx",
+      "fbxSha256": "b8497f9cfdcebcc125115d297ce99d4dd5ec680091eb268845fe525e4d6d244d",
+      "fbxGuid": "a18e2f32a043fb04da39816ca5fe59a5",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicPlug.blend",
+      "sourceBlendSha256": "c5d69f75af7a203bee65d164699d23ee18a46cb4a4cbd8d66c12403633e1579d",
+      "triangles": 6856,
+      "vertices": 3910,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        6856,
+        3976,
+        2056
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicPlug_LOD1.fbx",
+          "fbxSha256": "90588c0748faeb9966cf5abfdc4a08328c761058b09e44f429a5559196a99052",
+          "fbxGuid": "85c29b86930e24a4a9e1e84a3751f22c",
+          "triangles": 3976,
+          "vertices": 2470,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicPlug_LOD2.fbx",
+          "fbxSha256": "b65949f07b761a6c1a03b2097eca58e89b7258cac4f2f04879a93e9f66d3da86",
+          "fbxGuid": "3d3f6ff36bc35a74cb2da7d6a974b938",
+          "triangles": 2056,
+          "vertices": 1510,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        6856,
+        3976,
+        2056
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        51.026309967041016,
+        -0.725006103515625
+      ],
+      "unityBoundsSize": [
+        148.4199981689453,
+        108.05262756347656,
+        69.5500259399414
+      ],
+      "unityBoundsMin": [
+        -74.20999908447266,
+        -3.0000038146972656,
+        -35.50001907348633
+      ],
+      "unityBoundsMax": [
+        74.20999908447266,
+        105.05262756347656,
+        34.05000686645508
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicPlug.prefab",
+      "prefabGuid": "50caac7c3ce4c134eb18eae153b4c40c",
+      "prefabSha256": "11e4cf2547966053ceb764391a68ef90b8992de602358290023c509300beeb2e",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -3140220620415455456,
+          "fbxGuid": "3d3f6ff36bc35a74cb2da7d6a974b938"
+        },
+        {
+          "fileID": -4469384943916204285,
+          "fbxGuid": "85c29b86930e24a4a9e1e84a3751f22c"
+        },
+        {
+          "fileID": 3791332497280799560,
+          "fbxGuid": "a18e2f32a043fb04da39816ca5fe59a5"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "GeyserPlume": {
+      "entry": "landmark.volcanic.geysers",
+      "category": "repeat",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/GeyserPlume.fbx",
+      "fbxSha256": "8731f1cb86bfbc3092b12fbf7b4bd0e601adfc82c89ade611c68989f58d18c8c",
+      "fbxGuid": "dfd0df846278b0b45a7ce9a6608559a8",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/GeyserPlume.blend",
+      "sourceBlendSha256": "46935e051a035ef743352616705346808de017b2549e2bcdf2ec0e2caec50c13",
+      "triangles": 824,
+      "vertices": 504,
+      "sourceMaterials": [
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        824,
+        476
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/GeyserPlume_LOD1.fbx",
+          "fbxSha256": "1550b8847b1d766eb5557614bee00f97ce16e52a7dbc248dd939914ea4104665",
+          "fbxGuid": "65d291b6974cbfe4b9bbd163ded77a91",
+          "triangles": 476,
+          "vertices": 330,
+          "materials": [
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 2000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        824,
+        476
+      ],
+      "unityLodMaterialSlots": [
+        2,
+        2
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Charred",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.16067028045654297,
+        -10.492162704467773,
+        0.4450702667236328
+      ],
+      "unityBoundsSize": [
+        18.34429931640625,
+        53.015689849853516,
+        17.63389778137207
+      ],
+      "unityBoundsMin": [
+        -9.011479377746582,
+        -37.00000762939453,
+        -8.371878623962402
+      ],
+      "unityBoundsMax": [
+        9.332819938659668,
+        16.015682220458984,
+        9.262019157409668
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/GeyserPlume.prefab",
+      "prefabGuid": "1708ba69432ad6c44946563b0655954f",
+      "prefabSha256": "df77d103994f76558c1b43385e461a0d3667fd79295a0020c01024c6a6cc2406",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": 2876247818337384060,
+          "fbxGuid": "dfd0df846278b0b45a7ce9a6608559a8"
+        },
+        {
+          "fileID": 7607731515784271760,
+          "fbxGuid": "65d291b6974cbfe4b9bbd163ded77a91"
+        }
+      ],
+      "materialSlots": 2,
+      "materialSlotCounts": [
+        2,
+        2
+      ],
+      "materials": [
+        "Volcanic_Charred",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "GeyserVent": {
+      "entry": "landmark.volcanic.geysers",
+      "category": "repeat",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/GeyserVent.fbx",
+      "fbxSha256": "8901acd2da088f0a6d61664c1727e1892015173730f2654ee311d8b0e6b36a22",
+      "fbxGuid": "8f58a8d057d8ca94a80202c697900c75",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/GeyserVent.blend",
+      "sourceBlendSha256": "bfe933bbbef56bd05dd106b104d5dd87963c16bb9dd4f7b921ff23d904c74f86",
+      "triangles": 824,
+      "vertices": 524,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        824,
+        476
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/GeyserVent_LOD1.fbx",
+          "fbxSha256": "27f0a75097543c10f72d35a478813cc894487e0d1caae47e5aa1ab27ca471664",
+          "fbxGuid": "4293c095e2b22d540820dd5c598ab147",
+          "triangles": 476,
+          "vertices": 350,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 2000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        824,
+        476
+      ],
+      "unityLodMaterialSlots": [
+        2,
+        2
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.007605552673339844,
+        2.0662806034088135,
+        -0.0711669921875
+      ],
+      "unityBoundsSize": [
+        22.163705825805664,
+        4.968252658843994,
+        22.250089645385742
+      ],
+      "unityBoundsMin": [
+        -11.089458465576172,
+        -0.4178457260131836,
+        -11.196211814880371
+      ],
+      "unityBoundsMax": [
+        11.074247360229492,
+        4.5504069328308105,
+        11.053877830505371
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/GeyserVent.prefab",
+      "prefabGuid": "96423c67881bdc84bb5be6f3765253a2",
+      "prefabSha256": "68889654d36670f07f01fc455c415050f321d101e5ad1087e71f496ef8f960d4",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -6945912730457479464,
+          "fbxGuid": "8f58a8d057d8ca94a80202c697900c75"
+        },
+        {
+          "fileID": 9046942815320738649,
+          "fbxGuid": "4293c095e2b22d540820dd5c598ab147"
+        }
+      ],
+      "materialSlots": 2,
+      "materialSlotCounts": [
+        2,
+        2
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltCliff_A": {
+      "entry": "landmark.volcanic.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltCliff_A.fbx",
+      "fbxSha256": "e7d0e89ee036f62d3a1d01463a061f2d686b7d17ffe6ebf711413a4c2af8f3b4",
+      "fbxGuid": "6d728c0779bb0284da6506f92cbb962f",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltCliff_A.blend",
+      "sourceBlendSha256": "5d0ae971d430e48b607e78937032863d525d14a0c9bbfc49ab1565fd0b99ff36",
+      "triangles": 2040,
+      "vertices": 1216,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        2040,
+        1182,
+        612
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltCliff_A_LOD1.fbx",
+          "fbxSha256": "053f16ab5a61e4a288315b15312688b31656164a6a86f131718e816daf911ddf",
+          "fbxGuid": "d78da7d1d08365142b5ce7a5d7b97dbe",
+          "triangles": 1182,
+          "vertices": 787,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltCliff_A_LOD2.fbx",
+          "fbxSha256": "9970a9a5a22ea41352ab2cfade83b8fe62c90faadce76be90e0566d10170dc1b",
+          "fbxGuid": "90cb90c85bd7b24488fd4586eb76e162",
+          "triangles": 612,
+          "vertices": 502,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        2040,
+        1182,
+        612
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -1.7314338684082031,
+        37.03883743286133,
+        -1.0282306671142578
+      ],
+      "unityBoundsSize": [
+        109.32897186279297,
+        86.07768249511719,
+        53.830474853515625
+      ],
+      "unityBoundsMin": [
+        -56.39591979980469,
+        -6.000003814697266,
+        -27.94346809387207
+      ],
+      "unityBoundsMax": [
+        52.93305206298828,
+        80.07768249511719,
+        25.887006759643555
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltCliff_A.prefab",
+      "prefabGuid": "9e481abb331969e45a769868bde1e064",
+      "prefabSha256": "1c45a5040e08abb634326d34d8ecd10bd1f1e97058613c87839577906b7b31c6",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": 4196509152872288680,
+          "fbxGuid": "d78da7d1d08365142b5ce7a5d7b97dbe"
+        },
+        {
+          "fileID": 4717136229183411391,
+          "fbxGuid": "90cb90c85bd7b24488fd4586eb76e162"
+        },
+        {
+          "fileID": 8523197412433176434,
+          "fbxGuid": "6d728c0779bb0284da6506f92cbb962f"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BasaltCliff_B": {
+      "entry": "landmark.volcanic.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/BasaltCliff_B.fbx",
+      "fbxSha256": "1751aa56d27ce5b5a826740cfc9792a46519f019aea3005187571d4b8b38013a",
+      "fbxGuid": "06cde7c3197f63b4f8d72b8a40e2022d",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/BasaltCliff_B.blend",
+      "sourceBlendSha256": "2bd18100f715556456070abe4081de39c92f117210a4ded3eea8ff4b686b0617",
+      "triangles": 2040,
+      "vertices": 1216,
+      "sourceMaterials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        2040,
+        1182,
+        612
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltCliff_B_LOD1.fbx",
+          "fbxSha256": "542f045471fa25fe922591af4d9fc4a63c64eca64de08d19155e1a8ea9eff586",
+          "fbxGuid": "a729557a63c1a5d4a8c3cdeadf75c07f",
+          "triangles": 1182,
+          "vertices": 787,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/BasaltCliff_B_LOD2.fbx",
+          "fbxSha256": "62231d2d225ac6236804d955781d6da16dd8d3072b16431e123959cdd250c30b",
+          "fbxGuid": "a7668c8a3e5842c4e900daae1f4c724d",
+          "triangles": 612,
+          "vertices": 502,
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        2040,
+        1182,
+        612
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Basalt",
+          "Volcanic_Charred",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.5284881591796875,
+        41.03605270385742,
+        -1.2817707061767578
+      ],
+      "unityBoundsSize": [
+        110.44389343261719,
+        94.08607482910156,
+        56.013084411621094
+      ],
+      "unityBoundsMin": [
+        -55.75043487548828,
+        -6.006984710693359,
+        -29.288312911987305
+      ],
+      "unityBoundsMax": [
+        54.693458557128906,
+        88.07908630371094,
+        26.72477149963379
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltCliff_B.prefab",
+      "prefabGuid": "77e0bcbc70b87eb4e9b99d628904fb32",
+      "prefabSha256": "2a2ec3e3540fbdc88c1f7092cfb8911dccb4f6bd8e37437e0a20ab57b29171c9",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4574511927254361911,
+          "fbxGuid": "a7668c8a3e5842c4e900daae1f4c724d"
+        },
+        {
+          "fileID": -8186084617864035194,
+          "fbxGuid": "06cde7c3197f63b4f8d72b8a40e2022d"
+        },
+        {
+          "fileID": 7814284866110038677,
+          "fbxGuid": "a729557a63c1a5d4a8c3cdeadf75c07f"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Basalt",
+        "Volcanic_Charred",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "VolcanicLaunchOperations": {
+      "entry": "landmark.volcanic.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/VolcanicLaunchOperations.fbx",
+      "fbxSha256": "9893036e838134feea1011ed463c226ea3f14319433ce0aaf94e2a062cb4bd60",
+      "fbxGuid": "df7346fdadb4cca4890ecc5d44635752",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicLaunchOperations.blend",
+      "sourceBlendSha256": "7c310a6a764a27a30db7042bc20fa11572890687cbd7afa354b770a992ee4940",
+      "triangles": 2000,
+      "vertices": 1154,
+      "sourceMaterials": [
+        "Volcanic_Armor",
+        "Volcanic_Basalt",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "lodTris": [
+        1888,
+        1160,
+        600
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLaunchOperations_LOD1.fbx",
+          "fbxSha256": "8b846417257e9708f653d05cc86456551a4a806c61b6323a6bff32bc3ce0fefa",
+          "fbxGuid": "e9f4f5a8db7a20b4cb52180ba80080af",
+          "triangles": 1160,
+          "vertices": 734,
+          "materials": [
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLaunchOperations_LOD2.fbx",
+          "fbxSha256": "7dcea83305890535654580d32a66f478eacb4895886130fe1435e0eee9df92c3",
+          "fbxGuid": "6540daa7637bbe246b0ea35db98ba202",
+          "triangles": 600,
+          "vertices": 454,
+          "materials": [
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1888,
+        1048,
+        488
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ],
+        [
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Emit_Ember"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.04176163673400879,
+        0.029613494873046875
+      ],
+      "unityBoundsSize": [
+        18.1200008392334,
+        7.083525657653809,
+        13.647651672363281
+      ],
+      "unityBoundsMin": [
+        -9.0600004196167,
+        -3.5000011920928955,
+        -6.794212341308594
+      ],
+      "unityBoundsMax": [
+        9.0600004196167,
+        3.583524465560913,
+        6.8534393310546875
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicLaunchOperations.prefab",
+      "prefabGuid": "a3c09bae6a0d7994189c68aa5bd23d4c",
+      "prefabSha256": "5731e45b2979d735e47b99d4e01de4ed1d62d81f50dbd9bf9b2afdf2ecd7afeb",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -2232270263017249194,
+          "fbxGuid": "6540daa7637bbe246b0ea35db98ba202"
+        },
+        {
+          "fileID": -786249861234467703,
+          "fbxGuid": "df7346fdadb4cca4890ecc5d44635752"
+        },
+        {
+          "fileID": 8615990353720649370,
+          "fbxGuid": "e9f4f5a8db7a20b4cb52180ba80080af"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Armor",
+        "Volcanic_Basalt",
+        "Volcanic_Concrete",
+        "Volcanic_Emit_Ember"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "VolcanicRadarArray": {
+      "entry": "landmark.volcanic.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/VolcanicRadarArray.fbx",
+      "fbxSha256": "ffce22194fcd8e0911e2eb835731656b2040e77b2890de58feb6186df856d709",
+      "fbxGuid": "6d8a32bda30b6c6419610c795f84c0eb",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicRadarArray.blend",
+      "sourceBlendSha256": "f0929cfa406a7fdb9acf562ab9bc3ae91fd564a1882687ec379f4d831edeaea0",
+      "triangles": 1432,
+      "vertices": 798,
+      "sourceMaterials": [
+        "Emit_CyanWhite",
+        "Volcanic_Concrete",
+        "Volcanic_Steel"
+      ],
+      "lodTris": [
+        1400,
+        830,
+        428
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicRadarArray_LOD1.fbx",
+          "fbxSha256": "b00518156314c4a35d2ce783f3cb4333267f6bcab25e0b9fa43afcaa578eb435",
+          "fbxGuid": "f27e34177ec4c1a43bae41159ee23ab8",
+          "triangles": 830,
+          "vertices": 497,
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Concrete",
+            "Volcanic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicRadarArray_LOD2.fbx",
+          "fbxSha256": "3173bf3aeed181d479ea9dc44faef9e262ce0782a4d148c12c6aace863e7220f",
+          "fbxGuid": "1d7c99ce2dd7f6b48821e49e234e9bf7",
+          "triangles": 428,
+          "vertices": 296,
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Concrete",
+            "Volcanic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1400,
+        798,
+        396
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Concrete",
+          "Volcanic_Steel"
+        ],
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Concrete",
+          "Volcanic_Steel"
+        ],
+        [
+          "Emit_CyanWhite",
+          "Volcanic_Concrete",
+          "Volcanic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        3.00008487701416,
+        -0.7575006484985352
+      ],
+      "unityBoundsSize": [
+        6.400000095367432,
+        15.60017204284668,
+        5.635002136230469
+      ],
+      "unityBoundsMin": [
+        -3.200000047683716,
+        -4.80000114440918,
+        -3.5750017166137695
+      ],
+      "unityBoundsMax": [
+        3.200000047683716,
+        10.8001708984375,
+        2.060000419616699
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicRadarArray.prefab",
+      "prefabGuid": "5fbc2d7f6f899794ba396c10681853c4",
+      "prefabSha256": "13596a2681603cb7ea339688359e94a19989c216a936b0b3e000334596889ecd",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -3002406497568771119,
+          "fbxGuid": "1d7c99ce2dd7f6b48821e49e234e9bf7"
+        },
+        {
+          "fileID": 3442864279022475837,
+          "fbxGuid": "6d8a32bda30b6c6419610c795f84c0eb"
+        },
+        {
+          "fileID": 6598336190335295635,
+          "fbxGuid": "f27e34177ec4c1a43bae41159ee23ab8"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3,
+        3
+      ],
+      "materials": [
+        "Emit_CyanWhite",
+        "Volcanic_Concrete",
+        "Volcanic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "VolcanicLookoutTower": {
+      "entry": "landmark.volcanic.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/VolcanicLookoutTower.fbx",
+      "fbxSha256": "753c7a79cada06af3c3db4a1b971ef9617654f9cdbdb0c428472aaf1a1ab0c4f",
+      "fbxGuid": "a45dc84b0a83aaa439852d21e108b2a8",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicLookoutTower.blend",
+      "sourceBlendSha256": "14d35669dc1e54d175200c0127a3b054051f46e3fc631b5a2c3b0ae23dd3a077",
+      "triangles": 3508,
+      "vertices": 2038,
+      "sourceMaterials": [
+        "Volcanic_Armor",
+        "Volcanic_Basalt",
+        "Volcanic_Emit_Ember",
+        "Volcanic_Steel"
+      ],
+      "lodTris": [
+        3508,
+        2034,
+        1052
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLookoutTower_LOD1.fbx",
+          "fbxSha256": "c4aef98f455659471054032c979cdf0e994f1ab775770d9e781991015adad213",
+          "fbxGuid": "a9f04b342c4bee3448c0e117ba78d5c0",
+          "triangles": 2034,
+          "vertices": 1301,
+          "materials": [
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicLookoutTower_LOD2.fbx",
+          "fbxSha256": "3bbe96d1614994fe6101059b1fa44f6f91e1cfedb8a72aa79f2247a155912bfc",
+          "fbxGuid": "cd31872a258010d43a889e0b617da75f",
+          "triangles": 1052,
+          "vertices": 810,
+          "materials": [
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        3508,
+        2034,
+        1052
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Steel"
+        ],
+        [
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Steel"
+        ],
+        [
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        -11.069734573364258,
+        1.430511474609375e-06
+      ],
+      "unityBoundsSize": [
+        7.549999713897705,
+        31.879474639892578,
+        7.550004482269287
+      ],
+      "unityBoundsMin": [
+        -3.7749998569488525,
+        -27.009471893310547,
+        -3.775000810623169
+      ],
+      "unityBoundsMax": [
+        3.7749998569488525,
+        4.870002746582031,
+        3.775003671646118
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicLookoutTower.prefab",
+      "prefabGuid": "5f9f35b2783637a4db518327eadc1ae2",
+      "prefabSha256": "63e59e8bcf57831fee716d0d7ab6da2ebe180811f9c2078e9e464b961491408d",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -2614109655634806544,
+          "fbxGuid": "cd31872a258010d43a889e0b617da75f"
+        },
+        {
+          "fileID": -7412554596873782133,
+          "fbxGuid": "a45dc84b0a83aaa439852d21e108b2a8"
+        },
+        {
+          "fileID": 4510152728311141670,
+          "fbxGuid": "a9f04b342c4bee3448c0e117ba78d5c0"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Armor",
+        "Volcanic_Basalt",
+        "Volcanic_Emit_Ember",
+        "Volcanic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "VolcanicBaseProps": {
+      "entry": "landmark.volcanic.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Volcanic/Models/World/VolcanicBaseProps.fbx",
+      "fbxSha256": "c6428325ea82e29f85269860b47eeb8892b6c2715d9542e3dc3c27bbcc6441f0",
+      "fbxGuid": "490d2f707b4a25148b8f806d2ef0a381",
+      "sourceBlend": "D:/RocketHardware/source/Volcanic/VolcanicBaseProps.blend",
+      "sourceBlendSha256": "e8832443ff1ffff141f6c8ce5494eea3e4c6c99b9b17e9730d0795f9521b53be",
+      "triangles": 1312,
+      "vertices": 738,
+      "sourceMaterials": [
+        "Volcanic_Concrete",
+        "Volcanic_Copper",
+        "Volcanic_Emit_Ember",
+        "Volcanic_Steel"
+      ],
+      "lodTris": [
+        1312,
+        760,
+        392
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicBaseProps_LOD1.fbx",
+          "fbxSha256": "f1b11add405fe240b5a99802f0a5d8062197863eb394ecaa0d2b5c8df2a296be",
+          "fbxGuid": "71c4a2c2c7d347446928b806d059d533",
+          "triangles": 760,
+          "vertices": 462,
+          "materials": [
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Steel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/VolcanicBaseProps_LOD2.fbx",
+          "fbxSha256": "fef3fb96a39cd7b4e2dda9495d8de93f1da462e8908ceab616af7f8d17e08fdb",
+          "fbxGuid": "fba45f1afc14c2349902c46bb614bf4d",
+          "triangles": 392,
+          "vertices": 278,
+          "materials": [
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Steel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1312,
+        760,
+        392
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Steel"
+        ],
+        [
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Steel"
+        ],
+        [
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Steel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.9215888977050781,
+        2.3271408081054688,
+        0.21249961853027344
+      ],
+      "unityBoundsSize": [
+        18.837310791015625,
+        5.285719871520996,
+        9.82500171661377
+      ],
+      "unityBoundsMin": [
+        -10.34024429321289,
+        -0.3157191276550293,
+        -4.700001239776611
+      ],
+      "unityBoundsMax": [
+        8.497066497802734,
+        4.970000743865967,
+        5.125000476837158
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicBaseProps.prefab",
+      "prefabGuid": "a42002b7937588947b6541be58a9dbad",
+      "prefabSha256": "0c23753bcd99cef446a9fa81e4040e49ddc77ecaec25a7d001ab41976d1fd6a5",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -2602821282947290344,
+          "fbxGuid": "71c4a2c2c7d347446928b806d059d533"
+        },
+        {
+          "fileID": 5081223458919353315,
+          "fbxGuid": "490d2f707b4a25148b8f806d2ef0a381"
+        },
+        {
+          "fileID": 8639647208298249061,
+          "fbxGuid": "fba45f1afc14c2349902c46bb614bf4d"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Volcanic_Concrete",
+        "Volcanic_Copper",
+        "Volcanic_Emit_Ember",
+        "Volcanic_Steel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
+    "prefabGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+    "prefabSha256": "9c6933e5dfd116addc9d150f35a9cf355806862c1da94807d059c1aea9a9fef9",
+    "childCount": 67,
+    "movingHazardChildren": 3,
+    "detailsChildren": 0,
+    "colliderFree": true,
+    "presenter": {
+      "targetPrefab": "b5f7ef823c88da445bb9c0df09173a92",
+      "debrisPrefab": "5a980b2f41e4efb439da640dcd5adec7",
+      "scriptGuid": "1996b86119222284aa9d3c661a670368",
+      "scriptGuidMatches": true
+    },
+    "childNames": [
+      "BasaltArch_1",
+      "BasaltArch_2",
+      "BasaltArch_3",
+      "BasaltArch_4",
+      "BasaltArch_5",
+      "BasaltTooth_1",
+      "BasaltTooth_2",
+      "BasaltTooth_3",
+      "BasaltTooth_4",
+      "BasaltTooth_5",
+      "VolcanicPlug",
+      "MoveToBody::Lava geyser::GeyserPlume_1",
+      "GeyserVent_1",
+      "MoveToBody::Lava geyser::GeyserPlume_2",
+      "GeyserVent_2",
+      "MoveToBody::Lava geyser::GeyserPlume_3",
+      "GeyserVent_3",
+      "BasaltCliff_1",
+      "BasaltCliff_2",
+      "BasaltCliff_3",
+      "BasaltCliff_4",
+      "BasaltCliff_5",
+      "BasaltCliff_6",
+      "BasaltCliff_7",
+      "BasaltCliff_8",
+      "BasaltCliff_9",
+      "BasaltCliff_10",
+      "BasaltCliff_11",
+      "BasaltCliff_12",
+      "BasaltCliff_13",
+      "BasaltCliff_14",
+      "BasaltCliff_15",
+      "BasaltCliff_16",
+      "BasaltCliff_17",
+      "BasaltCliff_18",
+      "BasaltCliff_19",
+      "BasaltCliff_20",
+      "BasaltCliff_21",
+      "BasaltCliff_22",
+      "BasaltCliff_23",
+      "BasaltCliff_24",
+      "BasaltCliff_25",
+      "BasaltCliff_26",
+      "BasaltCliff_27",
+      "BasaltCliff_28",
+      "BasaltCliff_29",
+      "BasaltCliff_30",
+      "BasaltCliff_31",
+      "BasaltCliff_32",
+      "BasaltCliff_33",
+      "BasaltCliff_34",
+      "BasaltCliff_35",
+      "BasaltCliff_36",
+      "BasaltCliff_37",
+      "BasaltCliff_38",
+      "BasaltCliff_39",
+      "BasaltCliff_40",
+      "VolcanicLaunchOperations",
+      "VolcanicRadarArray",
+      "LookoutTower_1",
+      "LookoutTower_2",
+      "LookoutTower_3",
+      "LookoutTower_4",
+      "BaseProps_1",
+      "BaseProps_2",
+      "BaseProps_3",
+      "CashCore"
+    ]
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+    "configSha256": "e5c13155b622ac134572ddc59d9bc613da5e46fe726af022f13bad7ccd38d752",
+    "rocketPrefabGuids": [
+      "17126025ec38e914fb86fd5cc88fe478",
+      "df4139630368537438fed1026278ccec",
+      "e802769275fc8d547a8a4f159b11a596",
+      "fd35a9da194a01b438624aca71dae30b"
+    ],
+    "launcherPrefabGuids": [
+      "b42af5f6274189442b2c2339cb065d91",
+      "cb918bc3e34d44a44b92b6d864441872",
+      "fc5326233b38cbc4f8b36b322ed20a0d",
+      "e3eefd3ac00fa974db50b391c8a93b13"
+    ],
+    "environmentHardwareGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+    "overlayGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+    "ambientLoopGuid": "3ed8f4110fa044f49bb10aaa894aabc2",
+    "ambientLoopAsset": "Assets/Game/Content/Hardware/Volcanic/Audio/ambience_volcanic_canyon.wav",
+    "ambientLoopSha256": "dcd0c3e90e749ed78b26f6461a60bb04c49cce4d72a1fb01bdb8f3002d6c95f9",
+    "victoryCueGuid": "cdb3d2bcecfea45469ac30daf2c987ca",
+    "victoryCuePreserved": true,
+    "configReferencesAll": true,
+    "fields": {
+      "Id": "2",
+      "Distance": "4500",
+      "LaunchPitch": "18",
+      "TargetHeight": "24",
+      "LaunchPosition": "{x: 0, y: 12, z: 0}",
+      "environmentHardwareValue": "{fileID: 4592400824213992774, guid: 5aa0a888fdde2224c968c87ea141c4c8, type: 3}",
+      "environmentHardwareGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+      "environmentHardwareNull": false,
+      "AmbientLoopGuid": "3ed8f4110fa044f49bb10aaa894aabc2",
+      "AmbientLoopNull": false,
+      "VictoryCueGuid": "cdb3d2bcecfea45469ac30daf2c987ca",
+      "VictoryCueNull": false,
+      "EngineLoopGuid": null,
+      "EngineLoopNull": true,
+      "LaunchServoGuid": null,
+      "LaunchServoNull": true,
+      "ImpactClipGuid": null,
+      "ImpactClipNull": true,
+      "rocketGuids": [
+        "17126025ec38e914fb86fd5cc88fe478",
+        "df4139630368537438fed1026278ccec",
+        "e802769275fc8d547a8a4f159b11a596",
+        "fd35a9da194a01b438624aca71dae30b"
+      ],
+      "launcherGuids": [
+        "b42af5f6274189442b2c2339cb065d91",
+        "cb918bc3e34d44a44b92b6d864441872",
+        "fc5326233b38cbc4f8b36b322ed20a0d",
+        "e3eefd3ac00fa974db50b391c8a93b13"
+      ]
+    }
+  },
+  "artifacts": {
+    "fx": {
+      "GeyserSteam.png": {
+        "path": "Assets/Game/Resources/Vfx/GeyserSteam.png",
+        "sha256": "3320d17dbc12f1851df09aab9c514a1f89a7b0cee98945f1813f03df94553d1b",
+        "bytes": 30763,
+        "width": 256,
+        "height": 256,
+        "guid": "1294143d86eff5542b5faf1527f56135",
+        "kind": "vfx_texture",
+        "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+        "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+      },
+      "GeyserLava.png": {
+        "path": "Assets/Game/Resources/Vfx/GeyserLava.png",
+        "sha256": "dd5082fbfd9dfa03fa1c5f38d81ff14bccfc46d869ed32ab699969d88353717c",
+        "bytes": 48417,
+        "width": 256,
+        "height": 256,
+        "guid": "e7fe0b42716d6f44485610f097aa1893",
+        "kind": "vfx_texture",
+        "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+        "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+      },
+      "GeyserEmber.png": {
+        "path": "Assets/Game/Resources/Vfx/GeyserEmber.png",
+        "sha256": "4349e1f80c85d2ea1132bbfbc3edb1fd713ef84a1386664fdf5d720feceff65d",
+        "bytes": 18469,
+        "width": 256,
+        "height": 256,
+        "guid": "103eae82c54900b429f22e4d47773b93",
+        "kind": "vfx_texture",
+        "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+        "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+      },
+      "fx.lava_geyser": [
+        {
+          "path": "Assets/Game/Resources/Vfx/GeyserSteam.png",
+          "sha256": "3320d17dbc12f1851df09aab9c514a1f89a7b0cee98945f1813f03df94553d1b",
+          "bytes": 30763,
+          "width": 256,
+          "height": 256,
+          "guid": "1294143d86eff5542b5faf1527f56135",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/GeyserLava.png",
+          "sha256": "dd5082fbfd9dfa03fa1c5f38d81ff14bccfc46d869ed32ab699969d88353717c",
+          "bytes": 48417,
+          "width": 256,
+          "height": 256,
+          "guid": "e7fe0b42716d6f44485610f097aa1893",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/GeyserEmber.png",
+          "sha256": "4349e1f80c85d2ea1132bbfbc3edb1fd713ef84a1386664fdf5d720feceff65d",
+          "bytes": 18469,
+          "width": 256,
+          "height": 256,
+          "guid": "103eae82c54900b429f22e4d47773b93",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+        }
+      ]
+    },
+    "audio": {
+      "audio.ambience.volcanic_canyon": {
+        "path": "Assets/Game/Content/Hardware/Volcanic/Audio/ambience_volcanic_canyon.wav",
+        "sha256": "dcd0c3e90e749ed78b26f6461a60bb04c49cce4d72a1fb01bdb8f3002d6c95f9",
+        "bytes": 352844,
+        "guid": "3ed8f4110fa044f49bb10aaa894aabc2",
+        "kind": "audio_ambience",
+        "rate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "frames": 176400,
+        "durationSeconds": 8.0,
+        "sourceScript": "Tools/RealHardware/build_phase3_audio.py",
+        "assignedConfig": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+        "field": "AmbientLoop",
+        "victoryCuePreserved": true
+      }
+    },
+    "thumbnail": {
+      "ui.map_thumbnail.volcanic_canyon": {
+        "path": "Assets/Game/GeneratedCore/Thumbnails/Stage03_VolcanicCanyon.png",
+        "sha256": "057f5edb86a28d81b869f5b9ea330ab36b072a62dedafea33e9ca2d5f0d8728f",
+        "bytes": 1263247,
+        "width": 1280,
+        "height": 720,
+        "guid": "51a4ff4f4531c4e43b5e3e828a59ec97",
+        "kind": "ui_map_thumbnail",
+        "previewPath": "docs/real-hardware/phase3/preview-volcanic-thumbnail.png",
+        "previewSha256": "057f5edb86a28d81b869f5b9ea330ab36b072a62dedafea33e9ca2d5f0d8728f",
+        "catalogEntry": "Stage03_VolcanicCanyon",
+        "renderSource": "Unity graphics-enabled batch render of the actual Generated_Environment prefab + Phase 3 HardwareOverlay presenter + authored rocket/launcher; not a device capture"
+      }
+    }
+  },
+  "catalog": {
+    "asset": "Assets/Game/GeneratedCore/StageCatalog.asset",
+    "sha256": "76c63177e9da91d113856f8d5b477693b05feb989b9da6549fa0ec51a082e70e",
+    "entryId": "Stage03_VolcanicCanyon",
+    "thumbnailPath": "Assets/Game/GeneratedCore/Thumbnails/Stage03_VolcanicCanyon.png",
+    "thumbnailGuid": "51a4ff4f4531c4e43b5e3e828a59ec97",
+    "thumbnailLiveInCatalog": true
+  }
+}

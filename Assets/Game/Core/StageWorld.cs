@@ -13,6 +13,10 @@ namespace RocketGame
         public Transform CashCore;
         public bool CoreCollected { get; private set; }
 
+        /// <summary>Raised exactly once when CollectCore transitions CoreCollected false -> true (reset by ResetCourse).
+        /// Cosmetic listeners (pickup chime) only; pickup radius/timing/settlement are unchanged.</summary>
+        public event System.Action CoreCollectedEvent;
+
         public bool IsTarget(Collider collider) => collider != null && collider.transform.IsChildOf(Target);
 
         public void ResetTarget()
@@ -56,6 +60,7 @@ namespace RocketGame
             if ((toCore - travel * fraction).sqrMagnitude > radius * radius) return;
             CoreCollected = true;
             CashCore.gameObject.SetActive(false);
+            CoreCollectedEvent?.Invoke();
         }
     }
 }

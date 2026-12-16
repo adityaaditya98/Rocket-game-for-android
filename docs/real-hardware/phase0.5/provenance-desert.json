@@ -11,16 +11,34 @@
     "exportDir": "Assets/Game/Content/Hardware/Desert/Models",
     "import": "Unity built-in FBX ModelImporter (.fbx), material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.cs; wrapper prefabs under Assets/Game/Content/Hardware/Desert/Prefabs",
     "scriptsSha256": {
+      "build_arctic_targets.py": "5a8dacd9a5efa59cc5ca64a825fcb45e4baddabeb0b4a00deb9b60e458a9d2e7",
       "build_arctic_vehicles.py": "692af2c888230959eadbc3744b610d674247466a0d1d727f91f3d3576b211ccb",
+      "build_arctic_world.py": "1991cf8e3a984318771dccd4e87884c83bae30af59781a22b95611418d965838",
       "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
       "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
       "build_lods.py": "6aa19d8f02d4dcc36d80b530b3d243ac70395f189cc1f17c552b623fddb1704b",
+      "build_megapolis_targets.py": "29002bed0b14413d86b77da4ab87513ec7136aced4d35693c2b5bbc9b15b14be",
       "build_megapolis_vehicles.py": "9cc5d85650049d6b7e5063767d47d60956ce7286b13330ce99cc1bbd9276a886",
+      "build_megapolis_world.py": "049ec62cf10c912406c13379865572d35da90f41dc8911438426c550822e5e39",
+      "build_phase2_lods.py": "cfd931b6d2f12548180a7444a83b3b8963a76663e7d6dde51e95740fea0a5fe5",
+      "build_phase3_lods.py": "134880f77a00a04e1dc3dc91504bdd6b0d33730f1a3d5cb4558e7fc194cdb09d",
+      "build_phase4_cash_cores.py": "031605109fb734bb3903eb997a7e6b93846b46a8ed1842c5d64225babea8611d",
+      "build_phase4_lods.py": "de4cd355ae90338c00907858ca9b514d03173fe8d23c4e4e0f9ce70d0ee13125",
+      "build_volcanic_targets.py": "8b0ff0d0690bae75f935dc5fc1534e638b3c175741e88218a464067870b60709",
       "build_volcanic_vehicles.py": "0e1a8be4e6716ab6d3b55dfd5a6af90afd92b9bbf42b08a3c3b3fce5f00e485c",
+      "build_volcanic_world.py": "b2941cbfccfd55a93cfaf1cbea0c30e68608f8fd04feeb89b9e6231a3243f6b5",
       "check_arctic_clearance.py": "73b0cea438f7367a5ad2b95cfdcb4bf7abe9bca6717f8505fe5d02eaeebfc4cc",
+      "collect_phase2_stats.py": "a22955a03c3da8079f0392d584ff62b51dc59c4ca7d5339b33d593d90fb63070",
+      "collect_phase4_stats.py": "1592b55d3e4f3329dc81a4946939c1c1773eb84c11bdfbb3ad6d28785934a4eb",
       "collect_stats.py": "596ddbe47d5ffcb241158da40dcc3806f2391939507512f6fd7b840ba11a3b3c",
       "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e",
-      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6"
+      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6",
+      "phase2_target_lib.py": "91fd62b2ab8bbd044bb18010fe4d5829f5de6b8b2b3e10264813f0226c1aa057",
+      "phase3_arctic_models.py": "fc7f79b2c69095b56a71e92eb850a46a8c2e074651589ed5bb9f09297776c9ac",
+      "phase3_megapolis_models.py": "6a182e85bd301586c93c91f8ea216f0a616ca4f68fe9a9b5630722de2bd60219",
+      "phase3_volcanic_models.py": "0bf99020d4b882326333aeb4a90e3aa5dbac0b8e3bc28f6601f604fbeb46b6b0",
+      "phase3_world_lib.py": "ad9ccdb9a0cf080ef315af510ab221e372123b5a855b208b967ca33779bb469c",
+      "phase4_cash_core_lib.py": "4d3afe4b83ad66b8406c2ea38aed64583723e81fb55ffb66c7223a2d1b97421b"
     },
     "blenderMeshStats": "docs/real-hardware/phase0.5/blender-mesh-stats.json",
     "lodMeshStats": "docs/real-hardware/phase0.5/lod-mesh-stats.json",
@@ -2189,7 +2207,7 @@
   },
   "stageWiring": {
     "config": "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset",
-    "configSha256": "a4efb3a71e7b3d762f1f0a7dfeabf272ea8aaffd6ee65e09bd5043e44ad3217b",
+    "configSha256": "227c56ad1e64c2883a16219ef755a97807e4846b7b5f353d99520b09ec97743b",
     "rocketPrefabGuids": [
       "bd3c92c9fcbf3e640bc862dd9bebfb7b",
       "85faff0091b4a7a4aa9dbb17351f998a",
@@ -2376,14 +2394,14 @@
     },
     "flightEffects": {
       "path": "Assets/Game/Core/FlightEffects.cs",
-      "sha256": "75431e1a913ea7c3342d9137c61619b2cf6f640dc8a0c5de45ba87ed349ba57a",
-      "bytes": 18829,
+      "sha256": "ef3af56ba2af0ffaa6f9552ffe98f792f93657dd1520cb5694df69d3763d9249",
+      "bytes": 23326,
       "role": "runtime_fx"
     },
     "gameBootstrap": {
       "path": "Assets/Game/Core/GameBootstrap.cs",
-      "sha256": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
-      "bytes": 29598,
+      "sha256": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "bytes": 30273,
       "role": "runtime_fx_hooks"
     }
   },
@@ -2438,14 +2456,14 @@
     },
     "arcadeAudio": {
       "path": "Assets/Game/Core/ArcadeAudio.cs",
-      "sha256": "d909223548b7294ab523068b518092d143cee1f3eb5694a0e458f917fcbb9e97",
-      "bytes": 4997,
+      "sha256": "b7943a6c2e1ca3f067145c139b9d0ffed4abd054fd384190d34469f606338f4a",
+      "bytes": 6436,
       "role": "runtime_audio"
     },
     "stageDefinition": {
       "path": "Assets/Game/Core/StageDefinition.cs",
-      "sha256": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
-      "bytes": 1651,
+      "sha256": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306",
+      "bytes": 1793,
       "role": "audio_schema"
     }
   },

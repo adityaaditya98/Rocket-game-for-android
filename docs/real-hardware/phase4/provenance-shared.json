@@ -1,0 +1,216 @@
+{
+  "phase": "4",
+  "scope": "shared audio.ui_pickup pickup chime + Stage01-04 PickupClip wiring",
+  "generated": "2026-12-16",
+  "pipeline": {
+    "tool": "Pure-Python deterministic WAV synth + Unity 6000.3.22f1 importer/builder",
+    "scriptsSha256": {
+      "phase4_cash_core_lib.py": "4d3afe4b83ad66b8406c2ea38aed64583723e81fb55ffb66c7223a2d1b97421b",
+      "build_phase4_cash_cores.py": "031605109fb734bb3903eb997a7e6b93846b46a8ed1842c5d64225babea8611d",
+      "build_phase4_lods.py": "de4cd355ae90338c00907858ca9b514d03173fe8d23c4e4e0f9ce70d0ee13125",
+      "collect_phase4_stats.py": "1592b55d3e4f3329dc81a4946939c1c1773eb84c11bdfbb3ad6d28785934a4eb"
+    },
+    "contentScriptsSha256": {
+      "build_phase4_audio.py": "98480023835cbb30c7c939ffbe72e547fbc68863dd84e015f0e48b14b4ff6215",
+      "build_phase4_artifacts.py": "7249b09a6e2957f4559a4e7176969ea6c921b603db961e410643a6c2112a2d09",
+      "validate_hardware.py": "4499c5ac8f83084ec3b872b2565db681dc0e6bc1abf2ceb6ca69d84b595f01d6"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "50a0858777b381957318a440041b90b61cab21f5fe07726ba4ee1158479c26fc",
+      "Assets/Game/Core/StageWorld.cs": "000b5f0c8e6d18b514be33eb59e388d6048faba958702d9a6fe9ee41cf3b82fb",
+      "Assets/Game/Core/ArcadeAudio.cs": "b7943a6c2e1ca3f067145c139b9d0ffed4abd054fd384190d34469f606338f4a",
+      "Assets/Game/Core/GameBootstrap.cs": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "Assets/Game/Core/StageDefinition.cs": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306"
+    },
+    "editorSha256": {
+      "Assets/Game/Editor/HardwareBuilder.Phase4.cs": "aa9f9398bce6d8eec27675921b9d069965ae2ab840351c21a00fd53f81a97538",
+      "Assets/Game/Editor/Phase4ContentBuilder.cs": "7542347697cb5fd18783d8669e1eb4b4608de81720ac3dcec8e1a89480c1e4da",
+      "Assets/Game/Editor/StageAudioAssets.cs": "bb9f67028be82f14a919b60fb6e8e0a4b441178faec255199b2f3f79faebf92f"
+    },
+    "contentBuildLog": "docs/real-hardware/phase4/content-build-log.txt",
+    "contentBuildLogSha256": "d3939f186d71e0d239587a5448131e19e867f25392351c116087902e3fcea3f3",
+    "previewCaptureLog": "docs/real-hardware/phase4/preview-capture-log.txt",
+    "previewCaptureLogSha256": "3c65e7ce8d7852fd3616bb35067d1af8c44fba5cc1e57642f39a8be3295d2539",
+    "builder": "RocketGame.Editor.Phase4ContentBuilder.BatchPhase4AssetsOnly",
+    "audioGenerator": "python Tools/RealHardware/build_phase4_audio.py",
+    "previewCapture": "RocketGame.Editor.Phase4PreviewCapture.CapturePhase4Previews (Unity graphics-enabled batch, no -nographics)"
+  },
+  "artifact": {
+    "path": "Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav",
+    "sha256": "a8c5bf414930b3759590015ecc25373ba77ae64237aeb3dd8830c00ed7801211",
+    "bytes": 27386,
+    "guid": "bc1557f1f249382469f53bc3cdb55fd4",
+    "kind": "audio_pickup",
+    "rate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "frames": 13671,
+    "durationSeconds": 0.62,
+    "peakAmplitude": 0.86,
+    "clipped": false,
+    "sourceScript": "Tools/RealHardware/build_phase4_audio.py",
+    "sourceScriptSha256": "98480023835cbb30c7c939ffbe72e547fbc68863dd84e015f0e48b14b4ff6215",
+    "original": true,
+    "thirdPartySamples": [],
+    "generator": "Deterministic pure-Python procedural two-note chime + harmonic shimmer (no third-party samples)",
+    "importer": {
+      "loadType": 0,
+      "compressionFormat": 0,
+      "preloadAudioData": 1
+    },
+    "assignedField": "StageDefinition.PickupClip",
+    "playbackHook": "StageWorld.CollectCore fires CoreCollectedEvent once on false->true; GameBootstrap.HandleCoreCollected calls ArcadeAudio.Pickup(); ResetCourse re-arms.",
+    "audibleVerification": "Automated tests cover asset import/format, four-stage GUID wiring, once-per-pickup event and no-exception playback; audible quality requires human playtest."
+  },
+  "configWiring": {
+    "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset": {
+      "config": "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset",
+      "stageIndex": 0,
+      "configSha256": "227c56ad1e64c2883a16219ef755a97807e4846b7b5f353d99520b09ec97743b",
+      "pickupClipGuid": "bc1557f1f249382469f53bc3cdb55fd4",
+      "pickupClipMatchesShared": true,
+      "environmentHardwareGuid": "1e0a482d7a8e67646978083301000e8c",
+      "ambientLoopGuid": "9386ba43b3c33bc4b9b0b3e6eba969e2",
+      "victoryCueGuid": "727aaf7db815de7468414ae094dce0b7",
+      "rocketModelGuids": [
+        "bd3c92c9fcbf3e640bc862dd9bebfb7b",
+        "85faff0091b4a7a4aa9dbb17351f998a",
+        "d32768270139f754d9cf28b26c88544d",
+        "0d60403e8482270428c82e2125c62831"
+      ],
+      "launcherModelGuids": [
+        "b76f2a7b574d70a43a210ed858acb510",
+        "7a2125072e871294680a574a12bbe48c",
+        "ad429d9ba3f156d46a6a9a2fb5fa699e",
+        "b831384ff199928488458509872bcfe0"
+      ]
+    },
+    "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset": {
+      "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+      "stageIndex": 1,
+      "configSha256": "55514eed7150629754bdf1a61b8c53c103c9668cae0ef7a7f195a2f33dba0660",
+      "pickupClipGuid": "bc1557f1f249382469f53bc3cdb55fd4",
+      "pickupClipMatchesShared": true,
+      "environmentHardwareGuid": "96c167b416caa9e4491ad8ee4abe7075",
+      "ambientLoopGuid": "fe7d5fd385c8952478725c4061615c55",
+      "victoryCueGuid": "3dfc6dbeb2beb8642954997196ae4cdc",
+      "rocketModelGuids": [
+        "59e5765d31d27e5438ffc3e6d30b291b",
+        "9b29dedbc1cd8de43b4872c7b404e0dd",
+        "7ac79c66d72e52847912461edaa354df",
+        "e090d48f400e59f4e945e6a546060a78"
+      ],
+      "launcherModelGuids": [
+        "fa857e442e52db343b1cfb063ed758f2",
+        "e82f4c1337bd18b4da0d9f1f8bd06284",
+        "6e2126c25da760c488e7a82c161e5d27",
+        "a9542a311c304314186052b59e9e305b"
+      ]
+    },
+    "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset": {
+      "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+      "stageIndex": 2,
+      "configSha256": "e5c13155b622ac134572ddc59d9bc613da5e46fe726af022f13bad7ccd38d752",
+      "pickupClipGuid": "bc1557f1f249382469f53bc3cdb55fd4",
+      "pickupClipMatchesShared": true,
+      "environmentHardwareGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+      "ambientLoopGuid": "3ed8f4110fa044f49bb10aaa894aabc2",
+      "victoryCueGuid": "cdb3d2bcecfea45469ac30daf2c987ca",
+      "rocketModelGuids": [
+        "17126025ec38e914fb86fd5cc88fe478",
+        "df4139630368537438fed1026278ccec",
+        "e802769275fc8d547a8a4f159b11a596",
+        "fd35a9da194a01b438624aca71dae30b"
+      ],
+      "launcherModelGuids": [
+        "b42af5f6274189442b2c2339cb065d91",
+        "cb918bc3e34d44a44b92b6d864441872",
+        "fc5326233b38cbc4f8b36b322ed20a0d",
+        "e3eefd3ac00fa974db50b391c8a93b13"
+      ]
+    },
+    "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset": {
+      "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+      "stageIndex": 3,
+      "configSha256": "15350fdff6a9cf83547c5cea0b37c45ea0e28fae603f14fe0547110a13d7fb15",
+      "pickupClipGuid": "bc1557f1f249382469f53bc3cdb55fd4",
+      "pickupClipMatchesShared": true,
+      "environmentHardwareGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+      "ambientLoopGuid": "6b1efd5c2f8ad734fa07a1b8bc6489bc",
+      "victoryCueGuid": "6a498eae9d8da224a92d1d9da1cd731c",
+      "rocketModelGuids": [
+        "c00c655d629655c409ccd314d41cffe6",
+        "56dd2fd4038bfd04da587b00b565531f",
+        "1e9d6ea30b5f2d84f8e669a192522446",
+        "93904e9966fa09349adb1f64a15ffe7f"
+      ],
+      "launcherModelGuids": [
+        "5e1d9d67dc7262843a4a2915be53709e",
+        "2acb35d8f18b7c244ba71594cf9c20a3",
+        "e1a695c62b4b0754e928b3e0df1af33e",
+        "3aefdb1f3a43dc744b4698a28eba31a3"
+      ]
+    }
+  },
+  "previews": {
+    "arctic": {
+      "scene": {
+        "path": "docs/real-hardware/phase4/preview-arctic-cashcore-scene.png",
+        "sha256": "7ecf65c1d057323db75b125f3a6d571fb7279e6d8a8975251bde5ce04e644eb6",
+        "bytes": 1634586,
+        "width": 1080,
+        "height": 2340,
+        "label": "Unity graphics-enabled in-scene render of the real Generated_Environment + hardware overlay presenter at the authored core position (not a device capture)"
+      },
+      "asset": {
+        "path": "docs/real-hardware/phase4/preview-arctic-cashcore-asset.png",
+        "sha256": "382c5940450630843b6a5c3e46533290f699fd9e936a98e1a3680c891661c69a",
+        "bytes": 275113,
+        "width": 1080,
+        "height": 1350,
+        "label": "Unity graphics-enabled studio render of the authored CashCore prefab + real stage materials (not a device capture)"
+      }
+    },
+    "volcanic": {
+      "scene": {
+        "path": "docs/real-hardware/phase4/preview-volcanic-cashcore-scene.png",
+        "sha256": "57dfb84997326c7467c77cae5557d4a69fd4aa590f2f1a59d301742435e192cf",
+        "bytes": 3743203,
+        "width": 1080,
+        "height": 2340,
+        "label": "Unity graphics-enabled in-scene render of the real Generated_Environment + hardware overlay presenter at the authored core position (not a device capture)"
+      },
+      "asset": {
+        "path": "docs/real-hardware/phase4/preview-volcanic-cashcore-asset.png",
+        "sha256": "1cf05435cd9c70efa75c3a8ec1252d16e9d48a1b7a2a18df3401ee018ba6b43e",
+        "bytes": 264409,
+        "width": 1080,
+        "height": 1350,
+        "label": "Unity graphics-enabled studio render of the authored CashCore prefab + real stage materials (not a device capture)"
+      }
+    },
+    "megapolis": {
+      "scene": {
+        "path": "docs/real-hardware/phase4/preview-megapolis-cashcore-scene.png",
+        "sha256": "08aa4d6f07b51de74dea6fc76a974fc3f9d053fc12dc9b8a32756ba59787f8e1",
+        "bytes": 1383983,
+        "width": 1080,
+        "height": 2340,
+        "label": "Unity graphics-enabled in-scene render of the real Generated_Environment + hardware overlay presenter at the authored core position (not a device capture)"
+      },
+      "asset": {
+        "path": "docs/real-hardware/phase4/preview-megapolis-cashcore-asset.png",
+        "sha256": "f5e5c7955890eea2cf776f46ae8ac5ffb0796de446a30877cf796054017447d3",
+        "bytes": 292313,
+        "width": 1080,
+        "height": 1350,
+        "label": "Unity graphics-enabled studio render of the authored CashCore prefab + real stage materials (not a device capture)"
+      }
+    }
+  },
+  "manifestAudioEntry": "audio.ui_pickup",
+  "license": {
+    "newThirdPartyAssets": [],
+    "notes": "audio.ui_pickup is an original procedural chime synthesized by project-owned script build_phase4_audio.py (22.05 kHz/16-bit/mono, no third-party samples). Stage configs only add the optional PickupClip reference; prior Desert/Phase 1-3 assets and audio wiring are preserved."
+  }
+}
