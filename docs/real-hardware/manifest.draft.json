@@ -4,7 +4,7 @@
   "owner": "Rocket Arcade human owner",
   "lead": "Lead Engineer & Technical Art Director",
   "supervisor": "gpt-6.3-astra (Codex, high reasoning)",
-  "status": "phase0.5-desert-slice-implemented-awaiting-gate0.5",
+  "status": "phase1-vehicles-exhaust-gate1-technical-approved-pending-human-signoff",
   "definitionOfReal": "Manifest-approved authored hardware; zero unapproved primitive/low-detail stand-ins at final acceptance; original or license-cleared; readable at real portrait gameplay distance.",
   "exemptionPolicy": {
     "categories": [
@@ -773,7 +773,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -782,7 +782,37 @@
         "width": 3.0,
         "height": 2.25,
         "basis": "preserve current Frost Pike bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/FrostPike_Tier0.prefab",
+          "prefabGuid": "59e5765d31d27e5438ffc3e6d30b291b",
+          "meshSubassets": [
+            {
+              "fileID": -290240126831150540,
+              "fbxGuid": "568bef4004792ec44a8bd15fa864b980"
+            },
+            {
+              "fileID": 2865240689509514773,
+              "fbxGuid": "37432980401ab12478c8993d4a44ffe9"
+            },
+            {
+              "fileID": 3969146571290229818,
+              "fbxGuid": "60ea4b870e3599642b56c776a494c3b7"
+            }
+          ],
+          "materials": [
+            "Emit_Cyan",
+            "Glass_Ice",
+            "Hull_Cyan",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Ice_Frost",
+            "Metal_Dark"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.arctic_harbor.frost_pike.t1",
@@ -810,7 +840,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -819,7 +849,37 @@
         "width": 3.0,
         "height": 2.25,
         "basis": "preserve current Frost Pike bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/FrostPike_Tier1.prefab",
+          "prefabGuid": "9b29dedbc1cd8de43b4872c7b404e0dd",
+          "meshSubassets": [
+            {
+              "fileID": -3753897901349557380,
+              "fbxGuid": "82cd1ef071cc7b1498fd4f66e6ca3a03"
+            },
+            {
+              "fileID": 6524976201913609829,
+              "fbxGuid": "69353e03ffb450a4b917d39424288620"
+            },
+            {
+              "fileID": 8976914980369009358,
+              "fbxGuid": "e677e1289b16f2942ac7403acff49c8e"
+            }
+          ],
+          "materials": [
+            "Emit_Cyan",
+            "Glass_Ice",
+            "Hull_Cyan",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Ice_Frost",
+            "Metal_Dark"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.arctic_harbor.frost_pike.t2",
@@ -847,7 +907,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -856,7 +916,37 @@
         "width": 3.0,
         "height": 2.25,
         "basis": "preserve current Frost Pike bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/FrostPike_Tier2.prefab",
+          "prefabGuid": "7ac79c66d72e52847912461edaa354df",
+          "meshSubassets": [
+            {
+              "fileID": -368145063593631774,
+              "fbxGuid": "12bf49e7534261c4b9ade8d0b4672cdc"
+            },
+            {
+              "fileID": -5470748031971646560,
+              "fbxGuid": "0e974f52da7cb9c439942bc829c658b7"
+            },
+            {
+              "fileID": 7156160255768264711,
+              "fbxGuid": "3f83dedcf4fda9b488a7a6e7c03ed8ad"
+            }
+          ],
+          "materials": [
+            "Emit_Cyan",
+            "Glass_Ice",
+            "Hull_Cyan",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Ice_Frost",
+            "Metal_Dark"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.arctic_harbor.frost_pike.t3",
@@ -884,7 +974,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -893,7 +983,37 @@
         "width": 3.0,
         "height": 2.25,
         "basis": "preserve current Frost Pike bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/FrostPike_Tier3.prefab",
+          "prefabGuid": "e090d48f400e59f4e945e6a546060a78",
+          "meshSubassets": [
+            {
+              "fileID": -7822645576345163520,
+              "fbxGuid": "9a67245c33d7e4e44a60155e91be8252"
+            },
+            {
+              "fileID": -8587630469241172617,
+              "fbxGuid": "f7670414aadd6b444a6892302f6063d9"
+            },
+            {
+              "fileID": 4588002166740807767,
+              "fbxGuid": "de26960b56437c44bbf676f985751564"
+            }
+          ],
+          "materials": [
+            "Emit_Cyan",
+            "Glass_Ice",
+            "Hull_Cyan",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Ice_Frost",
+            "Metal_Dark"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.arctic_harbor.t0",
@@ -920,7 +1040,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -929,7 +1049,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/ArcticLauncher_Tier0.prefab",
+          "prefabGuid": "fa857e442e52db343b1cfb063ed758f2",
+          "meshSubassets": [
+            {
+              "fileID": -2213098166844381495,
+              "fbxGuid": "2d76af591f65f174ca9d32f2b95bef9b"
+            },
+            {
+              "fileID": 4556034168544723502,
+              "fbxGuid": "3f6efbeb84fd80b459f1bfeb3a125be0"
+            },
+            {
+              "fileID": 7267032581347811648,
+              "fbxGuid": "c31c2ed6f3f3ce64daa8bcf4498f64cd"
+            }
+          ],
+          "materials": [
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Ice",
+            "Launcher_Olive",
+            "Launcher_Sand"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.arctic_harbor.t1",
@@ -956,7 +1105,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -965,7 +1114,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/ArcticLauncher_Tier1.prefab",
+          "prefabGuid": "e82f4c1337bd18b4da0d9f1f8bd06284",
+          "meshSubassets": [
+            {
+              "fileID": -3064646133271923767,
+              "fbxGuid": "0c4102d3c31f080498a34535b8cd54db"
+            },
+            {
+              "fileID": -7986796929446327701,
+              "fbxGuid": "097bb47e80a2b904d91bd0ca19cc4fb5"
+            },
+            {
+              "fileID": 5393813863719859025,
+              "fbxGuid": "9dfbd5cf923f0e94683534f12d772f2b"
+            }
+          ],
+          "materials": [
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Ice",
+            "Launcher_Olive",
+            "Launcher_Sand"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.arctic_harbor.t2",
@@ -992,7 +1170,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1001,7 +1179,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/ArcticLauncher_Tier2.prefab",
+          "prefabGuid": "6e2126c25da760c488e7a82c161e5d27",
+          "meshSubassets": [
+            {
+              "fileID": -7964846873706072345,
+              "fbxGuid": "6aea33bd9fd8c8148892070e8399c077"
+            },
+            {
+              "fileID": 1469946127476714261,
+              "fbxGuid": "d677ca6b823e3d14697dd1323ebf00d7"
+            },
+            {
+              "fileID": 5878496491428932494,
+              "fbxGuid": "a01819cd6b908f24ab55cdac72b67897"
+            }
+          ],
+          "materials": [
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Ice",
+            "Launcher_Olive",
+            "Launcher_Sand"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.arctic_harbor.t3",
@@ -1028,7 +1235,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1037,7 +1244,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Vehicles/ArcticLauncher_Tier3.prefab",
+          "prefabGuid": "a9542a311c304314186052b59e9e305b",
+          "meshSubassets": [
+            {
+              "fileID": -477140172323250172,
+              "fbxGuid": "2da2e9ab9940539448cf89f46e85132f"
+            },
+            {
+              "fileID": 5225291526381864593,
+              "fbxGuid": "119b5878cdb18934ba110a1e8cefdc5b"
+            },
+            {
+              "fileID": 8762820850508302237,
+              "fbxGuid": "40e96e04e9ab4f24487cc0d83985da66"
+            }
+          ],
+          "materials": [
+            "Glass_Dark",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Ice",
+            "Launcher_Olive",
+            "Launcher_Sand"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "target.arctic_harbor.icebound_fortress",
@@ -1100,7 +1336,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1109,7 +1345,37 @@
         "width": 3.5,
         "height": 2.8,
         "basis": "preserve current Cinder Hauler bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier0.prefab",
+          "prefabGuid": "17126025ec38e914fb86fd5cc88fe478",
+          "meshSubassets": [
+            {
+              "fileID": 4797510874004747528,
+              "fbxGuid": "a4cd3007bcd3fc1489401bfc51ea20ba"
+            },
+            {
+              "fileID": 6015777108345278973,
+              "fbxGuid": "60c8d83ca745e1f478634bc607cf05aa"
+            },
+            {
+              "fileID": 7412322536820643882,
+              "fbxGuid": "4ac8f275e90605a48bdd3f339eaf0b8f"
+            }
+          ],
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.volcanic_canyon.cinder_hauler.t1",
@@ -1137,7 +1403,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1146,7 +1412,37 @@
         "width": 3.5,
         "height": 2.8,
         "basis": "preserve current Cinder Hauler bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier1.prefab",
+          "prefabGuid": "df4139630368537438fed1026278ccec",
+          "meshSubassets": [
+            {
+              "fileID": -1108171664159265813,
+              "fbxGuid": "035d7ba03f7a1f142a1b99d755955ea3"
+            },
+            {
+              "fileID": -5699476087914148144,
+              "fbxGuid": "3b7aef6063a57e14aabc81bfaa3a2a3f"
+            },
+            {
+              "fileID": 5725102295009677203,
+              "fbxGuid": "24462494720edc942bdf780da6ecea9a"
+            }
+          ],
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.volcanic_canyon.cinder_hauler.t2",
@@ -1174,7 +1470,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1183,7 +1479,37 @@
         "width": 3.5,
         "height": 2.8,
         "basis": "preserve current Cinder Hauler bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier2.prefab",
+          "prefabGuid": "e802769275fc8d547a8a4f159b11a596",
+          "meshSubassets": [
+            {
+              "fileID": -997554066736100866,
+              "fbxGuid": "91e4aaa1419677445a0a0cdd9bc68265"
+            },
+            {
+              "fileID": 4794330887094788319,
+              "fbxGuid": "41c7b7c5463f1eb48ba09d3d56dae638"
+            },
+            {
+              "fileID": 8196452565813139425,
+              "fbxGuid": "fe64436dbb2fb8241b066e65eec0b180"
+            }
+          ],
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.volcanic_canyon.cinder_hauler.t3",
@@ -1211,7 +1537,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1220,7 +1546,37 @@
         "width": 3.5,
         "height": 2.8,
         "basis": "preserve current Cinder Hauler bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/CinderHauler_Tier3.prefab",
+          "prefabGuid": "fd35a9da194a01b438624aca71dae30b",
+          "meshSubassets": [
+            {
+              "fileID": -8582728331353534028,
+              "fbxGuid": "a5438588e0247e64891d2ed2f77a3204"
+            },
+            {
+              "fileID": 1244987207096874577,
+              "fbxGuid": "d0515bf82539cc34c9462daca1f1e6ad"
+            },
+            {
+              "fileID": 6743336982784031773,
+              "fbxGuid": "015e545daa2ba544182a36356722d172"
+            }
+          ],
+          "materials": [
+            "Emit_Ember",
+            "Glass_Dark",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Copper",
+            "Metal_Dark",
+            "Soot_Charred"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.volcanic_canyon.t0",
@@ -1247,7 +1603,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1256,7 +1612,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier0.prefab",
+          "prefabGuid": "b42af5f6274189442b2c2339cb065d91",
+          "meshSubassets": [
+            {
+              "fileID": -2712850244406296088,
+              "fbxGuid": "2bd4fb6107dd4424eb71628fe6fa7b5f"
+            },
+            {
+              "fileID": 1656423587078026209,
+              "fbxGuid": "13f20f225d75cb746902fa6754e73367"
+            },
+            {
+              "fileID": 5979375909211673411,
+              "fbxGuid": "569dd2acb59831b478ae9ea038cf1081"
+            }
+          ],
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.volcanic_canyon.t1",
@@ -1283,7 +1668,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1292,7 +1677,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier1.prefab",
+          "prefabGuid": "cb918bc3e34d44a44b92b6d864441872",
+          "meshSubassets": [
+            {
+              "fileID": -402517026759394899,
+              "fbxGuid": "bb13044afcfc161408541cf6b23c0f36"
+            },
+            {
+              "fileID": -8351710670431947804,
+              "fbxGuid": "d2e93785b5900754e9a459e327707c6d"
+            },
+            {
+              "fileID": 8403661130826106789,
+              "fbxGuid": "8328918c7d052004a9b01ed02090e567"
+            }
+          ],
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.volcanic_canyon.t2",
@@ -1319,7 +1733,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1328,7 +1742,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier2.prefab",
+          "prefabGuid": "fc5326233b38cbc4f8b36b322ed20a0d",
+          "meshSubassets": [
+            {
+              "fileID": -82178605218613962,
+              "fbxGuid": "1f0af58703a6236458b9b0201ed8f1b8"
+            },
+            {
+              "fileID": 8469442759368933556,
+              "fbxGuid": "156c436b348ee66428f7d79195d8a450"
+            },
+            {
+              "fileID": 8909845030391973273,
+              "fbxGuid": "825ba6e0c796d774f8877616f75102ae"
+            }
+          ],
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.volcanic_canyon.t3",
@@ -1355,7 +1798,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1364,7 +1807,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Vehicles/VolcanicLauncher_Tier3.prefab",
+          "prefabGuid": "e3eefd3ac00fa974db50b391c8a93b13",
+          "meshSubassets": [
+            {
+              "fileID": -1620669426662385658,
+              "fbxGuid": "0d2305bdfc7423443bec14944b9031ba"
+            },
+            {
+              "fileID": 8459502930231151904,
+              "fbxGuid": "978a7a9fd46bafe4992498c79b75de49"
+            },
+            {
+              "fileID": 8820255963680783430,
+              "fbxGuid": "ab114cb56c5ad8a4ca5f7a892d297b86"
+            }
+          ],
+          "materials": [
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Copper",
+            "Soot_Ash"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "target.volcanic_canyon.magma_stronghold",
@@ -1427,7 +1899,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1436,7 +1908,37 @@
         "width": 3.6,
         "height": 2.2,
         "basis": "preserve current Skyline Dart bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier0.prefab",
+          "prefabGuid": "c00c655d629655c409ccd314d41cffe6",
+          "meshSubassets": [
+            {
+              "fileID": -4737058758383986730,
+              "fbxGuid": "bccbf68377c051542b0327033c108c0c"
+            },
+            {
+              "fileID": -7320186259714644166,
+              "fbxGuid": "82e4e54793ce2024cbc0f59e36bbaa68"
+            },
+            {
+              "fileID": -8042077576316189849,
+              "fbxGuid": "945394e2f89a01947abf0a5a6026e58c"
+            }
+          ],
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.megapolis_atoll.skyline_dart.t1",
@@ -1464,7 +1966,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1473,7 +1975,37 @@
         "width": 3.6,
         "height": 2.2,
         "basis": "preserve current Skyline Dart bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier1.prefab",
+          "prefabGuid": "56dd2fd4038bfd04da587b00b565531f",
+          "meshSubassets": [
+            {
+              "fileID": -8983821292750594451,
+              "fbxGuid": "51c4031adeee62f44964ba34cb0ffa86"
+            },
+            {
+              "fileID": 2795608041178774658,
+              "fbxGuid": "349e8d0eb9c2adb40a061ec3c354fe3a"
+            },
+            {
+              "fileID": 6196589197385029776,
+              "fbxGuid": "7f4202fd2dc7f5c43b675bd12827a626"
+            }
+          ],
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.megapolis_atoll.skyline_dart.t2",
@@ -1501,7 +2033,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1510,7 +2042,37 @@
         "width": 3.6,
         "height": 2.2,
         "basis": "preserve current Skyline Dart bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier2.prefab",
+          "prefabGuid": "1e9d6ea30b5f2d84f8e669a192522446",
+          "meshSubassets": [
+            {
+              "fileID": 1143586747459874567,
+              "fbxGuid": "397e8d03952e6be4c983798f379673b7"
+            },
+            {
+              "fileID": 6714501016139924796,
+              "fbxGuid": "01ec6c739fe95ac4e900aa213ca35a7f"
+            },
+            {
+              "fileID": 9037635713138418093,
+              "fbxGuid": "a1d1d787a746e3f4db27931133f08904"
+            }
+          ],
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "rocket.megapolis_atoll.skyline_dart.t3",
@@ -1538,7 +2100,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1547,7 +2109,37 @@
         "width": 3.6,
         "height": 2.2,
         "basis": "preserve current Skyline Dart bounds/nozzle"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier3.prefab",
+          "prefabGuid": "93904e9966fa09349adb1f64a15ffe7f",
+          "meshSubassets": [
+            {
+              "fileID": -2543946277550460300,
+              "fbxGuid": "255070dd9fb63a24089dd8d9ae2cb103"
+            },
+            {
+              "fileID": 4581084831282945149,
+              "fbxGuid": "4693d7ff05549a5408b4cc44dc73075e"
+            },
+            {
+              "fileID": 507266155356564367,
+              "fbxGuid": "b45153b7b44c7014bbfaf10eb11095b3"
+            }
+          ],
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.megapolis_atoll.t0",
@@ -1574,7 +2166,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1583,7 +2175,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier0.prefab",
+          "prefabGuid": "5e1d9d67dc7262843a4a2915be53709e",
+          "meshSubassets": [
+            {
+              "fileID": 1239405943091202797,
+              "fbxGuid": "3d5720e354cf2b24c8cb0978807f7d92"
+            },
+            {
+              "fileID": 582817479335058417,
+              "fbxGuid": "0c02b345d0638864f93ae75f5cbedbe8"
+            },
+            {
+              "fileID": 8663775088359344017,
+              "fbxGuid": "562837669981ee44eaf0929cb94f43d7"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.megapolis_atoll.t1",
@@ -1610,7 +2231,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1619,7 +2240,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier1.prefab",
+          "prefabGuid": "2acb35d8f18b7c244ba71594cf9c20a3",
+          "meshSubassets": [
+            {
+              "fileID": -2028851454463143090,
+              "fbxGuid": "32502efe0c486d24c8f28b6cedbd4b7b"
+            },
+            {
+              "fileID": -4894875654423476023,
+              "fbxGuid": "1c90ccfd6c443e64f889a1c2d3a24ba3"
+            },
+            {
+              "fileID": -8471301878717793474,
+              "fbxGuid": "cfc79bddab94820448e6fc2d92604921"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.megapolis_atoll.t2",
@@ -1646,7 +2296,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1655,7 +2305,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier2.prefab",
+          "prefabGuid": "e1a695c62b4b0754e928b3e0df1af33e",
+          "meshSubassets": [
+            {
+              "fileID": -4160358681614318959,
+              "fbxGuid": "8dbed891b0d057444bd5b102f3967059"
+            },
+            {
+              "fileID": -8830845848924600763,
+              "fbxGuid": "7ff0940cbcd134246940bafe5b60a810"
+            },
+            {
+              "fileID": 3100901919489385692,
+              "fbxGuid": "1b42d113cf23dd142b7c448d46d0992a"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "launcher.megapolis_atoll.t3",
@@ -1682,7 +2361,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -1691,7 +2370,36 @@
         "width": 4.2,
         "height": 4.5,
         "basis": "seated erector/launcher envelope; preserve launch transform/rail pose"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier3.prefab",
+          "prefabGuid": "3aefdb1f3a43dc744b4698a28eba31a3",
+          "meshSubassets": [
+            {
+              "fileID": -1411634180075882227,
+              "fbxGuid": "1bfd2d10ec486104386a97ba0c3402f4"
+            },
+            {
+              "fileID": 2577651006075679249,
+              "fbxGuid": "754345b80a6cb8b4c9c7a782868fbd6e"
+            },
+            {
+              "fileID": 4057521760344849864,
+              "fbxGuid": "58aef7627981c2a49a2bff82f8d37200"
+            }
+          ],
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "lodLevels": 3
+        }
+      ]
     },
     {
       "id": "target.megapolis_atoll.offshore_command_citadel",
@@ -3516,13 +4224,33 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/ArcticExhaust.png",
+          "sha256": "c67e32d7fac68cce4e0d327837a99d64b275b638c41f8ab82af14e4767393842",
+          "bytes": 20833,
+          "role": "vfx_texture",
+          "guid": "05a33ce356bafd347b04f636ad803c5d",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/ArcticLaunchVapor.png",
+          "sha256": "5be82505cf4e9c89098c1dd43c8437b1fb22f299696ff7fb0e2e5a9a252860ae",
+          "bytes": 17592,
+          "role": "vfx_texture",
+          "guid": "3fe8881a8be744042a1b136e9886206a",
+          "width": 256,
+          "height": 256
+        }
+      ]
     },
     {
       "id": "fx.exhaust.volcanic_canyon",
@@ -3547,13 +4275,24 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/VolcanicExhaust.png",
+          "sha256": "92aa49ede1a99083a17ff1b6d25b2623ca7258755bde5637ddd06c17eb49bb7f",
+          "bytes": 49565,
+          "role": "vfx_texture",
+          "guid": "a488a215c0784544b9230534cd72eba9",
+          "width": 256,
+          "height": 256
+        }
+      ]
     },
     {
       "id": "fx.exhaust.megapolis_atoll",
@@ -3578,13 +4317,24 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase1",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/MegapolisIonExhaust.png",
+          "sha256": "6f5b90a8389e657ec4e6a0eb50c5817020d3f1d07a7495ebb2f4d767e0fa2ef5",
+          "bytes": 24492,
+          "role": "vfx_texture",
+          "guid": "beb3dad099744254995b46d89c30f247",
+          "width": 256,
+          "height": 256
+        }
+      ]
     },
     {
       "id": "fx.water_splash",
@@ -4307,5 +5057,52 @@
         "reason": "Beacon is implemented inside CoastalCommandShip.prefab and shares its 7 slots / 8,014-8,278 tris."
       }
     ]
+  },
+  "phase1_scope": {
+    "required": 27,
+    "implemented_hardware": 24,
+    "implemented_artifacts": 3,
+    "implemented_total": 27,
+    "pending": [],
+    "stages": {
+      "arctic_harbor": {
+        "required": 9,
+        "implemented": 9,
+        "rockets": 4,
+        "launchers": 4,
+        "fx_exhaust": 1,
+        "provenance": "docs/real-hardware/phase1/provenance-arctic.json"
+      },
+      "volcanic_canyon": {
+        "required": 9,
+        "implemented": 9,
+        "rockets": 4,
+        "launchers": 4,
+        "fx_exhaust": 1,
+        "provenance": "docs/real-hardware/phase1/provenance-volcanic.json"
+      },
+      "megapolis_atoll": {
+        "required": 9,
+        "implemented": 9,
+        "rockets": 4,
+        "launchers": 4,
+        "fx_exhaust": 1,
+        "provenance": "docs/real-hardware/phase1/provenance-megapolis.json"
+      }
+    },
+    "provenance": [
+      "docs/real-hardware/phase1/provenance-arctic.json",
+      "docs/real-hardware/phase1/provenance-volcanic.json",
+      "docs/real-hardware/phase1/provenance-megapolis.json"
+    ],
+    "unityMeshStats": "docs/real-hardware/phase1/unity-mesh-stats.json"
+  },
+  "scopeSummary": {
+    "total": 94,
+    "implemented_total": 57,
+    "phase0_5_implemented": 30,
+    "phase1_implemented": 27,
+    "legacy_remaining": 37,
+    "note": "Phase 0.5 (Desert Outpost, 30 entries) + Phase 1 (Arctic/Volcanic/Megapolis vehicles + stage exhaust, 27 entries) implemented; remaining 37 entries are legacy_placeholder for Phases 2-4."
   }
 }

@@ -10,7 +10,7 @@ namespace RocketGame.Editor
 {
     /// <summary>Builds the Phase 0.5 Desert Outpost hardware prefabs from Blender-authored FBX files,
     /// wires them into StageDefinition and assembles the visual overlay prefab.</summary>
-    public static class HardwareBuilder
+    public static partial class HardwareBuilder
     {
         private const string Root = "Assets/Game/Content/Hardware/Desert";
         private const string Models = Root + "/Models";

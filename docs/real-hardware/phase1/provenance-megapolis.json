@@ -1,0 +1,1035 @@
+{
+  "phase": "1",
+  "stage": "megapolis",
+  "stageKey": "megapolis_atoll",
+  "stageTitle": "Megapolis",
+  "generated": "2026-12-16",
+  "scope": "Megapolis Phase 1 vehicles (4 rocket tiers + 4 launcher tiers, 3 LODs each) and stage exhaust FX artifacts",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Megapolis",
+    "exportDir": "Assets/Game/Content/Hardware/Megapolis/Models",
+    "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase1.cs; wrapper prefabs under Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles",
+    "scriptsSha256": {
+      "build_arctic_vehicles.py": "692af2c888230959eadbc3744b610d674247466a0d1d727f91f3d3576b211ccb",
+      "build_desert_vehicles.py": "20abc371690a9bbfd0794be00c3b4fb15b278c9be942504e1d40103bbb74a8f9",
+      "build_desert_world.py": "f97f0bc631c72139a4861a7dfeb7a4f1b4e7feffe6886ab25bf4cb9f483c9073",
+      "build_lods.py": "6aa19d8f02d4dcc36d80b530b3d243ac70395f189cc1f17c552b623fddb1704b",
+      "build_megapolis_vehicles.py": "9cc5d85650049d6b7e5063767d47d60956ce7286b13330ce99cc1bbd9276a886",
+      "build_volcanic_vehicles.py": "0e1a8be4e6716ab6d3b55dfd5a6af90afd92b9bbf42b08a3c3b3fce5f00e485c",
+      "check_arctic_clearance.py": "73b0cea438f7367a5ad2b95cfdcb4bf7abe9bca6717f8505fe5d02eaeebfc4cc",
+      "collect_stats.py": "596ddbe47d5ffcb241158da40dcc3806f2391939507512f6fd7b840ba11a3b3c",
+      "hardware_lib.py": "99503d420d983691b36068fabf08ad5f53b29dbcfdc3b68930ad721842e8e11e",
+      "phase1_lib.py": "4bdaed25545186b977a9dc2576394f0cfc00a4c02f4943b6b26cfa6d016c29d6"
+    },
+    "contentScriptsSha256": {
+      "build_phase1_artifacts.py": "f99d3fc498af3a480c01c244073eb4b11858a1da5dbf1025207af2ccb7bac984",
+      "build_phase1_fx_textures.py": "cbf285ef84e6d90f062fd1d6609b49126791c340deb9d56f997c96921a5572ae",
+      "run_validator_negative_tests.py": "ae4336edd1ee08ddb0e7431d205669dca7ddae3aea9d0c7d986cab4df528a28f"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/FlightEffects.cs": "75431e1a913ea7c3342d9137c61619b2cf6f640dc8a0c5de45ba87ed349ba57a",
+      "Assets/Game/Core/GameBootstrap.cs": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
+      "Assets/Game/Core/StageDefinition.cs": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
+      "Assets/Game/Editor/HardwareBuilder.cs": "e49252355710c138d58a31c5d40cd09be0bfd7c59a31146d6b0b92d66329015d",
+      "Assets/Game/Editor/HardwareBuilder.Phase1.cs": "be79dc91b4894203bf43086bb5941f185b5a7d7157e57c7965f40eae668ed12c",
+      "Assets/Game/Editor/Phase1PreviewCapture.cs": "cf70d367dbcfb2fe0ff049ed4149437a2f14d075ec1b33c592817871e8c397b0"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase1/blender-mesh-stats-megapolis.json",
+    "blenderMeshStatsSha256": "277b1f03dd44e7d7634f7ed1ce04eca19813c5f2270dcc4bf4a212d199d23971",
+    "lodMeshStats": "docs/real-hardware/phase1/lod-mesh-stats-megapolis.json",
+    "lodMeshStatsSha256": "a115e9ad45a28205398c94b7c6722f32814707d6c36ef16c09c125336ffd9d1f",
+    "unityMeshStats": "docs/real-hardware/phase1/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "7de5add8ef3afebad5f9d52a8d65bd0d3dda7d639af0e65795d2dd0cb73e026e",
+    "lodGenerator": "Tools/RealHardware/blender/build_lods.py --stage megapolis"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 1 meshes, LOD derivatives and stage exhaust/vapor VFX textures are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS, Python numpy/Pillow synthesis). Materials reuse existing license-cleared Resources/Surfaces PBR sets and original procedural VFX textures. No third-party meshes, textures or audio were added."
+  },
+  "materials": {
+    "Concrete_Base": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Concrete_Base.mat",
+      "guid": "22026bc4a5db1aa4d94bc15681cb0bce"
+    },
+    "Emit_Ion": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Emit_Ion.mat",
+      "guid": "80528d7c2ae823d41a44892e5ae4a042"
+    },
+    "Glass_Blue": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Glass_Blue.mat",
+      "guid": "c1012ab20a6533548afa6a999fa006bc"
+    },
+    "Hull_Ivory": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Hull_Ivory.mat",
+      "guid": "5ce613bf3b5cd2c48aac7da13d497674"
+    },
+    "Hull_Orange": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Hull_Orange.mat",
+      "guid": "b53e0c5a6c53e644a972fa6f2040b503"
+    },
+    "Launcher_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Launcher_Dark.mat",
+      "guid": "f8e01cb4a7240e446a77596751df708a"
+    },
+    "Launcher_Emit": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Launcher_Emit.mat",
+      "guid": "2ac21715ef9491249af911dad219e5fd"
+    },
+    "Launcher_Olive": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Launcher_Olive.mat",
+      "guid": "99b5e2cb538050941b3ce7820940fabb"
+    },
+    "Launcher_Sand": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Launcher_Sand.mat",
+      "guid": "e522261ab54e82c43b4b36cd4e794421"
+    },
+    "Metal_Dark": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Metal_Dark.mat",
+      "guid": "7452ad4125187ba4e89bb406a51ae080"
+    },
+    "Metal_Race": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Metal_Race.mat",
+      "guid": "6abde1956a77a5b44947eda096fce92f"
+    },
+    "Metal_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Metal_Steel.mat",
+      "guid": "16d083519d4ea7248823f7820278598f"
+    }
+  },
+  "assets": {
+    "SkylineDart_Tier0": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/SkylineDart_Tier0.fbx",
+      "fbxSha256": "4b9e162517b5578c1190fd28376e2636e4e7c2149b97f7a28b0150b125862b07",
+      "fbxGuid": "82e4e54793ce2024cbc0f59e36bbaa68",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineDart_Tier0.blend",
+      "sourceBlendSha256": "cea0ffa3ca99ee2efc36f31f26b160ebcf70d7c66816f7d00bd7bad48a93fe48",
+      "triangles": 8604,
+      "vertices": 4910,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        8604,
+        4990,
+        2408
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier0_LOD1.fbx",
+          "fbxSha256": "a9d4f12bea21d181e411d349ee71ccf797ac28b0be8fda8c7173c9bc3c1c9dbd",
+          "fbxGuid": "945394e2f89a01947abf0a5a6026e58c",
+          "triangles": 4990,
+          "vertices": 3097,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier0_LOD2.fbx",
+          "fbxSha256": "6771837192dcb1d8af565082d60caea7f5bb8fb9933c7195683e9a6819067e99",
+          "fbxGuid": "bccbf68377c051542b0327033c108c0c",
+          "triangles": 2408,
+          "vertices": 1757,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        8604,
+        4990,
+        2408
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.6000001430511475,
+        2.189412832260132,
+        6.100835800170898
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.11786603927612305,
+        0.08041763305664062
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier0.prefab"
+      ],
+      "prefabGuids": [
+        "c00c655d629655c409ccd314d41cffe6"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ion",
+        "Glass_Blue",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Race",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "6979c8e5ad543ed1c11510ea9035d7c13b834a21d52bea6165ae850e17b4d880",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "MegapolisLauncher_Tier0": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/MegapolisLauncher_Tier0.fbx",
+      "fbxSha256": "74a814b9c7aa9c599c3a5dd444f9546bf4e8494ab8362b1788f820c82129d290",
+      "fbxGuid": "3d5720e354cf2b24c8cb0978807f7d92",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/MegapolisLauncher_Tier0.blend",
+      "sourceBlendSha256": "db27abc3a87df152b72200e97c6b5321cf9bdde4d195f72856d372d50fd417f3",
+      "triangles": 13148,
+      "vertices": 7296,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        13148,
+        7624,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier0_LOD1.fbx",
+          "fbxSha256": "6f8eb682db9d2279f15e2f6224d616c055c2d891f2e94f6d606e531fcab58769",
+          "fbxGuid": "0c02b345d0638864f93ae75f5cbedbe8",
+          "triangles": 7624,
+          "vertices": 4534,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier0_LOD2.fbx",
+          "fbxSha256": "7036abb38bca66e27dc8774e72969e78336c8ca1816d377233f8568caf4aa878",
+          "fbxGuid": "562837669981ee44eaf0929cb94f43d7",
+          "triangles": 3600,
+          "vertices": 2522,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.2738
+        }
+      ],
+      "unityLodTris": [
+        13148,
+        7624,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.199999809265137,
+        4.5150017738342285,
+        6.360001564025879
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.20750021934509277,
+        0.0
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier0.prefab"
+      ],
+      "prefabGuids": [
+        "5e1d9d67dc7262843a4a2915be53709e"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Concrete_Base",
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "0789ccecb6fb8f85ba7c2889f12ec0c1946ef7407d45ab3b6d3f40d688ee14fc",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "SkylineDart_Tier1": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/SkylineDart_Tier1.fbx",
+      "fbxSha256": "140e7aefd45bb959fc7d3653e4d245a16034341422af2042f03fe23af574b19a",
+      "fbxGuid": "51c4031adeee62f44964ba34cb0ffa86",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineDart_Tier1.blend",
+      "sourceBlendSha256": "acbf043554d88f97baffc4d5a8a992c66b400e8beb65dec115a54dbb14911e43",
+      "triangles": 9628,
+      "vertices": 5542,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        9628,
+        5584,
+        2694
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier1_LOD1.fbx",
+          "fbxSha256": "700642229c86af74163f15d9e3490df1e799f8f68fada9fa55eb9cd19a1f5f94",
+          "fbxGuid": "349e8d0eb9c2adb40a061ec3c354fe3a",
+          "triangles": 5584,
+          "vertices": 3514,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier1_LOD2.fbx",
+          "fbxSha256": "ccb1ec28cf165bc4772a8a6697af3a6f32d1833c4d863a2611ba4db55eabec4a",
+          "fbxGuid": "7f4202fd2dc7f5c43b675bd12827a626",
+          "triangles": 2694,
+          "vertices": 1993,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        9628,
+        5584,
+        2694
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.6000001430511475,
+        2.189412832260132,
+        6.100835800170898
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.11786603927612305,
+        0.08041763305664062
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier1.prefab"
+      ],
+      "prefabGuids": [
+        "56dd2fd4038bfd04da587b00b565531f"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ion",
+        "Glass_Blue",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Race",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "09a4c4756d6ae109910d8f8a20415d7cae95eaa49acac13f937c7d44dea65108",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "MegapolisLauncher_Tier1": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/MegapolisLauncher_Tier1.fbx",
+      "fbxSha256": "8af6b97bd04774a4589d74149a71e6de8c31ce24d45f8d0ef60977d13131392d",
+      "fbxGuid": "cfc79bddab94820448e6fc2d92604921",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/MegapolisLauncher_Tier1.blend",
+      "sourceBlendSha256": "23be3c45b7bcc60a8bac4c67296ad0a1fa8074065febc1b99bd81cfcd66241e9",
+      "triangles": 14060,
+      "vertices": 7804,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        14060,
+        8154,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier1_LOD1.fbx",
+          "fbxSha256": "72b28c8861828fb06b92b68c2cd02d4ecedae03fdc39029fdd735da2bf9ee128",
+          "fbxGuid": "1c90ccfd6c443e64f889a1c2d3a24ba3",
+          "triangles": 8154,
+          "vertices": 4851,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier1_LOD2.fbx",
+          "fbxSha256": "bdbbf39dbc1c572f040400d18aecdad7d803f8194ab7ebbcdddb6e5dcc6e75f8",
+          "fbxGuid": "32502efe0c486d24c8f28b6cedbd4b7b",
+          "triangles": 3600,
+          "vertices": 2574,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.256
+        }
+      ],
+      "unityLodTris": [
+        14060,
+        8154,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.199999809265137,
+        4.5150017738342285,
+        6.360001564025879
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.20750021934509277,
+        0.0
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier1.prefab"
+      ],
+      "prefabGuids": [
+        "2acb35d8f18b7c244ba71594cf9c20a3"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Concrete_Base",
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "ce99e56314d3b7ba30ffb99d05c05f31c23c6a2bf1b1739de05a32844474855a",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "SkylineDart_Tier2": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/SkylineDart_Tier2.fbx",
+      "fbxSha256": "8b851bfa879b404a631ece994bb367e49a126edec778bb1e9468d72c5f146735",
+      "fbxGuid": "397e8d03952e6be4c983798f379673b7",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineDart_Tier2.blend",
+      "sourceBlendSha256": "fb46825c8b61c0990e1cedc7850413baa0a48e701d28d65d0b3893849e071e78",
+      "triangles": 10176,
+      "vertices": 5838,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        10176,
+        5902,
+        2848
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier2_LOD1.fbx",
+          "fbxSha256": "35f4b9744c81c160bf03d9c1c00539a4cc10191c1ad22804f025b42dcddf2816",
+          "fbxGuid": "a1d1d787a746e3f4db27931133f08904",
+          "triangles": 5902,
+          "vertices": 3695,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier2_LOD2.fbx",
+          "fbxSha256": "cc2b937ad1d32bea4217f1deddf3ad1aa7d121ff546a0e48b2d0896cea3fa3ab",
+          "fbxGuid": "01ec6c739fe95ac4e900aa213ca35a7f",
+          "triangles": 2848,
+          "vertices": 2092,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        10176,
+        5902,
+        2848
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.6000001430511475,
+        2.189412832260132,
+        6.100835800170898
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.11786603927612305,
+        0.08041763305664062
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier2.prefab"
+      ],
+      "prefabGuids": [
+        "1e9d6ea30b5f2d84f8e669a192522446"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ion",
+        "Glass_Blue",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Race",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "09219223166e9eb759d87ffb0f9e59f2f72a897b12c26220cb65f6197a3d7703",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "MegapolisLauncher_Tier2": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/MegapolisLauncher_Tier2.fbx",
+      "fbxSha256": "5031718b58300e1bcb9fc709d369dc34a12a9e129081dc29a3580bc15fc0cf78",
+      "fbxGuid": "7ff0940cbcd134246940bafe5b60a810",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/MegapolisLauncher_Tier2.blend",
+      "sourceBlendSha256": "eb7d7eeb486da1629836d968a859d330a4e0630130249b9a8b3fdd66053b0615",
+      "triangles": 15332,
+      "vertices": 8524,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        15332,
+        8892,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier2_LOD1.fbx",
+          "fbxSha256": "c5342f5d725970e9490385d2e315dcae5d6cdd0c1fceed783a9b75e26b001374",
+          "fbxGuid": "8dbed891b0d057444bd5b102f3967059",
+          "triangles": 8892,
+          "vertices": 5304,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier2_LOD2.fbx",
+          "fbxSha256": "b302cde4fd7a71f5758c6e8a301655f776bb6c919f29fb19822c98361a5efa8f",
+          "fbxGuid": "1b42d113cf23dd142b7c448d46d0992a",
+          "triangles": 3600,
+          "vertices": 2658,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.2348
+        }
+      ],
+      "unityLodTris": [
+        15332,
+        8892,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.199999809265137,
+        4.5150017738342285,
+        6.360001564025879
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.20750021934509277,
+        0.0
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier2.prefab"
+      ],
+      "prefabGuids": [
+        "e1a695c62b4b0754e928b3e0df1af33e"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Concrete_Base",
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "72de9d8294ba7a6395ae981e75cd7f0c2ea14dc7edd1ba3a33e86d7a499e345b",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "SkylineDart_Tier3": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/SkylineDart_Tier3.fbx",
+      "fbxSha256": "60986fc469276baf0578fcc5e3156d0883bfa2d9a863d0355cc72f78ba6fb80a",
+      "fbxGuid": "b45153b7b44c7014bbfaf10eb11095b3",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineDart_Tier3.blend",
+      "sourceBlendSha256": "b3e087180f0f1ea31ae635f4a13762fcf06a3554a3e9ce9337323d52132b476a",
+      "triangles": 11176,
+      "vertices": 6438,
+      "sourceMaterialSlots": 7,
+      "lodTris": [
+        11176,
+        6482,
+        3128
+      ],
+      "lodMaterialCounts": [
+        7,
+        7,
+        7
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier3_LOD1.fbx",
+          "fbxSha256": "76693ceb9eae2321f3ddcae70bcd616d7dc10bdc22f2dd29924117d5a2a51c83",
+          "fbxGuid": "255070dd9fb63a24089dd8d9ae2cb103",
+          "triangles": 6482,
+          "vertices": 4085,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineDart_Tier3_LOD2.fbx",
+          "fbxSha256": "03f1aec5d9ce6a7fd7d95599a625852f638bc811d0b5177c451f2657c6696f42",
+          "fbxGuid": "4693d7ff05549a5408b4cc44dc73075e",
+          "triangles": 3128,
+          "vertices": 2332,
+          "materials": [
+            "Emit_Ion",
+            "Glass_Blue",
+            "Hull_Ivory",
+            "Hull_Orange",
+            "Metal_Dark",
+            "Metal_Race",
+            "Metal_Steel"
+          ],
+          "ratio": 0.28
+        }
+      ],
+      "unityLodTris": [
+        11112,
+        6418,
+        3064
+      ],
+      "unityLodMaterialSlots": [
+        7,
+        7,
+        7
+      ],
+      "unityBoundsSize": [
+        3.6000001430511475,
+        2.189412832260132,
+        6.100835800170898
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.11786603927612305,
+        0.08041763305664062
+      ],
+      "nozzleAnchorLocalPosition": [
+        0.0,
+        0.019999999552965164,
+        -2.9700000286102295
+      ],
+      "nozzleAnchorLocalEuler": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/SkylineDart_Tier3.prefab"
+      ],
+      "prefabGuids": [
+        "93904e9966fa09349adb1f64a15ffe7f"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 7,
+      "unityMaterialSlotCounts": [
+        7,
+        7,
+        7
+      ],
+      "unityMaterials": [
+        "Emit_Ion",
+        "Glass_Blue",
+        "Hull_Ivory",
+        "Hull_Orange",
+        "Metal_Dark",
+        "Metal_Race",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "da1fa3437adceb81c311a57e0d67da97bbd7f26f43be3888656dfcb7b5507f77",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    },
+    "MegapolisLauncher_Tier3": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Vehicles/MegapolisLauncher_Tier3.fbx",
+      "fbxSha256": "1db5fe82ca820cbb6efe1976ab81c656452ec84ffa5b1a9b856535133d4ab52c",
+      "fbxGuid": "58aef7627981c2a49a2bff82f8d37200",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/MegapolisLauncher_Tier3.blend",
+      "sourceBlendSha256": "24285535f287034ed702ceba8549ce1e560f20df6e7d3e8de47a6b27d591917d",
+      "triangles": 17544,
+      "vertices": 9760,
+      "sourceMaterialSlots": 6,
+      "lodTris": [
+        17544,
+        10174,
+        3600
+      ],
+      "lodMaterialCounts": [
+        6,
+        6,
+        6
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier3_LOD1.fbx",
+          "fbxSha256": "00519c6088b4b3c2881029e33f9cdb308965bec68cf88518fc2f07d14a204039",
+          "fbxGuid": "754345b80a6cb8b4c9c7a782868fbd6e",
+          "triangles": 10174,
+          "vertices": 6075,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.58
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MegapolisLauncher_Tier3_LOD2.fbx",
+          "fbxSha256": "5171f814075b746487364feaa3fe81c81e6f5969d2f933e109877120a64e11b9",
+          "fbxGuid": "1bfd2d10ec486104386a97ba0c3402f4",
+          "triangles": 3600,
+          "vertices": 2788,
+          "materials": [
+            "Concrete_Base",
+            "Launcher_Dark",
+            "Launcher_Emit",
+            "Launcher_Olive",
+            "Launcher_Sand",
+            "Metal_Steel"
+          ],
+          "ratio": 0.2052
+        }
+      ],
+      "unityLodTris": [
+        17544,
+        10174,
+        3600
+      ],
+      "unityLodMaterialSlots": [
+        6,
+        6,
+        6
+      ],
+      "unityBoundsSize": [
+        4.199999809265137,
+        4.5150017738342285,
+        6.360001564025879
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.20750021934509277,
+        0.0
+      ],
+      "nozzleAnchorLocalPosition": [],
+      "nozzleAnchorLocalEuler": [],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Vehicles/MegapolisLauncher_Tier3.prefab"
+      ],
+      "prefabGuids": [
+        "3aefdb1f3a43dc744b4698a28eba31a3"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 6,
+      "unityMaterialSlotCounts": [
+        6,
+        6,
+        6
+      ],
+      "unityMaterials": [
+        "Concrete_Base",
+        "Launcher_Dark",
+        "Launcher_Emit",
+        "Launcher_Olive",
+        "Launcher_Sand",
+        "Metal_Steel"
+      ],
+      "containsCollider": false,
+      "prefabSha256": "5c716f4ee094188a1396619790a67284d02db289ba9f1c63ee09a0425342df27",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender scripts under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 1"
+    }
+  },
+  "fx": {
+    "MegapolisIonExhaust": {
+      "path": "Assets/Game/Resources/Vfx/MegapolisIonExhaust.png",
+      "sha256": "6f5b90a8389e657ec4e6a0eb50c5817020d3f1d07a7495ebb2f4d767e0fa2ef5",
+      "bytes": 24492,
+      "role": "vfx_texture",
+      "guid": "beb3dad099744254995b46d89c30f247",
+      "width": 256,
+      "height": 256
+    }
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+    "configSha256": "79fce8f213003bd53e547bb76ee6dd3ddf391d166b78f0e88cbcc27a4b0cda4a",
+    "rocketPrefabGuids": [
+      "c00c655d629655c409ccd314d41cffe6",
+      "56dd2fd4038bfd04da587b00b565531f",
+      "1e9d6ea30b5f2d84f8e669a192522446",
+      "93904e9966fa09349adb1f64a15ffe7f"
+    ],
+    "launcherPrefabGuids": [
+      "5e1d9d67dc7262843a4a2915be53709e",
+      "2acb35d8f18b7c244ba71594cf9c20a3",
+      "e1a695c62b4b0754e928b3e0df1af33e",
+      "3aefdb1f3a43dc744b4698a28eba31a3"
+    ],
+    "configReferencesAll": true,
+    "configFields": {
+      "Id": "3",
+      "Distance": "7000",
+      "LaunchPitch": "18",
+      "TargetHeight": "24",
+      "LaunchPosition": "x: 0, y: 12, z: 0",
+      "environmentHardwareValue": "{fileID: 0}",
+      "environmentHardwareNull": true
+    },
+    "environmentHardwarePhase1Legacy": true
+  }
+}
