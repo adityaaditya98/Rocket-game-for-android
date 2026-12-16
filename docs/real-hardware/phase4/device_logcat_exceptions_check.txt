@@ -1,0 +1,17 @@
+Phase 4 device logcat exception check (final APK, Redmi Note 8 Pro cmkr6px47pugmzlv, 1080x2340)
+APK: Builds/Android/RocketGame-Development.apk, 201,419,373 bytes, SHA-256 9DF8DA668E2C46FD13EC3CCF745DBD0D2E2EF19F0DD4279C023C6325B82E7534
+
+AUTO risk-core capture flights:
+- logcat_unity_arctic.txt    (Unity:V, flight_start t=900.55, flight_end t=916.75, 16.20 s): 34 lines, 0 Exception/NullReference/FATAL.
+- logcat_unity_volcanic.txt  (Unity:V, flight_start t=662.51, flight_end t=681.85, 19.34 s): 29 lines, 0 Exception/NullReference/FATAL.
+- logcat_unity_megapolis.txt (Unity:V, flight_start t=577.84, flight_end t=601.21, 23.38 s): 54 lines, 0 Exception/NullReference/FATAL.
+- logcat_unity_volcanic_offset.txt (Unity:V, offset-trajectory AUTO approach, flight_start t=593.27, flight_end t=612.62, 19.35 s): 34 lines, 0 Exception/NullReference/FATAL.
+
+LOW-quality risk-core capture flights (QUALITY LOW via SET, screenshot proof device_settings_low_quality.png; restored AUTO proof device_settings_auto_restored.png):
+- logcat_unity_arctic_low.txt    (Unity:V, 366.14 -> 382.31, 16.17 s): 34 lines, 0 Exception/NullReference/FATAL.
+- logcat_unity_volcanic_low.txt  (Unity:V, offset-trajectory approach, 312.61 -> 331.88, 19.27 s): 34 lines, 0 Exception/NullReference/FATAL.
+- logcat_unity_megapolis_low.txt (Unity:V, 255.17 -> 278.51, 23.34 s): 39 lines, 0 Exception/NullReference/FATAL.
+
+CLEAN fresh-process perf flights (current-build perf/memory evidence, no screenshots/meminfo in-flight): logcat_perf_{arctic,volcanic,megapolis}.txt - Unity:I logs with only the joystick swipe input; 0 Unity exceptions (frame-probe windows summarized in perf-memory-summary.txt).
+
+No Unity exceptions, NullReference or FATAL lines occurred in any archived Phase 4 flight logcat; pickup chime playback via ArcadeAudio.Pickup() ran without exception (audible quality itself requires human playtest).

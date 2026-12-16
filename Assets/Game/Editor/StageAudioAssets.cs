@@ -12,7 +12,10 @@ namespace RocketGame.Editor
 
         public static void Generate(string folder, StageDefinition stage)
         {
-            stage.AmbientLoop = Create(folder + "/Generated_Ambience.wav", 3, (time, sample) =>
+            // Always keep the procedural fallback assets present, but never overwrite authored hardware-phase
+            // assignments (Desert Phase 0.5 / Phase 3 stage ambience, Phase 4 PickupClip) when ProjectSetup runs
+            // GenerateStages again during repeat-generation / Initialize.
+            AudioClip generatedAmbience = Create(folder + "/Generated_Ambience.wav", 3, (time, sample) =>
             {
                 double envelope = Math.Pow(Math.Sin(Math.PI * time / 3), 2);
                 double drift = Math.Sin(2 * Math.PI * (38 + stage.Id * 9) * time) * 0.12;
@@ -20,12 +23,14 @@ namespace RocketGame.Editor
                 double rhythm = 0.65 + 0.35 * Math.Cos((stage.Id + 1) * 2 * Math.PI * time / 3);
                 return (drift + texture * rhythm) * envelope;
             });
-            stage.VictoryCue = Create(folder + "/Generated_ClearTone.wav", 0.85, (time, sample) =>
+            AudioClip generatedVictory = Create(folder + "/Generated_ClearTone.wav", 0.85, (time, sample) =>
             {
                 double pitch = 180 + stage.Id * 36;
                 double tone = Math.Sin(2 * Math.PI * time * pitch) + 0.36 * Math.Sin(2 * Math.PI * time * pitch * 1.51);
                 return (tone * 0.32 + Noise(sample) * 0.23) * Math.Exp(-(4.8 + stage.Id * 0.4) * time);
             });
+            if (stage.AmbientLoop == null) stage.AmbientLoop = generatedAmbience;
+            if (stage.VictoryCue == null) stage.VictoryCue = generatedVictory;
         }
 
         private static AudioClip Create(string path, double duration, Func<double, int, double> sample)

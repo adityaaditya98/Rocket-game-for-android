@@ -1,0 +1,3508 @@
+{
+  "phase": "3",
+  "stage": "megapolis",
+  "stageKey": "megapolis_atoll",
+  "stageTitle": "Megapolis",
+  "generated": "2026-12-16",
+  "scope": "Megapolis Phase 3 authored world landmarks/repeat props, moving-hazard hardware, launch environment/backdrop, hazard FX, ambience loop and map thumbnail",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Megapolis",
+    "exportDir": "Assets/Game/Content/Hardware/Megapolis/Models/World",
+    "scriptsSha256": {
+      "phase3_world_lib.py": "ad9ccdb9a0cf080ef315af510ab221e372123b5a855b208b967ca33779bb469c",
+      "phase3_arctic_models.py": "fc7f79b2c69095b56a71e92eb850a46a8c2e074651589ed5bb9f09297776c9ac",
+      "phase3_volcanic_models.py": "0bf99020d4b882326333aeb4a90e3aa5dbac0b8e3bc28f6601f604fbeb46b6b0",
+      "phase3_megapolis_models.py": "6a182e85bd301586c93c91f8ea216f0a616ca4f68fe9a9b5630722de2bd60219",
+      "build_arctic_world.py": "1991cf8e3a984318771dccd4e87884c83bae30af59781a22b95611418d965838",
+      "build_volcanic_world.py": "b2941cbfccfd55a93cfaf1cbea0c30e68608f8fd04feeb89b9e6231a3243f6b5",
+      "build_megapolis_world.py": "049ec62cf10c912406c13379865572d35da90f41dc8911438426c550822e5e39",
+      "build_phase3_lods.py": "134880f77a00a04e1dc3dc91504bdd6b0d33730f1a3d5cb4558e7fc194cdb09d"
+    },
+    "contentScriptsSha256": {
+      "build_phase3_audio.py": "9ae0288c429b1ea538e0c53dd58cd23b4cf0e33fb8c1f390d6299d0ce3f38537",
+      "build_phase3_fx_textures.py": "06bfa13b90cc054573d4b543307f15b0bccc42be3aa95eaf11b77dd27ed4feb4",
+      "build_phase3_artifacts.py": "c89ee6ca913512248e60a9edbc5583c0e339601b02cb6a064ccb0c8299c857c3",
+      "validate_hardware.py": "4499c5ac8f83084ec3b872b2565db681dc0e6bc1abf2ceb6ca69d84b595f01d6"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "50a0858777b381957318a440041b90b61cab21f5fe07726ba4ee1158479c26fc",
+      "Assets/Game/Core/FlightEffects.cs": "ef3af56ba2af0ffaa6f9552ffe98f792f93657dd1520cb5694df69d3763d9249",
+      "Assets/Game/Core/GameBootstrap.cs": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "Assets/Game/Core/StageWorld.cs": "000b5f0c8e6d18b514be33eb59e388d6048faba958702d9a6fe9ee41cf3b82fb",
+      "Assets/Game/Core/StageDefinition.cs": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306"
+    },
+    "editorSha256": {
+      "Assets/Game/Editor/HardwareBuilder.Phase3.cs": "8173157d92689b90dadecb993a5cd38d4abcadafa117d09a8bf540d1a1c0e96e",
+      "Assets/Game/Editor/Phase3ContentBuilder.cs": "9dfb81dd7071613a4819599b3091966fa107072997969f0939a061858397eabe"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase3/blender-mesh-stats-megapolis.json",
+    "blenderMeshStatsSha256": "76a4f4add96583d04cd5333229db885b23efb553c26eccdd881eccf3407fba44",
+    "lodMeshStats": "docs/real-hardware/phase3/lod-mesh-stats-megapolis.json",
+    "lodMeshStatsSha256": "75166ab7de785380b0fc62c89eee36999b8731706e21ef9a52bd46773afcb80e",
+    "unityMeshStats": "docs/real-hardware/phase3/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "618cf44c370c5991ea4b23d26b4d18709bd332a4db01236efc54306677afb0de",
+    "blenderBuildLog": "docs/real-hardware/phase3/blender-build-megapolis.log",
+    "blenderBuildLogSha256": "9d1b69b8d230f5a26acd94785c1a0bca4759631f74a6311e3a728f0ca51ee0f8",
+    "unityBuildLog": "docs/real-hardware/phase3/unity-build-log.txt",
+    "unityBuildLogSha256": "108af5730fc3ecbe8d9fe34b84ab4394e4fdfe6ca937b69551bf9d841598098c",
+    "contentBuildLog": "docs/real-hardware/phase3/content-build-log.txt",
+    "contentBuildLogSha256": "375643791e98a61891f7f6fbf26d6d606e6afdca85d721ce88fc5b0e3cad016c",
+    "lodGenerator": "Tools/RealHardware/blender/build_phase3_lods.py --stage all",
+    "worldAuthoringScript": "Tools/RealHardware/blender/build_megapolis_world.py",
+    "builder": "RocketGame.Editor.HardwareBuilder.BuildPhase3Worlds + RocketGame.Editor.Phase3ContentBuilder.BuildPhase3Content"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 3 world meshes/LODs, hazard FX textures, ambience WAV loops and map thumbnail renders are original project work generated/captured with project-owned scripts and Unity (no third-party meshes, textures, audio samples or paid packs). Materials reuse existing license-cleared Resources/Surfaces PBR sets via stage palettes; VictoryCue audio untouched."
+  },
+  "materials": {
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Emit_Gold.mat",
+      "guid": "e602eeb804ff45844853f5472953e089",
+      "sha256": "cd9e63a8ce1f34d9de0862309c415dd11e77092d6afee59515cf6ce12b0b03ff"
+    },
+    "Megapolis_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Armor.mat",
+      "guid": "be11321561e71b14cbcc454dd440d2e4",
+      "sha256": "4294fa04c668f22b57e96854ea81c654f3b1710832163829baf17fc3319689c6"
+    },
+    "Megapolis_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Concrete.mat",
+      "guid": "1f58a77bfba771e4d9e21192e6a87194",
+      "sha256": "7bfc5f966ab74b023ec8e838cb0270e796e49107f555b609e37315f9cd7f1b41"
+    },
+    "Megapolis_ContainerOrange": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_ContainerOrange.mat",
+      "guid": "4d731f05d73474c4592dedaa97332785",
+      "sha256": "e7aa8e91dc483e938bad5f06c5eb1f7a9173f22a9cb87a68a242d49692f68fb1"
+    },
+    "Megapolis_DeckSteel": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DeckSteel.mat",
+      "guid": "d24114dce5927c74caa221370f78137a",
+      "sha256": "98907b601383b51d6f743272037b1253da60b18ddc39350973bba4e058bbe0d1"
+    },
+    "Megapolis_Emit_Cool": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Cool.mat",
+      "guid": "1d965656df4ecee47b6d00a6aa970b15",
+      "sha256": "880ff61a662d87ac75df0ec4d50ad4c5a4d69220a3a9f148f23d7f7d6586266c"
+    },
+    "Megapolis_Emit_Warm": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Warm.mat",
+      "guid": "17fa9fc4202687e4b98082d18ae16530",
+      "sha256": "5276e175e5f6846e025cd025b9cdf127bce47d1c9228e28ef71f5ece7074b9af"
+    },
+    "Megapolis_Facade": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Facade.mat",
+      "guid": "6458f088d0154b64dbe848648e518b2d",
+      "sha256": "a629110b7a04ed0833076ebc393b985050d0c81377ff08f1553937a0a2c07338"
+    },
+    "Megapolis_Glass": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Glass.mat",
+      "guid": "9023e62eb87135d4d828c688c5d44d81",
+      "sha256": "746b9636be804fc8e043d8a5979342fca42fcbed7a8bb8f9cf62c7fc1325c7e0"
+    },
+    "Megapolis_ShipHull": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_ShipHull.mat",
+      "guid": "b40b0b2128c8f0743aad4c78e4e3c97a",
+      "sha256": "169e605e7b2f68583e06aab50f231f9ad19a96c14668890de4362707b5294155"
+    }
+  },
+  "models": {
+    "CargoDock": {
+      "entry": "landmark.megapolis.cargo_dock",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CargoDock.fbx",
+      "fbxSha256": "cd8d672b456423dff9011555fb416029c728da6ef3e4c441b99fa278cd513567",
+      "fbxGuid": "7ead81d985a020b468e3ab4e60fd5cc8",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CargoDock.blend",
+      "sourceBlendSha256": "72d5333141aa15edf5b190a903e476b350ce881f44227d68948387c6f561f864",
+      "triangles": 13168,
+      "vertices": 7294,
+      "sourceMaterials": [
+        "Emit_Gold",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel",
+        "Megapolis_ShipHull"
+      ],
+      "lodTris": [
+        13168,
+        7636,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoDock_LOD1.fbx",
+          "fbxSha256": "014fc2b4ed6d16af4321fdc44575564985741143d3bd13cfbbe59ffe41c0a6e8",
+          "fbxGuid": "c3f84e7aa5e29e347afd9720c81f5da6",
+          "triangles": 7636,
+          "vertices": 4528,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_ShipHull"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoDock_LOD2.fbx",
+          "fbxSha256": "a9a06fc31ff14f1e253c857ac405ecf525fb2bf420088ea576ad99f17e5bbf92",
+          "fbxGuid": "ced0ea5ca907aa2488d5147b29e37cb6",
+          "triangles": 2580,
+          "vertices": 2000,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_ShipHull"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        13168,
+        7636,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_ShipHull"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_ShipHull"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_ShipHull"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        26.7500057220459,
+        -0.060779571533203125
+      ],
+      "unityBoundsSize": [
+        45.0,
+        54.500022888183594,
+        86.12158203125
+      ],
+      "unityBoundsMin": [
+        -22.5,
+        -0.5000057220458984,
+        -43.1215705871582
+      ],
+      "unityBoundsMax": [
+        22.5,
+        54.00001525878906,
+        43.0000114440918
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CargoDock.prefab",
+      "prefabGuid": "41c93182ff6d09145803031531ddc211",
+      "prefabSha256": "acccb93ccd63cc9464cd49bc5d754aab0eb908d52b0fcdbbbb6eee3fbb63808c",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": 1602212442892886358,
+          "fbxGuid": "c3f84e7aa5e29e347afd9720c81f5da6"
+        },
+        {
+          "fileID": 4511461748678137478,
+          "fbxGuid": "7ead81d985a020b468e3ab4e60fd5cc8"
+        },
+        {
+          "fileID": 7171789561584241501,
+          "fbxGuid": "ced0ea5ca907aa2488d5147b29e37cb6"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Emit_Gold",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel",
+        "Megapolis_ShipHull"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BridgeDeck_1": {
+      "entry": "landmark.megapolis.bridge_decks",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/BridgeDeck_1.fbx",
+      "fbxSha256": "1184a7205de259e9d456ea84b07e1caf6596825648ccdc68b54ef79b6afeb140",
+      "fbxGuid": "59b74146425308c4497b592468f05074",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/BridgeDeck_1.blend",
+      "sourceBlendSha256": "1e0e6c29e4d35e23e429c598f5f494a5b2a8e0cc63c6c5fe874171d6f614ab54",
+      "triangles": 8008,
+      "vertices": 4386,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        8008,
+        4300
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_1_LOD1.fbx",
+          "fbxSha256": "473d865a0c1b314eb84d123cd9aa2ba38b682f81e189e521f29dc2ccfcffc91c",
+          "fbxGuid": "fc5dea8cf2f8cf04aa1150418485361a",
+          "triangles": 4300,
+          "vertices": 2532,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        8008,
+        4300
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        40.500003814697266,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        155.8400115966797,
+        81.00000762939453,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -77.92000579833984,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        77.92000579833984,
+        81.00000762939453,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_1.prefab",
+      "prefabGuid": "d5aa3c1f32089a741afa16d7b982b4c7",
+      "prefabSha256": "855f9594072bf9ba529ea21b1b918de074fe3576dea1504ecd1304997b4cbf8d",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -2261115847697673196,
+          "fbxGuid": "59b74146425308c4497b592468f05074"
+        },
+        {
+          "fileID": 2976050621587908458,
+          "fbxGuid": "fc5dea8cf2f8cf04aa1150418485361a"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BridgeDeck_2": {
+      "entry": "landmark.megapolis.bridge_decks",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/BridgeDeck_2.fbx",
+      "fbxSha256": "a8655b0786aca5bf0a067bc372c812a999479b0969bf44b2488a8f9e4152b9cf",
+      "fbxGuid": "d113f7ae11b50834686e364074f558b7",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/BridgeDeck_2.blend",
+      "sourceBlendSha256": "904faa808dfcea9b433ce2c4481f3f1b69a895586720d279d67665ec2a04a4de",
+      "triangles": 9328,
+      "vertices": 5160,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        9328,
+        4300
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_2_LOD1.fbx",
+          "fbxSha256": "e7ab530db98461386a91df4eefca93114f245906c57c1e827caf73b37e256d62",
+          "fbxGuid": "8dfe4762ee1df1241b99f864787e1112",
+          "triangles": 4300,
+          "vertices": 2646,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        9328,
+        4300
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        40.500003814697266,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        155.8400115966797,
+        81.00000762939453,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -77.92000579833984,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        77.92000579833984,
+        81.00000762939453,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_2.prefab",
+      "prefabGuid": "346162baf76c47d4cb47563b80b2d017",
+      "prefabSha256": "eddf99bbd57d9bb67304323d8eb98667f8642a04918e86e6d013f73790a9fae9",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": 2164929270437382146,
+          "fbxGuid": "8dfe4762ee1df1241b99f864787e1112"
+        },
+        {
+          "fileID": 2960833942338016687,
+          "fbxGuid": "d113f7ae11b50834686e364074f558b7"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BridgeDeck_3": {
+      "entry": "landmark.megapolis.bridge_decks",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/BridgeDeck_3.fbx",
+      "fbxSha256": "2fd4985c9cfa1f8f68d9bbc4a50153826aaa05327f735f59fa90a0305b391f8c",
+      "fbxGuid": "e29335d725cbb194395179db374d009e",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/BridgeDeck_3.blend",
+      "sourceBlendSha256": "b1a552db9b68b0bf61be2367855cc9afc44ea41bf5a7025f7ef9a86afd38a053",
+      "triangles": 7872,
+      "vertices": 4348,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        7872,
+        4300
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_3_LOD1.fbx",
+          "fbxSha256": "24b04953f473926eab77ff18527312c9351cb9a8b69d4bea00991fe2ef363478",
+          "fbxGuid": "3159f8902f9a81d4196c3a129cb1acac",
+          "triangles": 4300,
+          "vertices": 2562,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        7872,
+        4300
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        40.500003814697266,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        155.8400115966797,
+        81.00000762939453,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -77.92000579833984,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        77.92000579833984,
+        81.00000762939453,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_3.prefab",
+      "prefabGuid": "84598afe372c5f14a90f57267bff2fa2",
+      "prefabSha256": "c4d95f08c020f26f5f9dff3307b96b32976b0cf6dd3bd02e01af9601589e7f2b",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -7728261302489467116,
+          "fbxGuid": "3159f8902f9a81d4196c3a129cb1acac"
+        },
+        {
+          "fileID": 8138333953473405598,
+          "fbxGuid": "e29335d725cbb194395179db374d009e"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BridgeDeck_4": {
+      "entry": "landmark.megapolis.bridge_decks",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/BridgeDeck_4.fbx",
+      "fbxSha256": "4753bc11ed11c18a64b64b2ca17b284ea85cfc5b9bd8aad5c31de47ebd65104f",
+      "fbxGuid": "690c6a6ddc51a924ba51b39804487b9c",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/BridgeDeck_4.blend",
+      "sourceBlendSha256": "c056dc1f600d56aa16e1bf2fb3e5dc327a1bf04a6bd8b33fb8c2a6312a487777",
+      "triangles": 8008,
+      "vertices": 4386,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        8008,
+        4300
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_4_LOD1.fbx",
+          "fbxSha256": "9d4c30a8b7dcc21eea86ee5bd9af9b9d90b4cda1900070c4f18ba8e9cabaf960",
+          "fbxGuid": "7d2244e7057255c48b26d6850fc9840d",
+          "triangles": 4300,
+          "vertices": 2532,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        8008,
+        4300
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        40.500003814697266,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        155.8400115966797,
+        81.00000762939453,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -77.92000579833984,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        77.92000579833984,
+        81.00000762939453,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_4.prefab",
+      "prefabGuid": "8c51ec8140204714cb835889e2c80bb1",
+      "prefabSha256": "c498213af3cc26b0fb3b467b7832768a4a6e1e7792ff542b891123934abd9de7",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -4110801557672013534,
+          "fbxGuid": "690c6a6ddc51a924ba51b39804487b9c"
+        },
+        {
+          "fileID": 2193698873614084766,
+          "fbxGuid": "7d2244e7057255c48b26d6850fc9840d"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BridgeDeck_5": {
+      "entry": "landmark.megapolis.bridge_decks",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/BridgeDeck_5.fbx",
+      "fbxSha256": "83e86eed1140e9f18e12f68285e00397e8794d8710dc4a507c26aaec9c936414",
+      "fbxGuid": "6391bfab762c93041883d771f2c54632",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/BridgeDeck_5.blend",
+      "sourceBlendSha256": "9b1ebe1d37e44c7cfc8beeb444cc941ae5037868e6a30e9c45c07770cbdecf19",
+      "triangles": 9328,
+      "vertices": 5160,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        9328,
+        4300
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_5_LOD1.fbx",
+          "fbxSha256": "e7df39529f9a6b6eff33aa4750c2849fbc6730d41379e913ab6f86d13cf6c14c",
+          "fbxGuid": "b3c2a648a41ddd8499ee77b94ab62497",
+          "triangles": 4300,
+          "vertices": 2646,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        9328,
+        4300
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        40.500003814697266,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        155.8400115966797,
+        81.00000762939453,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -77.92000579833984,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        77.92000579833984,
+        81.00000762939453,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_5.prefab",
+      "prefabGuid": "8620de0f62f6b8a43a0b0ddf80e8c862",
+      "prefabSha256": "b62a75875ea9fa0638368416071a984f720abb18084494a22e8236089339bd7a",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -4194195769278687606,
+          "fbxGuid": "b3c2a648a41ddd8499ee77b94ab62497"
+        },
+        {
+          "fileID": 8771456626746861860,
+          "fbxGuid": "6391bfab762c93041883d771f2c54632"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "BridgeDeck_6": {
+      "entry": "landmark.megapolis.bridge_decks",
+      "category": "mid",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/BridgeDeck_6.fbx",
+      "fbxSha256": "66578ddae5a9aea92198c6153ca13df008b4003a0f68e052a69684d83ee20e36",
+      "fbxGuid": "c47b19b21b21b2f45bfb74a0f2ddbd9b",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/BridgeDeck_6.blend",
+      "sourceBlendSha256": "59b6c6dc24e9fac846e885ac22ffac16973f7821352752114565c850d380192a",
+      "triangles": 10852,
+      "vertices": 5946,
+      "sourceMaterials": [
+        "Emit_Gold",
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel"
+      ],
+      "lodTris": [
+        10852,
+        4300
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/BridgeDeck_6_LOD1.fbx",
+          "fbxSha256": "6f508a60a1d8bac741f20bf3a331e967c16697cfb6acbdbb959c9f7efb87ea5d",
+          "fbxGuid": "e1cf576974ba96849a0acf836ea09927",
+          "triangles": 4300,
+          "vertices": 2670,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel"
+          ],
+          "budget": 5000,
+          "shadows": true
+        }
+      ],
+      "unityLodTris": [
+        10852,
+        4300
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_Gold",
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        57.50000762939453,
+        -6.67572021484375e-06
+      ],
+      "unityBoundsSize": [
+        155.8400115966797,
+        115.00001525878906,
+        24.08001708984375
+      ],
+      "unityBoundsMin": [
+        -77.92000579833984,
+        0.0,
+        -12.04001522064209
+      ],
+      "unityBoundsMax": [
+        77.92000579833984,
+        115.00001525878906,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_6.prefab",
+      "prefabGuid": "b05ae5dbaa6d36c43ad707a8ddb39dc4",
+      "prefabSha256": "e57ed8ff1f5a40d37362092c476639bafa92e70f815d89dcb6b1cf55b49ed535",
+      "lodLevels": 2,
+      "meshSubassets": [
+        {
+          "fileID": -4307964510643153272,
+          "fbxGuid": "c47b19b21b21b2f45bfb74a0f2ddbd9b"
+        },
+        {
+          "fileID": 1312318155643686769,
+          "fbxGuid": "e1cf576974ba96849a0acf836ea09927"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3
+      ],
+      "materials": [
+        "Emit_Gold",
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "DowntownHeroTower": {
+      "entry": "landmark.megapolis.skyline",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/DowntownHeroTower.fbx",
+      "fbxSha256": "ad121c3c4abf183a939b0a152c7479d464e5bfe6bc2e7572310608398a0b4d4f",
+      "fbxGuid": "eae8e1e48aa7a214999a43527863d8a2",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/DowntownHeroTower.blend",
+      "sourceBlendSha256": "6f0c17c2a1dec1b859834eaf4488cdff293926643eaefac20c877152a5c8e03e",
+      "triangles": 17236,
+      "vertices": 9436,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        17236,
+        9996,
+        2584
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownHeroTower_LOD1.fbx",
+          "fbxSha256": "fe2c9360942979b039d63337d1716efdc07d4d06ccaa4b22e00deba4c1351fda",
+          "fbxGuid": "d4ada52ebefe5334aad4a2fb38ea91d0",
+          "triangles": 9996,
+          "vertices": 5816,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownHeroTower_LOD2.fbx",
+          "fbxSha256": "c5b960622c6ebe989f9d8af1d2b4c3847f613a066e78fd053ace267fda393e08",
+          "fbxGuid": "4bf85a5e2d2f5894aa18d2b9f12056b4",
+          "triangles": 2584,
+          "vertices": 2110,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        17236,
+        9996,
+        2584
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        70.2514877319336,
+        -7.62939453125e-06
+      ],
+      "unityBoundsSize": [
+        56.0,
+        147.50299072265625,
+        111.00003051757812
+      ],
+      "unityBoundsMin": [
+        -28.0,
+        -3.5000076293945312,
+        -55.500022888183594
+      ],
+      "unityBoundsMax": [
+        28.0,
+        144.00299072265625,
+        55.50000762939453
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/DowntownHeroTower.prefab",
+      "prefabGuid": "32257717a3617a047ad1754c68fc7c27",
+      "prefabSha256": "a9a4b91e98d155ad00636fe066b8ca7ee032f2f47f03c91b34033839fdb9a3c0",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -1030039126245567556,
+          "fbxGuid": "eae8e1e48aa7a214999a43527863d8a2"
+        },
+        {
+          "fileID": -5606038110700690012,
+          "fbxGuid": "d4ada52ebefe5334aad4a2fb38ea91d0"
+        },
+        {
+          "fileID": -7945954104254559999,
+          "fbxGuid": "4bf85a5e2d2f5894aa18d2b9f12056b4"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "SkylineCluster1": {
+      "entry": "landmark.megapolis.skyline",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/SkylineCluster1.fbx",
+      "fbxSha256": "2314942a68cdaa146c3f588522a01521700f99d00c68c0b20104bb5750ec3286",
+      "fbxGuid": "ad65fcf2b711ba446aa86d13d52d738e",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineCluster1.blend",
+      "sourceBlendSha256": "96cd239611ccdc09b79e64c08f0fffbf6014634a8848275f57f9352a863d12ce",
+      "triangles": 13944,
+      "vertices": 7640,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        13944,
+        8086,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster1_LOD1.fbx",
+          "fbxSha256": "e22936066316b6f415e5c0965faf7b8d244b00db8ca8c63d6a5d73f771178070",
+          "fbxGuid": "1cc9645f56e9b764da6a8a35a5302417",
+          "triangles": 8086,
+          "vertices": 4711,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster1_LOD2.fbx",
+          "fbxSha256": "4bd23b2ae6ec371c1fc1bc22359803aa99502ae1779072c1c9d8050e91c781d4",
+          "fbxGuid": "cde36d97c48141340a2ec855c026bd44",
+          "triangles": 2580,
+          "vertices": 1958,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        13944,
+        8086,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        51.25251388549805,
+        -7.62939453125e-06
+      ],
+      "unityBoundsSize": [
+        56.0,
+        109.50504302978516,
+        111.00003051757812
+      ],
+      "unityBoundsMin": [
+        -28.0,
+        -3.5000076293945312,
+        -55.500022888183594
+      ],
+      "unityBoundsMax": [
+        28.0,
+        106.00503540039062,
+        55.50000762939453
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster1.prefab",
+      "prefabGuid": "e75f5568c28c9d441a34f14d71484f3e",
+      "prefabSha256": "32f59253fc815b430b9bf22180762f498ab0912d882ee6a9094907583af05fa8",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -5510562922714561315,
+          "fbxGuid": "ad65fcf2b711ba446aa86d13d52d738e"
+        },
+        {
+          "fileID": -6718973958351155816,
+          "fbxGuid": "1cc9645f56e9b764da6a8a35a5302417"
+        },
+        {
+          "fileID": 6243335032962010893,
+          "fbxGuid": "cde36d97c48141340a2ec855c026bd44"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "SkylineCluster3": {
+      "entry": "landmark.megapolis.skyline",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/SkylineCluster3.fbx",
+      "fbxSha256": "23d68eb1ba1673d6086b57c29cb5997b663cd8242adec8decc7c68acb613bc24",
+      "fbxGuid": "5f63a6ba1260f8a47be4f3d533e0fff5",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineCluster3.blend",
+      "sourceBlendSha256": "ba027a0a5641e132c38604512c44813fb97823eb5ce5a54604a6432427a64a2c",
+      "triangles": 14648,
+      "vertices": 8024,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        14648,
+        8494,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster3_LOD1.fbx",
+          "fbxSha256": "abb064f758ce77c5a2496685e300c13b8c1b1043bfaccaa03f736678fbfa10a7",
+          "fbxGuid": "667d2534ce367c14e86b450ea05df917",
+          "triangles": 8494,
+          "vertices": 4947,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster3_LOD2.fbx",
+          "fbxSha256": "b12b211a4612ef8069bfb17755a1537e65b2452eee862e6e09f4b4840d4a59db",
+          "fbxGuid": "a07d3fa9336b3f84da25c91dfec2518e",
+          "triangles": 2580,
+          "vertices": 1990,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        14648,
+        8494,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        51.251319885253906,
+        -7.62939453125e-06
+      ],
+      "unityBoundsSize": [
+        56.0,
+        109.50265502929688,
+        111.00003051757812
+      ],
+      "unityBoundsMin": [
+        -28.0,
+        -3.5000076293945312,
+        -55.500022888183594
+      ],
+      "unityBoundsMax": [
+        28.0,
+        106.00264739990234,
+        55.50000762939453
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster3.prefab",
+      "prefabGuid": "57dd94c3cbc311442af4219ca1f8b984",
+      "prefabSha256": "958ad341b7149b421ba2d9050c354d63657be6b7a45bc219e7257a5163ef0348",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -2410152145755466293,
+          "fbxGuid": "5f63a6ba1260f8a47be4f3d533e0fff5"
+        },
+        {
+          "fileID": -8578661919479358307,
+          "fbxGuid": "a07d3fa9336b3f84da25c91dfec2518e"
+        },
+        {
+          "fileID": 3378999776332026817,
+          "fbxGuid": "667d2534ce367c14e86b450ea05df917"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "SkylineCluster4": {
+      "entry": "landmark.megapolis.skyline",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/SkylineCluster4.fbx",
+      "fbxSha256": "37143a725010fb95ff0b9ced173a8222143e13b396e366f605f78b47b9e86363",
+      "fbxGuid": "29a4de5f9520ceb4bbe45521747a6ac7",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineCluster4.blend",
+      "sourceBlendSha256": "995664088a6cf0a2466fdfcf7e2ed02af5c94fe3544453b143cd4029f75bcf56",
+      "triangles": 10256,
+      "vertices": 5624,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        10256,
+        5948,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster4_LOD1.fbx",
+          "fbxSha256": "d8658e355d425506aa3ad4dd80eb6f4e0f5560ed8e863bf39249dee18496c15a",
+          "fbxGuid": "25f1974278996b74f9c25122c9f95f56",
+          "triangles": 5948,
+          "vertices": 3470,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster4_LOD2.fbx",
+          "fbxSha256": "5fbbe1dc8d3e260372bb7f74dc4e8ced722d4b5c6e4e4cb74ee89334e3e2d007",
+          "fbxGuid": "5b96ee8e0baae0747a63f27540dc90b1",
+          "triangles": 2580,
+          "vertices": 1786,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        10256,
+        5948,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        23.250001907348633,
+        -3.814697265625e-06
+      ],
+      "unityBoundsSize": [
+        56.0,
+        53.50001907348633,
+        111.0000228881836
+      ],
+      "unityBoundsMin": [
+        -28.0,
+        -3.5000076293945312,
+        -55.50001525878906
+      ],
+      "unityBoundsMax": [
+        28.0,
+        50.0000114440918,
+        55.50000762939453
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster4.prefab",
+      "prefabGuid": "db34491807f17ce4a8caf8a4d131275e",
+      "prefabSha256": "e716ad3ab6155d42168c912a0d9c04c0c8e5e8baa39861916a765bb45a9e06a4",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4954308399965022782,
+          "fbxGuid": "25f1974278996b74f9c25122c9f95f56"
+        },
+        {
+          "fileID": -5786954730504958866,
+          "fbxGuid": "29a4de5f9520ceb4bbe45521747a6ac7"
+        },
+        {
+          "fileID": -816633382462417232,
+          "fbxGuid": "5b96ee8e0baae0747a63f27540dc90b1"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "SkylineCluster5": {
+      "entry": "landmark.megapolis.skyline",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/SkylineCluster5.fbx",
+      "fbxSha256": "cf29b5936caf1e0178b6223e6e3ae9b04d03c70e78a6774ce948c1dfccfae5a3",
+      "fbxGuid": "4bd060ff780271f4981d7a11dd45db74",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/SkylineCluster5.blend",
+      "sourceBlendSha256": "b55830d6763f8ce3cd87f37c038a04e1cfd7d1a23d41b0d3583d34a31c6098dd",
+      "triangles": 10212,
+      "vertices": 5600,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        10212,
+        5922,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster5_LOD1.fbx",
+          "fbxSha256": "982434fc05a676a59a6f2fa3519b6bfc1b95c23b39358aee4a3c9f300a83593b",
+          "fbxGuid": "184c7a285e13ca74399f2cfcc00557cd",
+          "triangles": 5922,
+          "vertices": 3455,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/SkylineCluster5_LOD2.fbx",
+          "fbxSha256": "1f10101b1be7d4f052b1504cad0939a31cf763fb9587516e44bcf8cecb06210b",
+          "fbxGuid": "698427028757b6449b367eb93908fa0e",
+          "triangles": 2580,
+          "vertices": 1784,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        10212,
+        5922,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        23.250001907348633,
+        -3.814697265625e-06
+      ],
+      "unityBoundsSize": [
+        56.0,
+        53.50001907348633,
+        111.0000228881836
+      ],
+      "unityBoundsMin": [
+        -28.0,
+        -3.5000076293945312,
+        -55.50001525878906
+      ],
+      "unityBoundsMax": [
+        28.0,
+        50.0000114440918,
+        55.50000762939453
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster5.prefab",
+      "prefabGuid": "b7374577f32273e47bd47873b5e4f498",
+      "prefabSha256": "df36e9d3370500ca83d543cce18c47a1de1c9cfc92b03b24976642440780ee19",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -301827551551968433,
+          "fbxGuid": "4bd060ff780271f4981d7a11dd45db74"
+        },
+        {
+          "fileID": 167167014278508863,
+          "fbxGuid": "698427028757b6449b367eb93908fa0e"
+        },
+        {
+          "fileID": 7916064605343911571,
+          "fbxGuid": "184c7a285e13ca74399f2cfcc00557cd"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "FinanceSkybridge": {
+      "entry": "landmark.megapolis.skybridges",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/FinanceSkybridge.fbx",
+      "fbxSha256": "302f0eefdd07e15582c4a34b9df4ef942b0a541ae219a51735c094f2820146cc",
+      "fbxGuid": "2085794e730af0b408b6e27308110932",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/FinanceSkybridge.blend",
+      "sourceBlendSha256": "2e66cdb97a5a076eacbabb467494811b79735a364ebb1992412d2c3fc4f599b0",
+      "triangles": 12904,
+      "vertices": 7092,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        12904,
+        7484,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/FinanceSkybridge_LOD1.fbx",
+          "fbxSha256": "0f6b6af1381f5c9629c6a1fcf9f433901f14c59c4fbff76858705fc8143419b1",
+          "fbxGuid": "48ce642c69df1ef49ac41c39cc2eaa15",
+          "triangles": 7484,
+          "vertices": 4382,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/FinanceSkybridge_LOD2.fbx",
+          "fbxSha256": "0718eb0315b2a0df507683bbfa8282162a6d5338e9783a61b501de4e23a2613a",
+          "fbxGuid": "16410df607fb619449bfbe302c92c994",
+          "triangles": 2580,
+          "vertices": 1930,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        12904,
+        7484,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        38.500003814697266,
+        -4.76837158203125e-06
+      ],
+      "unityBoundsSize": [
+        162.8400115966797,
+        77.00000762939453,
+        24.080013275146484
+      ],
+      "unityBoundsMin": [
+        -81.42000579833984,
+        0.0,
+        -12.040011405944824
+      ],
+      "unityBoundsMax": [
+        81.42000579833984,
+        77.00000762939453,
+        12.04000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/FinanceSkybridge.prefab",
+      "prefabGuid": "7e7cb3d1e46065d41b95abfabff71572",
+      "prefabSha256": "870b747e699245262da49c01342b955b0a28b34f363074fa617298473458f685",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -4223324248606180192,
+          "fbxGuid": "16410df607fb619449bfbe302c92c994"
+        },
+        {
+          "fileID": -5352058147514524625,
+          "fbxGuid": "48ce642c69df1ef49ac41c39cc2eaa15"
+        },
+        {
+          "fileID": 8661311180969271591,
+          "fbxGuid": "2085794e730af0b408b6e27308110932"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "DowntownSkybridge": {
+      "entry": "landmark.megapolis.skybridges",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/DowntownSkybridge.fbx",
+      "fbxSha256": "f289b5ebb7ec06219806f07004736be9bf8e92779fea97c7568342f1c5a8c15d",
+      "fbxGuid": "4ae55f502e2162c40ba5c79e3506e170",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/DowntownSkybridge.blend",
+      "sourceBlendSha256": "0cb2cd4a480018db6e6de6ffb013f8b53166a5509a2bc1b6cee38e44393c9adc",
+      "triangles": 9804,
+      "vertices": 5388,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        9804,
+        5686,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownSkybridge_LOD1.fbx",
+          "fbxSha256": "b7873e639a7e941e64f6c856f95ec86fa6e8c6e8c4ab82aed983542939b5458b",
+          "fbxGuid": "2b92571762cce9f42a4ae3fb429eb8e3",
+          "triangles": 5686,
+          "vertices": 3329,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/DowntownSkybridge_LOD2.fbx",
+          "fbxSha256": "eb0378403aae9dc6fee6bcb98777308b3a31251fabf5300708b43ee9532f4908",
+          "fbxGuid": "cf3bbef094d6eb9489e1d052aa0d3b41",
+          "triangles": 2580,
+          "vertices": 1776,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        9804,
+        5686,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        33.500003814697266,
+        -0.23500347137451172
+      ],
+      "unityBoundsSize": [
+        108.55999755859375,
+        67.00000762939453,
+        27.550010681152344
+      ],
+      "unityBoundsMin": [
+        -54.279998779296875,
+        0.0,
+        -14.010008811950684
+      ],
+      "unityBoundsMax": [
+        54.279998779296875,
+        67.00000762939453,
+        13.54000186920166
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/DowntownSkybridge.prefab",
+      "prefabGuid": "d9e01de36d507c546804e399dc22b4bf",
+      "prefabSha256": "5e1eb806950359f0ee80145178fdbe50e7cf7cdcdaec61405b65abb31e996f20",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -3669864309615281816,
+          "fbxGuid": "4ae55f502e2162c40ba5c79e3506e170"
+        },
+        {
+          "fileID": -8669914187950547586,
+          "fbxGuid": "cf3bbef094d6eb9489e1d052aa0d3b41"
+        },
+        {
+          "fileID": 8181398584372092602,
+          "fbxGuid": "2b92571762cce9f42a4ae3fb429eb8e3"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CargoAirship": {
+      "entry": "landmark.megapolis.airship",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CargoAirship.fbx",
+      "fbxSha256": "4050c4f79c36052ae2981ce7d76578717e8102be80492ec390645334eb689c30",
+      "fbxGuid": "022fe7dd2698b064aac4ea207af77f0b",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CargoAirship.blend",
+      "sourceBlendSha256": "06217f3a4b2a4f9052396157835839f10bca2b9bc20d4ba5233e25670d3e990b",
+      "triangles": 4232,
+      "vertices": 2318,
+      "sourceMaterials": [
+        "Emit_Gold",
+        "Megapolis_Armor",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel"
+      ],
+      "lodTris": [
+        4232,
+        2454,
+        1268
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoAirship_LOD1.fbx",
+          "fbxSha256": "ff984437bf662e37ddcd975496e4c1593127cb1101ef7170ff779fa69978ff5c",
+          "fbxGuid": "1c5236dbeafad1f4eabdfafbc19b0729",
+          "triangles": 2454,
+          "vertices": 1429,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CargoAirship_LOD2.fbx",
+          "fbxSha256": "194d73548a65b22fc6241cf3a2914a2d97169798d43581cf031ff0debfe8fba3",
+          "fbxGuid": "f9dfe4c35462f494e9a3b9eaea04f1d9",
+          "triangles": 1268,
+          "vertices": 836,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        4232,
+        2454,
+        1268
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.75,
+        -0.75,
+        0.0
+      ],
+      "unityBoundsSize": [
+        54.5,
+        21.500003814697266,
+        18.62800407409668
+      ],
+      "unityBoundsMin": [
+        -26.5,
+        -11.500001907348633,
+        -9.31400203704834
+      ],
+      "unityBoundsMax": [
+        28.0,
+        10.000001907348633,
+        9.31400203704834
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CargoAirship.prefab",
+      "prefabGuid": "30d30ec2fc8f23a4a98f668f62ea8966",
+      "prefabSha256": "572c6f65f38a64c8af42e39c4d9aad7d4e7c392ef62483360a247901dbf2d54f",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -2663707634562845032,
+          "fbxGuid": "1c5236dbeafad1f4eabdfafbc19b0729"
+        },
+        {
+          "fileID": -2781788889018946595,
+          "fbxGuid": "022fe7dd2698b064aac4ea207af77f0b"
+        },
+        {
+          "fileID": 2863012806505662651,
+          "fbxGuid": "f9dfe4c35462f494e9a3b9eaea04f1d9"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Emit_Gold",
+        "Megapolis_Armor",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "MaglevTrain": {
+      "entry": "landmark.megapolis.maglev",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/MaglevTrain.fbx",
+      "fbxSha256": "b987a216e094d5e450a253db028ebc666d0ed56838f6278a5a00fd2fc48daf30",
+      "fbxGuid": "87eb362f3ec08c4469daec571c11d283",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/MaglevTrain.blend",
+      "sourceBlendSha256": "becbc2a3475eacfa2ebc44b3a20341b3e7315229796f8120d4658f83d406d54b",
+      "triangles": 5916,
+      "vertices": 3256,
+      "sourceMaterials": [
+        "Emit_Gold",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool"
+      ],
+      "lodTris": [
+        5884,
+        3430,
+        1774
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MaglevTrain_LOD1.fbx",
+          "fbxSha256": "4bd43d15a8792dad09e9edf8c1670ff8f49cefb382ebef1fb6c801c88bbf3efd",
+          "fbxGuid": "8d33c5386f562044d8a3b71cf51d4804",
+          "triangles": 3430,
+          "vertices": 2013,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/MaglevTrain_LOD2.fbx",
+          "fbxSha256": "a1846017109a787b2cf4c43b34879515ae8c245907a5eadad42b2b4a4e679d58",
+          "fbxGuid": "3172d2263a6f1d74ab9399c6c27b8f14",
+          "triangles": 1774,
+          "vertices": 1185,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        5884,
+        3398,
+        1742
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool"
+        ]
+      ],
+      "unityBoundsCenter": [
+        2.0249996185302734,
+        0.0,
+        0.0
+      ],
+      "unityBoundsSize": [
+        54.04999923706055,
+        9.000001907348633,
+        9.080001831054688
+      ],
+      "unityBoundsMin": [
+        -25.0,
+        -4.500000953674316,
+        -4.540000915527344
+      ],
+      "unityBoundsMax": [
+        29.049999237060547,
+        4.500000953674316,
+        4.540000915527344
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/MaglevTrain.prefab",
+      "prefabGuid": "fa947907d51e9e84da3b6d5b0a6be684",
+      "prefabSha256": "1085602acf3c6bf8dd2adcdc24e1c922a863acb7016f7060937f91c02334156c",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -1161960853953680788,
+          "fbxGuid": "3172d2263a6f1d74ab9399c6c27b8f14"
+        },
+        {
+          "fileID": 6318505816830196198,
+          "fbxGuid": "8d33c5386f562044d8a3b71cf51d4804"
+        },
+        {
+          "fileID": 893479547710151513,
+          "fbxGuid": "87eb362f3ec08c4469daec571c11d283"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Emit_Gold",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityQuay": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityQuay.fbx",
+      "fbxSha256": "023f071ef243e9a05fc55aed75afb78b580cc8b051c8645f32b3414e151e19e5",
+      "fbxGuid": "f3583a4a84ddd064fa361a93273b22e0",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityQuay.blend",
+      "sourceBlendSha256": "36913c98a9bc1bb8e9017471acb7eb2c5e6871242f976bb29ceaac7159277939",
+      "triangles": 1592,
+      "vertices": 896,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        1592,
+        922,
+        476
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityQuay_LOD1.fbx",
+          "fbxSha256": "4edada755fed00c0adeee141edbc6b51a7f6dcaee75b75c5c33ec3aa4f0328c0",
+          "fbxGuid": "46540e75e913eb44cbc5241fe44a42a1",
+          "triangles": 922,
+          "vertices": 561,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityQuay_LOD2.fbx",
+          "fbxSha256": "90ef0f3961a7c50390e0d0f602b5153123189a6269eac94709881673e27d5593",
+          "fbxGuid": "6b05981b4fcb94640aa8ea46a3b25d95",
+          "triangles": 476,
+          "vertices": 338,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1592,
+        922,
+        476
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        1.455000400543213,
+        0.0
+      ],
+      "unityBoundsSize": [
+        99.01250457763672,
+        15.910015106201172,
+        104.01251983642578
+      ],
+      "unityBoundsMin": [
+        -49.50625228881836,
+        -6.500007152557373,
+        -52.00625991821289
+      ],
+      "unityBoundsMax": [
+        49.50625228881836,
+        9.41000747680664,
+        52.00625991821289
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityQuay.prefab",
+      "prefabGuid": "91222bc7ed19af24d93c7da9cb8c0e84",
+      "prefabSha256": "6ce1969e95ec67112e09515293cc4cf13d2a99fabe994aad203816c5cff612ae",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -5899607556586993837,
+          "fbxGuid": "6b05981b4fcb94640aa8ea46a3b25d95"
+        },
+        {
+          "fileID": -749039813135911005,
+          "fbxGuid": "46540e75e913eb44cbc5241fe44a42a1"
+        },
+        {
+          "fileID": -7954056175348787094,
+          "fbxGuid": "f3583a4a84ddd064fa361a93273b22e0"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityTower_A": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityTower_A.fbx",
+      "fbxSha256": "0fa7f51f7cdade952b9ed2971c0ca6e7f595ea6d8b99a1179df35218830e54f8",
+      "fbxGuid": "7a8d02962bc998040b750f381733d85c",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityTower_A.blend",
+      "sourceBlendSha256": "3680b25ee212dd0c184db9a3703028e249ed3e34194052c88142d0db06b5b3d1",
+      "triangles": 8876,
+      "vertices": 4844,
+      "sourceMaterials": [
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        8876,
+        5148,
+        2580
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_A_LOD1.fbx",
+          "fbxSha256": "e546f1556e4558bbf71947c91d9c88aae41c6cae35685fda6fea150ac462232c",
+          "fbxGuid": "f8ffd554c0108814c90f353e4f203907",
+          "triangles": 5148,
+          "vertices": 2980,
+          "materials": [
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_A_LOD2.fbx",
+          "fbxSha256": "c2edfdfcb1496eb31ab4ae1be11a414a800f48f0cd96d3c0c71afdbab924273f",
+          "fbxGuid": "820baaee2b9d6d4498e32fcb2570dc03",
+          "triangles": 2580,
+          "vertices": 1696,
+          "materials": [
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        8876,
+        5148,
+        2580
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        50.00000762939453,
+        -5.7220458984375e-06
+      ],
+      "unityBoundsSize": [
+        23.0,
+        100.00001525878906,
+        22.00001335144043
+      ],
+      "unityBoundsMin": [
+        -11.5,
+        0.0,
+        -11.000012397766113
+      ],
+      "unityBoundsMax": [
+        11.5,
+        100.00001525878906,
+        11.000000953674316
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityTower_A.prefab",
+      "prefabGuid": "c489a748b068cf84983c70722e9abb6b",
+      "prefabSha256": "1a646266f69f9e4601fa78451202b2e81094e9ee6a2f606554b3d5cc6af48b5d",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -7114479253029192547,
+          "fbxGuid": "f8ffd554c0108814c90f353e4f203907"
+        },
+        {
+          "fileID": 3251568966298759636,
+          "fbxGuid": "820baaee2b9d6d4498e32fcb2570dc03"
+        },
+        {
+          "fileID": 8613375170397547267,
+          "fbxGuid": "7a8d02962bc998040b750f381733d85c"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityTower_B": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityTower_B.fbx",
+      "fbxSha256": "60e0fd8ec5a22b2470e109a2b869f65eddb5fe40c54fd1c8e81f61ccb155c124",
+      "fbxGuid": "e691dae4a1bdb8b49b81f352e1a8fd22",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityTower_B.blend",
+      "sourceBlendSha256": "b71bbd4ef1d166745899432e4c85bd58569d02e9e5ccaba82f222c127ebbe87e",
+      "triangles": 8560,
+      "vertices": 4672,
+      "sourceMaterials": [
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        8560,
+        4964,
+        2568
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_B_LOD1.fbx",
+          "fbxSha256": "29844113371a4c8958309cfb3495d4f8fca6f93764e5920b81ac981729fb4a63",
+          "fbxGuid": "f36143f36dad65a45a10c92c19315657",
+          "triangles": 4964,
+          "vertices": 2874,
+          "materials": [
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityTower_B_LOD2.fbx",
+          "fbxSha256": "aa1fc2eef7da488fac6e2a9b490cdfd355112f415636e099a3d562f3b8cb1ef3",
+          "fbxGuid": "7d09fe9d09548754f8544484dd4157ee",
+          "triangles": 2568,
+          "vertices": 1676,
+          "materials": [
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        8560,
+        4964,
+        2568
+      ],
+      "unityLodMaterialSlots": [
+        3,
+        3,
+        3
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Emit_Warm",
+          "Megapolis_Facade",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        50.00000762939453,
+        -5.7220458984375e-06
+      ],
+      "unityBoundsSize": [
+        23.0,
+        100.00001525878906,
+        22.00001335144043
+      ],
+      "unityBoundsMin": [
+        -11.5,
+        0.0,
+        -11.000012397766113
+      ],
+      "unityBoundsMax": [
+        11.5,
+        100.00001525878906,
+        11.000000953674316
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityTower_B.prefab",
+      "prefabGuid": "8b34dbb811e9cf64d8e8ad2b7f02e14d",
+      "prefabSha256": "c4456d94ac356ec3447f3cd22e0c0f278899496ddfdfd2c709489bf9339a3b14",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -7302188129057704531,
+          "fbxGuid": "7d09fe9d09548754f8544484dd4157ee"
+        },
+        {
+          "fileID": 2235948707813622103,
+          "fbxGuid": "f36143f36dad65a45a10c92c19315657"
+        },
+        {
+          "fileID": 8624403249199842394,
+          "fbxGuid": "e691dae4a1bdb8b49b81f352e1a8fd22"
+        }
+      ],
+      "materialSlots": 3,
+      "materialSlotCounts": [
+        3,
+        3,
+        3
+      ],
+      "materials": [
+        "Megapolis_Emit_Warm",
+        "Megapolis_Facade",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityLaunchOperations": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityLaunchOperations.fbx",
+      "fbxSha256": "08d5507a146bc2dbdb7a030e426bcbcafd45a529c0911dce4f2316d1b9a963ff",
+      "fbxGuid": "db700bc587a1db745a5006a03cf2ef57",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityLaunchOperations.blend",
+      "sourceBlendSha256": "5f8be113f89199f2f9ae459aaa325b477fb7218e4fcdffca1007cd582b460182",
+      "triangles": 1964,
+      "vertices": 1098,
+      "sourceMaterials": [
+        "Megapolis_Armor",
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        1868,
+        1138,
+        588
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLaunchOperations_LOD1.fbx",
+          "fbxSha256": "a57f6cc6da3aeac6cc793b11d8910dc56991802e34b503cc3f0f6aed6770f916",
+          "fbxGuid": "b46f7e7198947834485965faf0456767",
+          "triangles": 1138,
+          "vertices": 685,
+          "materials": [
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLaunchOperations_LOD2.fbx",
+          "fbxSha256": "051fe92c01705ad1a025ab44956d5845fd81ae1594a9f449de170d1e01b60f58",
+          "fbxGuid": "3efebe6a831613f42990b75efa62e6ab",
+          "triangles": 588,
+          "vertices": 410,
+          "materials": [
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1868,
+        1042,
+        492
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        0.02748394012451172,
+        -0.08500003814697266
+      ],
+      "unityBoundsSize": [
+        18.1200008392334,
+        7.054970741271973,
+        13.370002746582031
+      ],
+      "unityBoundsMin": [
+        -9.0600004196167,
+        -3.5000014305114746,
+        -6.770001411437988
+      ],
+      "unityBoundsMax": [
+        9.0600004196167,
+        3.554969310760498,
+        6.600001335144043
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityLaunchOperations.prefab",
+      "prefabGuid": "d635f13fa82f53a469da627865fb186e",
+      "prefabSha256": "01868be541bb5f79c09eb58a00e7f6ec515a65a83f53ad338fb8fba315de91d3",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -5497213282714270278,
+          "fbxGuid": "db700bc587a1db745a5006a03cf2ef57"
+        },
+        {
+          "fileID": -6826755116204463360,
+          "fbxGuid": "b46f7e7198947834485965faf0456767"
+        },
+        {
+          "fileID": 6455254360692810260,
+          "fbxGuid": "3efebe6a831613f42990b75efa62e6ab"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Armor",
+        "Megapolis_Concrete",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityRadarArray": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityRadarArray.fbx",
+      "fbxSha256": "0ca84263e43f88bfcabd121d7e3d37e0c03925f074e15d79c93f50cf89527fb4",
+      "fbxGuid": "3c002189aa3caf14fa8b93a469c4915a",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityRadarArray.blend",
+      "sourceBlendSha256": "0d9ed52285b4abda8b2930ca261368ffe30cfb4e23fdcbcb7c163993b03b52ad",
+      "triangles": 1388,
+      "vertices": 774,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        1372,
+        804,
+        416
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityRadarArray_LOD1.fbx",
+          "fbxSha256": "3bbaa27c8f344585b235a5b17389faf582194eb05420c4f9a3cd1a0e818e48f6",
+          "fbxGuid": "1e2c5a2b5c0f33047b066516aa13afc7",
+          "triangles": 804,
+          "vertices": 482,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityRadarArray_LOD2.fbx",
+          "fbxSha256": "d30b6e085693efa5d9ac74cb9875f47dc43c35d93a330052715501a15bb030d3",
+          "fbxGuid": "abd6cf53b3bbdd24f854786e0fb082bd",
+          "triangles": 416,
+          "vertices": 288,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1372,
+        788,
+        400
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        3.00008487701416,
+        -0.7575006484985352
+      ],
+      "unityBoundsSize": [
+        6.400000095367432,
+        15.60017204284668,
+        5.635002136230469
+      ],
+      "unityBoundsMin": [
+        -3.200000047683716,
+        -4.80000114440918,
+        -3.5750017166137695
+      ],
+      "unityBoundsMax": [
+        3.200000047683716,
+        10.8001708984375,
+        2.060000419616699
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityRadarArray.prefab",
+      "prefabGuid": "49e05589039a661448b2ca0da427dbb0",
+      "prefabSha256": "31e5612f7f931eb7d2a0e02b39cb0bf3e8be5d9af02617232386eeffee57cbbf",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -8682361985720349566,
+          "fbxGuid": "abd6cf53b3bbdd24f854786e0fb082bd"
+        },
+        {
+          "fileID": 3862635443366078712,
+          "fbxGuid": "3c002189aa3caf14fa8b93a469c4915a"
+        },
+        {
+          "fileID": 7514357368958639615,
+          "fbxGuid": "1e2c5a2b5c0f33047b066516aa13afc7"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityLookoutTower": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityLookoutTower.fbx",
+      "fbxSha256": "ab048c776cd99a84849ae1c126c5ea324dd531e2cc934437f2ea9c6361c17c84",
+      "fbxGuid": "685789d0fea45e14796917b34bed798a",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityLookoutTower.blend",
+      "sourceBlendSha256": "c63a2ca94a58697cbf0b75f21b630dfbb03faf9103a15ff4d6bce8da53c42dd8",
+      "triangles": 3604,
+      "vertices": 2086,
+      "sourceMaterials": [
+        "Megapolis_Armor",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "lodTris": [
+        3604,
+        2090,
+        1080
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLookoutTower_LOD1.fbx",
+          "fbxSha256": "eccc18fb25188e429554ff0566619dac5dd280c26ed55419955f55c01b97582e",
+          "fbxGuid": "1f9a6bb8bcdc1ff4f9833b52d0bc0a0a",
+          "triangles": 2090,
+          "vertices": 1329,
+          "materials": [
+            "Megapolis_Armor",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityLookoutTower_LOD2.fbx",
+          "fbxSha256": "525a1fca385eb24a6282d010a926dd9372de8a8c6fc55ac6cc8c9bb6aeb772e7",
+          "fbxGuid": "ffc9b1ca435eac14c92928dccada794c",
+          "triangles": 1080,
+          "vertices": 824,
+          "materials": [
+            "Megapolis_Armor",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        3604,
+        2090,
+        1080
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Armor",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Armor",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ],
+        [
+          "Megapolis_Armor",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        -11.069734573364258,
+        1.430511474609375e-06
+      ],
+      "unityBoundsSize": [
+        7.549999713897705,
+        31.879474639892578,
+        7.550004482269287
+      ],
+      "unityBoundsMin": [
+        -3.7749998569488525,
+        -27.009471893310547,
+        -3.775000810623169
+      ],
+      "unityBoundsMax": [
+        3.7749998569488525,
+        4.870002746582031,
+        3.775003671646118
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityLookoutTower.prefab",
+      "prefabGuid": "1777c2887dd1ec745b86166a36a1007c",
+      "prefabSha256": "a47403ba996692618b63ef408ca345021acf2c1091ad8efc7990d98cda65b0d1",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -1869537794613141094,
+          "fbxGuid": "685789d0fea45e14796917b34bed798a"
+        },
+        {
+          "fileID": -1932119946272536076,
+          "fbxGuid": "1f9a6bb8bcdc1ff4f9833b52d0bc0a0a"
+        },
+        {
+          "fileID": 5616843811689402753,
+          "fbxGuid": "ffc9b1ca435eac14c92928dccada794c"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Armor",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    },
+    "CityBaseProps": {
+      "entry": "landmark.megapolis.launch_env",
+      "category": "hero",
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/World/CityBaseProps.fbx",
+      "fbxSha256": "5cb3ee8e78c531ae1b1cb84cb94b8a617aaefb486d775d00e41e56f8a5544281",
+      "fbxGuid": "ac43d4720050b084aa7ab72eb181fabd",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/CityBaseProps.blend",
+      "sourceBlendSha256": "921074e6060c29c349379124f7e63b3c299d5de88a87c6fd0148139e7124febc",
+      "triangles": 1312,
+      "vertices": 738,
+      "sourceMaterials": [
+        "Megapolis_Concrete",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "lodTris": [
+        1312,
+        760,
+        392
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityBaseProps_LOD1.fbx",
+          "fbxSha256": "699f615fa56f9aa98b7dce720e8339ba7884795dd21c8a63ae80002233ba57ab",
+          "fbxGuid": "4ce6bd06938c64e46b29b9d875fab45a",
+          "triangles": 760,
+          "vertices": 462,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 12000,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/CityBaseProps_LOD2.fbx",
+          "fbxSha256": "d7bfa4d9404359f156ee8ee812a31c967b5a3350cda2355bb364d2bffa47aa91",
+          "fbxGuid": "f8ef9532299c6d84f8ccad979237b9e6",
+          "triangles": 392,
+          "vertices": 278,
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "budget": 3000,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1312,
+        760,
+        392
+      ],
+      "unityLodMaterialSlots": [
+        4,
+        4,
+        4
+      ],
+      "unityLodMaterials": [
+        [
+          "Megapolis_Concrete",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ],
+        [
+          "Megapolis_Concrete",
+          "Megapolis_ContainerOrange",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Warm"
+        ]
+      ],
+      "unityBoundsCenter": [
+        -0.9215888977050781,
+        2.3271408081054688,
+        0.21249961853027344
+      ],
+      "unityBoundsSize": [
+        18.837310791015625,
+        5.285719871520996,
+        9.82500171661377
+      ],
+      "unityBoundsMin": [
+        -10.34024429321289,
+        -0.3157191276550293,
+        -4.700001239776611
+      ],
+      "unityBoundsMax": [
+        8.497066497802734,
+        4.970000743865967,
+        5.125000476837158
+      ],
+      "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityBaseProps.prefab",
+      "prefabGuid": "89905fcd3d4828a41be8f30711e71c35",
+      "prefabSha256": "514b64e677a9d6872bac840ee079fdeca2bf880991e736d3e194d604d62e2180",
+      "lodLevels": 3,
+      "meshSubassets": [
+        {
+          "fileID": -8455429961814742754,
+          "fbxGuid": "ac43d4720050b084aa7ab72eb181fabd"
+        },
+        {
+          "fileID": 8238447903390090716,
+          "fbxGuid": "4ce6bd06938c64e46b29b9d875fab45a"
+        },
+        {
+          "fileID": 8630490061283854463,
+          "fbxGuid": "f8ef9532299c6d84f8ccad979237b9e6"
+        }
+      ],
+      "materialSlots": 4,
+      "materialSlotCounts": [
+        4,
+        4,
+        4
+      ],
+      "materials": [
+        "Megapolis_Concrete",
+        "Megapolis_ContainerOrange",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Warm"
+      ],
+      "containsCollider": false,
+      "license": "Project-owned original Blender-authored mesh generated by project scripts; reuses license-cleared Resources/Surfaces PBR textures; no third-party assets"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
+    "prefabGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+    "prefabSha256": "3c539cf6a519e1af6a6c973526668c6692db591eac58ca73575c21c5d05e52c2",
+    "childCount": 332,
+    "movingHazardChildren": 2,
+    "detailsChildren": 0,
+    "colliderFree": true,
+    "presenter": {
+      "targetPrefab": "9d55b7219a8ba8b4a8c0f01c9b9966e4",
+      "debrisPrefab": "15e767297bea2a7489f7b235359820b8",
+      "scriptGuid": "1996b86119222284aa9d3c661a670368",
+      "scriptGuidMatches": true
+    },
+    "childNames": [
+      "CargoDock",
+      "BridgeDeck_1",
+      "BridgeDeck_2",
+      "BridgeDeck_3",
+      "BridgeDeck_4",
+      "BridgeDeck_5",
+      "BridgeDeck_6",
+      "Skyline_Downtown_hero_tower_1",
+      "Skyline_Downtown_hero_tower_2",
+      "Skyline_Skyline_cluster_1_3",
+      "Skyline_Skyline_cluster_1_4",
+      "Skyline_Skyline_cluster_3_5",
+      "Skyline_Skyline_cluster_3_6",
+      "Skyline_Skyline_cluster_4_7",
+      "Skyline_Skyline_cluster_4_8",
+      "Skyline_Skyline_cluster_5_9",
+      "Skyline_Skyline_cluster_5_10",
+      "FinanceSkybridge",
+      "DowntownSkybridge",
+      "MoveToBody::Cargo airship::CargoAirship",
+      "MoveToBody::Maglev train::MaglevTrain",
+      "CityQuay_1",
+      "CityTower_1",
+      "CityTower_2",
+      "CityTower_3",
+      "CityTower_4",
+      "CityQuay_2",
+      "CityTower_5",
+      "CityTower_6",
+      "CityTower_7",
+      "CityTower_8",
+      "CityQuay_3",
+      "CityTower_9",
+      "CityTower_10",
+      "CityTower_11",
+      "CityTower_12",
+      "CityQuay_4",
+      "CityTower_13",
+      "CityTower_14",
+      "CityTower_15",
+      "CityTower_16",
+      "CityQuay_5",
+      "CityTower_17",
+      "CityTower_18",
+      "CityTower_19",
+      "CityTower_20",
+      "CityQuay_6",
+      "CityTower_21",
+      "CityTower_22",
+      "CityTower_23",
+      "CityTower_24",
+      "CityQuay_7",
+      "CityTower_25",
+      "CityTower_26",
+      "CityTower_27",
+      "CityTower_28",
+      "CityQuay_8",
+      "CityTower_29",
+      "CityTower_30",
+      "CityTower_31",
+      "CityTower_32",
+      "CityQuay_9",
+      "CityTower_33",
+      "CityTower_34",
+      "CityTower_35",
+      "CityTower_36",
+      "CityQuay_10",
+      "CityTower_37",
+      "CityTower_38",
+      "CityTower_39",
+      "CityTower_40",
+      "CityQuay_11",
+      "CityTower_41",
+      "CityTower_42",
+      "CityTower_43",
+      "CityTower_44",
+      "CityQuay_12",
+      "CityTower_45",
+      "CityTower_46",
+      "CityTower_47",
+      "CityTower_48",
+      "CityQuay_13",
+      "CityTower_49",
+      "CityTower_50",
+      "CityTower_51",
+      "CityTower_52",
+      "CityQuay_14",
+      "CityTower_53",
+      "CityTower_54",
+      "CityTower_55",
+      "CityTower_56",
+      "CityQuay_15",
+      "CityTower_57",
+      "CityTower_58",
+      "CityTower_59",
+      "CityTower_60",
+      "CityQuay_16",
+      "CityTower_61",
+      "CityTower_62",
+      "CityTower_63",
+      "CityTower_64",
+      "CityQuay_17",
+      "CityTower_65",
+      "CityTower_66",
+      "CityTower_67",
+      "CityTower_68",
+      "CityQuay_18",
+      "CityTower_69",
+      "CityTower_70",
+      "CityTower_71",
+      "CityTower_72",
+      "CityQuay_19",
+      "CityTower_73",
+      "CityTower_74",
+      "CityTower_75",
+      "CityTower_76",
+      "CityQuay_20",
+      "CityTower_77",
+      "CityTower_78",
+      "CityTower_79",
+      "CityTower_80",
+      "CityQuay_21",
+      "CityTower_81",
+      "CityTower_82",
+      "CityTower_83",
+      "CityTower_84",
+      "CityQuay_22",
+      "CityTower_85",
+      "CityTower_86",
+      "CityTower_87",
+      "CityTower_88",
+      "CityQuay_23",
+      "CityTower_89",
+      "CityTower_90",
+      "CityTower_91",
+      "CityTower_92",
+      "CityQuay_24",
+      "CityTower_93",
+      "CityTower_94",
+      "CityTower_95",
+      "CityTower_96",
+      "CityQuay_25",
+      "CityTower_97",
+      "CityTower_98",
+      "CityTower_99",
+      "CityTower_100",
+      "CityQuay_26",
+      "CityTower_101",
+      "CityTower_102",
+      "CityTower_103",
+      "CityTower_104",
+      "CityQuay_27",
+      "CityTower_105",
+      "CityTower_106",
+      "CityTower_107",
+      "CityTower_108",
+      "CityQuay_28",
+      "CityTower_109",
+      "CityTower_110",
+      "CityTower_111",
+      "CityTower_112",
+      "CityQuay_29",
+      "CityTower_113",
+      "CityTower_114",
+      "CityTower_115",
+      "CityTower_116",
+      "CityQuay_30",
+      "CityTower_117",
+      "CityTower_118",
+      "CityTower_119",
+      "CityTower_120",
+      "CityQuay_31",
+      "CityTower_121",
+      "CityTower_122",
+      "CityTower_123",
+      "CityTower_124",
+      "CityQuay_32",
+      "CityTower_125",
+      "CityTower_126",
+      "CityTower_127",
+      "CityTower_128",
+      "CityQuay_33",
+      "CityTower_129",
+      "CityTower_130",
+      "CityTower_131",
+      "CityTower_132",
+      "CityQuay_34",
+      "CityTower_133",
+      "CityTower_134",
+      "CityTower_135",
+      "CityTower_136",
+      "CityQuay_35",
+      "CityTower_137",
+      "CityTower_138",
+      "CityTower_139",
+      "CityTower_140",
+      "CityQuay_36",
+      "CityTower_141",
+      "CityTower_142",
+      "CityTower_143",
+      "CityTower_144",
+      "CityQuay_37",
+      "CityTower_145",
+      "CityTower_146",
+      "CityTower_147",
+      "CityTower_148",
+      "CityQuay_38",
+      "CityTower_149",
+      "CityTower_150",
+      "CityTower_151",
+      "CityTower_152",
+      "CityQuay_39",
+      "CityTower_153",
+      "CityTower_154",
+      "CityTower_155",
+      "CityTower_156",
+      "CityQuay_40",
+      "CityTower_157",
+      "CityTower_158",
+      "CityTower_159",
+      "CityTower_160",
+      "CityQuay_41",
+      "CityTower_161",
+      "CityTower_162",
+      "CityTower_163",
+      "CityTower_164",
+      "CityQuay_42",
+      "CityTower_165",
+      "CityTower_166",
+      "CityTower_167",
+      "CityTower_168",
+      "CityQuay_43",
+      "CityTower_169",
+      "CityTower_170",
+      "CityTower_171",
+      "CityTower_172",
+      "CityQuay_44",
+      "CityTower_173",
+      "CityTower_174",
+      "CityTower_175",
+      "CityTower_176",
+      "CityQuay_45",
+      "CityTower_177",
+      "CityTower_178",
+      "CityTower_179",
+      "CityTower_180",
+      "CityQuay_46",
+      "CityTower_181",
+      "CityTower_182",
+      "CityTower_183",
+      "CityTower_184",
+      "CityQuay_47",
+      "CityTower_185",
+      "CityTower_186",
+      "CityTower_187",
+      "CityTower_188",
+      "CityQuay_48",
+      "CityTower_189",
+      "CityTower_190",
+      "CityTower_191",
+      "CityTower_192",
+      "CityQuay_49",
+      "CityTower_193",
+      "CityTower_194",
+      "CityTower_195",
+      "CityTower_196",
+      "CityQuay_50",
+      "CityTower_197",
+      "CityTower_198",
+      "CityTower_199",
+      "CityTower_200",
+      "CityQuay_51",
+      "CityTower_201",
+      "CityTower_202",
+      "CityTower_203",
+      "CityTower_204",
+      "CityQuay_52",
+      "CityTower_205",
+      "CityTower_206",
+      "CityTower_207",
+      "CityTower_208",
+      "CityQuay_53",
+      "CityTower_209",
+      "CityTower_210",
+      "CityTower_211",
+      "CityTower_212",
+      "CityQuay_54",
+      "CityTower_213",
+      "CityTower_214",
+      "CityTower_215",
+      "CityTower_216",
+      "CityQuay_55",
+      "CityTower_217",
+      "CityTower_218",
+      "CityTower_219",
+      "CityTower_220",
+      "CityQuay_56",
+      "CityTower_221",
+      "CityTower_222",
+      "CityTower_223",
+      "CityTower_224",
+      "CityQuay_57",
+      "CityTower_225",
+      "CityTower_226",
+      "CityTower_227",
+      "CityTower_228",
+      "CityQuay_58",
+      "CityTower_229",
+      "CityTower_230",
+      "CityTower_231",
+      "CityTower_232",
+      "CityQuay_59",
+      "CityTower_233",
+      "CityTower_234",
+      "CityTower_235",
+      "CityTower_236",
+      "CityQuay_60",
+      "CityTower_237",
+      "CityTower_238",
+      "CityTower_239",
+      "CityTower_240",
+      "Skyline_DuskSpire",
+      "CityLaunchOperations",
+      "CityRadarArray",
+      "LookoutTower_1",
+      "LookoutTower_2",
+      "LookoutTower_3",
+      "LookoutTower_4",
+      "BaseProps_1",
+      "BaseProps_2",
+      "BaseProps_3",
+      "CashCore"
+    ]
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+    "configSha256": "15350fdff6a9cf83547c5cea0b37c45ea0e28fae603f14fe0547110a13d7fb15",
+    "rocketPrefabGuids": [
+      "c00c655d629655c409ccd314d41cffe6",
+      "56dd2fd4038bfd04da587b00b565531f",
+      "1e9d6ea30b5f2d84f8e669a192522446",
+      "93904e9966fa09349adb1f64a15ffe7f"
+    ],
+    "launcherPrefabGuids": [
+      "5e1d9d67dc7262843a4a2915be53709e",
+      "2acb35d8f18b7c244ba71594cf9c20a3",
+      "e1a695c62b4b0754e928b3e0df1af33e",
+      "3aefdb1f3a43dc744b4698a28eba31a3"
+    ],
+    "environmentHardwareGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+    "overlayGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+    "ambientLoopGuid": "6b1efd5c2f8ad734fa07a1b8bc6489bc",
+    "ambientLoopAsset": "Assets/Game/Content/Hardware/Megapolis/Audio/ambience_megapolis_atoll.wav",
+    "ambientLoopSha256": "aff7c657fdb3288e68376126ff638c9dcea28c58547e2c5c281c9a60197f15bb",
+    "victoryCueGuid": "6a498eae9d8da224a92d1d9da1cd731c",
+    "victoryCuePreserved": true,
+    "configReferencesAll": true,
+    "fields": {
+      "Id": "3",
+      "Distance": "7000",
+      "LaunchPitch": "18",
+      "TargetHeight": "24",
+      "LaunchPosition": "{x: 0, y: 12, z: 0}",
+      "environmentHardwareValue": "{fileID: 8470361661245003120, guid: 3df2fe53820fd9a48ad1f04da2fdd780, type: 3}",
+      "environmentHardwareGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+      "environmentHardwareNull": false,
+      "AmbientLoopGuid": "6b1efd5c2f8ad734fa07a1b8bc6489bc",
+      "AmbientLoopNull": false,
+      "VictoryCueGuid": "6a498eae9d8da224a92d1d9da1cd731c",
+      "VictoryCueNull": false,
+      "EngineLoopGuid": null,
+      "EngineLoopNull": true,
+      "LaunchServoGuid": null,
+      "LaunchServoNull": true,
+      "ImpactClipGuid": null,
+      "ImpactClipNull": true,
+      "rocketGuids": [
+        "c00c655d629655c409ccd314d41cffe6",
+        "56dd2fd4038bfd04da587b00b565531f",
+        "1e9d6ea30b5f2d84f8e669a192522446",
+        "93904e9966fa09349adb1f64a15ffe7f"
+      ],
+      "launcherGuids": [
+        "5e1d9d67dc7262843a4a2915be53709e",
+        "2acb35d8f18b7c244ba71594cf9c20a3",
+        "e1a695c62b4b0754e928b3e0df1af33e",
+        "3aefdb1f3a43dc744b4698a28eba31a3"
+      ]
+    }
+  },
+  "artifacts": {
+    "fx": {},
+    "audio": {
+      "audio.ambience.megapolis_atoll": {
+        "path": "Assets/Game/Content/Hardware/Megapolis/Audio/ambience_megapolis_atoll.wav",
+        "sha256": "aff7c657fdb3288e68376126ff638c9dcea28c58547e2c5c281c9a60197f15bb",
+        "bytes": 352844,
+        "guid": "6b1efd5c2f8ad734fa07a1b8bc6489bc",
+        "kind": "audio_ambience",
+        "rate": 22050,
+        "channels": 1,
+        "bits": 16,
+        "frames": 176400,
+        "durationSeconds": 8.0,
+        "sourceScript": "Tools/RealHardware/build_phase3_audio.py",
+        "assignedConfig": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+        "field": "AmbientLoop",
+        "victoryCuePreserved": true
+      }
+    },
+    "thumbnail": {
+      "ui.map_thumbnail.megapolis_atoll": {
+        "path": "Assets/Game/GeneratedCore/Thumbnails/Stage04_MegapolisAtoll.png",
+        "sha256": "db7d199b3a31f75aa513f75ba3e88722d8f96f437a7a574c53905ef22dd7730d",
+        "bytes": 644878,
+        "width": 1280,
+        "height": 720,
+        "guid": "5402fe55bd9dcee4781f7a15d9553139",
+        "kind": "ui_map_thumbnail",
+        "previewPath": "docs/real-hardware/phase3/preview-megapolis-thumbnail.png",
+        "previewSha256": "db7d199b3a31f75aa513f75ba3e88722d8f96f437a7a574c53905ef22dd7730d",
+        "catalogEntry": "Stage04_MegapolisAtoll",
+        "renderSource": "Unity graphics-enabled batch render of the actual Generated_Environment prefab + Phase 3 HardwareOverlay presenter + authored rocket/launcher; not a device capture"
+      }
+    }
+  },
+  "catalog": {
+    "asset": "Assets/Game/GeneratedCore/StageCatalog.asset",
+    "sha256": "76c63177e9da91d113856f8d5b477693b05feb989b9da6549fa0ec51a082e70e",
+    "entryId": "Stage04_MegapolisAtoll",
+    "thumbnailPath": "Assets/Game/GeneratedCore/Thumbnails/Stage04_MegapolisAtoll.png",
+    "thumbnailGuid": "5402fe55bd9dcee4781f7a15d9553139",
+    "thumbnailLiveInCatalog": true
+  }
+}

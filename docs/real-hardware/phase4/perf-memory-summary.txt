@@ -1,0 +1,62 @@
+PHASE 4 PERFORMANCE & MEMORY EVIDENCE (final APK 201,419,373 B, SHA-256 9DF8DA668E2C46FD13EC3CCF745DBD0D2E2EF19F0DD4279C023C6325B82E7534)
+Device: Redmi Note 8 Pro cmkr6px47pugmzlv (1080x2340, API 36). Dev Phase0FrameProbe 5 s windows; frame=p50/p90/p99 ms.
+
+A. CLEAN fresh-process flights on final APK (no screenshots/meminfo during flight; only the joystick swipe pulse that steers the risk route) - NOT part of the archived risk-core capture sessions:
+  arctic: flight 10.13 -> 26.44 (16.31 s); full 100%-flight windows=2
+    t=20.03 context=flight flightPct=100.0 frame=16.7/16.8/17.4 ms dtAvg=16.67 fps~60.0 jank17=3.3% jank33=0.0% jank50=0.0% frameN=300 cpuN=300 cpuP99=17.4 ms
+    t=25.03 context=flight flightPct=100.0 frame=16.7/16.8/33.3 ms dtAvg=17.18 fps~58.2 jank17=6.5% jank33=1.0% jank50=0.0% frameN=291 cpuN=291 cpuP99=33.5 ms
+    (non-full-window probe entries during this log: t=10.03 hangar 0.0%, t=15.03 mixed 99.0%)
+  volcanic: flight 17.81 -> 37.06 (19.25 s); full 100%-flight windows=3
+    t=25.01 context=flight flightPct=100.0 frame=16.7/16.8/33.4 ms dtAvg=17.24 fps~58.0 jank17=5.5% jank33=2.1% jank50=0.0% frameN=290 cpuN=290 cpuP99=33.5 ms
+    t=30.01 context=flight flightPct=100.0 frame=16.7/16.8/33.4 ms dtAvg=17.42 fps~57.4 jank17=6.3% jank33=1.7% jank50=0.0% frameN=287 cpuN=287 cpuP99=33.8 ms
+    t=35.01 context=flight flightPct=100.0 frame=16.7/16.8/33.3 ms dtAvg=16.84 fps~59.4 jank17=5.1% jank33=0.3% jank50=0.0% frameN=297 cpuN=297 cpuP99=33.4 ms
+    (non-full-window probe entries during this log: t=20.01 mixed 51.1%)
+  megapolis: flight 19.75 -> 43.12 (23.37 s); full 100%-flight windows=4
+    t=25.04 context=flight flightPct=100.0 frame=16.7/33.4/34.1 ms dtAvg=25.09 fps~39.9 jank17=50.0% jank33=23.5% jank50=0.5% frameN=200 cpuN=200 cpuP99=34.3 ms
+    t=30.06 context=flight flightPct=100.0 frame=33.3/33.4/83.3 ms dtAvg=26.00 fps~38.5 jank17=52.8% jank33=20.7% jank50=1.0% frameN=193 cpuN=193 cpuP99=79.6 ms
+    t=35.06 context=flight flightPct=100.0 frame=16.7/33.4/34.1 ms dtAvg=24.88 fps~40.2 jank17=46.8% jank33=18.9% jank50=1.0% frameN=201 cpuN=201 cpuP99=35.2 ms
+    t=40.06 context=flight flightPct=100.0 frame=16.7/33.3/33.5 ms dtAvg=19.09 fps~52.4 jank17=16.0% jank33=6.1% jank50=0.0% frameN=262 cpuN=262 cpuP99=34.2 ms
+    (non-full-window probe entries during this log: t=20.02 mixed 5.6%, t=45.07 mixed 70.1%)
+  ASSESSMENT (provisional AUTO 60 fps targets: p90 <= 17.0 ms, p99 <= 33.3 ms, jank33 < 1% strict, jank50 < 1%):
+    Arctic passes 1/2 full windows - t=20.03 passes; t=25.03 jank33 1.0% = 3/291 = 1.031% > 1% strict -> MISS (p99 33.3 ms and jank50 0.0% pass).
+    Volcanic passes 1/3 full windows - t=25.01 & t=30.01 miss p99 33.4 > 33.3 ms and jank33 2.1%/1.7%; t=35.01 passes.
+    Megapolis passes 0/4 full windows - all four miss (t=30.06 p99 83.3 ms / jank50 1.0% disclosed).
+    No blanket AUTO compliance is claimed; Phase 5 optimization/profiling.
+
+B. ARCHIVED risk-core capture-session logcats (screenshots/input timing ran during these flights; windows are affected by adb screencap capture interference):
+  arctic: flight 900.55 -> 916.75 (16.2 s); full 100%-flight windows=2
+    t=910.35 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=28.7% jank50=0.0% frameN=150 cpuP99=33.7 ms
+    t=915.35 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=32.7% jank50=0.0% frameN=150 cpuP99=33.6 ms
+  volcanic: flight 662.51 -> 681.85 (19.34 s); full 100%-flight windows=3
+    t=670.32 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=31.3% jank50=0.0% frameN=150 cpuP99=33.8 ms
+    t=675.32 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=34.0% jank50=0.0% frameN=150 cpuP99=33.8 ms
+    t=680.32 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=32.0% jank50=0.0% frameN=150 cpuP99=33.6 ms
+  megapolis: flight 577.84 -> 601.21 (23.37 s); full 100%-flight windows=4
+    t=585.27 frame=16.7/33.3/34.1 ms dtAvg=21.46 fps~46.6 jank33=12.9% jank50=0.0% frameN=233 cpuP99=33.9 ms
+    t=590.29 frame=33.3/33.5/83.3 ms dtAvg=26.13 fps~38.3 jank33=22.9% jank50=1.0% frameN=192 cpuP99=84.2 ms
+    t=595.29 frame=16.7/33.4/34.1 ms dtAvg=22.42 fps~44.6 jank33=14.3% jank50=0.0% frameN=223 cpuP99=34.2 ms
+    t=600.29 frame=16.7/17.4/33.5 ms dtAvg=17.67 fps~56.6 jank33=2.8% jank50=0.0% frameN=283 cpuP99=34.1 ms
+
+C. MEMORY SAMPLES (dumpsys meminfo, KB) on final APK, fresh process per stage; hangar sample before flight, mid-flight sample from a separate second flight on the same process (dumpsys meminfo issued mid-flight), post-flight hangar sample after auto-return:
+  arctic: hangar PSS/RSS/Graphics = 424,924 / 565,218 / 152,078 KB; mid-flight = 460,005 / 601,890 / 181,802 KB; post-flight hangar = 438,515 / 580,638 / 157,302 KB; delta hangar->flight PSS +35,081 KB
+  volcanic: hangar PSS/RSS/Graphics = 442,910 / 583,691 / 162,295 KB; mid-flight = 473,418 / 615,358 / 188,298 KB; post-flight hangar = 506,506 / 648,635 / 220,631 KB; delta hangar->flight PSS +30,508 KB
+  megapolis: hangar PSS/RSS/Graphics = 489,994 / 630,807 / 178,527 KB; mid-flight = 622,729 / 764,663 / 307,279 KB; post-flight hangar = 620,400 / 762,527 / 304,191 KB; delta hangar->flight PSS +132,735 KB
+
+D. LOW-QUALITY (QUALITY LOW via SET, 30 fps cap) capture sessions on final APK; windows include adb screencap capture during flight:
+  arctic LOW: flight 366.14 -> 382.31 (16.17 s); full 100%-flight windows=2
+    t=375.14 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=34.7% jank50=0.0% frameN=150 cpuP99=33.7 ms
+    t=380.14 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=34.0% jank50=0.0% frameN=150 cpuP99=33.8 ms
+  volcanic LOW: flight 312.61 -> 331.88 (19.27 s); full 100%-flight windows=3
+    t=320.11 frame=33.3/33.3/33.4 ms dtAvg=33.34 fps~30.0 jank33=38.0% jank50=0.0% frameN=150 cpuP99=33.7 ms
+    t=325.11 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=38.0% jank50=0.0% frameN=150 cpuP99=33.6 ms
+    t=330.11 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=38.0% jank50=0.0% frameN=150 cpuP99=33.5 ms
+  megapolis LOW: flight 255.17 -> 278.51 (23.34 s); full 100%-flight windows=3
+    t=265.11 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=36.0% jank50=0.0% frameN=150 cpuP99=33.5 ms
+    t=270.11 frame=33.3/33.3/33.4 ms dtAvg=33.34 fps~30.0 jank33=38.0% jank50=0.0% frameN=150 cpuP99=33.6 ms
+    t=275.11 frame=33.3/33.4/33.4 ms dtAvg=33.34 fps~30.0 jank33=38.0% jank50=0.0% frameN=150 cpuP99=33.6 ms
+  ASSESSMENT: all 8 full LOW windows pass the amended Low threshold (p90 <= 34 ms, p99 <= 50 ms, >50 ms < 1%); p50 33.3 ms, p90 33.3-33.4 ms (33.3 ms at Volcanic t=320.11 and Megapolis t=270.11; 33.4 ms in the other six windows), p99 33.4 ms, jank50 0.0%.
+
+E. SUPPLEMENTAL AUTO Volcanic offset-trajectory capture flight (screenshots during flight; final offset run):
+    t=600.20 frame=16.7/16.8/33.3 ms dtAvg=17.01 fps~58.8 jank33=0.7% jank50=0.3% frameN=294 cpuP99=33.4 ms
+    t=605.20 frame=16.7/16.9/33.5 ms dtAvg=17.73 fps~56.4 jank33=2.1% jank50=0.0% frameN=282 cpuP99=34.5 ms
+    t=610.20 frame=16.7/16.8/33.2 ms dtAvg=16.89 fps~59.2 jank33=0.3% jank50=0.3% frameN=296 cpuP99=29.6 ms

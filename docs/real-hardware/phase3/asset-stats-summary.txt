@@ -1,0 +1,66 @@
+STAGE arctic models 18
+  IceNeedle_A [hero] entry=landmark.arctic.ice_needles tris=620/358/186 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  IceNeedle_B [hero] entry=landmark.arctic.ice_needles tris=620/358/186 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  IceNeedle_C [hero] entry=landmark.arctic.ice_needles tris=676/392/202 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  IcebergSlalom_A [hero] entry=landmark.arctic.iceberg_slalom tris=1266/734/378 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  IcebergSlalom_B [hero] entry=landmark.arctic.iceberg_slalom tris=1326/768/396 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  IcebergSlalom_C [hero] entry=landmark.arctic.iceberg_slalom tris=1386/802/414 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  CalvingArch [hero] entry=landmark.arctic.calving_arch tris=5300/3074/1590 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_Steel
+  FrozenTrawler [mid] entry=landmark.arctic.frozen_trawler tris=4142/2394 slots=3/3 mats=Arctic_Armor,Arctic_Ice,Arctic_Steel
+  TwinBerg_A [hero] entry=landmark.arctic.twin_bergs tris=990/574/296 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  TwinBerg_B [hero] entry=landmark.arctic.twin_bergs tris=1020/590/306 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  GuideBuoy [repeat] entry=landmark.arctic.guide_buoys tris=716/414 slots=2/2 mats=Arctic_Ice,Emit_Gold
+  ChannelBeacon [repeat] entry=landmark.arctic.guide_buoys tris=1352/784 slots=2/2 mats=Arctic_Ice,Emit_Gold
+  IceCliff_A [hero] entry=landmark.arctic.environment tris=1552/900/464 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  IceCliff_B [hero] entry=landmark.arctic.environment tris=1552/900/464 slots=4/4/4 mats=Arctic_Emit_Cool,Arctic_Ice,Arctic_IceBlue,Arctic_IceDeep
+  LaunchOperations [hero] entry=landmark.arctic.environment tris=1924/1074/510 slots=4/4/4 mats=Arctic_Armor,Arctic_Concrete,Arctic_Emit_Warm,Arctic_Ice
+  RadarArray [hero] entry=landmark.arctic.environment tris=1284/738/374 slots=3/3/3 mats=Arctic_Concrete,Arctic_Emit_Cool,Arctic_Steel
+  LookoutTower [hero] entry=landmark.arctic.environment tris=3428/1988/1028 slots=4/4/4 mats=Arctic_Armor,Arctic_Emit_Warm,Arctic_Ice,Arctic_Steel
+  BaseProps [hero] entry=landmark.arctic.environment tris=1312/760/392 slots=4/4/4 mats=Arctic_Armor,Arctic_Emit_Warm,Arctic_Ice,Arctic_Steel
+  overlay children 42 moving 0 details 2
+STAGE volcanic models 19
+  BasaltArch_1 [hero] entry=landmark.volcanic.basalt_arches tris=4872/2824/1460 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  BasaltArch_2 [hero] entry=landmark.volcanic.basalt_arches tris=4872/2824/1460 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  BasaltArch_3 [hero] entry=landmark.volcanic.basalt_arches tris=4872/2824/1460 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  BasaltArch_4 [hero] entry=landmark.volcanic.basalt_arches tris=4872/2824/1460 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  BasaltArch_5 [hero] entry=landmark.volcanic.basalt_arches tris=4872/2824/1460 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  BasaltTooth_1 [mid] entry=landmark.volcanic.basalt_teeth tris=1276/740 slots=3/3 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Emit_Ember
+  BasaltTooth_2 [mid] entry=landmark.volcanic.basalt_teeth tris=1344/778 slots=3/3 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Emit_Ember
+  BasaltTooth_3 [mid] entry=landmark.volcanic.basalt_teeth tris=1344/778 slots=3/3 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Emit_Ember
+  BasaltTooth_4 [mid] entry=landmark.volcanic.basalt_teeth tris=1276/740 slots=3/3 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Emit_Ember
+  BasaltTooth_5 [mid] entry=landmark.volcanic.basalt_teeth tris=1344/778 slots=3/3 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Emit_Ember
+  VolcanicPlug [hero] entry=landmark.volcanic.plug_tunnel tris=6856/3976/2056 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  GeyserPlume [repeat] entry=landmark.volcanic.geysers tris=824/476 slots=2/2 mats=Volcanic_Charred,Volcanic_Emit_Ember
+  GeyserVent [repeat] entry=landmark.volcanic.geysers tris=824/476 slots=2/2 mats=Volcanic_Basalt,Volcanic_Emit_Ember
+  BasaltCliff_A [hero] entry=landmark.volcanic.launch_env tris=2040/1182/612 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  BasaltCliff_B [hero] entry=landmark.volcanic.launch_env tris=2040/1182/612 slots=4/4/4 mats=Volcanic_Basalt,Volcanic_Charred,Volcanic_Concrete,Volcanic_Emit_Ember
+  VolcanicLaunchOperations [hero] entry=landmark.volcanic.launch_env tris=1888/1048/488 slots=4/4/4 mats=Volcanic_Armor,Volcanic_Basalt,Volcanic_Concrete,Volcanic_Emit_Ember
+  VolcanicRadarArray [hero] entry=landmark.volcanic.launch_env tris=1400/798/396 slots=3/3/3 mats=Emit_CyanWhite,Volcanic_Concrete,Volcanic_Steel
+  VolcanicLookoutTower [hero] entry=landmark.volcanic.launch_env tris=3508/2034/1052 slots=4/4/4 mats=Volcanic_Armor,Volcanic_Basalt,Volcanic_Emit_Ember,Volcanic_Steel
+  VolcanicBaseProps [hero] entry=landmark.volcanic.launch_env tris=1312/760/392 slots=4/4/4 mats=Volcanic_Concrete,Volcanic_Copper,Volcanic_Emit_Ember,Volcanic_Steel
+  overlay children 66 moving 3 details 0
+STAGE megapolis models 23
+  CargoDock [hero] entry=landmark.megapolis.cargo_dock tris=13168/7636/2580 slots=4/4/4 mats=Emit_Gold,Megapolis_ContainerOrange,Megapolis_DeckSteel,Megapolis_ShipHull
+  BridgeDeck_1 [mid] entry=landmark.megapolis.bridge_decks tris=8008/4300 slots=3/3 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  BridgeDeck_2 [mid] entry=landmark.megapolis.bridge_decks tris=9328/4300 slots=3/3 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  BridgeDeck_3 [mid] entry=landmark.megapolis.bridge_decks tris=7872/4300 slots=3/3 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  BridgeDeck_4 [mid] entry=landmark.megapolis.bridge_decks tris=8008/4300 slots=3/3 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  BridgeDeck_5 [mid] entry=landmark.megapolis.bridge_decks tris=9328/4300 slots=3/3 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  BridgeDeck_6 [mid] entry=landmark.megapolis.bridge_decks tris=10852/4300 slots=3/3 mats=Emit_Gold,Megapolis_Concrete,Megapolis_DeckSteel
+  DowntownHeroTower [hero] entry=landmark.megapolis.skyline tris=17236/9996/2584 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  SkylineCluster1 [hero] entry=landmark.megapolis.skyline tris=13944/8086/2580 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  SkylineCluster3 [hero] entry=landmark.megapolis.skyline tris=14648/8494/2580 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  SkylineCluster4 [hero] entry=landmark.megapolis.skyline tris=10256/5948/2580 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  SkylineCluster5 [hero] entry=landmark.megapolis.skyline tris=10212/5922/2580 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  FinanceSkybridge [hero] entry=landmark.megapolis.skybridges tris=12904/7484/2580 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Cool,Megapolis_Glass
+  DowntownSkybridge [hero] entry=landmark.megapolis.skybridges tris=9804/5686/2580 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Cool,Megapolis_Glass
+  CargoAirship [hero] entry=landmark.megapolis.airship tris=4232/2454/1268 slots=4/4/4 mats=Emit_Gold,Megapolis_Armor,Megapolis_ContainerOrange,Megapolis_DeckSteel
+  MaglevTrain [hero] entry=landmark.megapolis.maglev tris=5884/3398/1742 slots=4/4/4 mats=Emit_Gold,Megapolis_ContainerOrange,Megapolis_DeckSteel,Megapolis_Emit_Cool
+  CityQuay [hero] entry=landmark.megapolis.launch_env tris=1592/922/476 slots=3/3/3 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  CityTower_A [hero] entry=landmark.megapolis.launch_env tris=8876/5148/2580 slots=3/3/3 mats=Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  CityTower_B [hero] entry=landmark.megapolis.launch_env tris=8560/4964/2568 slots=3/3/3 mats=Megapolis_Emit_Warm,Megapolis_Facade,Megapolis_Glass
+  CityLaunchOperations [hero] entry=landmark.megapolis.launch_env tris=1868/1042/492 slots=4/4/4 mats=Megapolis_Armor,Megapolis_Concrete,Megapolis_Emit_Warm,Megapolis_Glass
+  CityRadarArray [hero] entry=landmark.megapolis.launch_env tris=1372/788/400 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_DeckSteel,Megapolis_Emit_Cool,Megapolis_Glass
+  CityLookoutTower [hero] entry=landmark.megapolis.launch_env tris=3604/2090/1080 slots=4/4/4 mats=Megapolis_Armor,Megapolis_DeckSteel,Megapolis_Emit_Cool,Megapolis_Glass
+  CityBaseProps [hero] entry=landmark.megapolis.launch_env tris=1312/760/392 slots=4/4/4 mats=Megapolis_Concrete,Megapolis_ContainerOrange,Megapolis_DeckSteel,Megapolis_Emit_Warm
+  overlay children 331 moving 2 details 0

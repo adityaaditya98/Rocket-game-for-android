@@ -162,7 +162,16 @@ namespace RocketGame
             view.clearFlags = stage.Skybox != null ? CameraClearFlags.Skybox : CameraClearFlags.SolidColor;
             ArcadeLook.ApplyStageEnvironment(stage, sun);
             BuildActors();
-            if (stage.EnvironmentHardware != null) Instantiate(stage.EnvironmentHardware, loader.World.transform);
+            if (stage.EnvironmentHardware != null)
+            {
+                GameObject overlay = Instantiate(stage.EnvironmentHardware, loader.World.transform);
+                StageHardwarePresenter presenter = overlay.GetComponent<StageHardwarePresenter>();
+                if (presenter != null) presenter.BindEffects(effects);
+            }
+            // Shared pickup chime: StageWorld raises CoreCollectedEvent exactly once per false->true pickup
+            // transition (ResetCourse re-arms it); listen for cosmetic audio only.
+            loader.World.CoreCollectedEvent -= HandleCoreCollected;
+            loader.World.CoreCollectedEvent += HandleCoreCollected;
             loader.World.SetGuidesVisible(Data.ShowGuides);
             states.Move(GameState.Hangar);
             Park();
@@ -372,6 +381,11 @@ namespace RocketGame
             audio.SetEngine(false);
             exhaust.Stop();
             if (secondExhaust != null) secondExhaust.Stop();
+        }
+
+        private void HandleCoreCollected()
+        {
+            if (audio != null) audio.Pickup();
         }
 
         private void HandleImpact(Collider collider, Vector3 point)

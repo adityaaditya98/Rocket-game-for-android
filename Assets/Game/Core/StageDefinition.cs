@@ -19,6 +19,8 @@ namespace RocketGame
         public AudioClip AmbientLoop, VictoryCue;
         [Header("Phase 0.5 Audio (optional; null uses built-in procedural clips)")]
         public AudioClip EngineLoop, LaunchServo, ImpactClip;
+        [Header("Phase 4 Audio (optional shared pickup chime; null uses built-in procedural fallback)")]
+        public AudioClip PickupClip;
         public Color Sky, LightColor, Water, Terrain, TerrainAccent, Structure;
         public Material Skybox;
         public float GlideSeconds => Id switch { 0 => 23, 1 => 28, 2 => 37, _ => 45 };

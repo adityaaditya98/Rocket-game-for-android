@@ -10,6 +10,14 @@ FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 0.5 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=94 differs from recomputed 93
+FAIL scopeSummary.phase0_5_implemented=30 differs from recomputed 29
+FAIL scopeSummary.legacy_remaining=0 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 29, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 94 != actual 93
+FAIL [phase4:scope] actual implemented_phase0.5 count 29 != expected 30
+FAIL [phase4:scope] scopeSummary.phase0_5_implemented=30 differs from actual 29
+FAIL [phase4:scope] manifest entries with unknown status: ['fx.exhaust.desert_outpost']
 
 === Phase 0.5 LOD2 triangle budget violation (rocket.t0 lod2 1000 < 1384) === exit=1
 FAIL DuneRunner_Tier0: LOD2 has 1384 tris > budget 1000 (rocket.desert_outpost.dune_runner.t0)
@@ -21,12 +29,20 @@ FAIL CashCore: 6 material slots exceeds pickup.cash_core.desert_outpost budget 3
 FAIL StageCatalog asset does not reference the current Desert thumbnail sprite GUID (live check)
 FAIL StageCatalog asset changed since provenance generation (stale thumbnail validation)
 FAIL Provenance thumbnailReferenced flag does not match live StageCatalog contents
+FAIL [phase3:arctic] ui.map_thumbnail.arctic_harbor: StageCatalog asset hash differs from provenance (stale catalog snapshot)
+FAIL [phase3:volcanic] ui.map_thumbnail.volcanic_canyon: StageCatalog asset hash differs from provenance (stale catalog snapshot)
+FAIL [phase3:megapolis] ui.map_thumbnail.megapolis_atoll: StageCatalog asset hash differs from provenance (stale catalog snapshot)
 
 === Phase 1 missing Stage02 rocket prefab reference in config asset === exit=1
 FAIL [arctic] Stage config changed since provenance generation (stale wiring)
 FAIL [arctic] Stage config is missing a rocket hardware prefab reference
 FAIL [phase2:arctic] Stage config changed since provenance generation (stale wiring)
 FAIL [phase2:arctic] Stage config is missing a rocket hardware prefab reference
+FAIL [phase3:arctic] config sha differs from provenance
+FAIL [phase3:arctic] config RocketModels GUIDs differ from provenance
+FAIL [phase4:shared] Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset: config sha differs from shared provenance
+FAIL [phase4:arctic] config sha differs from provenance
+FAIL [phase4:arctic] config RocketModels GUIDs missing/changed from provenance
 
 === Phase 1 LOD1 triangle budget violation (FrostPike t0 lod1_tris lowered to 4500 < actual 4510) === exit=1
 FAIL FrostPike_Tier0: LOD1 has 4510 tris > budget 4500 (rocket.arctic_harbor.frost_pike.t0)
@@ -48,11 +64,26 @@ FAIL phase1_scope.stages.megapolis_atoll counts do not match actual manifest ent
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL Gate 1 final mode: 1 required Phase 1 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=94 differs from recomputed 93
+FAIL scopeSummary.phase1_implemented=27 differs from recomputed 26
+FAIL scopeSummary.legacy_remaining=0 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 30, 'phase1_implemented': 26, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 94 != actual 93
+FAIL [phase4:scope] actual implemented_phase1 count 26 != expected 27
+FAIL [phase4:scope] scopeSummary.phase1_implemented=27 differs from actual 26
+FAIL [phase4:scope] manifest entries with unknown status: ['fx.exhaust.megapolis_atoll']
 
 === Gate 1 requires all 30 Desert entries: Desert 29/30 with reconciled counters must still fail === exit=1
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=56 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=38 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 29, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 56 != actual 93
+FAIL [phase4:scope] actual implemented_phase0.5 count 29 != expected 30
+FAIL [phase4:scope] scopeSummary.legacy_remaining 38 != actual 0
+FAIL [phase4:scope] manifest entries with unknown status: ['fx.exhaust.desert_outpost']
 
 === Phase 1 missing FX artifacts (Megapolis exhaust artifacts removed, artifact scope reconciled to 2) === exit=1
 FAIL fx.exhaust.megapolis_atoll: implemented Phase 1 entry has neither hardwareBindings nor artifacts
@@ -70,14 +101,30 @@ FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=56 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=37 differs from recomputed 0
+FAIL Unified scope summary mismatch: {'total': 93, 'implemented_total': 93, 'phase0_5_implemented': 29, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 0} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] manifest total entries 93 / scopeSummary.total 93 != 94
+FAIL [phase4:scope] scopeSummary.implemented_total 56 != actual 93
+FAIL [phase4:scope] actual implemented_phase0.5 count 29 != expected 30
+FAIL [phase4:scope] scopeSummary.legacy_remaining 37 != actual 0
 
 === Canonical membership: Desert exhaust reassigned to phase 4 legacy_placeholder with reconciled counters still fails === exit=1
 FAIL Phase 0.5 entry fx.exhaust.desert_outpost has phase '4' (must remain string "0.5")
+FAIL Unexpected/substituted Phase 4 manifest entry: fx.exhaust.desert_outpost
 FAIL phase0_5_scope.required=29 differs from required phase entries=30
 FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL Phase 4 must contain exactly the 4 canonical entries, found ['audio.ui_pickup', 'fx.exhaust.desert_outpost', 'pickup.cash_core.arctic_harbor', 'pickup.cash_core.megapolis_atoll', 'pickup.cash_core.volcanic_canyon']
+FAIL scopeSummary.implemented_total=56 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=38 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 29, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 56 != actual 93
+FAIL [phase4:scope] actual implemented_phase0.5 count 29 != expected 30
+FAIL [phase4:scope] scopeSummary.legacy_remaining 38 != actual 1
+FAIL [phase4:scope] legacy_placeholder entries remain: ['fx.exhaust.desert_outpost']
 
 === Canonical membership: duplicate Desert entry appended with reconciled counters still fails === exit=1
 FAIL Manifest asset count total=95 assetCount=95 differs from approved 94 entries
@@ -86,6 +133,13 @@ FAIL phase0_5_scope.required=31 differs from required phase entries=30
 FAIL phase0_5_scope implemented counts do not match actual manifest entries
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=58 differs from recomputed 95
+FAIL scopeSummary.legacy_remaining=37 differs from recomputed 0
+FAIL Unified scope summary mismatch: {'total': 95, 'implemented_total': 95, 'phase0_5_implemented': 31, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 0} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] manifest total entries 95 / scopeSummary.total 95 != 94
+FAIL [phase4:scope] scopeSummary.implemented_total 58 != actual 95
+FAIL [phase4:scope] actual implemented_phase0.5 count 31 != expected 30
+FAIL [phase4:scope] scopeSummary.legacy_remaining 37 != actual 0
 
 === Canonical Phase 1 structure: Megapolis exhaust replaced by an extra launcher binding (counts reconciled 25/2, 9 per stage) still fails === exit=1
 FAIL Missing required Phase 1 manifest entry: fx.exhaust.megapolis_atoll
@@ -107,6 +161,13 @@ FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 0.5 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=56 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=38 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 29, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 56 != actual 93
+FAIL [phase4:scope] actual implemented_phase0.5 count 29 != expected 30
+FAIL [phase4:scope] scopeSummary.legacy_remaining 38 != actual 1
+FAIL [phase4:scope] legacy_placeholder entries remain: ['fx.exhaust.desert_outpost']
 
 === Phase-type bypass: Desert exhaust phase changed to numeric 0.5 (legacy_placeholder, counters reconciled) must fail --gate 1 === exit=1
 FAIL Manifest entry fx.exhaust.desert_outpost has non-canonical phase value 0.5 (must be a string in 0.5/1/2/3/4)
@@ -116,5 +177,12 @@ FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=56 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=38 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 29, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=4 summary.phase4_implemented=4
+FAIL [phase4:scope] scopeSummary.implemented_total 56 != actual 93
+FAIL [phase4:scope] actual implemented_phase0.5 count 29 != expected 30
+FAIL [phase4:scope] scopeSummary.legacy_remaining 38 != actual 1
+FAIL [phase4:scope] legacy_placeholder entries remain: ['fx.exhaust.desert_outpost']
 
 negative test expected all non-zero with expected diagnostics: True

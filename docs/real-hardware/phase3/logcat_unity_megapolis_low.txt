@@ -1,0 +1,268 @@
+--------- beginning of kernel
+12-16 12:23:21.687     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13284 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:21.856     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:21.858     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13287 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.032     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13290 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.192     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13293 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.350     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13296 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+--------- beginning of main
+12-16 12:23:21.993  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:22.508     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13299 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.558     0     0 I ufshcd-mtk bootdevice: rr,ret 0,3961 us
+12-16 12:23:22.682     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13302 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.206  2004  2015 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 12:23:22.206  2004  2015 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 12:23:22.206  2004  2015 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 12:23:22.206  2004  2015 I WifiHAL : feature_set=0x8488141a
+12-16 12:23:22.207  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 12:23:22.209  1697  1938 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-16 12:23:22.855     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13305 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.912     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:23.033     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13308 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:23.201     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 12:23:23.204     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13311 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 12:23:22.942 13150 13178 I Unity   : ROCKET_FRAME_PROBE event=flight_start t=29.84
+12-16 12:23:22.942 13150 13178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 12:23:22.942 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 12:23:22.942 13150 13178 I Unity   : 
+12-16 12:23:23.109 13150 13178 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=30.01 context=mixed flightPct=4.0 dtAvg=33.34 jank17=100.0 jank33=34.0 jank50=0.0 frameN=150 frame=33.3/33.4/33.4 cpuN=150 cpu=33.3/33.4/33.5
+12-16 12:23:23.109 13150 13178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 12:23:23.109 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 12:23:23.109 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 12:23:23.109 13150 13178 I Unity   : 
+12-16 12:23:23.972     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:23.494  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:24.098     0     0 I         : [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-16 12:23:24.098     0     0 I [ccci1/net]to: clr(699:0)
+12-16 12:23:24.098     0     0 I         : [ccci1/net]ccmni0(1,1), irat_MD1, rx=(792,390673,2802), tx=(721,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 12:23:24.098     0     0 I [ccci1/net]to: clr(699:0)
+12-16 12:23:24.098     0     0 I         : [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,2802), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 12:23:24.098     0     0 I [ccci1/net]to: clr(699:0)
+12-16 12:23:24.098     0     0 I         : [ccci1/net]ccmni2(1,1), irat_MD1, rx=(3100,3848015,2802), tx=(363,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 12:23:24.098     0     0 I         : [ccci1/cif]total cnt=53100;rxq0 isr_cnt=5;rxq1 isr_cnt=1257;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3122;rxq5 isr_cnt=48444;rxq6 isr_cnt=272;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-16 12:23:25.024     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:25.218     0     0 W [name:spm&]Power/swap CNT(IdleDram): [0] = (1171), [1] = (567), [2] = (469), [3] = (76), [4] = (85), [5] = (74), [6] = (2564), [7] = (997),
+12-16 12:23:25.218     0     0 W [name:spm&]Power/swap IdleDram_block_cnt: [BY_SSR] = 203,
+12-16 12:23:25.218     0     0 W [name:spm&]Power/swap IdleDram_block_mask: 0x00000000, 0x00000000, 0x00040000, 0x00000800, 0x00000000, 0x00000000, 0x00000000, 0x00000000, idle_pll_block_mask: 0x00000000
+12-16 12:23:25.218     0     0 W [name:spm&][resource_req_block] user: 0xc, 0x0
+12-16 12:23:24.996  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:25.213  2004  2015 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 12:23:25.213  2004  2015 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 12:23:25.213  2004  2015 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 12:23:25.213  2004  2015 I WifiHAL : feature_set=0x8488141a
+12-16 12:23:25.213  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 12:23:26.080     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:26.146     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 12:23:26.155     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7604 us
+12-16 12:23:25.799 13332 13332 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:25.799 13332 13332 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:25.799 13332 13332 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:26.312     0     0 I servicemanager: Caller(pid=13332,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:25.826 13332 13333 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:26.332     0     0 I servicemanager: Caller(pid=13332,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:25.961   931   943 D ccci_mdinit: (1):monitor_time_update_thread round:4707 ########
+12-16 12:23:26.498  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:26.546  1067  1067 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  3, 56, -50, 0, 32767, 9456
+12-16 12:23:27.140     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:26.930 13336 13336 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:26.930 13336 13336 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:26.930 13336 13336 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:27.443     0     0 I servicemanager: Caller(pid=13336,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:26.955 13336 13337 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:27.460     0     0 I servicemanager: Caller(pid=13336,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:28.039     0     0 E mtk_charger_alarm_timer_func: not suspend, wake up charger
+12-16 12:23:28.042     0     0 W mt635x_auxadc_read_raw: 3 callbacks suppressed
+12-16 12:23:28.042     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4bc1, adc_result=3728
+12-16 12:23:28.073     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x18d, adc_result=436
+12-16 12:23:28.074     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fe, adc_result=2810
+12-16 12:23:28.074     0     0 E Vbat=3728,Ibat=-1947,I=0,VChr=4881,T=48,Soc=32: 46,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 12:23:28.075     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 12:23:28.076     0     0 E mtk_charger_start_timer: alarm timer start:149655 597318839
+12-16 12:23:28.078     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x18d, adc_result=436
+12-16 12:23:28.079     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-16 12:23:28.081     0     0 E         : [SW_JEITA] Battery Temperature between 45 and 60 !!
+12-16 12:23:28.081     0     0 E [SW_JEITA]preState: 4 newState:4 tmp:48 cv:4090000 jeita_enable_dual_chg: 0
+12-16 12:23:28.123     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:28.202     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 12:23:28.253     0     0 E tmp     : 48 (jeita:1 sm:4 cv:4090000 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-16 12:23:28.305     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:28.408     0     0 E [mtk_pe40_get_ibus] chg2_watt: 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-16 12:23:28.409     0     0 E pe40_ready: 1 hv:1 thermal:-1,2800000 tmp:48,39,16 pps:0 en:1 ibus:0 80
+12-16 12:23:28.410     0     0 E mtk_pe20_start_algorithm: stop, PE+20 is not connected
+12-16 12:23:28.411     0     0 E mtk_pe_start_algorithm: stop, PE+ is not connected
+12-16 12:23:28.460     0     0 E mtk_pe_start_algorithm: vchr_org = 5000, vchr_after = 4881, delta = -119
+12-16 12:23:28.462     0     0 E mt6360_pmu_chg.2.auto: mt6360_run_aicc: mivr stat not act
+12-16 12:23:28.464     0     0 I mt6360_pmu_chg.2.auto: mt6360_enable_te: en = 1
+12-16 12:23:28.464     0     0 E chg1    : 1 chg2:0 chg2_chip_en:0
+12-16 12:23:28.000  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:28.026 13340 13340 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:28.027 13340 13340 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:28.027 13340 13340 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:28.465     0     0 E safety_check state: 1 en:0 thermal:-1
+12-16 12:23:28.541     0     0 I servicemanager: Caller(pid=13340,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:28.054 13340 13341 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:28.559     0     0 I servicemanager: Caller(pid=13340,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:28.110 13150 13178 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=35.01 context=flight flightPct=100.0 dtAvg=33.34 jank17=100.0 jank33=40.7 jank50=0.0 frameN=150 frame=33.3/33.4/33.4 cpuN=150 cpu=33.3/33.5/33.6
+12-16 12:23:28.110 13150 13178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 12:23:28.110 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 12:23:28.110 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 12:23:28.110 13150 13178 I Unity   : 
+12-16 12:23:28.227  2004  2015 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 12:23:28.227  2004  2015 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 12:23:28.227  2004  2015 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 12:23:28.227  2004  2015 I WifiHAL : feature_set=0x8488141a
+12-16 12:23:28.228  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 12:23:28.771     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4090mV
+12-16 12:23:28.771     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4881mV, IBUS = 417mA, VSYS = 3725mV, VBAT = 3727mV, IBAT = 10mA
+12-16 12:23:28.771     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-16 12:23:28.771     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-16 12:23:29.346     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:29.099 13344 13344 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:29.100 13344 13344 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:29.100 13344 13344 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:29.611     0     0 I servicemanager: Caller(pid=13344,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:29.124 13344 13345 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:29.630     0     0 I servicemanager: Caller(pid=13344,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:29.502  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:30.247     0     0 I ufshcd-mtk bootdevice: rr,ret 0,4183 us
+12-16 12:23:30.400     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:30.179 13349 13349 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:30.180 13349 13349 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:30.180 13349 13349 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:30.692     0     0 I servicemanager: Caller(pid=13349,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:30.207 13349 13350 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:30.713     0     0 I servicemanager: Caller(pid=13349,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:31.456     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:31.004  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:31.237  2004  2015 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 12:23:31.237  2004  2015 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 12:23:31.237  2004  2015 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 12:23:31.237  2004  2015 I WifiHAL : feature_set=0x8488141a
+12-16 12:23:31.238  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 12:23:31.281 13353 13353 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:31.281 13353 13353 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:31.282 13353 13353 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:31.794     0     0 I servicemanager: Caller(pid=13353,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:31.310 13353 13354 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:31.815     0     0 I servicemanager: Caller(pid=13353,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:32.254     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 12:23:32.263     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7837 us
+12-16 12:23:32.512     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:32.415 13357 13357 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:32.415 13357 13357 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:32.416 13357 13357 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:32.928     0     0 I servicemanager: Caller(pid=13357,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:32.444 13357 13358 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:32.949     0     0 I servicemanager: Caller(pid=13357,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:32.506  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:33.205     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 12:23:33.568     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:33.110 13150 13178 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=40.01 context=flight flightPct=100.0 dtAvg=33.34 jank17=100.0 jank33=37.3 jank50=0.0 frameN=150 frame=33.3/33.4/33.4 cpuN=150 cpu=33.3/33.4/33.6
+12-16 12:23:33.110 13150 13178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 12:23:33.110 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 12:23:33.110 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 12:23:33.110 13150 13178 I Unity   : 
+12-16 12:23:33.729 13361 13361 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:33.730 13361 13361 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:33.730 13361 13361 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:34.242     0     0 I servicemanager: Caller(pid=13361,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:33.756 13361 13362 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:34.261     0     0 I servicemanager: Caller(pid=13361,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:34.342     0     0 I         : [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-16 12:23:34.342     0     0 I [ccci1/net]to: clr(699:0)
+12-16 12:23:34.342     0     0 I         : [ccci1/net]ccmni0(1,1), irat_MD1, rx=(792,390673,2802), tx=(721,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 12:23:34.342     0     0 I [ccci1/net]to: clr(699:0)
+12-16 12:23:34.342     0     0 I         : [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,2802), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 12:23:34.342     0     0 I [ccci1/net]to: clr(699:0)
+12-16 12:23:34.342     0     0 I         : [ccci1/net]ccmni2(1,1), irat_MD1, rx=(3100,3848015,2802), tx=(363,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 12:23:34.342     0     0 I         : [ccci1/cif]total cnt=53102;rxq0 isr_cnt=5;rxq1 isr_cnt=1257;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3122;rxq5 isr_cnt=48446;rxq6 isr_cnt=272;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-16 12:23:34.008  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:34.624     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:34.248  2004  2015 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 12:23:34.248  2004  2015 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 12:23:34.248  2004  2015 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 12:23:34.248  2004  2015 I WifiHAL : feature_set=0x8488141a
+12-16 12:23:34.249  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 12:23:34.761 13365 13365 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:34.762 13365 13365 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:34.762 13365 13365 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:35.275     0     0 I servicemanager: Caller(pid=13365,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:34.789 13365 13366 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:35.294     0     0 I servicemanager: Caller(pid=13365,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:35.680     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:35.510  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:35.847 13369 13369 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:35.848 13369 13369 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:35.848 13369 13369 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:36.359     0     0 I servicemanager: Caller(pid=13369,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:35.874 13369 13370 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:36.380     0     0 I servicemanager: Caller(pid=13369,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:36.740     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+--------- beginning of system
+12-16 12:23:36.484  1697  3267 D ActivityManager: sync unfroze 4418 com.android.providers.calendar for 7
+12-16 12:23:36.484  1697  1986 D BackgroundInstallControlService: Package event received: 0
+12-16 12:23:36.492  2184  2574 D DataAggregator:   provider WeatherProvider: 0 targets
+12-16 12:23:36.492  2184  2574 D DataAggregator:   provider CalendarProvider: 0 targets
+12-16 12:23:36.493  2184  2574 D DataAggregator:   provider AlarmProvider: 0 targets
+12-16 12:23:36.493  2184  2574 D DataAggregator:   provider MediaProvider: 0 targets
+12-16 12:23:36.493  2184  2574 D DataAggregator:   provider NowPlayingProvider: 0 targets
+12-16 12:23:36.494  2184  2574 D DataAggregator:   provider SmartspacerBridgeProvider: 0 targets
+12-16 12:23:36.494  2184  2574 D DataAggregator:   provider GoogleSmartspaceProvider: 0 targets
+12-16 12:23:36.494  2184  2574 D DataAggregator:   targets unchanged (0), skipping broadcast
+12-16 12:23:36.556  1067  1067 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  3, 56, -50, 0, 32767, 9456
+12-16 12:23:37.414     0     0 I ufshcd-mtk bootdevice: rr,ret 0,3972 us
+12-16 12:23:37.004 13373 13373 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:37.005 13373 13373 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:37.005 13373 13373 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:37.013  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:37.517     0     0 I servicemanager: Caller(pid=13373,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:37.031 13373 13374 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:37.537     0     0 I servicemanager: Caller(pid=13373,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:37.258  2004  2015 D WifiHAL : WifiRequest::create vendor command to iface 31, vendor_id=0x1a11, subcmd=0x0002, res=0
+12-16 12:23:37.258  2004  2015 D WifiHAL : In GetFeatureSetCommand::handleResponse for 5
+12-16 12:23:37.258  2004  2015 D WifiHAL : vendor_id = 0x0, subcmd = 0x0
+12-16 12:23:37.258  2004  2015 I WifiHAL : feature_set=0x8488141a
+12-16 12:23:37.259  1697  1931 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-16 12:23:37.792     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:38.076     0     0 E mtk_charger_alarm_timer_func: not suspend, wake up charger
+12-16 12:23:38.080     0     0 W mt635x_auxadc_read_raw: 3 callbacks suppressed
+12-16 12:23:38.080     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4bbf, adc_result=3728
+12-16 12:23:38.111     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x18e, adc_result=437
+12-16 12:23:38.112     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fe, adc_result=2810
+12-16 12:23:38.112     0     0 E Vbat=3728,Ibat=-1757,I=0,VChr=4881,T=48,Soc=32: 46,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 12:23:38.113     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 12:23:38.114     0     0 E mtk_charger_start_timer: alarm timer start:149665 635755839
+12-16 12:23:38.116     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x18c, adc_result=435
+12-16 12:23:38.117     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fd, adc_result=2809
+12-16 12:23:38.119     0     0 E         : [SW_JEITA] Battery Temperature between 45 and 60 !!
+12-16 12:23:38.120     0     0 E [SW_JEITA]preState: 4 newState:4 tmp:48 cv:4090000 jeita_enable_dual_chg: 0
+12-16 12:23:38.161     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:38.205     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 12:23:38.291     0     0 E tmp     : 48 (jeita:1 sm:4 cv:4090000 en:1) (sm:1) en:1 c:0 s:0 ov:0 1 1
+12-16 12:23:38.421     0     0 E [mtk_pe40_get_ibus] chg2_watt: 0 ibat2:0 ibat1:0 ibat:0 ibus1:417500 ibus2:0 ibus:417500
+12-16 12:23:38.422     0     0 E pe40_ready: 1 hv:1 thermal:-1,2800000 tmp:48,39,16 pps:0 en:1 ibus:0 80
+12-16 12:23:38.423     0     0 E mtk_pe20_start_algorithm: stop, PE+20 is not connected
+12-16 12:23:38.423     0     0 E mtk_pe_start_algorithm: stop, PE+ is not connected
+12-16 12:23:38.472     0     0 E mtk_pe_start_algorithm: vchr_org = 5000, vchr_after = 4881, delta = -119
+12-16 12:23:38.473     0     0 E mt6360_pmu_chg.2.auto: mt6360_run_aicc: mivr stat not act
+12-16 12:23:38.475     0     0 I mt6360_pmu_chg.2.auto: mt6360_enable_te: en = 1
+12-16 12:23:38.476     0     0 E chg1    : 1 chg2:0 chg2_chip_en:0
+12-16 12:23:38.036 13377 13377 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-16 12:23:38.036 13377 13377 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-16 12:23:38.036 13377 13377 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-16 12:23:38.476     0     0 E safety_check state: 1 en:0 thermal:-1
+12-16 12:23:38.548     0     0 I servicemanager: Caller(pid=13377,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:38.065 13377 13378 E ion     : ioctl c0044901 failed with code -1: Invalid argument
+12-16 12:23:38.571     0     0 I servicemanager: Caller(pid=13377,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-16 12:23:38.111 13150 13178 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=45.01 context=flight flightPct=100.0 dtAvg=33.34 jank17=100.0 jank33=36.0 jank50=0.0 frameN=150 frame=33.3/33.4/33.4 cpuN=150 cpu=33.3/33.4/33.6
+12-16 12:23:38.111 13150 13178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 12:23:38.111 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 12:23:38.111 13150 13178 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 12:23:38.111 13150 13178 I Unity   : 
+12-16 12:23:38.783     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 500mA, MIVR = 4200mV, IEOC = 200mA, CV = 4090mV
+12-16 12:23:38.783     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 4881mV, IBUS = 417mA, VSYS = 3713mV, VBAT = 3727mV, IBAT = 10mA
+12-16 12:23:38.783     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 1, CHG_STATUS = progress, CHG_STAT1 = 0xA0
+12-16 12:23:38.783     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1B
+12-16 12:23:38.852     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 50
+12-16 12:23:38.514  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 12:23:39.438     0     0 I logd    : logdr: UID=2000 GID=2000 PID=13384 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

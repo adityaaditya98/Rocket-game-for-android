@@ -4,7 +4,7 @@
   "owner": "Rocket Arcade human owner",
   "lead": "Lead Engineer & Technical Art Director",
   "supervisor": "gpt-6.3-astra (Codex, high reasoning)",
-  "status": "phase2-targets-beacons-awaiting-gate2",
+  "status": "phase4-complete-awaiting-gate4",
   "definitionOfReal": "Manifest-approved authored hardware; zero unapproved primitive/low-detail stand-ins at final acceptance; original or license-cleared; readable at real portrait gameplay distance.",
   "exemptionPolicy": {
     "categories": [
@@ -3325,7 +3325,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3333,7 +3333,121 @@
         "length": 20,
         "height": 34,
         "basis": "per ice needle; height 24-44 m"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_A.prefab",
+          "prefabGuid": "3acdd5a3f11428a41a0f983eae62b40a",
+          "meshSubassets": [
+            {
+              "fileID": -6429704015532632337,
+              "fbxGuid": "12d8914717dcb5f4799139fdb023a389"
+            },
+            {
+              "fileID": -6712156404554865915,
+              "fbxGuid": "05250ba74921a884a8a7674d916eff0b"
+            },
+            {
+              "fileID": 5684946811062512924,
+              "fbxGuid": "93eab9e9999d53e458ca207c79c9ca6d"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IceNeedle_A",
+          "category": "hero",
+          "triangles": [
+            620,
+            358,
+            186
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_B.prefab",
+          "prefabGuid": "82735f5d05224f14aa4ab355f9970667",
+          "meshSubassets": [
+            {
+              "fileID": -7008074157655758591,
+              "fbxGuid": "1e76bb027b37de54fa31f88f043d3e47"
+            },
+            {
+              "fileID": 2045106566797893056,
+              "fbxGuid": "5cf5df835451d254eabdabc7c5603157"
+            },
+            {
+              "fileID": 342311754227053931,
+              "fbxGuid": "aea92071ec116004d9e7e26486ea2b12"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IceNeedle_B",
+          "category": "hero",
+          "triangles": [
+            620,
+            358,
+            186
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceNeedle_C.prefab",
+          "prefabGuid": "e3ed80215786e40488cd2336064ce69f",
+          "meshSubassets": [
+            {
+              "fileID": 375290988106293657,
+              "fbxGuid": "9dc8badc39808c9448299b2447fbedf5"
+            },
+            {
+              "fileID": 4755781084790206025,
+              "fbxGuid": "b0d75723061475c44b998a052189a02a"
+            },
+            {
+              "fileID": 8818550112349720083,
+              "fbxGuid": "696462949cefdbf499e51faf154a3f99"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IceNeedle_C",
+          "category": "hero",
+          "triangles": [
+            676,
+            392,
+            202
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
     },
     {
       "id": "landmark.arctic.iceberg_slalom",
@@ -3359,7 +3473,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3367,7 +3481,121 @@
         "length": 44,
         "height": 70,
         "basis": "per slalom iceberg; height 58-82 m"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IcebergSlalom_A.prefab",
+          "prefabGuid": "3acec34eb2aa594459b0a26d2b99685e",
+          "meshSubassets": [
+            {
+              "fileID": -3976979321273582873,
+              "fbxGuid": "2f8cb767bb835d54084d60e5ce23be03"
+            },
+            {
+              "fileID": 6148386400081532129,
+              "fbxGuid": "5cc19b59da6df044a8c419e6c45a6f08"
+            },
+            {
+              "fileID": 7702564238533892993,
+              "fbxGuid": "8dec9f35ca33f2e4e855b2a94267f2d5"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IcebergSlalom_A",
+          "category": "hero",
+          "triangles": [
+            1266,
+            734,
+            378
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IcebergSlalom_B.prefab",
+          "prefabGuid": "edd40eef638930e49b0975c94cc55716",
+          "meshSubassets": [
+            {
+              "fileID": -5015290684971047429,
+              "fbxGuid": "63e5ddc667ac4de4bb2264ce07bd8b40"
+            },
+            {
+              "fileID": -645399034777711585,
+              "fbxGuid": "e4b9293ecdffb4f4c86b43288ceac14c"
+            },
+            {
+              "fileID": 1966676038295083605,
+              "fbxGuid": "55749695dd9280a4fb91b4740c0b1450"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IcebergSlalom_B",
+          "category": "hero",
+          "triangles": [
+            1326,
+            768,
+            396
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IcebergSlalom_C.prefab",
+          "prefabGuid": "b7a664afa3abf004f8e4dab1938038e1",
+          "meshSubassets": [
+            {
+              "fileID": -1935810649469741629,
+              "fbxGuid": "6a162753ab6fb5449a5f4b8e2c2f7bc3"
+            },
+            {
+              "fileID": 4533758940626008940,
+              "fbxGuid": "0491bc7147f1a8945aaa3aaf96597230"
+            },
+            {
+              "fileID": 5056459871834962197,
+              "fbxGuid": "9e5deee90a66e164ea5f8ec631ce064f"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IcebergSlalom_C",
+          "category": "hero",
+          "triangles": [
+            1386,
+            802,
+            414
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
     },
     {
       "id": "landmark.arctic.calving_arch",
@@ -3393,7 +3621,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3401,7 +3629,47 @@
         "length": 19,
         "height": 90,
         "basis": "calving arch; clearance 62 m + icicles"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/CalvingArch.prefab",
+          "prefabGuid": "8d16a990e932f35489ec103d42f7571c",
+          "meshSubassets": [
+            {
+              "fileID": -2248610532248023207,
+              "fbxGuid": "0101f9e31835d0d4ebd7b08bd6f8507a"
+            },
+            {
+              "fileID": -5341951638821623520,
+              "fbxGuid": "c1330f73041e82c4ba3c1137d5fc0d26"
+            },
+            {
+              "fileID": 9096246971274217438,
+              "fbxGuid": "2933319e0851d0842acc0e925b929f14"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "CalvingArch",
+          "category": "hero",
+          "triangles": [
+            5300,
+            3074,
+            1590
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
     },
     {
       "id": "landmark.arctic.frozen_trawler",
@@ -3427,7 +3695,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3435,7 +3703,40 @@
         "length": 60,
         "height": 25,
         "basis": "frozen wreck incl. mast"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/FrozenTrawler.prefab",
+          "prefabGuid": "11393f61829e80340a2db73b37c82583",
+          "meshSubassets": [
+            {
+              "fileID": -6008817932385446791,
+              "fbxGuid": "734253e788348ec4782b6528d7ad314b"
+            },
+            {
+              "fileID": -8358206062822723110,
+              "fbxGuid": "75242477a4dbfbc45b9f196f40e4a40b"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "lodLevels": 2,
+          "model": "FrozenTrawler",
+          "category": "mid",
+          "triangles": [
+            4142,
+            2394
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
     },
     {
       "id": "landmark.arctic.twin_bergs",
@@ -3461,7 +3762,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3469,7 +3770,84 @@
         "length": 50,
         "height": 50,
         "basis": "per twin iceberg; radius 23-27 m, height 45-56 m"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/TwinBerg_A.prefab",
+          "prefabGuid": "c07c03d44b263c343b8b3cc8a2de1f73",
+          "meshSubassets": [
+            {
+              "fileID": 385245947729106029,
+              "fbxGuid": "2d8d5cb3caf8da345a182ef19c2b07f6"
+            },
+            {
+              "fileID": 63240180884526720,
+              "fbxGuid": "1bd1a9d18d631014c9bc008b9b2953d7"
+            },
+            {
+              "fileID": 7802388033956645138,
+              "fbxGuid": "4d10084b84b21fd489664d16d5ec7811"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "TwinBerg_A",
+          "category": "hero",
+          "triangles": [
+            990,
+            574,
+            296
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/TwinBerg_B.prefab",
+          "prefabGuid": "3d38fdf76d877f74e9053259e5646d96",
+          "meshSubassets": [
+            {
+              "fileID": -1278427261624773500,
+              "fbxGuid": "03cef76fa8c21f14c9061534c5f66316"
+            },
+            {
+              "fileID": -4155386604094731805,
+              "fbxGuid": "cbe99f216777bf54c86acdd77c7a54a3"
+            },
+            {
+              "fileID": -684847385863317706,
+              "fbxGuid": "6804aceab518ff54ca87add43b1aaa10"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "TwinBerg_B",
+          "category": "hero",
+          "triangles": [
+            1020,
+            590,
+            306
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
     },
     {
       "id": "landmark.arctic.guide_buoys",
@@ -3495,7 +3873,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3503,6 +3881,72 @@
         "length": 18,
         "height": 31,
         "basis": "buoy/beacon incl. lamp"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/GuideBuoy.prefab",
+          "prefabGuid": "93467943e9c19a34299075160b008dd6",
+          "meshSubassets": [
+            {
+              "fileID": 4101365750024979713,
+              "fbxGuid": "e8cc255d9a49a6c4699fc54650656ce2"
+            },
+            {
+              "fileID": 5176970688442174099,
+              "fbxGuid": "df6375557c1f10942a361ad9296053fb"
+            }
+          ],
+          "materials": [
+            "Arctic_Ice",
+            "Emit_Gold"
+          ],
+          "lodLevels": 2,
+          "model": "GuideBuoy",
+          "category": "repeat",
+          "triangles": [
+            716,
+            414
+          ],
+          "materialSlots": [
+            2,
+            2
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/ChannelBeacon.prefab",
+          "prefabGuid": "f9c643cb0956ac54b89766e6fc1f7043",
+          "meshSubassets": [
+            {
+              "fileID": -4116171295079264109,
+              "fbxGuid": "c27dbb3290323c240a64e924e6147cdb"
+            },
+            {
+              "fileID": 9154472753914189728,
+              "fbxGuid": "1eb7529b701be8c488c6dce10d369077"
+            }
+          ],
+          "materials": [
+            "Arctic_Ice",
+            "Emit_Gold"
+          ],
+          "lodLevels": 2,
+          "model": "ChannelBeacon",
+          "category": "repeat",
+          "triangles": [
+            1352,
+            784
+          ],
+          "materialSlots": [
+            2,
+            2
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json",
+      "placementSummary": {
+        "courseBuoys": 2,
+        "detailsOnlyChannelBeacons": 2,
+        "detailsHardwarePrefix": "ToDetails::ChannelBeacon_"
       }
     },
     {
@@ -3529,7 +3973,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3537,7 +3981,231 @@
         "length": 500,
         "height": 90,
         "basis": "kitting footprint (cliffs, pack ice, shelter)"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceCliff_A.prefab",
+          "prefabGuid": "37fa264422f122648abb3fb204e8eeac",
+          "meshSubassets": [
+            {
+              "fileID": -4275013174624287822,
+              "fbxGuid": "fe644ebf5454f794db2d35a0f8d069a4"
+            },
+            {
+              "fileID": 8040816245865576383,
+              "fbxGuid": "b99c54f1500e7e445861e5d0cba7088b"
+            },
+            {
+              "fileID": 8420211761570374630,
+              "fbxGuid": "e07610181a8fc4140ac09f92199b5918"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IceCliff_A",
+          "category": "hero",
+          "triangles": [
+            1552,
+            900,
+            464
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/IceCliff_B.prefab",
+          "prefabGuid": "3614ca2a587cbc9449343ca2d2f5b876",
+          "meshSubassets": [
+            {
+              "fileID": -4224680216118406737,
+              "fbxGuid": "62d5f84591641dd489aa8978a8024311"
+            },
+            {
+              "fileID": -7606544768934880551,
+              "fbxGuid": "f97bf87bdbb5b9745b8ce78c4f526ba5"
+            },
+            {
+              "fileID": 4022733485042709973,
+              "fbxGuid": "8f0f57f26ac96fd4f9e5d73d9ad86ab9"
+            }
+          ],
+          "materials": [
+            "Arctic_Emit_Cool",
+            "Arctic_Ice",
+            "Arctic_IceBlue",
+            "Arctic_IceDeep"
+          ],
+          "lodLevels": 3,
+          "model": "IceCliff_B",
+          "category": "hero",
+          "triangles": [
+            1552,
+            900,
+            464
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/LaunchOperations.prefab",
+          "prefabGuid": "211518ec55168b5469c09860b5b6d09e",
+          "meshSubassets": [
+            {
+              "fileID": -4631435677116518861,
+              "fbxGuid": "c67d42386da83d04fb1dc0604a44a8c0"
+            },
+            {
+              "fileID": 3420497566827478491,
+              "fbxGuid": "d6646e6583ff9854a8b2c633a9f15cee"
+            },
+            {
+              "fileID": 4795233031233130709,
+              "fbxGuid": "1769ad2376854d448a66c105936b699d"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice"
+          ],
+          "lodLevels": 3,
+          "model": "LaunchOperations",
+          "category": "hero",
+          "triangles": [
+            1924,
+            1074,
+            510
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/RadarArray.prefab",
+          "prefabGuid": "27d227e5f4f5abe4d8aa8e288d0f378e",
+          "meshSubassets": [
+            {
+              "fileID": -9027769690112405580,
+              "fbxGuid": "2be9cc966fda3384eae7488723b350fe"
+            },
+            {
+              "fileID": 5895771588657064123,
+              "fbxGuid": "274d2820fd5dc344e959cb312c352443"
+            },
+            {
+              "fileID": 7847024679170798897,
+              "fbxGuid": "cefd6d63370cea24d8ade10581e337ca"
+            }
+          ],
+          "materials": [
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "RadarArray",
+          "category": "hero",
+          "triangles": [
+            1284,
+            738,
+            374
+          ],
+          "materialSlots": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/LookoutTower.prefab",
+          "prefabGuid": "c0d7e9b86827a3241b97deb67616ec18",
+          "meshSubassets": [
+            {
+              "fileID": -1887810432106410359,
+              "fbxGuid": "63d4ac9df52b47a48920b6788dbcdc2e"
+            },
+            {
+              "fileID": -2449619943071224294,
+              "fbxGuid": "a1b1242f9c2ff714cad966331db1863a"
+            },
+            {
+              "fileID": 8928368962906374778,
+              "fbxGuid": "9624fad9274c15341ada95eb757646dc"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "LookoutTower",
+          "category": "hero",
+          "triangles": [
+            3428,
+            1988,
+            1028
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/BaseProps.prefab",
+          "prefabGuid": "85a859bdb0b9a174291afa5b30609294",
+          "meshSubassets": [
+            {
+              "fileID": -3596816906134690564,
+              "fbxGuid": "c021fbb1a5ccca544af49e72c25636c6"
+            },
+            {
+              "fileID": -426696295564692583,
+              "fbxGuid": "e7020369e57777d478c6fdb2347ac333"
+            },
+            {
+              "fileID": 7011646724485166094,
+              "fbxGuid": "8dc95cbd6a5e0e14c9269ea4f8e0280f"
+            }
+          ],
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Emit_Warm",
+            "Arctic_Ice",
+            "Arctic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "BaseProps",
+          "category": "hero",
+          "triangles": [
+            1312,
+            760,
+            392
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
     },
     {
       "id": "landmark.volcanic.basalt_arches",
@@ -3563,7 +4231,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3571,7 +4239,195 @@
         "length": 27,
         "height": 112,
         "basis": "per arch; span 100-114 m, clearance 76-87 m"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_1.prefab",
+          "prefabGuid": "3feb093df7758f74cb7d52155668ac3d",
+          "meshSubassets": [
+            {
+              "fileID": -520813673789931133,
+              "fbxGuid": "c6f61a5fb61083b4f94a2ff9c9030c9a"
+            },
+            {
+              "fileID": -8476270789967817704,
+              "fbxGuid": "5d1c7a16b3ec3e04ea84811ede95c44d"
+            },
+            {
+              "fileID": 3361786372438802115,
+              "fbxGuid": "bf9f4f0f9e876024086001014a25f809"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltArch_1",
+          "category": "hero",
+          "triangles": [
+            4872,
+            2824,
+            1460
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_2.prefab",
+          "prefabGuid": "df8ae6545de3fa04abe178429f6dc9d3",
+          "meshSubassets": [
+            {
+              "fileID": -7591194898593372411,
+              "fbxGuid": "5fbd6d596480168478e84c873844708c"
+            },
+            {
+              "fileID": 2321185193091464127,
+              "fbxGuid": "0fb2b73dfa2356b428d5fa302e1a5550"
+            },
+            {
+              "fileID": 4348214762655389045,
+              "fbxGuid": "84f56c1b8b6f8c3459acad4810ce1acf"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltArch_2",
+          "category": "hero",
+          "triangles": [
+            4872,
+            2824,
+            1460
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_3.prefab",
+          "prefabGuid": "013de33913316c14db27b9864dd5b1c7",
+          "meshSubassets": [
+            {
+              "fileID": -7992567621420607638,
+              "fbxGuid": "9fdf767738cafd44d8e90c9433aefea6"
+            },
+            {
+              "fileID": 1180012894099103453,
+              "fbxGuid": "4aec2d81776dd3f4382f29d57cd974ad"
+            },
+            {
+              "fileID": 5901925918007538205,
+              "fbxGuid": "ab761036273d9fd4bab04190a0bf2487"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltArch_3",
+          "category": "hero",
+          "triangles": [
+            4872,
+            2824,
+            1460
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_4.prefab",
+          "prefabGuid": "d819e81186cce0c49a6fa35722b895e4",
+          "meshSubassets": [
+            {
+              "fileID": -8564373372662207267,
+              "fbxGuid": "4007aea1b2a59be43bcd858da2a23c97"
+            },
+            {
+              "fileID": 2414247569990252694,
+              "fbxGuid": "5efcc5e01fa819641ba1d1e1ebeaf694"
+            },
+            {
+              "fileID": 7652804613558371665,
+              "fbxGuid": "8f0867af4581c154e95b425f55aaf1bf"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltArch_4",
+          "category": "hero",
+          "triangles": [
+            4872,
+            2824,
+            1460
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltArch_5.prefab",
+          "prefabGuid": "e8063893ced4e9949b80c0f7e0767016",
+          "meshSubassets": [
+            {
+              "fileID": -4666726811347456646,
+              "fbxGuid": "c34de51edd5a0f24bab58bc4ff2f6a40"
+            },
+            {
+              "fileID": -5971958541285773498,
+              "fbxGuid": "88a62fc7645606141abd9c5575c18293"
+            },
+            {
+              "fileID": 8544019482574536390,
+              "fbxGuid": "3313939cb3e3f494f82a500be61d3be7"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltArch_5",
+          "category": "hero",
+          "triangles": [
+            4872,
+            2824,
+            1460
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json"
     },
     {
       "id": "landmark.volcanic.basalt_teeth",
@@ -3597,7 +4453,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3605,7 +4461,160 @@
         "length": 44,
         "height": 60,
         "basis": "per tooth; height 47-72 m"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_1.prefab",
+          "prefabGuid": "7bf89841ca47b414c8016433a3d864ca",
+          "meshSubassets": [
+            {
+              "fileID": -3078414369493288228,
+              "fbxGuid": "5387b85566418a049b6427c533007c28"
+            },
+            {
+              "fileID": 1278845463606149545,
+              "fbxGuid": "3f849b7bf17f5e943a00117c1ee9c95b"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "BasaltTooth_1",
+          "category": "mid",
+          "triangles": [
+            1276,
+            740
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_2.prefab",
+          "prefabGuid": "b5e185f19734ec948b5792ad67c8dd84",
+          "meshSubassets": [
+            {
+              "fileID": -2842731983802786126,
+              "fbxGuid": "13519bd5de1f77f4e99eac03cb741f0e"
+            },
+            {
+              "fileID": 6134410084965541713,
+              "fbxGuid": "45f089a44f3f656409f55daf337153f7"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "BasaltTooth_2",
+          "category": "mid",
+          "triangles": [
+            1344,
+            778
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_3.prefab",
+          "prefabGuid": "b89e71facae61d243aea727e13b5cb2c",
+          "meshSubassets": [
+            {
+              "fileID": 3114066080895855134,
+              "fbxGuid": "c4ace1c8450ebc543b2198a579f7c0bb"
+            },
+            {
+              "fileID": 6322337567305062130,
+              "fbxGuid": "1434e9770966b574c98d3a84b2b34f04"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "BasaltTooth_3",
+          "category": "mid",
+          "triangles": [
+            1344,
+            778
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_4.prefab",
+          "prefabGuid": "827ae3f3d573a1a40991a3e3937a8dec",
+          "meshSubassets": [
+            {
+              "fileID": -5400621756465501853,
+              "fbxGuid": "33eb43f260c775742993deb183fdbb4e"
+            },
+            {
+              "fileID": -7394840405236499918,
+              "fbxGuid": "81619adbc40372e4181d91864f212c01"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "BasaltTooth_4",
+          "category": "mid",
+          "triangles": [
+            1276,
+            740
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltTooth_5.prefab",
+          "prefabGuid": "f9ec41d395fd6bf469f12c150bedc056",
+          "meshSubassets": [
+            {
+              "fileID": -5187764830109207225,
+              "fbxGuid": "d105d254dc5c55c458030656a3902665"
+            },
+            {
+              "fileID": -6306148516866283279,
+              "fbxGuid": "e387072bc33e44d4aa7670d2d043156c"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "BasaltTooth_5",
+          "category": "mid",
+          "triangles": [
+            1344,
+            778
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json"
     },
     {
       "id": "landmark.volcanic.plug_tunnel",
@@ -3631,7 +4640,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3639,7 +4648,47 @@
         "length": 68,
         "height": 120,
         "basis": "plug peaks + 40 m lava tunnel"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicPlug.prefab",
+          "prefabGuid": "50caac7c3ce4c134eb18eae153b4c40c",
+          "meshSubassets": [
+            {
+              "fileID": -3140220620415455456,
+              "fbxGuid": "3d3f6ff36bc35a74cb2da7d6a974b938"
+            },
+            {
+              "fileID": -4469384943916204285,
+              "fbxGuid": "85c29b86930e24a4a9e1e84a3751f22c"
+            },
+            {
+              "fileID": 3791332497280799560,
+              "fbxGuid": "a18e2f32a043fb04da39816ca5fe59a5"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "VolcanicPlug",
+          "category": "hero",
+          "triangles": [
+            6856,
+            3976,
+            2056
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json"
     },
     {
       "id": "landmark.volcanic.geysers",
@@ -3665,7 +4714,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3673,6 +4722,73 @@
         "length": 30,
         "height": 71,
         "basis": "per geyser; plume height 54 m + ring"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/GeyserPlume.prefab",
+          "prefabGuid": "1708ba69432ad6c44946563b0655954f",
+          "meshSubassets": [
+            {
+              "fileID": 2876247818337384060,
+              "fbxGuid": "dfd0df846278b0b45a7ce9a6608559a8"
+            },
+            {
+              "fileID": 7607731515784271760,
+              "fbxGuid": "65d291b6974cbfe4b9bbd163ded77a91"
+            }
+          ],
+          "materials": [
+            "Volcanic_Charred",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "GeyserPlume",
+          "category": "repeat",
+          "triangles": [
+            824,
+            476
+          ],
+          "materialSlots": [
+            2,
+            2
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/GeyserVent.prefab",
+          "prefabGuid": "96423c67881bdc84bb5be6f3765253a2",
+          "meshSubassets": [
+            {
+              "fileID": -6945912730457479464,
+              "fbxGuid": "8f58a8d057d8ca94a80202c697900c75"
+            },
+            {
+              "fileID": 9046942815320738649,
+              "fbxGuid": "4293c095e2b22d540820dd5c598ab147"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 2,
+          "model": "GeyserVent",
+          "category": "repeat",
+          "triangles": [
+            824,
+            476
+          ],
+          "materialSlots": [
+            2,
+            2
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json",
+      "movingHazard": {
+        "hazardName": "Lava geyser",
+        "count": 3,
+        "activeSeconds": 2.1,
+        "warningSeconds": 1.0
       }
     },
     {
@@ -3699,7 +4815,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3707,7 +4823,231 @@
         "length": 500,
         "height": 100,
         "basis": "kitting footprint"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltCliff_A.prefab",
+          "prefabGuid": "9e481abb331969e45a769868bde1e064",
+          "meshSubassets": [
+            {
+              "fileID": 4196509152872288680,
+              "fbxGuid": "d78da7d1d08365142b5ce7a5d7b97dbe"
+            },
+            {
+              "fileID": 4717136229183411391,
+              "fbxGuid": "90cb90c85bd7b24488fd4586eb76e162"
+            },
+            {
+              "fileID": 8523197412433176434,
+              "fbxGuid": "6d728c0779bb0284da6506f92cbb962f"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltCliff_A",
+          "category": "hero",
+          "triangles": [
+            2040,
+            1182,
+            612
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/BasaltCliff_B.prefab",
+          "prefabGuid": "77e0bcbc70b87eb4e9b99d628904fb32",
+          "meshSubassets": [
+            {
+              "fileID": -4574511927254361911,
+              "fbxGuid": "a7668c8a3e5842c4e900daae1f4c724d"
+            },
+            {
+              "fileID": -8186084617864035194,
+              "fbxGuid": "06cde7c3197f63b4f8d72b8a40e2022d"
+            },
+            {
+              "fileID": 7814284866110038677,
+              "fbxGuid": "a729557a63c1a5d4a8c3cdeadf75c07f"
+            }
+          ],
+          "materials": [
+            "Volcanic_Basalt",
+            "Volcanic_Charred",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "BasaltCliff_B",
+          "category": "hero",
+          "triangles": [
+            2040,
+            1182,
+            612
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicLaunchOperations.prefab",
+          "prefabGuid": "a3c09bae6a0d7994189c68aa5bd23d4c",
+          "meshSubassets": [
+            {
+              "fileID": -2232270263017249194,
+              "fbxGuid": "6540daa7637bbe246b0ea35db98ba202"
+            },
+            {
+              "fileID": -786249861234467703,
+              "fbxGuid": "df7346fdadb4cca4890ecc5d44635752"
+            },
+            {
+              "fileID": 8615990353720649370,
+              "fbxGuid": "e9f4f5a8db7a20b4cb52180ba80080af"
+            }
+          ],
+          "materials": [
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Concrete",
+            "Volcanic_Emit_Ember"
+          ],
+          "lodLevels": 3,
+          "model": "VolcanicLaunchOperations",
+          "category": "hero",
+          "triangles": [
+            1888,
+            1048,
+            488
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicRadarArray.prefab",
+          "prefabGuid": "5fbc2d7f6f899794ba396c10681853c4",
+          "meshSubassets": [
+            {
+              "fileID": -3002406497568771119,
+              "fbxGuid": "1d7c99ce2dd7f6b48821e49e234e9bf7"
+            },
+            {
+              "fileID": 3442864279022475837,
+              "fbxGuid": "6d8a32bda30b6c6419610c795f84c0eb"
+            },
+            {
+              "fileID": 6598336190335295635,
+              "fbxGuid": "f27e34177ec4c1a43bae41159ee23ab8"
+            }
+          ],
+          "materials": [
+            "Emit_CyanWhite",
+            "Volcanic_Concrete",
+            "Volcanic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "VolcanicRadarArray",
+          "category": "hero",
+          "triangles": [
+            1400,
+            798,
+            396
+          ],
+          "materialSlots": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicLookoutTower.prefab",
+          "prefabGuid": "5f9f35b2783637a4db518327eadc1ae2",
+          "meshSubassets": [
+            {
+              "fileID": -2614109655634806544,
+              "fbxGuid": "cd31872a258010d43a889e0b617da75f"
+            },
+            {
+              "fileID": -7412554596873782133,
+              "fbxGuid": "a45dc84b0a83aaa439852d21e108b2a8"
+            },
+            {
+              "fileID": 4510152728311141670,
+              "fbxGuid": "a9f04b342c4bee3448c0e117ba78d5c0"
+            }
+          ],
+          "materials": [
+            "Volcanic_Armor",
+            "Volcanic_Basalt",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "VolcanicLookoutTower",
+          "category": "hero",
+          "triangles": [
+            3508,
+            2034,
+            1052
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/VolcanicBaseProps.prefab",
+          "prefabGuid": "a42002b7937588947b6541be58a9dbad",
+          "meshSubassets": [
+            {
+              "fileID": -2602821282947290344,
+              "fbxGuid": "71c4a2c2c7d347446928b806d059d533"
+            },
+            {
+              "fileID": 5081223458919353315,
+              "fbxGuid": "490d2f707b4a25148b8f806d2ef0a381"
+            },
+            {
+              "fileID": 8639647208298249061,
+              "fbxGuid": "fba45f1afc14c2349902c46bb614bf4d"
+            }
+          ],
+          "materials": [
+            "Volcanic_Concrete",
+            "Volcanic_Copper",
+            "Volcanic_Emit_Ember",
+            "Volcanic_Steel"
+          ],
+          "lodLevels": 3,
+          "model": "VolcanicBaseProps",
+          "category": "hero",
+          "triangles": [
+            1312,
+            760,
+            392
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json"
     },
     {
       "id": "landmark.megapolis.cargo_dock",
@@ -3733,7 +5073,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3741,7 +5081,47 @@
         "length": 90,
         "height": 60,
         "basis": "cargo ship + gantry crane"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CargoDock.prefab",
+          "prefabGuid": "41c93182ff6d09145803031531ddc211",
+          "meshSubassets": [
+            {
+              "fileID": 1602212442892886358,
+              "fbxGuid": "c3f84e7aa5e29e347afd9720c81f5da6"
+            },
+            {
+              "fileID": 4511461748678137478,
+              "fbxGuid": "7ead81d985a020b468e3ab4e60fd5cc8"
+            },
+            {
+              "fileID": 7171789561584241501,
+              "fbxGuid": "ced0ea5ca907aa2488d5147b29e37cb6"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_ShipHull"
+          ],
+          "lodLevels": 3,
+          "model": "CargoDock",
+          "category": "hero",
+          "triangles": [
+            13168,
+            7636,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json"
     },
     {
       "id": "landmark.megapolis.bridge_decks",
@@ -3767,7 +5147,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3775,6 +5155,193 @@
         "length": 24,
         "height": 75,
         "basis": "per bridge deck; final bridge higher"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_1.prefab",
+          "prefabGuid": "d5aa3c1f32089a741afa16d7b982b4c7",
+          "meshSubassets": [
+            {
+              "fileID": -2261115847697673196,
+              "fbxGuid": "59b74146425308c4497b592468f05074"
+            },
+            {
+              "fileID": 2976050621587908458,
+              "fbxGuid": "fc5dea8cf2f8cf04aa1150418485361a"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 2,
+          "model": "BridgeDeck_1",
+          "category": "mid",
+          "triangles": [
+            8008,
+            4300
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_2.prefab",
+          "prefabGuid": "346162baf76c47d4cb47563b80b2d017",
+          "meshSubassets": [
+            {
+              "fileID": 2164929270437382146,
+              "fbxGuid": "8dfe4762ee1df1241b99f864787e1112"
+            },
+            {
+              "fileID": 2960833942338016687,
+              "fbxGuid": "d113f7ae11b50834686e364074f558b7"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 2,
+          "model": "BridgeDeck_2",
+          "category": "mid",
+          "triangles": [
+            9328,
+            4300
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_3.prefab",
+          "prefabGuid": "84598afe372c5f14a90f57267bff2fa2",
+          "meshSubassets": [
+            {
+              "fileID": -7728261302489467116,
+              "fbxGuid": "3159f8902f9a81d4196c3a129cb1acac"
+            },
+            {
+              "fileID": 8138333953473405598,
+              "fbxGuid": "e29335d725cbb194395179db374d009e"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 2,
+          "model": "BridgeDeck_3",
+          "category": "mid",
+          "triangles": [
+            7872,
+            4300
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_4.prefab",
+          "prefabGuid": "8c51ec8140204714cb835889e2c80bb1",
+          "meshSubassets": [
+            {
+              "fileID": -4110801557672013534,
+              "fbxGuid": "690c6a6ddc51a924ba51b39804487b9c"
+            },
+            {
+              "fileID": 2193698873614084766,
+              "fbxGuid": "7d2244e7057255c48b26d6850fc9840d"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 2,
+          "model": "BridgeDeck_4",
+          "category": "mid",
+          "triangles": [
+            8008,
+            4300
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_5.prefab",
+          "prefabGuid": "8620de0f62f6b8a43a0b0ddf80e8c862",
+          "meshSubassets": [
+            {
+              "fileID": -4194195769278687606,
+              "fbxGuid": "b3c2a648a41ddd8499ee77b94ab62497"
+            },
+            {
+              "fileID": 8771456626746861860,
+              "fbxGuid": "6391bfab762c93041883d771f2c54632"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 2,
+          "model": "BridgeDeck_5",
+          "category": "mid",
+          "triangles": [
+            9328,
+            4300
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/BridgeDeck_6.prefab",
+          "prefabGuid": "b05ae5dbaa6d36c43ad707a8ddb39dc4",
+          "meshSubassets": [
+            {
+              "fileID": -4307964510643153272,
+              "fbxGuid": "c47b19b21b21b2f45bfb74a0f2ddbd9b"
+            },
+            {
+              "fileID": 1312318155643686769,
+              "fbxGuid": "e1cf576974ba96849a0acf836ea09927"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel"
+          ],
+          "lodLevels": 2,
+          "model": "BridgeDeck_6",
+          "category": "mid",
+          "triangles": [
+            10852,
+            4300
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json",
+      "placementSummary": {
+        "gates": 6,
+        "finalCrownGate": "Bridge deck 6"
       }
     },
     {
@@ -3801,7 +5368,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3809,6 +5376,198 @@
         "length": 111,
         "height": 144,
         "basis": "per quay/district module; mega cluster"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/DowntownHeroTower.prefab",
+          "prefabGuid": "32257717a3617a047ad1754c68fc7c27",
+          "meshSubassets": [
+            {
+              "fileID": -1030039126245567556,
+              "fbxGuid": "eae8e1e48aa7a214999a43527863d8a2"
+            },
+            {
+              "fileID": -5606038110700690012,
+              "fbxGuid": "d4ada52ebefe5334aad4a2fb38ea91d0"
+            },
+            {
+              "fileID": -7945954104254559999,
+              "fbxGuid": "4bf85a5e2d2f5894aa18d2b9f12056b4"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "DowntownHeroTower",
+          "category": "hero",
+          "triangles": [
+            17236,
+            9996,
+            2584
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster1.prefab",
+          "prefabGuid": "e75f5568c28c9d441a34f14d71484f3e",
+          "meshSubassets": [
+            {
+              "fileID": -5510562922714561315,
+              "fbxGuid": "ad65fcf2b711ba446aa86d13d52d738e"
+            },
+            {
+              "fileID": -6718973958351155816,
+              "fbxGuid": "1cc9645f56e9b764da6a8a35a5302417"
+            },
+            {
+              "fileID": 6243335032962010893,
+              "fbxGuid": "cde36d97c48141340a2ec855c026bd44"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "SkylineCluster1",
+          "category": "hero",
+          "triangles": [
+            13944,
+            8086,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster3.prefab",
+          "prefabGuid": "57dd94c3cbc311442af4219ca1f8b984",
+          "meshSubassets": [
+            {
+              "fileID": -2410152145755466293,
+              "fbxGuid": "5f63a6ba1260f8a47be4f3d533e0fff5"
+            },
+            {
+              "fileID": -8578661919479358307,
+              "fbxGuid": "a07d3fa9336b3f84da25c91dfec2518e"
+            },
+            {
+              "fileID": 3378999776332026817,
+              "fbxGuid": "667d2534ce367c14e86b450ea05df917"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "SkylineCluster3",
+          "category": "hero",
+          "triangles": [
+            14648,
+            8494,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster4.prefab",
+          "prefabGuid": "db34491807f17ce4a8caf8a4d131275e",
+          "meshSubassets": [
+            {
+              "fileID": -4954308399965022782,
+              "fbxGuid": "25f1974278996b74f9c25122c9f95f56"
+            },
+            {
+              "fileID": -5786954730504958866,
+              "fbxGuid": "29a4de5f9520ceb4bbe45521747a6ac7"
+            },
+            {
+              "fileID": -816633382462417232,
+              "fbxGuid": "5b96ee8e0baae0747a63f27540dc90b1"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "SkylineCluster4",
+          "category": "hero",
+          "triangles": [
+            10256,
+            5948,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/SkylineCluster5.prefab",
+          "prefabGuid": "b7374577f32273e47bd47873b5e4f498",
+          "meshSubassets": [
+            {
+              "fileID": -301827551551968433,
+              "fbxGuid": "4bd060ff780271f4981d7a11dd45db74"
+            },
+            {
+              "fileID": 167167014278508863,
+              "fbxGuid": "698427028757b6449b367eb93908fa0e"
+            },
+            {
+              "fileID": 7916064605343911571,
+              "fbxGuid": "184c7a285e13ca74399f2cfcc00557cd"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "SkylineCluster5",
+          "category": "hero",
+          "triangles": [
+            10212,
+            5922,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json",
+      "placementSummary": {
+        "modules": 5,
+        "placements": 10
       }
     },
     {
@@ -3835,7 +5594,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3843,7 +5602,84 @@
         "length": 27,
         "height": 80,
         "basis": "per skybridge"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/FinanceSkybridge.prefab",
+          "prefabGuid": "7e7cb3d1e46065d41b95abfabff71572",
+          "meshSubassets": [
+            {
+              "fileID": -4223324248606180192,
+              "fbxGuid": "16410df607fb619449bfbe302c92c994"
+            },
+            {
+              "fileID": -5352058147514524625,
+              "fbxGuid": "48ce642c69df1ef49ac41c39cc2eaa15"
+            },
+            {
+              "fileID": 8661311180969271591,
+              "fbxGuid": "2085794e730af0b408b6e27308110932"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "FinanceSkybridge",
+          "category": "hero",
+          "triangles": [
+            12904,
+            7484,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/DowntownSkybridge.prefab",
+          "prefabGuid": "d9e01de36d507c546804e399dc22b4bf",
+          "meshSubassets": [
+            {
+              "fileID": -3669864309615281816,
+              "fbxGuid": "4ae55f502e2162c40ba5c79e3506e170"
+            },
+            {
+              "fileID": -8669914187950547586,
+              "fbxGuid": "cf3bbef094d6eb9489e1d052aa0d3b41"
+            },
+            {
+              "fileID": 8181398584372092602,
+              "fbxGuid": "2b92571762cce9f42a4ae3fb429eb8e3"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "DowntownSkybridge",
+          "category": "hero",
+          "triangles": [
+            9804,
+            5686,
+            2580
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json"
     },
     {
       "id": "landmark.megapolis.airship",
@@ -3869,7 +5705,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3877,6 +5713,61 @@
         "length": 90,
         "height": 22,
         "basis": "airship incl. gondola"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CargoAirship.prefab",
+          "prefabGuid": "30d30ec2fc8f23a4a98f668f62ea8966",
+          "meshSubassets": [
+            {
+              "fileID": -2663707634562845032,
+              "fbxGuid": "1c5236dbeafad1f4eabdfafbc19b0729"
+            },
+            {
+              "fileID": -2781788889018946595,
+              "fbxGuid": "022fe7dd2698b064aac4ea207af77f0b"
+            },
+            {
+              "fileID": 2863012806505662651,
+              "fbxGuid": "f9dfe4c35462f494e9a3b9eaea04f1d9"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel"
+          ],
+          "lodLevels": 3,
+          "model": "CargoAirship",
+          "category": "hero",
+          "triangles": [
+            4232,
+            2454,
+            1268
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json",
+      "movingHazard": {
+        "hazardName": "Cargo airship",
+        "from": [
+          -115,
+          79,
+          0
+        ],
+        "to": [
+          115,
+          79,
+          0
+        ],
+        "offset": 1.1,
+        "activeSeconds": 4.0
       }
     },
     {
@@ -3903,7 +5794,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3911,6 +5802,61 @@
         "length": 9,
         "height": 9,
         "basis": "maglev car (multi-car rig)"
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/MaglevTrain.prefab",
+          "prefabGuid": "fa947907d51e9e84da3b6d5b0a6be684",
+          "meshSubassets": [
+            {
+              "fileID": -1161960853953680788,
+              "fbxGuid": "3172d2263a6f1d74ab9399c6c27b8f14"
+            },
+            {
+              "fileID": 6318505816830196198,
+              "fbxGuid": "8d33c5386f562044d8a3b71cf51d4804"
+            },
+            {
+              "fileID": 893479547710151513,
+              "fbxGuid": "87eb362f3ec08c4469daec571c11d283"
+            }
+          ],
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool"
+          ],
+          "lodLevels": 3,
+          "model": "MaglevTrain",
+          "category": "hero",
+          "triangles": [
+            5884,
+            3398,
+            1742
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json",
+      "movingHazard": {
+        "hazardName": "Maglev train",
+        "from": [
+          -141,
+          87,
+          0
+        ],
+        "to": [
+          142,
+          87,
+          0
+        ],
+        "offset": 2.1,
+        "activeSeconds": 2.1
       }
     },
     {
@@ -3937,7 +5883,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P1",
       "dimensions": {
         "unit": "m",
@@ -3945,7 +5891,266 @@
         "length": 500,
         "height": 100,
         "basis": "kitting footprint"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityQuay.prefab",
+          "prefabGuid": "91222bc7ed19af24d93c7da9cb8c0e84",
+          "meshSubassets": [
+            {
+              "fileID": -5899607556586993837,
+              "fbxGuid": "6b05981b4fcb94640aa8ea46a3b25d95"
+            },
+            {
+              "fileID": -749039813135911005,
+              "fbxGuid": "46540e75e913eb44cbc5241fe44a42a1"
+            },
+            {
+              "fileID": -7954056175348787094,
+              "fbxGuid": "f3583a4a84ddd064fa361a93273b22e0"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 3,
+          "model": "CityQuay",
+          "category": "hero",
+          "triangles": [
+            1592,
+            922,
+            476
+          ],
+          "materialSlots": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityTower_A.prefab",
+          "prefabGuid": "c489a748b068cf84983c70722e9abb6b",
+          "meshSubassets": [
+            {
+              "fileID": -7114479253029192547,
+              "fbxGuid": "f8ffd554c0108814c90f353e4f203907"
+            },
+            {
+              "fileID": 3251568966298759636,
+              "fbxGuid": "820baaee2b9d6d4498e32fcb2570dc03"
+            },
+            {
+              "fileID": 8613375170397547267,
+              "fbxGuid": "7a8d02962bc998040b750f381733d85c"
+            }
+          ],
+          "materials": [
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "CityTower_A",
+          "category": "hero",
+          "triangles": [
+            8876,
+            5148,
+            2580
+          ],
+          "materialSlots": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityTower_B.prefab",
+          "prefabGuid": "8b34dbb811e9cf64d8e8ad2b7f02e14d",
+          "meshSubassets": [
+            {
+              "fileID": -7302188129057704531,
+              "fbxGuid": "7d09fe9d09548754f8544484dd4157ee"
+            },
+            {
+              "fileID": 2235948707813622103,
+              "fbxGuid": "f36143f36dad65a45a10c92c19315657"
+            },
+            {
+              "fileID": 8624403249199842394,
+              "fbxGuid": "e691dae4a1bdb8b49b81f352e1a8fd22"
+            }
+          ],
+          "materials": [
+            "Megapolis_Emit_Warm",
+            "Megapolis_Facade",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "CityTower_B",
+          "category": "hero",
+          "triangles": [
+            8560,
+            4964,
+            2568
+          ],
+          "materialSlots": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityLaunchOperations.prefab",
+          "prefabGuid": "d635f13fa82f53a469da627865fb186e",
+          "meshSubassets": [
+            {
+              "fileID": -5497213282714270278,
+              "fbxGuid": "db700bc587a1db745a5006a03cf2ef57"
+            },
+            {
+              "fileID": -6826755116204463360,
+              "fbxGuid": "b46f7e7198947834485965faf0456767"
+            },
+            {
+              "fileID": 6455254360692810260,
+              "fbxGuid": "3efebe6a831613f42990b75efa62e6ab"
+            }
+          ],
+          "materials": [
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "CityLaunchOperations",
+          "category": "hero",
+          "triangles": [
+            1868,
+            1042,
+            492
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityRadarArray.prefab",
+          "prefabGuid": "49e05589039a661448b2ca0da427dbb0",
+          "meshSubassets": [
+            {
+              "fileID": -8682361985720349566,
+              "fbxGuid": "abd6cf53b3bbdd24f854786e0fb082bd"
+            },
+            {
+              "fileID": 3862635443366078712,
+              "fbxGuid": "3c002189aa3caf14fa8b93a469c4915a"
+            },
+            {
+              "fileID": 7514357368958639615,
+              "fbxGuid": "1e2c5a2b5c0f33047b066516aa13afc7"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "CityRadarArray",
+          "category": "hero",
+          "triangles": [
+            1372,
+            788,
+            400
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityLookoutTower.prefab",
+          "prefabGuid": "1777c2887dd1ec745b86166a36a1007c",
+          "meshSubassets": [
+            {
+              "fileID": -1869537794613141094,
+              "fbxGuid": "685789d0fea45e14796917b34bed798a"
+            },
+            {
+              "fileID": -1932119946272536076,
+              "fbxGuid": "1f9a6bb8bcdc1ff4f9833b52d0bc0a0a"
+            },
+            {
+              "fileID": 5616843811689402753,
+              "fbxGuid": "ffc9b1ca435eac14c92928dccada794c"
+            }
+          ],
+          "materials": [
+            "Megapolis_Armor",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Glass"
+          ],
+          "lodLevels": 3,
+          "model": "CityLookoutTower",
+          "category": "hero",
+          "triangles": [
+            3604,
+            2090,
+            1080
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CityBaseProps.prefab",
+          "prefabGuid": "89905fcd3d4828a41be8f30711e71c35",
+          "meshSubassets": [
+            {
+              "fileID": -8455429961814742754,
+              "fbxGuid": "ac43d4720050b084aa7ab72eb181fabd"
+            },
+            {
+              "fileID": 8238447903390090716,
+              "fbxGuid": "4ce6bd06938c64e46b29b9d875fab45a"
+            },
+            {
+              "fileID": 8630490061283854463,
+              "fbxGuid": "f8ef9532299c6d84f8ccad979237b9e6"
+            }
+          ],
+          "materials": [
+            "Megapolis_Concrete",
+            "Megapolis_ContainerOrange",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Warm"
+          ],
+          "lodLevels": 3,
+          "model": "CityBaseProps",
+          "category": "hero",
+          "triangles": [
+            1312,
+            760,
+            392
+          ],
+          "materialSlots": [
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json"
     },
     {
       "id": "pickup.cash_core.desert_outpost",
@@ -4026,7 +6231,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase4",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -4035,7 +6240,67 @@
         "length": 4,
         "height": 4,
         "basis": "collectible incl. ring; preserve pickup radius/position"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/CashCore.prefab",
+          "prefabGuid": "fce8d4adc425ff648b045f0d700901af",
+          "meshSubassets": [
+            {
+              "fileID": -8373479473070058030,
+              "fbxGuid": "8c95fa2f0abb64143b342f4939f8374b"
+            },
+            {
+              "fileID": 7557825806806423906,
+              "fbxGuid": "297d8f6ac809c444f81c96cf4e9198f0"
+            }
+          ],
+          "materials": [
+            "Core_Dark",
+            "Core_Emit",
+            "Core_Gold"
+          ],
+          "lodLevels": 2,
+          "model": "CashCore",
+          "category": "pickup",
+          "triangles": [
+            3732,
+            1260
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase4/provenance-arctic.json",
+      "pickupPlacement": {
+        "childName": "CashCore",
+        "overlay": "Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab",
+        "legacyCoreCenter": [
+          5.0,
+          43.0,
+          1458.0
+        ],
+        "legacyCoreSize": [
+          7.018001556396484,
+          7.0179901123046875,
+          4.115478515625
+        ],
+        "localPosition": [
+          5.0,
+          43.0,
+          1458.0
+        ],
+        "scale": 1.8644001483917236,
+        "fittedSize": [
+          7.018001556396484,
+          6.674552917480469,
+          7.01806640625
+        ],
+        "note": "Legacy world.CashCore transform/scale and pickup radius (2 * localScale.x + 0.72) are untouched; only legacy Cash Core renderers are hidden by StageHardwarePresenter once hardwareCore is wired."
+      },
+      "audioEntry": "audio.ui_pickup"
     },
     {
       "id": "pickup.cash_core.volcanic_canyon",
@@ -4060,7 +6325,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase4",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -4069,7 +6334,67 @@
         "length": 4,
         "height": 4,
         "basis": "collectible incl. ring; preserve pickup radius/position"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/CashCore.prefab",
+          "prefabGuid": "83b8cbbe94dc1174cbb200a6cb5fa1e5",
+          "meshSubassets": [
+            {
+              "fileID": -8373479473070058030,
+              "fbxGuid": "852f0e2d22117cc41987687ffa169e0b"
+            },
+            {
+              "fileID": 7557825806806423906,
+              "fbxGuid": "2067b4e23dca93c4589dc69442b9255a"
+            }
+          ],
+          "materials": [
+            "Core_Dark",
+            "Core_Emit",
+            "Core_Gold"
+          ],
+          "lodLevels": 2,
+          "model": "CashCore",
+          "category": "pickup",
+          "triangles": [
+            5012,
+            1260
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase4/provenance-volcanic.json",
+      "pickupPlacement": {
+        "childName": "CashCore",
+        "overlay": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
+        "legacyCoreCenter": [
+          0.0,
+          24.0,
+          2060.0
+        ],
+        "legacyCoreSize": [
+          6.534000396728516,
+          6.534000396728516,
+          3.83154296875
+        ],
+        "localPosition": [
+          0.0,
+          24.0,
+          2060.0
+        ],
+        "scale": 1.75519597530365,
+        "fittedSize": [
+          6.534000396728516,
+          6.248500823974609,
+          6.5341796875
+        ],
+        "note": "Legacy world.CashCore transform/scale and pickup radius (2 * localScale.x + 0.72) are untouched; only legacy Cash Core renderers are hidden by StageHardwarePresenter once hardwareCore is wired."
+      },
+      "audioEntry": "audio.ui_pickup"
     },
     {
       "id": "pickup.cash_core.megapolis_atoll",
@@ -4094,7 +6419,7 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase4",
       "priority": "P1",
       "count": 1,
       "dimensions": {
@@ -4103,7 +6428,67 @@
         "length": 4,
         "height": 4,
         "basis": "collectible incl. ring; preserve pickup radius/position"
-      }
+      },
+      "hardwareBindings": [
+        {
+          "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CashCore.prefab",
+          "prefabGuid": "279729ba944f2844da6075725a2c0f10",
+          "meshSubassets": [
+            {
+              "fileID": -8373479473070058030,
+              "fbxGuid": "c925091dee36f9c4f83f33a8c8db7a5e"
+            },
+            {
+              "fileID": 7557825806806423906,
+              "fbxGuid": "498abd40465a1d845853380f58dd7ba2"
+            }
+          ],
+          "materials": [
+            "Core_Dark",
+            "Core_Emit",
+            "Core_Gold"
+          ],
+          "lodLevels": 2,
+          "model": "CashCore",
+          "category": "pickup",
+          "triangles": [
+            4684,
+            1260
+          ],
+          "materialSlots": [
+            3,
+            3
+          ]
+        }
+      ],
+      "provenance": "docs/real-hardware/phase4/provenance-megapolis.json",
+      "pickupPlacement": {
+        "childName": "CashCore",
+        "overlay": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
+        "legacyCoreCenter": [
+          0.0,
+          90.0,
+          4420.0
+        ],
+        "legacyCoreSize": [
+          7.986001014709473,
+          7.985992431640625,
+          4.68359375
+        ],
+        "localPosition": [
+          0.0,
+          90.0,
+          4420.0
+        ],
+        "scale": 2.096968650817871,
+        "fittedSize": [
+          7.986001014709473,
+          7.591033935546875,
+          7.986328125
+        ],
+        "note": "Legacy world.CashCore transform/scale and pickup radius (2 * localScale.x + 0.72) are untouched; only legacy Cash Core renderers are hidden by StageHardwarePresenter once hardwareCore is wired."
+      },
+      "audioEntry": "audio.ui_pickup"
     },
     {
       "id": "pickup.target_beacon.desert_outpost",
@@ -4697,13 +7082,51 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/IceCrack.png",
+          "sha256": "736d189092a1bc7f26b243dc721aea2ea6f2d7d9561a6e12aec30687d136e0a3",
+          "bytes": 29217,
+          "width": 256,
+          "height": 256,
+          "guid": "37f083ce8218b614e82988dc60ad1131",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/IceDust.png",
+          "sha256": "99fcb4e0a1bce6f971856f4d3bd3c5320244aab4fb5f3366df101cd66d36d289",
+          "bytes": 23753,
+          "width": 256,
+          "height": 256,
+          "guid": "ea6baeb65bbcf4743ab68ec7470acffb",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/IceSpray.png",
+          "sha256": "5dfaf28dea9eefe31070b03ade3989ae600930b0d27ea7e1433283f9b7765220",
+          "bytes": 16435,
+          "width": 256,
+          "height": 256,
+          "guid": "cf549ef96f71a814f91032cc42a04d1b",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json",
+      "hardwareBindings": [],
+      "fxHook": "FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks rising edge"
     },
     {
       "id": "fx.lava_geyser",
@@ -4728,13 +7151,51 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Resources/Vfx/GeyserSteam.png",
+          "sha256": "3320d17dbc12f1851df09aab9c514a1f89a7b0cee98945f1813f03df94553d1b",
+          "bytes": 30763,
+          "width": 256,
+          "height": 256,
+          "guid": "1294143d86eff5542b5faf1527f56135",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/GeyserLava.png",
+          "sha256": "dd5082fbfd9dfa03fa1c5f38d81ff14bccfc46d869ed32ab699969d88353717c",
+          "bytes": 48417,
+          "width": 256,
+          "height": 256,
+          "guid": "e7fe0b42716d6f44485610f097aa1893",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+        },
+        {
+          "path": "Assets/Game/Resources/Vfx/GeyserEmber.png",
+          "sha256": "4349e1f80c85d2ea1132bbfbc3edb1fd713ef84a1386664fdf5d720feceff65d",
+          "bytes": 18469,
+          "width": 256,
+          "height": 256,
+          "guid": "103eae82c54900b429f22e4d47773b93",
+          "kind": "vfx_texture",
+          "sourceScript": "Tools/RealHardware/build_phase3_fx_textures.py",
+          "hook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json",
+      "hardwareBindings": [],
+      "fxHook": "FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser rising edge"
     },
     {
       "id": "fx.impact_explosion",
@@ -4964,13 +7425,33 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Arctic/Audio/ambience_arctic_harbor.wav",
+          "sha256": "64673a8d49638464a5e0785e42b77f3e8b6e2c258c910f57786047867670a996",
+          "bytes": 352844,
+          "guid": "fe7d5fd385c8952478725c4061615c55",
+          "kind": "audio_ambience",
+          "rate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "frames": 176400,
+          "durationSeconds": 8.0,
+          "sourceScript": "Tools/RealHardware/build_phase3_audio.py",
+          "assignedConfig": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+          "field": "AmbientLoop",
+          "victoryCuePreserved": true
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json",
+      "hardwareBindings": []
     },
     {
       "id": "audio.ambience.volcanic_canyon",
@@ -4995,13 +7476,33 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Volcanic/Audio/ambience_volcanic_canyon.wav",
+          "sha256": "dcd0c3e90e749ed78b26f6461a60bb04c49cce4d72a1fb01bdb8f3002d6c95f9",
+          "bytes": 352844,
+          "guid": "3ed8f4110fa044f49bb10aaa894aabc2",
+          "kind": "audio_ambience",
+          "rate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "frames": 176400,
+          "durationSeconds": 8.0,
+          "sourceScript": "Tools/RealHardware/build_phase3_audio.py",
+          "assignedConfig": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+          "field": "AmbientLoop",
+          "victoryCuePreserved": true
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json",
+      "hardwareBindings": []
     },
     {
       "id": "audio.ambience.megapolis_atoll",
@@ -5026,13 +7527,33 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Megapolis/Audio/ambience_megapolis_atoll.wav",
+          "sha256": "aff7c657fdb3288e68376126ff638c9dcea28c58547e2c5c281c9a60197f15bb",
+          "bytes": 352844,
+          "guid": "6b1efd5c2f8ad734fa07a1b8bc6489bc",
+          "kind": "audio_ambience",
+          "rate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "frames": 176400,
+          "durationSeconds": 8.0,
+          "sourceScript": "Tools/RealHardware/build_phase3_audio.py",
+          "assignedConfig": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+          "field": "AmbientLoop",
+          "victoryCuePreserved": true
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json",
+      "hardwareBindings": []
     },
     {
       "id": "audio.ui_pickup",
@@ -5057,13 +7578,52 @@
       "phase0_5_required": false,
       "legacy_exemption": null,
       "required": true,
-      "status": "legacy_placeholder",
+      "status": "implemented_phase4",
       "priority": "P2",
       "count": 1,
       "dimensions": {
         "unit": "asset-specific",
         "note": "FX/audio; budgeted per effect, not world-space size"
-      }
+      },
+      "artifacts": [
+        {
+          "path": "Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav",
+          "sha256": "a8c5bf414930b3759590015ecc25373ba77ae64237aeb3dd8830c00ed7801211",
+          "bytes": 27386,
+          "guid": "bc1557f1f249382469f53bc3cdb55fd4",
+          "kind": "audio_pickup",
+          "rate": 22050,
+          "channels": 1,
+          "bits": 16,
+          "frames": 13671,
+          "durationSeconds": 0.62,
+          "peakAmplitude": 0.86,
+          "clipped": false,
+          "sourceScript": "Tools/RealHardware/build_phase4_audio.py",
+          "sourceScriptSha256": "98480023835cbb30c7c939ffbe72e547fbc68863dd84e015f0e48b14b4ff6215",
+          "original": true,
+          "thirdPartySamples": [],
+          "generator": "Deterministic pure-Python procedural two-note chime + harmonic shimmer (no third-party samples)",
+          "importer": {
+            "loadType": 0,
+            "compressionFormat": 0,
+            "preloadAudioData": 1
+          },
+          "assignedField": "StageDefinition.PickupClip",
+          "playbackHook": "StageWorld.CollectCore fires CoreCollectedEvent once on false->true; GameBootstrap.HandleCoreCollected calls ArcadeAudio.Pickup(); ResetCourse re-arms.",
+          "audibleVerification": "Automated tests cover asset import/format, four-stage GUID wiring, once-per-pickup event and no-exception playback; audible quality requires human playtest."
+        }
+      ],
+      "hardwareBindings": [],
+      "provenance": "docs/real-hardware/phase4/provenance-shared.json",
+      "wiredConfigs": [
+        "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset",
+        "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+        "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+        "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset"
+      ],
+      "playbackHook": "StageWorld.CollectCore fires CoreCollectedEvent once on false->true; GameBootstrap.HandleCoreCollected calls ArcadeAudio.Pickup(); ResetCourse re-arms.",
+      "audibleVerification": "Automated tests cover asset import/format, four-stage GUID wiring, once-per-pickup event and no-exception playback; audible quality requires human playtest."
     },
     {
       "id": "ui.upgrade_cards",
@@ -5226,7 +7786,7 @@
       "current_metrics": {
         "geometry": "flat primitives / procedural boxes"
       },
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "required": true,
       "phase0_5_required": false,
       "priority": "P2",
@@ -5236,7 +7796,24 @@
         "height": 720
       },
       "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
-      "legacy_exemption": null
+      "legacy_exemption": null,
+      "artifacts": [
+        {
+          "path": "Assets/Game/GeneratedCore/Thumbnails/Stage02_ArcticHarbor.png",
+          "sha256": "2c92a204a1028b10ed5804548409bcac48c6312c4b7a2ba8de0891997bf1ba68",
+          "bytes": 706111,
+          "width": 1280,
+          "height": 720,
+          "guid": "cfac5f6dfc6229c42b0c7676dce3adff",
+          "kind": "ui_map_thumbnail",
+          "previewPath": "docs/real-hardware/phase3/preview-arctic-thumbnail.png",
+          "previewSha256": "2c92a204a1028b10ed5804548409bcac48c6312c4b7a2ba8de0891997bf1ba68",
+          "catalogEntry": "Stage02_ArcticHarbor",
+          "renderSource": "Unity graphics-enabled batch render of the actual Generated_Environment prefab + Phase 3 HardwareOverlay presenter + authored rocket/launcher; not a device capture"
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-arctic.json",
+      "hardwareBindings": []
     },
     {
       "id": "ui.map_thumbnail.volcanic_canyon",
@@ -5259,7 +7836,7 @@
       "current_metrics": {
         "geometry": "flat primitives / procedural boxes"
       },
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "required": true,
       "phase0_5_required": false,
       "priority": "P2",
@@ -5269,7 +7846,24 @@
         "height": 720
       },
       "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
-      "legacy_exemption": null
+      "legacy_exemption": null,
+      "artifacts": [
+        {
+          "path": "Assets/Game/GeneratedCore/Thumbnails/Stage03_VolcanicCanyon.png",
+          "sha256": "057f5edb86a28d81b869f5b9ea330ab36b072a62dedafea33e9ca2d5f0d8728f",
+          "bytes": 1263247,
+          "width": 1280,
+          "height": 720,
+          "guid": "51a4ff4f4531c4e43b5e3e828a59ec97",
+          "kind": "ui_map_thumbnail",
+          "previewPath": "docs/real-hardware/phase3/preview-volcanic-thumbnail.png",
+          "previewSha256": "057f5edb86a28d81b869f5b9ea330ab36b072a62dedafea33e9ca2d5f0d8728f",
+          "catalogEntry": "Stage03_VolcanicCanyon",
+          "renderSource": "Unity graphics-enabled batch render of the actual Generated_Environment prefab + Phase 3 HardwareOverlay presenter + authored rocket/launcher; not a device capture"
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-volcanic.json",
+      "hardwareBindings": []
     },
     {
       "id": "ui.map_thumbnail.megapolis_atoll",
@@ -5292,7 +7886,7 @@
       "current_metrics": {
         "geometry": "flat primitives / procedural boxes"
       },
-      "status": "legacy_placeholder",
+      "status": "implemented_phase3",
       "required": true,
       "phase0_5_required": false,
       "priority": "P2",
@@ -5302,7 +7896,24 @@
         "height": 720
       },
       "dimensions_note": "Icon/atlas dimensions; rendered from real prefab hardware.",
-      "legacy_exemption": null
+      "legacy_exemption": null,
+      "artifacts": [
+        {
+          "path": "Assets/Game/GeneratedCore/Thumbnails/Stage04_MegapolisAtoll.png",
+          "sha256": "db7d199b3a31f75aa513f75ba3e88722d8f96f437a7a574c53905ef22dd7730d",
+          "bytes": 644878,
+          "width": 1280,
+          "height": 720,
+          "guid": "5402fe55bd9dcee4781f7a15d9553139",
+          "kind": "ui_map_thumbnail",
+          "previewPath": "docs/real-hardware/phase3/preview-megapolis-thumbnail.png",
+          "previewSha256": "db7d199b3a31f75aa513f75ba3e88722d8f96f437a7a574c53905ef22dd7730d",
+          "catalogEntry": "Stage04_MegapolisAtoll",
+          "renderSource": "Unity graphics-enabled batch render of the actual Generated_Environment prefab + Phase 3 HardwareOverlay presenter + authored rocket/launcher; not a device capture"
+        }
+      ],
+      "provenance": "docs/real-hardware/phase3/provenance-megapolis.json",
+      "hardwareBindings": []
     }
   ],
   "schemaNotes": {
@@ -5430,12 +8041,14 @@
   },
   "scopeSummary": {
     "total": 94,
-    "implemented_total": 63,
+    "implemented_total": 94,
     "phase0_5_implemented": 30,
     "phase1_implemented": 27,
     "phase2_implemented": 6,
-    "legacy_remaining": 31,
-    "note": "Phase 0.5 (Desert Outpost, 30 entries) + Phase 1 (Arctic/Volcanic/Megapolis vehicles + stage exhaust, 27 entries) + Phase 2 (Arctic/Volcanic/Megapolis targets, integrated beacons and authored debris, 6 entries) implemented; remaining 31 entries are legacy_placeholder for Phase 3 (27) and Phase 4 (4)."
+    "phase3_implemented": 27,
+    "phase4_implemented": 4,
+    "legacy_remaining": 0,
+    "note": "Phase 0.5 (Desert, 30) + Phase 1 (vehicles/exhaust, 27) + Phase 2 (targets/beacons/debris, 6) + Phase 3 (world landmarks, hazards, environments, FX/audio/thumbnails, 27) + Phase 4 (Cash Core variants + shared pickup chime, 4) implemented = 94/94; zero legacy_placeholder entries remain. Phase 5 hardening / final Gate 5 / human sign-off pending."
   },
   "phase2_scope": {
     "required": 6,
@@ -5483,5 +8096,128 @@
       "phase2:pickup.target_beacon.megapolis_atoll"
     ],
     "note": "Phase 2 covers the 3 remaining capital targets (Arctic Icebound Fortress, Volcanic Magma Stronghold, Megapolis Offshore Command Citadel) with authored debris and the 3 integrated target beacon assemblies (Arctic gold, Volcanic cyan-white, Megapolis gold)."
+  },
+  "phase3_scope": {
+    "required": 27,
+    "implemented_hardware": 19,
+    "implemented_artifacts": 8,
+    "implemented_total": 27,
+    "pending": [],
+    "stages": {
+      "arctic_harbor": {
+        "required": 10,
+        "implemented": 10,
+        "hardware_entries": 7,
+        "artifact_entries": 3,
+        "entries": [
+          "landmark.arctic.ice_needles",
+          "landmark.arctic.iceberg_slalom",
+          "landmark.arctic.calving_arch",
+          "landmark.arctic.frozen_trawler",
+          "landmark.arctic.twin_bergs",
+          "landmark.arctic.guide_buoys",
+          "landmark.arctic.environment",
+          "fx.ice_calving",
+          "audio.ambience.arctic_harbor",
+          "ui.map_thumbnail.arctic_harbor"
+        ],
+        "provenance": "docs/real-hardware/phase3/provenance-arctic.json"
+      },
+      "volcanic_canyon": {
+        "required": 8,
+        "implemented": 8,
+        "hardware_entries": 5,
+        "artifact_entries": 3,
+        "entries": [
+          "landmark.volcanic.basalt_arches",
+          "landmark.volcanic.basalt_teeth",
+          "landmark.volcanic.plug_tunnel",
+          "landmark.volcanic.geysers",
+          "landmark.volcanic.launch_env",
+          "fx.lava_geyser",
+          "audio.ambience.volcanic_canyon",
+          "ui.map_thumbnail.volcanic_canyon"
+        ],
+        "provenance": "docs/real-hardware/phase3/provenance-volcanic.json"
+      },
+      "megapolis_atoll": {
+        "required": 9,
+        "implemented": 9,
+        "hardware_entries": 7,
+        "artifact_entries": 2,
+        "entries": [
+          "landmark.megapolis.cargo_dock",
+          "landmark.megapolis.bridge_decks",
+          "landmark.megapolis.skyline",
+          "landmark.megapolis.skybridges",
+          "landmark.megapolis.airship",
+          "landmark.megapolis.maglev",
+          "landmark.megapolis.launch_env",
+          "audio.ambience.megapolis_atoll",
+          "ui.map_thumbnail.megapolis_atoll"
+        ],
+        "provenance": "docs/real-hardware/phase3/provenance-megapolis.json"
+      }
+    },
+    "provenance": [
+      "docs/real-hardware/phase3/provenance-arctic.json",
+      "docs/real-hardware/phase3/provenance-volcanic.json",
+      "docs/real-hardware/phase3/provenance-megapolis.json"
+    ],
+    "unityMeshStats": "docs/real-hardware/phase3/unity-mesh-stats.json",
+    "budgetAmendments": [],
+    "note": "Phase 3 covers the 19 authored world landmark / repeat-prop / moving-hazard / environment groups (Arctic 7, Volcanic 5, Megapolis 7) + 2 hazard FX + 3 ambience loops + 3 map thumbnails = 27 entries. Phase 4 Cash Core variants and pickup audio remain legacy_placeholder."
+  },
+  "phase4_scope": {
+    "required": 4,
+    "implemented_hardware": 3,
+    "implemented_artifacts": 1,
+    "implemented_total": 4,
+    "pending": [],
+    "stages": {
+      "arctic_harbor": {
+        "required": 1,
+        "implemented": 1,
+        "entry": "pickup.cash_core.arctic_harbor",
+        "provenance": "docs/real-hardware/phase4/provenance-arctic.json",
+        "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/CashCore.prefab",
+        "prefabGuid": "fce8d4adc425ff648b045f0d700901af",
+        "overlay": "Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab",
+        "overlayGuid": "96c167b416caa9e4491ad8ee4abe7075",
+        "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset"
+      },
+      "volcanic_canyon": {
+        "required": 1,
+        "implemented": 1,
+        "entry": "pickup.cash_core.volcanic_canyon",
+        "provenance": "docs/real-hardware/phase4/provenance-volcanic.json",
+        "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/CashCore.prefab",
+        "prefabGuid": "83b8cbbe94dc1174cbb200a6cb5fa1e5",
+        "overlay": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
+        "overlayGuid": "5aa0a888fdde2224c968c87ea141c4c8",
+        "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset"
+      },
+      "megapolis_atoll": {
+        "required": 1,
+        "implemented": 1,
+        "entry": "pickup.cash_core.megapolis_atoll",
+        "provenance": "docs/real-hardware/phase4/provenance-megapolis.json",
+        "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CashCore.prefab",
+        "prefabGuid": "279729ba944f2844da6075725a2c0f10",
+        "overlay": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
+        "overlayGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+        "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset"
+      }
+    },
+    "provenance": [
+      "docs/real-hardware/phase4/provenance-arctic.json",
+      "docs/real-hardware/phase4/provenance-volcanic.json",
+      "docs/real-hardware/phase4/provenance-megapolis.json",
+      "docs/real-hardware/phase4/provenance-shared.json"
+    ],
+    "sharedProvenance": "docs/real-hardware/phase4/provenance-shared.json",
+    "unityMeshStats": "docs/real-hardware/phase4/unity-mesh-stats.json",
+    "budgetAmendments": [],
+    "note": "Phase 4 covers 3 authored Bonus Cash Core pickup variants (Arctic / Volcanic / Megapolis; 2 LODs <=8000/1500 tris, 3 material slots, shadow_lod_max 0) + 1 shared original pickup chime (audio.ui_pickup) wired via StageDefinition.PickupClip on all four stage configs and fired once per CashCore pickup. All 94 manifest entries are now implemented with zero legacy_placeholder entries; Phase 5 hardening/final Gate 5 remains."
   }
 }

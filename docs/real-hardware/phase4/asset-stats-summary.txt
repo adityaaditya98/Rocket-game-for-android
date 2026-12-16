@@ -1,0 +1,13 @@
+arctic    CashCore [pickup] tris=3732/1260 slots=3/3 mats=Core_Dark,Core_Emit,Core_Gold boundsSize=[3.76, 3.58, 3.76] entry=pickup.cash_core.arctic_harbor (shadow_lod_max=0: LOD0 default cast, LOD1 Off)
+volcanic  CashCore [pickup] tris=5012/1260 slots=3/3 mats=Core_Dark,Core_Emit,Core_Gold boundsSize=[3.72, 3.56, 3.72] entry=pickup.cash_core.volcanic_canyon (shadow_lod_max=0: LOD0 default cast, LOD1 Off)
+megapolis CashCore [pickup] tris=4684/1260 slots=3/3 mats=Core_Dark,Core_Emit,Core_Gold boundsSize=[3.81, 3.62, 3.81] entry=pickup.cash_core.megapolis_atoll (shadow_lod_max=0: LOD0 default cast, LOD1 Off)
+
+overlay arctic: children=43 moving=0 details=2 CashCore localPos=[5.0, 43.0, 1458.0] scale=1.864 legacyCoreSize=[7.02, 7.02, 4.12] fittedSize=[7.02, 6.67, 7.02] centerErr=0.000
+overlay volcanic: children=67 moving=3 details=0 CashCore localPos=[0.0, 24.0, 2060.0] scale=1.755 legacyCoreSize=[6.53, 6.53, 3.83] fittedSize=[6.53, 6.25, 6.53] centerErr=0.000
+overlay megapolis: children=332 moving=2 details=0 CashCore localPos=[0.0, 90.0, 4420.0] scale=2.097 legacyCoreSize=[7.99, 7.99, 4.68] fittedSize=[7.99, 7.59, 7.99] centerErr=0.000
+
+audio.ui_pickup: Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav 22050Hz 1ch 16bit 0.62s peak=0.86 clipped=False importer={'loadType': 0, 'compressionFormat': 0, 'preloadAudioData': 1}
+PickupClip Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset: guid=bc1557f1f249382469f53bc3cdb55fd4 matchesShared=True
+PickupClip Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset: guid=bc1557f1f249382469f53bc3cdb55fd4 matchesShared=True
+PickupClip Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset: guid=bc1557f1f249382469f53bc3cdb55fd4 matchesShared=True
+PickupClip Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset: guid=bc1557f1f249382469f53bc3cdb55fd4 matchesShared=True

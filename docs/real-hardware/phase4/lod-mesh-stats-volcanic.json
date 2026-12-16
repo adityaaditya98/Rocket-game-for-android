@@ -1,0 +1,30 @@
+{
+  "CashCore": {
+    "lod0Blend": "D:/RocketHardware/source/Volcanic/CashCore.blend",
+    "category": "pickup",
+    "budget": {
+      "lods": 2,
+      "lod0_tris": 8000,
+      "lod1_tris": 1500,
+      "lod2_tris": 0,
+      "materials_max": 3,
+      "shadow_lod_max": 0
+    },
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/CashCore_LOD1.fbx",
+        "triangles": 1260,
+        "vertices": 884,
+        "materials": [
+          "Core_Dark",
+          "Core_Emit",
+          "Core_Gold"
+        ],
+        "budget": 1500,
+        "ratio": 0.2514,
+        "shadows": false
+      }
+    ]
+  }
+}

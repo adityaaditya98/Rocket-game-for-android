@@ -9,8 +9,13 @@ namespace RocketGame
         private AudioSource engine, sounds, music, ambience;
         private AudioClip click, impact, victory, engineLoop, musicLoop, stageCue;
         private AudioClip impactClip, servoClip;
+        private AudioClip pickupClip, pickupFallback;
         private float effectVolume, speed = .6f;
         private bool engineOn, suspended;
+
+        /// <summary>Diagnostics for tests: number of Pickup() triggers since the component was created.</summary>
+        public int PickupCount { get; private set; }
+        public AudioClip ActivePickupClip => pickupClip;
 
         private void Awake()
         {
@@ -29,6 +34,14 @@ namespace RocketGame
             engine.clip = engineLoop;
             music.clip = musicLoop;
             impactClip = impact;
+            pickupFallback = Clip("Pickup fallback", .52f, (time, index) =>
+            {
+                float first = Mathf.Sin(2 * Mathf.PI * 1174.66f * time) * Mathf.Exp(-8.2f * time);
+                float d = Mathf.Max(0f, time - .08f);
+                float second = time >= .08f ? Mathf.Sin(2 * Mathf.PI * 1567.98f * d) * Mathf.Exp(-7.6f * d) * .9f : 0f;
+                return (first + second + first * .22f * Mathf.Sin(2 * Mathf.PI * 2349.32f * time)) * .7f;
+            });
+            pickupClip = pickupFallback;
         }
 
         public void Configure(CampaignData data)
@@ -51,12 +64,24 @@ namespace RocketGame
             engine.clip = stage != null && stage.EngineLoop != null ? stage.EngineLoop : engineLoop;
             impactClip = stage != null && stage.ImpactClip != null ? stage.ImpactClip : impact;
             servoClip = stage != null ? stage.LaunchServo : null;
+            pickupClip = stage != null && stage.PickupClip != null ? stage.PickupClip : pickupFallback;
             if (ambience.clip != null) ambience.Play();
         }
 
         public void LaunchServo()
         {
             if (servoClip != null) sounds.PlayOneShot(servoClip, effectVolume);
+        }
+
+        /// <summary>Plays the shared authored pickup chime once per collected Cash Core. Null-safe: falls back to
+        /// the built-in procedural chime when a stage has no PickupClip assigned.</summary>
+        public void Pickup()
+        {
+            if (sounds == null) return;
+            if (pickupClip == null) pickupClip = pickupFallback;
+            if (pickupClip == null) return;
+            sounds.PlayOneShot(pickupClip, effectVolume);
+            PickupCount++;
         }
 
         public void SetEngine(bool active)
@@ -122,6 +147,7 @@ namespace RocketGame
             Destroy(victory);
             Destroy(engineLoop);
             Destroy(musicLoop);
+            Destroy(pickupFallback);
         }
     }
 }

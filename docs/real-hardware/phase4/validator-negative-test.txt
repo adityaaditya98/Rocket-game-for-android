@@ -1,0 +1,56 @@
+=== Phase 4 duplicate material slot on Arctic CashCore prefab (3 -> 4 serialized slots > budget 3) === exit=1
+FAIL [phase4:arctic] CashCore prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] live material slots 4 != provenance 3
+FAIL [phase4:arctic] renderer#0 serialized material slot count 4 exceeds budget 3 (pickup.cash_core.arctic_harbor)
+FAIL [phase4:arctic] 4 material slots exceeds budget 3
+
+=== Phase 4 missing/incorrect PickupClip GUID in stage config (Stage03 Volcanic PickupClip GUID zeroed) === exit=1
+FAIL [volcanic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase2:volcanic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase3:volcanic] config sha differs from provenance
+FAIL [phase4:shared] Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset: config sha differs from shared provenance
+FAIL [phase4:shared] Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset: PickupClip GUID 00000000000000000000000000000000 does not match shared pickup audio GUID bc1557f1f249382469f53bc3cdb55fd4
+FAIL [phase4:volcanic] config sha differs from provenance
+FAIL [phase4:volcanic] config PickupClip missing/null or does not reference the shared ui_pickup GUID
+
+=== Phase 4 missing presenter hardwareCore reference in overlay (Arctic hardwareCore fileID zeroed) === exit=1
+FAIL [phase2:arctic] overlay prefab missing/hash/guid mismatch: Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab
+FAIL [phase3:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] overlay presenter hardwareCore missing or not a local object reference
+FAIL [phase4:arctic] stageWiring overlay hash stale
+
+=== Phase 4 pending/stale scope mismatch (pickup.cash_core.volcanic_canyon left legacy_placeholder) fails Gate 4 === exit=1
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
+FAIL scopeSummary.implemented_total=94 differs from recomputed 93
+FAIL scopeSummary.legacy_remaining=0 differs from recomputed 1
+FAIL Unified scope summary mismatch: {'total': 94, 'implemented_total': 93, 'phase0_5_implemented': 30, 'phase1_implemented': 27, 'phase2_implemented': 6, 'phase3_implemented': 27, 'legacy_remaining': 1} phase4_implemented=3 summary.phase4_implemented=4
+FAIL [phase4:volcanic] pickup.cash_core.volcanic_canyon: status is 'legacy_placeholder' (expected implemented_phase4)
+FAIL [phase4:volcanic] pickup.cash_core.volcanic_canyon: expected exactly 1 hardwareBinding, found 0
+FAIL [phase4:scope] phase4_scope implemented counts do not match actual manifest entries
+FAIL [phase4:scope] phase4_scope.pending differs from actual unimplemented Phase 4 entries
+FAIL [phase4:scope] scopeSummary.implemented_total 94 != actual 93
+FAIL [phase4:scope] actual implemented_phase4 count 3 != expected 4
+FAIL [phase4:scope] scopeSummary.phase4_implemented=4 differs from actual 3
+FAIL [phase4:scope] scopeSummary.legacy_remaining 0 != actual 1
+FAIL [phase4:scope] legacy_placeholder entries remain: ['pickup.cash_core.volcanic_canyon']
+FAIL [phase4:scope] Gate 4 final mode: 1 required Phase 4 entries are still pending
+FAIL [phase4:scope] Gate 4 final mode: all 94 manifest entries must be implemented with zero legacy_placeholder entries
+
+=== Phase 4 CashCore provenance LOD0 triangle budget violation (Arctic CashCore LOD0 9000 > budget 8000) === exit=1
+FAIL [phase4:arctic] unity stats row differs from provenance
+FAIL [phase4:arctic] LOD0 has 9000 tris > budget 8000 (pickup.cash_core.arctic_harbor)
+FAIL [phase4:arctic] LOD tris [9000, 1260] exceed canonical pickup budget 8000/1500
+FAIL [phase4:arctic] binding triangles/materialSlots/model differ from provenance
+
+=== Phase 4 overlay CashCore placement mismatch (Arctic CashCore prefab instance localPosition.x 5 -> 9) === exit=1
+FAIL [phase2:arctic] overlay prefab missing/hash/guid mismatch: Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab
+FAIL [phase3:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] overlay prefab missing/hash/guid mismatch
+FAIL [phase4:arctic] CashCore overlay position [9.0, 43.0, 1458.0] != provenance [5.0, 43.0, 1458.0]
+FAIL [phase4:arctic] stageWiring overlay hash stale
+
+=== Phase 4 shared pickup audio artifact hash mismatch (audio.ui_pickup manifest sha256 tampered) === exit=1
+FAIL manifest audio.ui_pickup: sha256 mismatch Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav
+FAIL [phase4:shared] audio.ui_pickup manifest artifact differs from shared provenance

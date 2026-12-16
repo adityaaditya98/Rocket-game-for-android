@@ -16,12 +16,17 @@ import sys
 import wave
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_phase2_artifacts as p2  # noqa: E402  (reuses sha256/guid_of/shadow_lod_policy helpers)
 DOCS = os.path.join(ROOT, "docs", "real-hardware")
 P05 = os.path.join(DOCS, "phase0.5")
 CONTENT = os.path.join(ROOT, "Assets", "Game", "Content", "Hardware", "Desert")
 PREFABS = os.path.join(CONTENT, "Prefabs")
 P1 = os.path.join(DOCS, "phase1")
 P2 = os.path.join(DOCS, "phase2")
+P3 = os.path.join(DOCS, "phase3")
+P4 = os.path.join(DOCS, "phase4")
+CONTENT3 = os.path.join(ROOT, "Assets", "Game", "Content", "Hardware")
 REPORT = os.path.join(P05, "validation-report.txt")
 P1_STAGES = {
     "arctic": {"title": "Arctic", "stageKey": "arctic_harbor", "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
@@ -82,6 +87,111 @@ P2_STAGES = {
                   "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset"},
 }
 PHASE2_IDS = [cfg["targetEntry"] for cfg in P2_STAGES.values()] + [cfg["beaconEntry"] for cfg in P2_STAGES.values()]
+
+P3_STAGES = {
+    "arctic": {
+        "title": "Arctic", "stageKey": "arctic_harbor", "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+        "catalogEntry": "Stage02_ArcticHarbor", "required": 10, "hardwareEntries": 7, "artifactEntries": 3,
+        "ambience": "ambience_arctic_harbor.wav", "audioEntry": "audio.ambience.arctic_harbor",
+        "fxEntry": "fx.ice_calving", "fxTextures": ["IceCrack.png", "IceDust.png", "IceSpray.png"],
+        "thumbEntry": "ui.map_thumbnail.arctic_harbor",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage02_ArcticHarbor.png",
+        "preview": "docs/real-hardware/phase3/preview-arctic-thumbnail.png",
+        "entries": [
+            "landmark.arctic.ice_needles", "landmark.arctic.iceberg_slalom", "landmark.arctic.calving_arch",
+            "landmark.arctic.frozen_trawler", "landmark.arctic.twin_bergs", "landmark.arctic.guide_buoys",
+            "landmark.arctic.environment", "fx.ice_calving", "audio.ambience.arctic_harbor", "ui.map_thumbnail.arctic_harbor",
+        ],
+    },
+    "volcanic": {
+        "title": "Volcanic", "stageKey": "volcanic_canyon", "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+        "catalogEntry": "Stage03_VolcanicCanyon", "required": 8, "hardwareEntries": 5, "artifactEntries": 3,
+        "ambience": "ambience_volcanic_canyon.wav", "audioEntry": "audio.ambience.volcanic_canyon",
+        "fxEntry": "fx.lava_geyser", "fxTextures": ["GeyserSteam.png", "GeyserLava.png", "GeyserEmber.png"],
+        "thumbEntry": "ui.map_thumbnail.volcanic_canyon",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage03_VolcanicCanyon.png",
+        "preview": "docs/real-hardware/phase3/preview-volcanic-thumbnail.png",
+        "entries": [
+            "landmark.volcanic.basalt_arches", "landmark.volcanic.basalt_teeth", "landmark.volcanic.plug_tunnel",
+            "landmark.volcanic.geysers", "landmark.volcanic.launch_env", "fx.lava_geyser",
+            "audio.ambience.volcanic_canyon", "ui.map_thumbnail.volcanic_canyon",
+        ],
+    },
+    "megapolis": {
+        "title": "Megapolis", "stageKey": "megapolis_atoll", "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+        "catalogEntry": "Stage04_MegapolisAtoll", "required": 9, "hardwareEntries": 7, "artifactEntries": 2,
+        "ambience": "ambience_megapolis_atoll.wav", "audioEntry": "audio.ambience.megapolis_atoll",
+        "fxEntry": None, "fxTextures": [],
+        "thumbEntry": "ui.map_thumbnail.megapolis_atoll",
+        "thumbnail": "Assets/Game/GeneratedCore/Thumbnails/Stage04_MegapolisAtoll.png",
+        "preview": "docs/real-hardware/phase3/preview-megapolis-thumbnail.png",
+        "entries": [
+            "landmark.megapolis.cargo_dock", "landmark.megapolis.bridge_decks", "landmark.megapolis.skyline",
+            "landmark.megapolis.skybridges", "landmark.megapolis.airship", "landmark.megapolis.maglev",
+            "landmark.megapolis.launch_env", "audio.ambience.megapolis_atoll", "ui.map_thumbnail.megapolis_atoll",
+        ],
+    },
+}
+PHASE3_IDS = [eid for cfg in P3_STAGES.values() for eid in cfg["entries"]]
+PHASE4_IDS = [
+    "pickup.cash_core.arctic_harbor", "pickup.cash_core.volcanic_canyon", "pickup.cash_core.megapolis_atoll",
+    "audio.ui_pickup",
+]
+# Phase 4 canonical pickup budget (per manifest entry budgets for pickup class entries).
+P4_PICKUP_BUDGET = {
+    "lods": 2, "lod0_tris": 8000, "lod1_tris": 1500, "lod2_tris": 0,
+    "materials_max": 3, "primary_texture_px": 1024, "shadow_lod_max": 0,
+}
+P4_CORE_MATERIALS = ["Core_Dark", "Core_Emit", "Core_Gold"]
+P4_AUDIO_PATH = "Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav"
+P4_CONFIGS = [
+    "Assets/Game/Levels/Stage01_DesertOutpost/Stage01_DesertOutpost_Config.asset",
+    "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+    "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+    "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+]
+P4_STAGES = {
+    "arctic": {
+        "title": "Arctic", "stageKey": "arctic_harbor", "stageId": 1,
+        "entry": "pickup.cash_core.arctic_harbor",
+        "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+        "overlay": "Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab",
+        "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/World/CashCore.prefab",
+        "phase3Children": 42, "moving": 0, "details": 2, "legacyCenter": [5.0, 43.0, 1458.0],
+    },
+    "volcanic": {
+        "title": "Volcanic", "stageKey": "volcanic_canyon", "stageId": 2,
+        "entry": "pickup.cash_core.volcanic_canyon",
+        "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset",
+        "overlay": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
+        "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/World/CashCore.prefab",
+        "phase3Children": 66, "moving": 3, "details": 0, "legacyCenter": [0.0, 24.0, 2060.0],
+    },
+    "megapolis": {
+        "title": "Megapolis", "stageKey": "megapolis_atoll", "stageId": 3,
+        "entry": "pickup.cash_core.megapolis_atoll",
+        "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+        "overlay": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
+        "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/World/CashCore.prefab",
+        "phase3Children": 331, "moving": 2, "details": 0, "legacyCenter": [0.0, 90.0, 4420.0],
+    },
+}
+# Phase 3 entry budgets (per-entry manifest values; hero=3 LODs/45k/12k/3k/4 mats, mid=2 LODs/20k/5k/3 mats, repeat=2 LODs/8k/2k/2 mats).
+P3_BUDGET_PROFILES = {
+    "hero": {"lods": 3, "lod0_tris": 45000, "lod1_tris": 12000, "lod2_tris": 3000, "materials_max": 4, "primary_texture_px": 2048, "shadow_lod_max": 1},
+    "mid": {"lods": 2, "lod0_tris": 20000, "lod1_tris": 5000, "lod2_tris": 0, "materials_max": 3, "primary_texture_px": 1024, "shadow_lod_max": 1},
+    "repeat": {"lods": 2, "lod0_tris": 8000, "lod1_tris": 2000, "lod2_tris": 0, "materials_max": 2, "primary_texture_px": 1024, "shadow_lod_max": 0},
+}
+P3_ENTRY_PROFILE = {
+    "landmark.arctic.ice_needles": "hero", "landmark.arctic.iceberg_slalom": "hero", "landmark.arctic.calving_arch": "hero",
+    "landmark.arctic.frozen_trawler": "mid", "landmark.arctic.twin_bergs": "hero", "landmark.arctic.guide_buoys": "repeat",
+    "landmark.arctic.environment": "hero",
+    "landmark.volcanic.basalt_arches": "hero", "landmark.volcanic.basalt_teeth": "mid", "landmark.volcanic.plug_tunnel": "hero",
+    "landmark.volcanic.geysers": "repeat", "landmark.volcanic.launch_env": "hero",
+    "landmark.megapolis.cargo_dock": "hero", "landmark.megapolis.bridge_decks": "mid", "landmark.megapolis.skyline": "hero",
+    "landmark.megapolis.skybridges": "hero", "landmark.megapolis.airship": "hero", "landmark.megapolis.maglev": "hero",
+    "landmark.megapolis.launch_env": "hero",
+}
 
 lines = []
 failures = []
@@ -212,17 +322,41 @@ def validate_manifest_membership(manifest):
     for a in assets:
         if a.get("phase") == "2" and a.get("id") not in exp2:
             fail(f"Unexpected/substituted Phase 2 manifest entry: {a.get('id')}")
+    exp3 = set(PHASE3_IDS)
+    for aid in PHASE3_IDS:
+        e = by_id.get(aid)
+        if e is None:
+            fail(f"Missing required Phase 3 manifest entry: {aid}")
+        elif not isinstance(e.get("phase"), str) or e.get("phase") != "3":
+            fail(f"Phase 3 entry {aid} has phase {e.get('phase')!r} (must remain string \"3\")")
+    for a in assets:
+        if a.get("phase") == "3" and a.get("id") not in exp3:
+            fail(f"Unexpected/substituted Phase 3 manifest entry: {a.get('id')}")
+    exp4 = set(PHASE4_IDS)
+    for aid in PHASE4_IDS:
+        e = by_id.get(aid)
+        if e is None:
+            fail(f"Missing required Phase 4 manifest entry: {aid}")
+        elif not isinstance(e.get("phase"), str) or e.get("phase") != "4":
+            fail(f"Phase 4 entry {aid} has phase {e.get('phase')!r} (must remain string \"4\")")
+    for a in assets:
+        if a.get("phase") == "4" and a.get("id") not in exp4:
+            fail(f"Unexpected/substituted Phase 4 manifest entry: {a.get('id')}")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gate", default=None, choices=["0.5", "1", "2"])
+    ap.add_argument("--gate", default=None, choices=["0.5", "1", "2", "3", "4"])
     ap.add_argument("--stage", default=None, choices=["arctic", "volcanic", "megapolis"])
     ap.add_argument("--report", default=None)
     args = ap.parse_args()
     global REPORT
     if args.report:
         REPORT = args.report
+    elif args.gate == "4":
+        REPORT = os.path.join(P4, "validation-report.txt")
+    elif args.gate == "3":
+        REPORT = os.path.join(P3, "validation-report.txt")
     elif args.gate == "2":
         REPORT = os.path.join(P2, "validation-report.txt")
     elif args.gate == "1":
@@ -233,7 +367,7 @@ def main():
     membership_before = len(failures)
     validate_manifest_membership(manifest)
     if len(failures) == membership_before:
-        ok("Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs, 27 canonical Phase 1 IDs and 6 canonical Phase 2 IDs")
+        ok("Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs, 27 canonical Phase 1 IDs, 6 canonical Phase 2 IDs, 27 canonical Phase 3 IDs and 4 canonical Phase 4 IDs")
     prov = json.load(open(os.path.join(P05, "provenance-desert.json"), encoding="utf-8"))
     assets_by_id = {}
 
@@ -491,7 +625,7 @@ def main():
         out("PENDING " + ", ".join(pending_recomputed))
     if args.gate == "0.5" and pending_recomputed:
         fail("Gate 0.5 final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
-    if args.gate in ("1", "2") and pending_recomputed:
+    if args.gate in ("1", "2", "3", "4") and pending_recomputed:
         fail(f"Gate {args.gate} final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
 
     # 6. Phase 1: Arctic / Volcanic / Megapolis vehicles + stage exhaust FX (generalized stage-scoped checks).
@@ -500,11 +634,23 @@ def main():
     # 7. Phase 2: Arctic / Volcanic / Megapolis capital targets + debris + integrated beacons.
     validate_phase2(manifest, args.gate, args.stage)
 
+    # 8. Phase 3: world landmarks/repeat props, moving-hazard hardware, launch environments/backdrops,
+    # hazard FX, ambience loops and map thumbnails (cumulative Gate 3).
+    validate_phase3(manifest, args.gate, args.stage)
+
+    # 9. Phase 4: Bonus Cash Core pickup variants + overlay/presenter integration + shared pickup chime
+    # and four-stage PickupClip wiring (cumulative Gate 4; 94/94 manifest closure).
+    validate_phase4(manifest, args.gate, args.stage)
+
     if failures:
         out("RESULT: FAIL (%d issues)" % len(failures))
         code = 1
     else:
-        if args.gate == "2":
+        if args.gate == "4":
+            suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust + Phase 2 targets/beacons + Phase 3 world landmarks/hazards/environments/FX/audio/thumbnails + Phase 4 Cash Core variants/shared pickup audio implemented and budget-verified; 94/94 manifest entries implemented, 0 legacy placeholders)"
+        elif args.gate == "3":
+            suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust + Phase 2 targets/beacons + Phase 3 world landmarks/hazards/environments/FX/audio/thumbnails implemented and budget-verified)"
+        elif args.gate == "2":
             suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust + Phase 2 targets/beacons implemented and budget-verified)"
         elif args.gate == "1":
             suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust implemented and budget-verified)"
@@ -905,7 +1051,7 @@ def validate_phase1(manifest, gate, stage_filter):
             stage_key, required, impl_total, impl_hw, impl_art, len(pending_recomputed)))
     if pending_recomputed:
         out("PENDING_PHASE1 " + ", ".join(pending_recomputed))
-    if gate in ("1", "2") and pending_recomputed:
+    if gate in ("1", "2", "3", "4") and pending_recomputed:
         fail(f"Gate {gate} final mode: %d required Phase 1 entries are still pending" % len(pending_recomputed))
     if checked_prefabs:
         ok("Checked %d Phase 1 vehicle prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, nozzle anchors) against per-entry manifest budgets" % checked_prefabs)
@@ -1332,8 +1478,8 @@ def validate_phase2(manifest, gate, stage_filter):
             required, impl_total, impl_hw, len(pending), legacy))
         if pending:
             out("PENDING_PHASE2 " + ", ".join(pending))
-        if gate == "2" and pending:
-            fail("Gate 2 final mode: %d required Phase 2 entries are still pending" % len(pending))
+        if gate in ("2", "3", "4") and pending:
+            fail("Gate %s final mode: %d required Phase 2 entries are still pending" % (gate, len(pending)))
     else:
         stage_key = P2_STAGES[stage_filter]["stageKey"]
         st_entries = [a for a in p2_entries if a.get("stage") == stage_key]
@@ -1342,11 +1488,1166 @@ def validate_phase2(manifest, gate, stage_filter):
         if len(st_entries) != 2 or st.get("required") != 2 or st.get("implemented") != st_impl:
             fail(f"phase2_scope.stages.{stage_key} counts do not match actual manifest entries")
         pending_stage = [a.get("id") for a in st_entries if a.get("status") != "implemented_phase2"]
-        if gate == "2" and pending_stage:
-            fail(f"Gate 2 final mode [{stage_key}]: {len(pending_stage)} required Phase 2 entries are still pending")
+        if gate in ("2", "3") and pending_stage:
+            fail(f"Gate {gate} final mode [{stage_key}]: {len(pending_stage)} required Phase 2 entries are still pending")
         out("SCOPE stage=%s required_phase2=2 implemented_total=%d pending=%d" % (stage_key, st_impl, len(pending_stage)))
     if checked_prefabs:
         ok("Checked %d Phase 2 target/debris prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, beacon material) against per-entry manifest budgets" % checked_prefabs)
+
+
+def parse_phase3_prefab(txt, mat_guid_to_name):
+    blocks = re.findall(r"m_Materials:\s*\n((?:\s*-\s*\{[^\n]+\}\s*\n)+)", txt)
+    slot_counts = []
+    mats = set()
+    unknown = []
+    for block in blocks:
+        lines = re.findall(r"^\s*-\s*\{[^\n]+\}\s*$", block, re.M)
+        if not lines:
+            continue
+        slot_counts.append(len(lines))
+        for line in lines:
+            gm = re.search(r"guid: ([0-9a-f]{32})", line)
+            if not gm:
+                continue
+            g = gm.group(1)
+            if g in mat_guid_to_name:
+                mats.add(mat_guid_to_name[g])
+            else:
+                unknown.append(g)
+                mats.add(g)
+    mesh_refs = sorted((str(int(f)), g) for f, g in set(re.findall(r"m_Mesh: \{fileID: (-?\d+), guid: ([0-9a-f]{32})", txt)))
+    lod_levels = len(re.findall(r"^\s*-\s*screenRelativeHeight:", txt, re.M))
+    return {
+        "slotCounts": slot_counts, "maxSlots": max(slot_counts) if slot_counts else 0,
+        "materials": sorted(mats), "unknownMaterialGuids": sorted(set(unknown)),
+        "meshSubassets": mesh_refs, "lodLevels": lod_levels if lod_levels else 1,
+        "hasCollider": "Collider:" in txt,
+        "hasLegacyMesh": ("UV Box" in txt or "Generated_" in txt or "guid: 0000000000000000e000000000000000" in txt),
+        "shadows": p2.shadow_lod_policy(txt),
+    }
+
+
+def p3_catalog_thumbnail_guid(txt, entry_id):
+    m = re.search(r"-\s*Id:\s*" + re.escape(entry_id) + r"\b(.*?)(?=^\s*-\s*Id:|\Z)", txt, re.S | re.M)
+    if not m:
+        return None
+    tm = re.search(r"Thumbnail:\s*\{[^}]*guid:\s*([0-9a-f]{32})", m.group(1))
+    return tm.group(1) if tm else None
+
+
+def validate_phase3(manifest, gate, stage_filter):
+    all_by_id = {a.get("id"): a for a in manifest.get("assets", [])}
+    p3_entries = [a for a in manifest.get("assets", []) if a.get("phase") == "3"]
+    entry_by_id = {a.get("id"): a for a in p3_entries}
+    checked_models = 0
+    checked_stages = 0
+    expected_overlay_counts = {"arctic": ("MoveToBody::", 0, "ToDetails::", 2), "volcanic": ("MoveToBody::", 3, "ToDetails::", 0), "megapolis": ("MoveToBody::", 2, "ToDetails::", 0)}
+    try:
+        unity_stats_path = os.path.join(P3, "unity-mesh-stats.json")
+        unity_stats = json.load(open(unity_stats_path, encoding="utf-8"))
+        unity_stats_sha = p2.sha256(unity_stats_path)
+        unity_overlay_by_stage = {o["stage"]: o for o in unity_stats["overlays"]}
+    except Exception as exc:
+        fail(f"Phase 3 unity-mesh-stats.json unreadable: {exc}")
+        return
+
+    flight_fx_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "FlightEffects.cs"))
+    presenter_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "StageHardwarePresenter.cs"))
+    presenter_script_guid = guid_of(os.path.join(ROOT, "Assets", "Game", "Core", "StageHardwarePresenter.cs.meta"))
+    catalog_path = os.path.join(ROOT, "Assets", "Game", "GeneratedCore", "StageCatalog.asset")
+    catalog_txt = read(catalog_path) if os.path.exists(catalog_path) else ""
+
+    for key, cfg in P3_STAGES.items():
+        if stage_filter and stage_filter != key:
+            continue
+        checked_stages += 1
+        title = cfg["title"]
+        before = len(failures)
+
+        def bad(msg, _key=key):
+            fail(f"[phase3:{_key}] {msg}")
+
+        prov_path = os.path.join(P3, f"provenance-{key}.json")
+        if not os.path.exists(prov_path):
+            bad("missing provenance file " + os.path.relpath(prov_path, ROOT))
+            continue
+        try:
+            prov = json.load(open(prov_path, encoding="utf-8"))
+        except Exception as exc:
+            bad(f"provenance unreadable: {exc}")
+            continue
+        content = os.path.join(CONTENT3, title)
+
+        # ---- pipeline hashes (blender/content/runtime/editor scripts, logs, stats)
+        for group, base in (("scriptsSha256", os.path.join(ROOT, "Tools", "RealHardware", "blender")),
+                            ("contentScriptsSha256", os.path.join(ROOT, "Tools", "RealHardware")),
+                            ("runtimeSha256", ROOT), ("editorSha256", ROOT)):
+            for name, digest in prov.get("pipeline", {}).get(group, {}).items():
+                p = os.path.join(base, name)
+                if not os.path.exists(p) or p2.sha256(p) != digest:
+                    bad(f"{group} hash mismatch/missing: {name}")
+        for path_key, sha_key in (("blenderMeshStats", "blenderMeshStatsSha256"), ("lodMeshStats", "lodMeshStatsSha256"),
+                                  ("unityMeshStats", "unityMeshStatsSha256"), ("blenderBuildLog", "blenderBuildLogSha256"),
+                                  ("unityBuildLog", "unityBuildLogSha256"), ("contentBuildLog", "contentBuildLogSha256")):
+            relp = prov.get("pipeline", {}).get(path_key)
+            if not relp:
+                bad(f"pipeline missing {path_key}")
+                continue
+            full = os.path.join(ROOT, relp)
+            if not os.path.exists(full) or p2.sha256(full) != prov["pipeline"].get(sha_key):
+                bad(f"pipeline {path_key} hash mismatch/missing: {relp}")
+        if prov.get("pipeline", {}).get("unityMeshStatsSha256") != unity_stats_sha:
+            bad("unity stats sha differs from provenance")
+
+        # ---- materials map
+        mat_guid_to_name = {}
+        for mname, mmeta in prov.get("materials", {}).items():
+            mp = os.path.join(ROOT, mmeta.get("asset", ""))
+            if not os.path.exists(mp) or guid_of(mp + ".meta") != mmeta.get("guid"):
+                bad(f"material asset/guid mismatch: {mname}")
+            mat_guid_to_name[mmeta.get("guid")] = mname
+
+        # ---- models + prefabs + per-entry budgets/bindings
+        models = prov.get("models", {})
+        expected_profiles = {eid: P3_BUDGET_PROFILES[prof] for eid, prof in P3_ENTRY_PROFILE.items() if eid in cfg["entries"]}
+        # Phase 4 adds the authored pickup wrapper Prefabs/World/CashCore.prefab to the same stage content root;
+        # it is validated by validate_phase4 (not a Phase 3 world landmark model), so exclude it here.
+        disk_prefabs = sorted(os.path.splitext(os.path.basename(p))[0]
+                              for p in glob.glob(os.path.join(content, "Prefabs", "World", "*.prefab"))
+                              if os.path.splitext(os.path.basename(p))[0] != "CashCore")
+        if sorted(models.keys()) != disk_prefabs:
+            bad(f"provenance models do not match Prefabs/World on disk (missing={sorted(set(disk_prefabs)-set(models))}, extra={sorted(set(models)-set(disk_prefabs))})")
+        bindings_by_entry = {}
+        for entry_id in expected_profiles:
+            e = entry_by_id.get(entry_id)
+            if not e:
+                bad(f"missing manifest entry {entry_id}")
+                continue
+            if e.get("status") != "implemented_phase3":
+                bad(f"{entry_id}: status is {e.get('status')!r} (expected implemented_phase3)")
+            if not e.get("hardwareBindings"):
+                bad(f"{entry_id}: implemented hardware entry has no hardwareBindings")
+            for b in e.get("hardwareBindings", []) or []:
+                bindings_by_entry.setdefault(entry_id, []).append(b)
+        models_per_entry = {eid: 0 for eid in expected_profiles}
+        prev_overlay = prov.get("overlay", {})
+        overlay_guid = prev_overlay.get("prefabGuid")
+        overlay_txt = read(os.path.join(ROOT, prev_overlay.get("prefab", "___"))) if prev_overlay.get("prefab") else ""
+        for model, info in models.items():
+            entry_id = info.get("entry")
+            if entry_id not in expected_profiles:
+                bad(f"{model}: provenance entry {entry_id!r} is not a Phase 3 hardware entry for {key}")
+                continue
+            models_per_entry[entry_id] += 1
+            entry = entry_by_id.get(entry_id, {})
+            budget = entry.get("budget", {})
+            expected_profile = expected_profiles[entry_id]
+            profile_name = P3_ENTRY_PROFILE[entry_id]
+            for field, val in expected_profile.items():
+                if budget.get(field) != val:
+                    bad(f"{entry_id}: manifest budget.{field}={budget.get(field)!r} differs from canonical {profile_name} profile {val!r}")
+            # source FBX / blend / LOD hashes and guids
+            fbx = os.path.join(ROOT, info.get("modelFbx", ""))
+            if not os.path.exists(fbx) or p2.sha256(fbx) != info.get("fbxSha256") or guid_of(fbx + ".meta") != info.get("fbxGuid"):
+                bad(f"{model}: FBX missing/hash/guid mismatch ({info.get('modelFbx')})")
+            blend = info.get("sourceBlend", "")
+            if not blend or not os.path.exists(blend) or p2.sha256(blend) != info.get("sourceBlendSha256"):
+                bad(f"{model}: source .blend missing/hash mismatch")
+            lod_paths = info.get("lodFiles", [])
+            if len(lod_paths) != info.get("lodLevels", 0) - 1:
+                bad(f"{model}: LOD file count {len(lod_paths)} != lodLevels-1 ({info.get('lodLevels')})")
+            for lf in lod_paths:
+                lp = os.path.join(ROOT, lf.get("fbx", ""))
+                if not os.path.exists(lp) or p2.sha256(lp) != lf.get("fbxSha256") or guid_of(lp + ".meta") != lf.get("fbxGuid"):
+                    bad(f"{model}: LOD{lf.get('level')} FBX missing/hash/guid mismatch")
+            # prefab live parse
+            prefab_rel = info.get("prefab", "")
+            prefab_path = os.path.join(ROOT, prefab_rel)
+            if not os.path.exists(prefab_path):
+                bad(f"{model}: prefab missing ({prefab_rel})")
+                continue
+            if p2.sha256(prefab_path) != info.get("prefabSha256") or guid_of(prefab_path + ".meta") != info.get("prefabGuid"):
+                bad(f"{model}: prefab missing/hash/guid mismatch ({prefab_rel})")
+            live = parse_phase3_prefab(read(prefab_path), mat_guid_to_name)
+            if live["hasCollider"]:
+                bad(f"{model}: prefab contains a collider (hardware must be visual-only)")
+            if live["hasLegacyMesh"]:
+                bad(f"{model}: prefab references legacy/primitive mesh")
+            if live["unknownMaterialGuids"]:
+                bad(f"{model}: unmapped material GUIDs {live['unknownMaterialGuids']}")
+            if live["lodLevels"] != info.get("lodLevels"):
+                bad(f"{model}: live LOD level count {live['lodLevels']} != provenance {info.get('lodLevels')}")
+            if live["lodLevels"] < 2 or "LODGroup:" not in read(prefab_path):
+                bad(f"{model}: missing authored LODGroup")
+            if live["materials"] != sorted(info.get("materials", [])):
+                bad(f"{model}: live prefab materials {live['materials']} != provenance {sorted(info.get('materials', []))}")
+            if live["maxSlots"] != info.get("materialSlots"):
+                bad(f"{model}: live material slots {live['maxSlots']} != provenance {info.get('materialSlots')}")
+            live_mesh = live["meshSubassets"]
+            prov_mesh = sorted((str(int(s["fileID"])), s["fbxGuid"]) for s in info.get("meshSubassets", []))
+            if live_mesh != prov_mesh:
+                bad(f"{model}: live prefab mesh subassets differ from provenance")
+            # Per-entry budget checks
+            lods = info.get("unityLodTris", [])
+            src_lods = info.get("lodTris", [])
+            if len(lods) != info.get("lodLevels") or len(src_lods) != info.get("lodLevels"):
+                bad(f"{model}: LOD triangle list length mismatch")
+            if budget.get("lods") is not None and live["lodLevels"] != budget["lods"]:
+                bad(f"{model}: {live['lodLevels']} LODs violates {entry_id} budget lods={budget['lods']}")
+            if live["maxSlots"] > budget.get("materials_max", -1):
+                bad(f"{model}: {live['maxSlots']} material slots exceeds {entry_id} budget {budget.get('materials_max')}")
+            for idx, tri in enumerate(lods):
+                lim = budget.get(f"lod{idx}_tris", 0)
+                if lim is not None and tri > lim:
+                    bad(f"{model}: LOD{idx} has {tri} tris > budget {lim} ({entry_id})")
+                if idx < len(src_lods) and src_lods[idx] > lim:
+                    bad(f"{model}: source LOD{idx} has {src_lods[idx]} tris > budget {lim} ({entry_id})")
+            shadow_max = budget.get("shadow_lod_max", 1)
+            # live Unity shadow flags are stored on MeshRenderer docs; parse by LOD node name
+            for lvl in range(live["lodLevels"]):
+                cast = live["shadows"].get(lvl, 1)
+                should_cast = lvl <= shadow_max
+                if (cast != 0) != should_cast:
+                    bad(f"{model}: LOD{lvl} shadow cast flag {cast} violates shadow_lod_max={shadow_max}")
+            # mesh stats consistency: live unity stats row matches provenance, source lod stats equal
+            urow = next((m for m in unity_stats.get("models", []) if m.get("stage") == key and m.get("model") == model), None)
+            if urow is None:
+                bad(f"{model}: missing row in unity-mesh-stats.json")
+            else:
+                if [l["triangles"] for l in urow.get("lods", [])] != lods or [l["materialSlots"] for l in urow.get("lods", [])] != info.get("unityLodMaterialSlots"):
+                    bad(f"{model}: unity-mesh-stats row differs from provenance")
+            if [src_lods[0]] + [lf.get("triangles") for lf in lod_paths] != src_lods:
+                bad(f"{model}: source LOD tris inconsistent")
+            # manifest binding must exist and match
+            bindings = bindings_by_entry.get(entry_id, [])
+            hit = next((b for b in bindings if b.get("prefab") == prefab_rel or b.get("model") == model), None)
+            if hit is None:
+                bad(f"{model}: prefab not listed in {entry_id}.hardwareBindings")
+            else:
+                if hit.get("prefab") != prefab_rel or hit.get("prefabGuid") != info.get("prefabGuid"):
+                    bad(f"{model}: binding prefab path/GUID mismatch")
+                if hit.get("lodLevels") != live["lodLevels"]:
+                    bad(f"{model}: binding lodLevels {hit.get('lodLevels')} != live {live['lodLevels']}")
+                bm = sorted((str(int(s["fileID"])), s["fbxGuid"]) for s in hit.get("meshSubassets", []))
+                if bm != live_mesh:
+                    bad(f"{model}: binding meshSubassets do not match live prefab meshes")
+                if sorted(hit.get("materials", [])) != live["materials"]:
+                    bad(f"{model}: binding materials do not match live prefab materials")
+            # overlay must actually place this prefab
+            if info.get("prefabGuid") not in overlay_txt:
+                bad(f"{model}: prefab GUID {info.get('prefabGuid')} not placed inside overlay prefab")
+            checked_models += 1
+        # binding counts per entry must match models in provenance (no stale/extra bindings)
+        for entry_id, cnt in models_per_entry.items():
+            if len(bindings_by_entry.get(entry_id, [])) != cnt:
+                bad(f"{entry_id}: {len(bindings_by_entry.get(entry_id, []))} bindings for {cnt} authored prefabs")
+        if sorted(models.values(), key=lambda x: x.get("prefab", "")) != sorted(
+                [m for m in models.values()], key=lambda x: x.get("prefab", "")):
+            pass
+
+        # ---- overlay live prefab + presenter refs (Phase 2 target/debris preserved)
+        if prev_overlay.get("colliderFree") is not True:
+            bad("overlay provenance not colliderFree")
+        o_info = unity_overlay_by_stage.get(key)
+        if not o_info:
+            bad("overlay missing from unity-mesh-stats.json")
+        else:
+            if prev_overlay.get("childCount") != o_info.get("childCount") or prev_overlay.get("movingHazardChildren") != o_info.get("movingHazardChildren") or prev_overlay.get("detailsChildren") != o_info.get("detailsChildren"):
+                bad("overlay provenance counts differ from unity stats")
+        ov_path = os.path.join(ROOT, prev_overlay.get("prefab", ""))
+        if not os.path.exists(ov_path):
+            bad("overlay prefab missing")
+        else:
+            if p2.sha256(ov_path) != prev_overlay.get("prefabSha256") or guid_of(ov_path + ".meta") != overlay_guid:
+                bad("overlay prefab missing/hash/guid mismatch")
+            live_ov = read(ov_path)
+            if "Collider:" in live_ov:
+                bad("overlay prefab contains a collider")
+            live_instances = len(re.findall(r"^--- !u!1001 &", live_ov, re.M))
+            if live_instances != prev_overlay.get("childCount"):
+                bad(f"overlay live child prefab instance count {live_instances} != provenance childCount {prev_overlay.get('childCount')}")
+            if prev_overlay.get("presenter", {}).get("scriptGuid") != presenter_script_guid or presenter_script_guid not in live_ov:
+                bad("overlay presenter script GUID mismatch")
+            target_entry = all_by_id.get(P2_STAGES[key]["targetEntry"], {})
+            target_bindings = target_entry.get("hardwareBindings", [])
+            expected_target_guid = target_bindings[0].get("prefabGuid") if len(target_bindings) > 0 else None
+            expected_debris_guid = target_bindings[1].get("prefabGuid") if len(target_bindings) > 1 else None
+            pres = prev_overlay.get("presenter", {})
+            # Read the presenter fields from the live overlay too (catches mutated presenter refs even if provenance is stale).
+            live_tm = re.search(r"targetPrefab: \{fileID: \d+, guid: ([0-9a-f]{32})", live_ov)
+            live_dm = re.search(r"debrisPrefab: \{fileID: \d+, guid: ([0-9a-f]{32})", live_ov)
+            live_target = live_tm.group(1) if live_tm else None
+            live_debris = live_dm.group(1) if live_dm else None
+            if (pres.get("targetPrefab") != expected_target_guid or pres.get("debrisPrefab") != expected_debris_guid
+                    or live_target != expected_target_guid or live_debris != expected_debris_guid):
+                bad("overlay presenter targetPrefab/debrisPrefab GUIDs do not preserve Phase 2 target/debris prefabs")
+            pfx, n_move, dfx, n_details = expected_overlay_counts[key]
+            if live_ov.count("value: " + pfx) != n_move:
+                bad(f"overlay {pfx} child count {live_ov.count('value: ' + pfx)} != {n_move}")
+            if live_ov.count("value: " + dfx) != n_details:
+                bad(f"overlay {dfx} child count {live_ov.count('value: ' + dfx)} != {n_details}")
+            if prev_overlay.get("movingHazardChildren") != n_move or prev_overlay.get("detailsChildren") != n_details:
+                bad("overlay provenance moving/details child counts differ from specification")
+
+        # ---- config wiring, ambience + victory cue
+        config_path = os.path.join(ROOT, cfg["config"])
+        if not os.path.exists(config_path):
+            bad("stage config missing")
+        else:
+            config_txt = read(config_path)
+            wired = prov.get("stageWiring", {})
+            if p2.sha256(config_path) != wired.get("configSha256"):
+                bad("config sha differs from provenance")
+            if wired.get("overlayGuid") != overlay_guid or overlay_guid not in config_txt:
+                bad("config EnvironmentHardware GUID is missing or does not match overlay")
+            fields = p2.parse_config_fields(config_txt)
+            if fields.get("environmentHardwareGuid") != overlay_guid:
+                bad("live config EnvironmentHardware GUID differs from overlay")
+            audio_entry = entry_by_id.get(cfg["audioEntry"], {})
+            audio_arts = audio_entry.get("artifacts", []) if audio_entry else []
+            audio_rel_expected = f"Assets/Game/Content/Hardware/{title}/Audio/{cfg['ambience']}"
+            audio_path = os.path.join(ROOT, audio_rel_expected)
+            if len(audio_arts) != 1:
+                bad(f"{cfg['audioEntry']}: expected exactly one audio artifact")
+                audio_art = {}
+            else:
+                audio_art = audio_arts[0]
+                if audio_art.get("path") != audio_rel_expected:
+                    bad(f"{cfg['audioEntry']}: artifact path {audio_art.get('path')} != {audio_rel_expected}")
+                full_audio = verify_artifact_record("manifest " + cfg["audioEntry"], audio_art)
+                if full_audio:
+                    try:
+                        with wave.open(full_audio, "rb") as w:
+                            fmt = (w.getframerate(), w.getnchannels(), w.getsampwidth() * 8, w.getnframes())
+                    except Exception as exc:
+                        bad(f"ambience WAV unreadable: {exc}")
+                        fmt = None
+                    if fmt:
+                        if fmt[0] != 22050 or fmt[1] != 1 or fmt[2] != 16:
+                            bad(f"ambience WAV format {fmt[0]} Hz/{fmt[1]} ch/{fmt[2]} bit must be 22050/1/16")
+                        if fmt[3] <= 0 or audio_art.get("durationSeconds", 0) <= 0:
+                            bad("ambience WAV has no samples/duration")
+                        if audio_art.get("rate") != fmt[0] or audio_art.get("channels") != fmt[1] or audio_art.get("bits") != fmt[2]:
+                            bad("ambience artifact format metadata differs from live WAV")
+            audio_guid = guid_of(audio_path + ".meta") if os.path.exists(audio_path) else None
+            if audio_guid is None or audio_art.get("guid") != audio_guid:
+                bad("ambience GUID missing or differs from artifact metadata")
+            prov_audio = prov.get("artifacts", {}).get("audio", {}).get(cfg["audioEntry"], {})
+            if prov_audio.get("sha256") != audio_art.get("sha256") or prov_audio.get("guid") != audio_art.get("guid") or prov_audio.get("path") != audio_art.get("path"):
+                bad("audio manifest artifact differs from provenance record")
+            if audio_guid and audio_guid not in config_txt:
+                bad("stage config does not reference authored ambience GUID")
+            m_amb = re.search(r"^\s*AmbientLoop:\s*(\{[^}]*\})?", config_txt, re.M)
+            if not m_amb or audio_guid is None or audio_guid not in (m_amb.group(1) or ""):
+                bad("config AmbientLoop does not reference the authored ambience clip")
+            m_vic = re.search(r"^\s*VictoryCue:\s*(\{[^}]*\})?", config_txt, re.M)
+            vic = m_vic.group(1) if m_vic else ""
+            vg = re.search(r"guid: ([0-9a-f]{32})", vic)
+            if not m_vic or "fileID: 0" in vic or not vg:
+                bad("config VictoryCue missing/null")
+            elif audio_guid and vg.group(1) == audio_guid:
+                bad("VictoryCue must stay separate from AmbientLoop")
+            elif vg.group(1) != wired.get("victoryCueGuid") or not wired.get("victoryCuePreserved"):
+                bad("VictoryCue changed from provenance-preserved value")
+            for label in ("RocketModels", "LauncherModels"):
+                gm = re.search(r"^(\s*)%s:\s*\n((?:\s*-\s*\{[^\n]+\}\n)+)" % label, config_txt, re.M)
+                guids = re.findall(r"guid: ([0-9a-f]{32})", gm.group(2)) if gm else []
+                if len(guids) != 4 or any(not g for g in guids):
+                    bad(f"config {label} must preserve 4 non-null prefab references")
+                if wired.get("rocketPrefabGuids" if label == "RocketModels" else "launcherPrefabGuids") != guids:
+                    bad(f"config {label} GUIDs differ from provenance")
+            if wired.get("ambientLoopGuid") != audio_guid:
+                bad("provenance AmbientLoop guid differs from live config/asset")
+
+        # ---- hazard FX textures + hooks (arctic ice calving / volcanic lava geyser)
+        if cfg["fxEntry"]:
+            fx_entry = entry_by_id.get(cfg["fxEntry"], {})
+            if fx_entry.get("status") != "implemented_phase3":
+                bad(f"{cfg['fxEntry']}: status is {fx_entry.get('status')!r} (expected implemented_phase3)")
+            arts = fx_entry.get("artifacts", []) or []
+            art_by_name = {os.path.basename(a.get("path", "")): a for a in arts}
+            if set(art_by_name.keys()) != set(cfg["fxTextures"]) or len(arts) != len(cfg["fxTextures"]):
+                bad(f"{cfg['fxEntry']}: artifacts {sorted(art_by_name.keys())} do not match required FX texture set {sorted(cfg['fxTextures'])}")
+            prov_fx = prov.get("artifacts", {}).get("fx", {}).get(cfg["fxEntry"], [])
+            if isinstance(prov_fx, list) and {os.path.basename(a.get("path", "")) for a in prov_fx} != set(cfg["fxTextures"]):
+                bad(f"{cfg['fxEntry']}: provenance FX texture set differs from required {sorted(cfg['fxTextures'])}")
+            for tex in cfg["fxTextures"]:
+                art = art_by_name.get(tex)
+                if not art:
+                    continue
+                expected_path = "Assets/Game/Resources/Vfx/" + tex
+                if art.get("path") != expected_path:
+                    bad(f"{cfg['fxEntry']}: {tex} path {art.get('path')} != {expected_path}")
+                full = verify_artifact_record("manifest " + cfg["fxEntry"] + "/" + tex, art)
+                if full:
+                    dims = png_dims(full)
+                    if dims is None or dims[0] > 512 or dims[1] > 512 or dims[0] <= 0 or dims[1] <= 0:
+                        bad(f"{cfg['fxEntry']}: {tex} dimensions {dims} exceed FX texture budget 512 px")
+                    if (art.get("width"), art.get("height")) != dims:
+                        bad(f"{cfg['fxEntry']}: {tex} artifact dimensions differ from live PNG")
+                gm = guid_of(os.path.join(ROOT, expected_path) + ".meta")
+                if not gm or art.get("guid") != gm:
+                    bad(f"{cfg['fxEntry']}: {tex} GUID missing or differs from asset meta")
+                # Resource must be loaded by FlightEffects.cs via Resources/Vfx/<name>
+                stem = os.path.splitext(tex)[0]
+                if f"Vfx/{stem}" not in flight_fx_txt:
+                    bad(f"{cfg['fxEntry']}: FlightEffects.cs does not load Resources/Vfx/{stem} for {tex}")
+            # provenance list entries must match manifest hashes
+            for pa in prov_fx if isinstance(prov_fx, list) else []:
+                ma = art_by_name.get(os.path.basename(pa.get("path", "")))
+                if not ma or ma.get("sha256") != pa.get("sha256") or ma.get("guid") != pa.get("guid"):
+                    bad(f"{cfg['fxEntry']}: manifest artifact differs from provenance FX record for {pa.get('path')}")
+            if key == "arctic":
+                if "CalvingBurst" not in flight_fx_txt or "Calving chunks" not in presenter_txt:
+                    bad("fx.ice_calving hook missing (FlightEffects.CalvingBurst / StageHardwarePresenter Calving chunks trigger)")
+            else:
+                if "GeyserBurst" not in flight_fx_txt or "Lava geyser" not in presenter_txt:
+                    bad("fx.lava_geyser hook missing (FlightEffects.GeyserBurst / StageHardwarePresenter Lava geyser trigger)")
+
+        # ---- thumbnail artifact + live StageCatalog reference
+        thumb_entry = entry_by_id.get(cfg["thumbEntry"], {})
+        if thumb_entry.get("status") != "implemented_phase3":
+            bad(f"{cfg['thumbEntry']}: status is {thumb_entry.get('status')!r} (expected implemented_phase3)")
+        t_arts = thumb_entry.get("artifacts", []) or []
+        if len(t_arts) != 1:
+            bad(f"{cfg['thumbEntry']}: expected exactly one thumbnail artifact")
+        else:
+            t_art = t_arts[0]
+            if t_art.get("path") != cfg["thumbnail"]:
+                bad(f"{cfg['thumbEntry']}: artifact path {t_art.get('path')} != {cfg['thumbnail']}")
+            full_t = verify_artifact_record("manifest " + cfg["thumbEntry"], t_art)
+            t_dims = png_dims(full_t) if full_t else None
+            if t_dims != (1280, 720):
+                bad(f"{cfg['thumbEntry']}: thumbnail PNG dims {t_dims} must be 1280x720")
+            t_guid = guid_of(os.path.join(ROOT, cfg["thumbnail"]) + ".meta") if os.path.exists(os.path.join(ROOT, cfg["thumbnail"])) else None
+            if not t_guid or t_art.get("guid") != t_guid:
+                bad(f"{cfg['thumbEntry']}: thumbnail GUID missing or differs from live asset meta")
+            prev_art = prov.get("artifacts", {}).get("thumbnail", {}).get(cfg["thumbEntry"], {})
+            if prev_art.get("sha256") != t_art.get("sha256") or prev_art.get("guid") != t_art.get("guid") or prev_art.get("previewSha256") != t_art.get("previewSha256"):
+                bad(f"{cfg['thumbEntry']}: thumbnail manifest artifact differs from provenance")
+            preview_path = os.path.join(ROOT, cfg["preview"])
+            if not os.path.exists(preview_path) or p2.sha256(preview_path) != t_art.get("previewSha256"):
+                bad(f"{cfg['thumbEntry']}: phase3 preview thumbnail copy missing/hash mismatch ({cfg['preview']})")
+            if t_art.get("previewPath") != cfg["preview"]:
+                bad(f"{cfg['thumbEntry']}: previewPath metadata mismatch")
+            prov_cat = prov.get("catalog", {})
+            if prov_cat.get("sha256") != p2.sha256(catalog_path):
+                bad(f"{cfg['thumbEntry']}: StageCatalog asset hash differs from provenance (stale catalog snapshot)")
+            live_cat_guid = p3_catalog_thumbnail_guid(catalog_txt, cfg["catalogEntry"])
+            if live_cat_guid is None or t_guid is None or live_cat_guid != t_guid:
+                bad(f"{cfg['thumbEntry']}: live StageCatalog entry {cfg['catalogEntry']} does not reference thumbnail GUID {t_guid} (found {live_cat_guid})")
+            if prov_cat.get("thumbnailGuid") != t_guid or prov_cat.get("thumbnailPath") != cfg["thumbnail"] or not prov_cat.get("thumbnailLiveInCatalog"):
+                bad(f"{cfg['thumbEntry']}: provenance catalog record is stale/inconsistent")
+
+        if len(failures) == before:
+            n_fbx = len(models)
+            n_lod = sum(len(i.get("lodFiles", [])) for i in models.values())
+            ok(f"Phase 3 [{key}] provenance hashes, {n_fbx} FBX + {n_lod} LOD FBX, hierarchical budget/LOD/material slots, overlay/presenter/config wiring, audio, FX and live thumbnail catalog reference verified")
+
+    if stage_filter is None:
+        # ---- Phase 3 scope reconciliation (recomputed from manifest, never trusting stored summaries)
+        exp_ids = set(PHASE3_IDS)
+        present = [a.get("id") for a in p3_entries]
+        if len(p3_entries) != 27:
+            fail(f"Phase 3 scope requires 27 entries, found {len(p3_entries)}")
+        if any(a.get("phase") != "3" for a in p3_entries):
+            fail("Non-canonical phase value among Phase 3 entries")
+        if set(present) != exp_ids:
+            fail(f"Phase 3 entry IDs differ from canonical set (missing={sorted(exp_ids-set(present))}, extra={sorted(set(present)-exp_ids)})")
+        impl_entries = [a for a in p3_entries if a.get("status") == "implemented_phase3"]
+        pending = [a.get("id") for a in p3_entries if a.get("status") != "implemented_phase3"]
+        impl_hw = sum(1 for a in impl_entries if a.get("hardwareBindings"))
+        impl_art = sum(1 for a in impl_entries if a.get("artifacts"))
+        # hardware entries must not carry artifacts; artifact entries must not carry hardware bindings
+        for a in p3_entries:
+            aid = a.get("id")
+            if a.get("status") == "implemented_phase3":
+                if aid in P3_ENTRY_PROFILE:
+                    if not a.get("hardwareBindings"):
+                        fail(f"{aid}: Phase 3 hardware entry missing hardwareBindings")
+                    if a.get("artifacts"):
+                        fail(f"{aid}: Phase 3 hardware entry must not carry artifacts")
+                else:
+                    if not a.get("artifacts"):
+                        fail(f"{aid}: Phase 3 artifact entry missing artifacts")
+                    if a.get("hardwareBindings"):
+                        fail(f"{aid}: Phase 3 artifact entry must not carry hardwareBindings")
+        scope = manifest.get("phase3_scope", {})
+        if scope.get("required") != 27:
+            fail(f"phase3_scope.required={scope.get('required')} differs from 27")
+        if scope.get("implemented_hardware") != impl_hw or scope.get("implemented_artifacts") != impl_art or scope.get("implemented_total") != len(impl_entries):
+            fail("phase3_scope implemented counts do not match actual manifest entries")
+        if impl_hw != 19 or impl_art != 8:
+            fail(f"Phase 3 canonical split must be 19 hardware + 8 artifacts, got {impl_hw} + {impl_art}")
+        if scope.get("pending") != pending:
+            fail("phase3_scope.pending differs from actual unimplemented Phase 3 entries")
+        st_scope = scope.get("stages", {})
+        for key, cfg in P3_STAGES.items():
+            st_entries = [a for a in p3_entries if a.get("stage") == cfg["stageKey"]]
+            st_impl = sum(1 for a in st_entries if a.get("status") == "implemented_phase3")
+            st = st_scope.get(cfg["stageKey"], {})
+            if len(st_entries) != cfg["required"] or st.get("required") != cfg["required"] or st.get("implemented") != st_impl:
+                fail(f"phase3_scope.stages.{cfg['stageKey']} counts do not match actual manifest entries (entries={len(st_entries)}, required={st.get('required')}, implemented={st.get('implemented')})")
+            if st.get("hardware_entries") != cfg["hardwareEntries"] or st.get("artifact_entries") != cfg["artifactEntries"]:
+                fail(f"phase3_scope.stages.{cfg['stageKey']} hardware/artifact split differs from canonical {cfg['hardwareEntries']}+{cfg['artifactEntries']}")
+            if sorted(st.get("entries", [])) != sorted(cfg["entries"]):
+                fail(f"phase3_scope.stages.{cfg['stageKey']}.entries differ from canonical IDs")
+        if len(scope.get("provenance", [])) != 3 or any(not os.path.exists(os.path.join(ROOT, p)) for p in scope.get("provenance", [])):
+            fail("phase3_scope.provenance list must reference 3 existing stage ledgers")
+        # Phase 4 discipline: the 4 canonical Phase 4 entries are either still legacy_placeholder (pre-Phase 4) or
+        # implemented_phase4 (bindings/artifacts/wiring are verified in detail by validate_phase4).
+        p4 = [a for a in manifest["assets"] if a.get("phase") == "4"]
+        if len(p4) != 4 or set(a.get("id") for a in p4) != set(PHASE4_IDS):
+            fail(f"Phase 4 must contain exactly the 4 canonical entries, found {sorted(a.get('id') for a in p4)}")
+        for a in p4:
+            if a.get("status") == "legacy_placeholder":
+                if a.get("hardwareBindings") or a.get("artifacts"):
+                    fail(f"{a.get('id')}: legacy_placeholder Phase 4 entry must not carry bindings/artifacts")
+            elif a.get("status") != "implemented_phase4":
+                fail(f"{a.get('id')}: unexpected Phase 4 status {a.get('status')!r}")
+        all_impl = [a for a in manifest["assets"] if str(a.get("status", "")).startswith("implemented_")]
+        legacy = len(manifest["assets"]) - len(all_impl)
+        summary = manifest.get("scopeSummary", {})
+        checks = {
+            "total": len(manifest["assets"]),
+            "implemented_total": len(all_impl),
+            "phase0_5_implemented": sum(1 for a in manifest["assets"] if a.get("status") == "implemented_phase0.5"),
+            "phase1_implemented": sum(1 for a in manifest["assets"] if a.get("status") == "implemented_phase1"),
+            "phase2_implemented": sum(1 for a in manifest["assets"] if a.get("status") == "implemented_phase2"),
+            "phase3_implemented": len(impl_entries),
+            "legacy_remaining": legacy,
+        }
+        for k, v in checks.items():
+            if summary.get(k) != v:
+                fail(f"scopeSummary.{k}={summary.get(k)!r} differs from recomputed {v}")
+        p4_impl = sum(1 for a in p4 if a.get("status") == "implemented_phase4")
+        if (checks["total"] != 94 or checks["phase0_5_implemented"] != 30 or checks["phase1_implemented"] != 27
+                or checks["phase2_implemented"] != 6 or checks["phase3_implemented"] != 27
+                or checks["implemented_total"] != 90 + p4_impl or checks["legacy_remaining"] != 4 - p4_impl
+                or summary.get("phase4_implemented", 0) != p4_impl):
+            fail(f"Unified scope summary mismatch: {checks} phase4_implemented={p4_impl} summary.phase4_implemented={summary.get('phase4_implemented')}")
+        out("SCOPE required_phase3=27 implemented_total=%d (hardware=%d artifacts=%d) pending=%d legacy_remaining=%d" % (len(impl_entries), impl_hw, impl_art, len(pending), legacy))
+        if pending:
+            out("PENDING_PHASE3 " + ", ".join(pending))
+        if gate == "3" and pending:
+            fail(f"Gate 3 final mode: {len(pending)} required Phase 3 entries are still pending")
+        if checked_models:
+            ok(f"Checked {checked_models} Phase 3 world prefabs (LODGroup levels, serialized material slots incl. duplicates, triangle budgets, mesh bindings, shadow policy, collider-free) against per-entry manifest budgets")
+    else:
+        stage_key = P3_STAGES[stage_filter]["stageKey"]
+        st_entries = [a for a in p3_entries if a.get("stage") == stage_key]
+        pending_stage = [a.get("id") for a in st_entries if a.get("status") != "implemented_phase3"]
+        if gate == "3" and pending_stage:
+            fail(f"Gate 3 final mode [{stage_key}]: {len(pending_stage)} required Phase 3 entries are still pending")
+        out("SCOPE stage=%s required_phase3=%d implemented_total=%d pending=%d" % (stage_key, P3_STAGES[stage_filter]["required"], len(st_entries) - len(pending_stage), len(pending_stage)))
+
+
+def validate_phase4(manifest, gate, stage_filter):
+    """Phase 4: 3 authored Bonus Cash Core pickup variants + overlay/presenter integration + shared pickup
+    chime (audio.ui_pickup) wired into all four stage configs; cumulative Gate 4 closes the 94-entry manifest."""
+    all_by_id = {a.get("id"): a for a in manifest.get("assets", [])}
+    p4_entries = [a for a in manifest.get("assets", []) if isinstance(a.get("phase"), str) and a.get("phase") == "4"]
+    entry_by_id = {a.get("id"): a for a in p4_entries}
+    try:
+        unity_stats_path = os.path.join(P4, "unity-mesh-stats.json")
+        unity_stats = json.load(open(unity_stats_path, encoding="utf-8"))
+        unity_stats_sha = p2.sha256(unity_stats_path)
+        unity_overlay_by_stage = {o["stage"]: o for o in unity_stats["overlays"]}
+        unity_model_by_stage = {m["stage"]: m for m in unity_stats["models"] if m.get("model") == "CashCore"}
+        p3_stats = json.load(open(os.path.join(P3, "unity-mesh-stats.json"), encoding="utf-8"))
+        p3_overlay_by_stage = {o["stage"]: o for o in p3_stats["overlays"]}
+    except Exception as exc:
+        fail(f"Phase 4 unity-mesh-stats.json unreadable: {exc}")
+        return
+
+    presenter_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "StageHardwarePresenter.cs"))
+    stage_def_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "StageDefinition.cs"))
+    audio_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "ArcadeAudio.cs"))
+    bootstrap_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "GameBootstrap.cs"))
+    stage_world_txt = read(os.path.join(ROOT, "Assets", "Game", "Core", "StageWorld.cs"))
+    presenter_script_guid = guid_of(os.path.join(ROOT, "Assets", "Game", "Core", "StageHardwarePresenter.cs.meta"))
+
+    # ---------------- shared pickup audio + four-stage PickupClip wiring
+    shared_rel = "docs/real-hardware/phase4/provenance-shared.json"
+    shared_path = os.path.join(ROOT, shared_rel)
+    shared = None
+    audio_guid = None
+    if not os.path.exists(shared_path):
+        fail("[phase4:shared] missing provenance file " + shared_rel)
+    else:
+        try:
+            shared = json.load(open(shared_path, encoding="utf-8"))
+        except Exception as exc:
+            fail(f"[phase4:shared] provenance unreadable: {exc}")
+    if shared:
+        before = len(failures)
+
+        def sbad(msg):
+            fail(f"[phase4:shared] {msg}")
+
+        for group, base in (("scriptsSha256", os.path.join(ROOT, "Tools", "RealHardware", "blender")),
+                            ("contentScriptsSha256", os.path.join(ROOT, "Tools", "RealHardware")),
+                            ("runtimeSha256", ROOT), ("editorSha256", ROOT)):
+            for name, digest in shared.get("pipeline", {}).get(group, {}).items():
+                p = os.path.join(base, name)
+                if not os.path.exists(p) or p2.sha256(p) != digest:
+                    sbad(f"{group} hash mismatch/missing: {name}")
+        relp = shared.get("pipeline", {}).get("contentBuildLog")
+        if not relp or not os.path.exists(os.path.join(ROOT, relp)) or p2.sha256(os.path.join(ROOT, relp)) != shared["pipeline"].get("contentBuildLogSha256"):
+            sbad("pipeline contentBuildLog hash mismatch/missing")
+        plog = shared.get("pipeline", {}).get("previewCaptureLog")
+        if not plog or not os.path.exists(os.path.join(ROOT, plog)) or p2.sha256(os.path.join(ROOT, plog)) != shared["pipeline"].get("previewCaptureLogSha256"):
+            sbad("pipeline previewCaptureLog hash mismatch/missing")
+        previews = shared.get("previews", {})
+        if sorted(previews.keys()) != sorted(P4_STAGES.keys()):
+            sbad("shared provenance previews must cover the 3 stages")
+        for pkey, entry_prev in previews.items():
+            for kind, dims in (("scene", (1080, 2340)), ("asset", (1080, 1350))):
+                rec = entry_prev.get(kind, {})
+                ppath = os.path.join(ROOT, rec.get("path", ""))
+                if not os.path.exists(ppath) or p2.sha256(ppath) != rec.get("sha256") or os.path.getsize(ppath) != rec.get("bytes"):
+                    sbad(f"preview capture missing/hash mismatch: {pkey}/{kind}")
+                elif png_dims(ppath) != dims or (rec.get("width"), rec.get("height")) != dims:
+                    sbad(f"preview capture dimensions mismatch: {pkey}/{kind} {png_dims(ppath)} != {dims}")
+                if "not a device capture" not in rec.get("label", ""):
+                    sbad(f"preview capture label must state it is a Unity render, not a device capture: {pkey}/{kind}")
+        audio = shared.get("artifact", {})
+        if audio.get("path") != P4_AUDIO_PATH:
+            sbad(f"audio artifact path {audio.get('path')} != {P4_AUDIO_PATH}")
+        a_full = os.path.join(ROOT, P4_AUDIO_PATH)
+        if not os.path.exists(a_full):
+            sbad("missing pickup WAV " + P4_AUDIO_PATH)
+        else:
+            audio_guid = guid_of(a_full + ".meta")
+            if p2.sha256(a_full) != audio.get("sha256") or os.path.getsize(a_full) != audio.get("bytes"):
+                sbad("pickup WAV hash/bytes differ from provenance")
+            if audio_guid is None or audio.get("guid") != audio_guid:
+                sbad("pickup WAV GUID missing or differs from provenance/meta")
+            try:
+                with wave.open(a_full, "rb") as w:
+                    rate, ch, width, n = w.getframerate(), w.getnchannels(), w.getsampwidth(), w.getnframes()
+                    raw = w.readframes(n)
+                samples = struct.unpack("<%dh" % (len(raw) // 2), raw) if width == 2 else ()
+                dur = round(n / float(rate), 3)
+                peak = max((abs(v) for v in samples), default=0)
+                if rate != 22050 or ch != 1 or width != 2:
+                    sbad(f"pickup WAV format {rate}Hz/{ch}ch/{width * 8}bit must be 22050/1/16")
+                if not (0.45 <= dur <= 0.8):
+                    sbad(f"pickup WAV duration {dur}s outside expected 0.45-0.8s chime range")
+                if (audio.get("rate") != rate or audio.get("channels") != ch or audio.get("bits") != width * 8
+                        or abs(audio.get("durationSeconds", -1) - dur) > 0.002):
+                    sbad("pickup WAV metadata differs from live file")
+                if peak >= 32767 or audio.get("clipped"):
+                    sbad("pickup WAV clips (peak sample reaches full scale)")
+                if peak < 0.5 * 32767:
+                    sbad(f"pickup WAV not normalized (peak {peak / 32767.0:.2f})")
+                if abs(audio.get("peakAmplitude", 0) - peak / 32767.0) > 0.005:
+                    sbad("pickup WAV peak metadata mismatch")
+            except Exception as exc:
+                sbad(f"pickup WAV unreadable: {exc}")
+            meta_txt = read(a_full + ".meta")
+            lm = re.search(r"loadType:\s*(\d+)", meta_txt)
+            cm = re.search(r"compressionFormat:\s*(\d+)", meta_txt)
+            pm = re.search(r"preloadAudioData:\s*(\d+)", meta_txt)
+            if not (lm and cm and pm) or (lm.group(1), cm.group(1), pm.group(1)) != ("0", "0", "1"):
+                sbad("pickup WAV importer must be DecompressOnLoad/PCM/preload (loadType 0, compressionFormat 0, preloadAudioData 1)")
+            src_script = audio.get("sourceScript", "")
+            if src_script != "Tools/RealHardware/build_phase4_audio.py" or not os.path.exists(os.path.join(ROOT, src_script)) \
+                    or p2.sha256(os.path.join(ROOT, src_script)) != audio.get("sourceScriptSha256"):
+                sbad("pickup WAV source script missing/hash mismatch")
+            if audio.get("original") is not True or audio.get("thirdPartySamples") != []:
+                sbad("pickup WAV must be original with no third-party samples")
+        ae = entry_by_id.get("audio.ui_pickup")
+        if not ae or ae.get("status") != "implemented_phase4":
+            sbad("audio.ui_pickup manifest status must be implemented_phase4")
+        elif len(ae.get("artifacts", [])) != 1:
+            sbad("audio.ui_pickup must have exactly one artifact record")
+        else:
+            art = ae["artifacts"][0]
+            if art.get("path") != P4_AUDIO_PATH:
+                sbad("audio.ui_pickup artifact path mismatch")
+            full = verify_artifact_record("manifest audio.ui_pickup", art)
+            if full and (art.get("sha256") != audio.get("sha256") or art.get("guid") != audio.get("guid") or art.get("bytes") != audio.get("bytes")):
+                sbad("audio.ui_pickup manifest artifact differs from shared provenance")
+            if ae.get("provenance") != shared_rel:
+                sbad("audio.ui_pickup provenance path mismatch")
+            if ae.get("hardwareBindings"):
+                sbad("audio.ui_pickup must not declare hardwareBindings")
+            if sorted(ae.get("wiredConfigs", [])) != sorted(P4_CONFIGS):
+                sbad("audio.ui_pickup wiredConfigs must list all four stage configs")
+        cw = shared.get("configWiring", {})
+        if sorted(cw.keys()) != sorted(P4_CONFIGS):
+            sbad("shared provenance configWiring must cover Stage01-04")
+        for cfg_rel in P4_CONFIGS:
+            cfg_path = os.path.join(ROOT, cfg_rel)
+            if not os.path.exists(cfg_path):
+                sbad("missing stage config " + cfg_rel)
+                continue
+            ctext = read(cfg_path)
+            rec = cw.get(cfg_rel, {})
+            if p2.sha256(cfg_path) != rec.get("configSha256"):
+                sbad(f"{cfg_rel}: config sha differs from shared provenance")
+            m = re.search(r"^\s*PickupClip:\s*(\{[^}]*\})?\s*$", ctext, re.M)
+            val = m.group(1) if m and m.group(1) else ""
+            gu = re.search(r"guid: ([0-9a-f]{32})", val)
+            if not m or "fileID: 0" in val or not gu:
+                sbad(f"{cfg_rel}: PickupClip missing/null")
+            elif audio_guid is None or gu.group(1) != audio_guid:
+                sbad(f"{cfg_rel}: PickupClip GUID {gu.group(1) if gu else None} does not match shared pickup audio GUID {audio_guid}")
+            if rec.get("pickupClipGuid") != audio_guid or not rec.get("pickupClipMatchesShared"):
+                sbad(f"{cfg_rel}: provenance PickupClip record stale/mismatched")
+        if "PickupClip" not in stage_def_txt:
+            sbad("StageDefinition.cs missing PickupClip field")
+        if "public void Pickup(" not in audio_txt or "PlayOneShot(pickupClip" not in audio_txt:
+            sbad("ArcadeAudio.cs missing null-safe Pickup()")
+        if "CoreCollectedEvent" not in stage_world_txt or "CoreCollectedEvent?.Invoke()" not in stage_world_txt:
+            sbad("StageWorld.cs missing CoreCollectedEvent invocation")
+        if "CoreCollectedEvent += HandleCoreCollected" not in bootstrap_txt or "audio.Pickup()" not in bootstrap_txt:
+            sbad("GameBootstrap.cs missing CoreCollectedEvent -> audio.Pickup() hook")
+        if len(failures) == before:
+            ok("Phase 4 shared pickup chime verified: original 22.05 kHz/16-bit/mono non-clipping WAV, hash/importer metadata, Stage01-04 PickupClip GUID wiring and runtime event hook")
+
+    # ---------------- three stage Cash Core variants + overlay/presenter integration
+    for key, cfg in P4_STAGES.items():
+        if stage_filter and stage_filter != key:
+            continue
+        before = len(failures)
+
+        def bad(msg, _key=key):
+            fail(f"[phase4:{_key}] {msg}")
+
+        prov_path = os.path.join(P4, f"provenance-{key}.json")
+        if not os.path.exists(prov_path):
+            bad("missing provenance file " + os.path.relpath(prov_path, ROOT))
+            continue
+        try:
+            prov = json.load(open(prov_path, encoding="utf-8"))
+        except Exception as exc:
+            bad(f"provenance unreadable: {exc}")
+            continue
+        for group, base in (("scriptsSha256", os.path.join(ROOT, "Tools", "RealHardware", "blender")),
+                            ("contentScriptsSha256", os.path.join(ROOT, "Tools", "RealHardware")),
+                            ("runtimeSha256", ROOT), ("editorSha256", ROOT)):
+            for name, digest in prov.get("pipeline", {}).get(group, {}).items():
+                p = os.path.join(base, name)
+                if not os.path.exists(p) or p2.sha256(p) != digest:
+                    bad(f"{group} hash mismatch/missing: {name}")
+        for path_key, sha_key in (("blenderMeshStats", "blenderMeshStatsSha256"), ("lodMeshStats", "lodMeshStatsSha256"),
+                                  ("unityMeshStats", "unityMeshStatsSha256"), ("blenderBuildLog", "blenderBuildLogSha256"),
+                                  ("blenderStatsLog", "blenderStatsLogSha256"), ("blenderLodsLog", "blenderLodsLogSha256"),
+                                  ("unityBuildLog", "unityBuildLogSha256")):
+            relp = prov.get("pipeline", {}).get(path_key)
+            if not relp:
+                bad(f"pipeline missing {path_key}")
+                continue
+            full = os.path.join(ROOT, relp)
+            if not os.path.exists(full) or p2.sha256(full) != prov["pipeline"].get(sha_key):
+                bad(f"pipeline {path_key} hash mismatch/missing: {relp}")
+        if prov.get("pipeline", {}).get("unityMeshStatsSha256") != unity_stats_sha:
+            bad("unity stats sha differs from provenance")
+        if prov.get("sharedArtifacts", {}).get("pickupClipGuid") != audio_guid:
+            bad("stage provenance shared pickup audio GUID differs from live shared clip")
+
+        # materials (3 stage-local core materials; emissive colored, not clipped white)
+        mats = prov.get("materials", {})
+        if sorted(mats.keys()) != P4_CORE_MATERIALS:
+            bad(f"provenance materials {sorted(mats.keys())} != {P4_CORE_MATERIALS}")
+        mat_guid_to_name = {}
+        for mname, mmeta in mats.items():
+            mp = os.path.join(ROOT, mmeta.get("asset", ""))
+            if not os.path.exists(mp) or guid_of(mp + ".meta") != mmeta.get("guid") or p2.sha256(mp) != mmeta.get("sha256"):
+                bad(f"material asset/guid/hash mismatch: {mname}")
+            if not mmeta.get("asset", "").startswith(f"Assets/Game/Content/Hardware/{cfg['title']}/Materials/"):
+                bad(f"material {mname} must be stage-local under {cfg['title']}/Materials")
+            mat_guid_to_name[mmeta.get("guid")] = mname
+            if mname == "Core_Emit":
+                if (not mmeta.get("emissionEnabled") or mmeta.get("emissionMaxChannel", 99) > 8.0
+                        or mmeta.get("emissionChromaticSpread", 0) < 0.1 or mmeta.get("emissionMaxChannel", 0) < 0.5):
+                    bad("Core_Emit emission must be enabled, chromatic and colored (not clipped white)")
+
+        # model CashCore
+        models = prov.get("models", {})
+        if sorted(models.keys()) != ["CashCore"]:
+            bad(f"expected single CashCore model in provenance, found {sorted(models.keys())}")
+            continue
+        info = models["CashCore"]
+        entry = entry_by_id.get(cfg["entry"])
+        if not entry:
+            bad(f"missing manifest entry {cfg['entry']}")
+            continue
+        if entry.get("status") != "implemented_phase4":
+            bad(f"{cfg['entry']}: status is {entry.get('status')!r} (expected implemented_phase4)")
+        budget = entry.get("budget", {})
+        for field, val in P4_PICKUP_BUDGET.items():
+            if budget.get(field) != val:
+                bad(f"{cfg['entry']}: manifest budget.{field}={budget.get(field)!r} differs from canonical pickup budget {val!r}")
+        if entry.get("legacy_exemption") is not None:
+            bad(f"{cfg['entry']}: legacy_exemption must be null for an implemented Phase 4 entry")
+        if entry.get("provenance") != f"docs/real-hardware/phase4/provenance-{key}.json":
+            bad(f"{cfg['entry']}: manifest provenance path mismatch")
+        if entry.get("audioEntry") != "audio.ui_pickup":
+            bad(f"{cfg['entry']}: manifest pickup audioEntry must reference audio.ui_pickup")
+        fbx_expected = f"Assets/Game/Content/Hardware/{cfg['title']}/Models/Props/CashCore.fbx"
+        fbx = os.path.join(ROOT, info.get("modelFbx", ""))
+        if info.get("modelFbx") != fbx_expected:
+            bad(f"modelFbx {info.get('modelFbx')} != {fbx_expected}")
+        if not os.path.exists(fbx) or p2.sha256(fbx) != info.get("fbxSha256") or guid_of(fbx + ".meta") != info.get("fbxGuid"):
+            bad("CashCore FBX missing/hash/guid mismatch")
+        blend_expected = f"D:/RocketHardware/source/{cfg['title']}/CashCore.blend"
+        blend = info.get("sourceBlend", "")
+        if blend != blend_expected or not os.path.exists(blend) or p2.sha256(blend) != info.get("sourceBlendSha256"):
+            bad(f"source .blend missing/hash mismatch or unexpected path: {blend}")
+        lod_files = info.get("lodFiles", [])
+        if len(lod_files) != 1 or lod_files[0].get("level") != 1:
+            bad(f"expected exactly one LOD1 FBX (2 LODs total), found {len(lod_files)}")
+        else:
+            lf = lod_files[0]
+            lod_expected = f"Assets/Game/Content/Hardware/{cfg['title']}/Models/LODs/CashCore_LOD1.fbx"
+            if lf.get("fbx") != lod_expected:
+                bad(f"LOD1 FBX path {lf.get('fbx')} != {lod_expected}")
+            lp = os.path.join(ROOT, lf.get("fbx", ""))
+            if not os.path.exists(lp) or p2.sha256(lp) != lf.get("fbxSha256") or guid_of(lp + ".meta") != lf.get("fbxGuid"):
+                bad("CashCore LOD1 FBX missing/hash/guid mismatch")
+
+        prefab_rel = info.get("prefab", "")
+        if prefab_rel != cfg["prefab"]:
+            bad(f"prefab path {prefab_rel} != {cfg['prefab']}")
+        prefab_path = os.path.join(ROOT, prefab_rel)
+        prefab_txt = ""
+        if not os.path.exists(prefab_path):
+            bad(f"CashCore prefab missing ({prefab_rel})")
+        else:
+            if p2.sha256(prefab_path) != info.get("prefabSha256") or guid_of(prefab_path + ".meta") != info.get("prefabGuid"):
+                bad("CashCore prefab missing/hash/guid mismatch")
+            prefab_txt = read(prefab_path)
+            live = parse_phase3_prefab(prefab_txt, mat_guid_to_name)
+            if live["hasCollider"]:
+                bad("CashCore prefab contains a collider (pickup hardware must be visual-only)")
+            if live["hasLegacyMesh"]:
+                bad("CashCore prefab references legacy/primitive mesh")
+            if live["unknownMaterialGuids"]:
+                bad(f"CashCore prefab has unmapped material GUIDs {live['unknownMaterialGuids']}")
+            if live["lodLevels"] != 2 or "LODGroup:" not in prefab_txt:
+                bad(f"CashCore prefab must have exactly 2 authored LODs + LODGroup (found {live['lodLevels']})")
+            if live["lodLevels"] != info.get("lodLevels"):
+                bad(f"live LOD count {live['lodLevels']} != provenance {info.get('lodLevels')}")
+            if live["materials"] != sorted(P4_CORE_MATERIALS) or live["materials"] != sorted(info.get("materials", [])):
+                bad(f"live prefab materials {live['materials']} != {sorted(P4_CORE_MATERIALS)}")
+            if live["maxSlots"] != info.get("materialSlots"):
+                bad(f"live material slots {live['maxSlots']} != provenance {info.get('materialSlots')}")
+            for idx, cnt in enumerate(live["slotCounts"]):
+                if cnt > budget.get("materials_max", -1):
+                    bad(f"renderer#{idx} serialized material slot count {cnt} exceeds budget {budget.get('materials_max')} ({cfg['entry']})")
+            if live["maxSlots"] > budget.get("materials_max", 3):
+                bad(f"{live['maxSlots']} material slots exceeds budget {budget.get('materials_max')}")
+            live_mesh = live["meshSubassets"]
+            prov_mesh = sorted((str(int(s["fileID"])), s["fbxGuid"]) for s in info.get("meshSubassets", []))
+            if live_mesh != prov_mesh:
+                bad("live prefab mesh subassets differ from provenance")
+            if len(live_mesh) != 2:
+                bad(f"expected 2 mesh bindings (LOD0+LOD1), found {len(live_mesh)}")
+            for lod_name in ("Model_LOD0", "Model_LOD1"):
+                if f"m_Name: {lod_name}\n" not in prefab_txt:
+                    bad(f"prefab missing {lod_name} node")
+            if len(lod_files) == 1 and {g for _, g in live_mesh} != {info.get("fbxGuid"), lod_files[0].get("fbxGuid")}:
+                bad("prefab mesh subasset FBX GUIDs do not match CashCore.fbx + CashCore_LOD1.fbx")
+            shadow_max = budget.get("shadow_lod_max", 1)
+            for lvl in range(2):
+                cast = live["shadows"].get(lvl, 1)
+                should_cast = lvl <= shadow_max
+                if (cast != 0) != should_cast:
+                    bad(f"LOD{lvl} shadow cast flag {cast} violates shadow_lod_max={shadow_max}")
+
+        # triangle budgets + unity stats consistency
+        urow = unity_model_by_stage.get(key)
+        lods = info.get("unityLodTris", [])
+        src_lods = info.get("lodTris", [])
+        if not urow:
+            bad("missing CashCore row in phase4 unity-mesh-stats.json")
+        else:
+            if urow.get("prefabPath") != prefab_rel or urow.get("entry") != cfg["entry"]:
+                bad("unity stats row prefab/entry mismatch")
+            if [l["triangles"] for l in urow.get("lods", [])] != lods or [l["materialSlots"] for l in urow.get("lods", [])] != info.get("unityLodMaterialSlots"):
+                bad("unity stats row differs from provenance")
+            if [sorted(l["materials"]) for l in urow.get("lods", [])] != [sorted(P4_CORE_MATERIALS), sorted(P4_CORE_MATERIALS)]:
+                bad("unity stats row materials differ from 3-slot core palette")
+            bs, bc = urow.get("boundsSize", [0, 0, 0]), urow.get("boundsCenter", [9, 9, 9])
+            if any(not (3.2 <= s <= 4.4) for s in bs) or max(abs(c) for c in bc) > 0.08:
+                bad(f"CashCore raw bounds {bs} center {bc} outside ~4x4x4 collectible envelope")
+            if abs(bs[0] - bs[2]) > 0.35:
+                bad(f"CashCore XZ envelope asymmetrical: {bs}")
+            if info.get("unityBoundsSize") != bs or info.get("unityBoundsCenter") != bc:
+                bad("provenance bounds differ from unity stats")
+        if len(lods) != 2 or len(src_lods) != 2:
+            bad(f"LOD triangle lists must have 2 entries (unity={lods}, source={src_lods})")
+        else:
+            if [l.get("triangles") for l in lod_files] != [lods[1]] or src_lods[0] != info.get("triangles"):
+                bad("source/unity LOD triangle stats inconsistent")
+            if lods[1] >= lods[0]:
+                bad(f"LOD1 ({lods[1]}) must be genuinely lighter than LOD0 ({lods[0]})")
+            for idx, tri in enumerate(lods):
+                lim = budget.get(f"lod{idx}_tris", 0)
+                if tri > lim:
+                    bad(f"LOD{idx} has {tri} tris > budget {lim} ({cfg['entry']})")
+                if src_lods[idx] > lim:
+                    bad(f"source LOD{idx} has {src_lods[idx]} tris > budget {lim} ({cfg['entry']})")
+            if lods[0] > P4_PICKUP_BUDGET["lod0_tris"] or lods[1] > P4_PICKUP_BUDGET["lod1_tris"]:
+                bad(f"LOD tris {lods} exceed canonical pickup budget 8000/1500")
+
+        bindings = entry.get("hardwareBindings", [])
+        if len(bindings) != 1:
+            bad(f"{cfg['entry']}: expected exactly 1 hardwareBinding, found {len(bindings)}")
+        else:
+            b = bindings[0]
+            if b.get("prefab") != prefab_rel or b.get("prefabGuid") != info.get("prefabGuid"):
+                bad("binding prefab path/GUID mismatch")
+            if b.get("lodLevels") != 2 or b.get("lodLevels") != info.get("lodLevels"):
+                bad(f"binding lodLevels {b.get('lodLevels')} must be 2 (manifest pickup budget)")
+            bm = sorted((str(int(s["fileID"])), s["fbxGuid"]) for s in b.get("meshSubassets", []))
+            if bm != sorted((str(int(s["fileID"])), s["fbxGuid"]) for s in info.get("meshSubassets", [])):
+                bad("binding meshSubassets do not match live prefab meshes")
+            if sorted(b.get("materials", [])) != sorted(P4_CORE_MATERIALS):
+                bad("binding materials do not match live prefab materials")
+            if b.get("triangles") != lods or b.get("materialSlots") != info.get("unityLodMaterialSlots") or b.get("model") != "CashCore":
+                bad("binding triangles/materialSlots/model differ from provenance")
+
+        # ---------------- overlay live prefab + presenter hardwareCore wiring
+        prev_overlay = prov.get("overlay", {})
+        if prev_overlay.get("prefab") != cfg["overlay"]:
+            bad(f"overlay path {prev_overlay.get('prefab')} != {cfg['overlay']}")
+        o_info = unity_overlay_by_stage.get(key)
+        if not o_info:
+            bad("overlay missing from phase4 unity-mesh-stats.json")
+        ov_path = os.path.join(ROOT, prev_overlay.get("prefab", ""))
+        if not os.path.exists(ov_path):
+            bad("overlay prefab missing")
+        else:
+            ov_txt = read(ov_path)
+            if p2.sha256(ov_path) != prev_overlay.get("prefabSha256") or guid_of(ov_path + ".meta") != prev_overlay.get("prefabGuid"):
+                bad("overlay prefab missing/hash/guid mismatch")
+            if prev_overlay.get("colliderFree") is not True or "Collider:" in ov_txt:
+                bad("overlay prefab must stay collider-free")
+            live_instances = len(re.findall(r"^--- !u!1001 &", ov_txt, re.M))
+            if live_instances != prev_overlay.get("childCount"):
+                bad(f"overlay live child prefab instance count {live_instances} != provenance childCount {prev_overlay.get('childCount')}")
+            names = list(prev_overlay.get("childNames", []))
+            if prev_overlay.get("childCount") != cfg["phase3Children"] + 1:
+                bad(f"overlay childCount {prev_overlay.get('childCount')} != Phase 3 children {cfg['phase3Children']} + CashCore")
+            if names.count("CashCore") != 1 or not names or names[-1] != "CashCore":
+                bad("overlay must contain exactly one appended CashCore child")
+            if prev_overlay.get("movingHazardChildren") != cfg["moving"] or prev_overlay.get("detailsChildren") != cfg["details"]:
+                bad("overlay moving-hazard/details child counts changed from Phase 3")
+            if prev_overlay.get("phase3ChildrenPreservedPlusCashCore") is not True:
+                bad("overlay provenance phase3ChildrenPreservedPlusCashCore flag is not true")
+            if ov_txt.count("value: MoveToBody::") != cfg["moving"] or ov_txt.count("value: ToDetails::") != cfg["details"]:
+                bad("overlay MoveToBody/ToDetails child counts changed from Phase 3")
+            p3o = p3_overlay_by_stage.get(key)
+            if not p3o or list(p3o.get("childNames", [])) != names or p3o.get("childCount") != prev_overlay.get("childCount"):
+                bad("phase3 overlay stats differ from live phase4 overlay (stale phase3 unity-mesh-stats.json?)")
+            if o_info:
+                if (o_info.get("childCount") != prev_overlay.get("childCount")
+                        or o_info.get("movingHazardChildren") != prev_overlay.get("movingHazardChildren")
+                        or o_info.get("detailsChildren") != prev_overlay.get("detailsChildren")):
+                    bad("overlay provenance counts differ from phase4 unity stats")
+            pres = prev_overlay.get("presenter", {})
+            if pres.get("scriptGuid") != presenter_script_guid or presenter_script_guid not in ov_txt:
+                bad("overlay presenter script GUID mismatch")
+            p2_entry = all_by_id.get(P2_STAGES[key]["targetEntry"], {})
+            tb = p2_entry.get("hardwareBindings", [])
+            exp_target = tb[0].get("prefabGuid") if len(tb) > 0 else None
+            exp_debris = tb[1].get("prefabGuid") if len(tb) > 1 else None
+            lt = re.search(r"targetPrefab: \{fileID: \d+, guid: ([0-9a-f]{32})", ov_txt)
+            ld = re.search(r"debrisPrefab: \{fileID: \d+, guid: ([0-9a-f]{32})", ov_txt)
+            if (not lt or lt.group(1) != exp_target or not ld or ld.group(1) != exp_debris
+                    or pres.get("targetPrefab") != exp_target or pres.get("debrisPrefab") != exp_debris):
+                bad("overlay presenter targetPrefab/debrisPrefab do not preserve Phase 2 target/debris prefabs")
+            hm = re.search(r"hardwareCore: \{fileID: (\d+)\}", ov_txt)
+            if not hm or hm.group(1) == "0":
+                bad("overlay presenter hardwareCore missing or not a local object reference")
+            else:
+                hw_id = hm.group(1)
+                anchor = re.search(r"--- !u!1 &" + hw_id + r" stripped\nGameObject:\n((?:  .*\n)+)", ov_txt)
+                if not anchor:
+                    bad("presenter hardwareCore does not resolve to a stripped prefab-instance GameObject inside the overlay")
+                else:
+                    gm = re.search(r"m_CorrespondingSourceObject: \{fileID: \d+, guid: ([0-9a-f]{32})", anchor.group(1))
+                    pm = re.search(r"m_PrefabInstance: \{fileID: (\d+)\}", anchor.group(1))
+                    if not gm or gm.group(1) != info.get("prefabGuid"):
+                        bad("presenter hardwareCore does not point to the CashCore prefab instance root")
+                    elif not pm:
+                        bad("CashCore prefab instance link missing on hardwareCore anchor")
+                    else:
+                        block_m = re.search(r"--- !u!1001 &" + pm.group(1) + r"\n(.*?)(?=^--- !u!|\Z)", ov_txt, re.S | re.M)
+                        if not block_m:
+                            bad("CashCore PrefabInstance block missing")
+                        else:
+                            block = block_m.group(1)
+                            if f"m_SourcePrefab: {{fileID: 100100000, guid: {info.get('prefabGuid')}" not in block:
+                                bad("CashCore PrefabInstance source prefab GUID mismatch")
+                            if not re.search(r"propertyPath: m_Name\n\s+value: CashCore\b", block):
+                                bad("CashCore prefab instance name override 'CashCore' missing")
+                            child = prev_overlay.get("cashCoreChild", {})
+
+                            def override_vals(prop, _block=block):
+                                return re.findall(r"propertyPath: " + re.escape(prop) + r"\n\s+value: ([^\n]+)", _block)
+
+                            pos_raw = override_vals("m_LocalPosition.x") + override_vals("m_LocalPosition.y") + override_vals("m_LocalPosition.z")
+                            scl_raw = override_vals("m_LocalScale.x") + override_vals("m_LocalScale.y") + override_vals("m_LocalScale.z")
+                            try:
+                                pos_v = [float(x) for x in pos_raw]
+                                scl_v = [float(x) for x in scl_raw]
+                            except Exception:
+                                pos_v, scl_v = [], []
+                            if len(pos_v) != 3 or len(scl_v) != 3:
+                                bad("CashCore prefab instance position/scale overrides missing in overlay")
+                            else:
+                                exp_pos = child.get("localPosition", [9, 9, 9])
+                                if any(abs(a - b) > 0.02 for a, b in zip(pos_v, exp_pos)):
+                                    bad(f"CashCore overlay position {pos_v} != provenance {exp_pos}")
+                                if any(abs(s - child.get("scale", -1)) > 0.002 for s in scl_v):
+                                    bad(f"CashCore overlay scale {scl_v} != provenance scale {child.get('scale')}")
+            child = prev_overlay.get("cashCoreChild", {})
+            if child.get("name") != "CashCore" or child.get("prefabPath") != prefab_rel or child.get("prefabGuid") != info.get("prefabGuid"):
+                bad("overlay provenance cashCoreChild prefab mismatch")
+            if not child.get("coversLegacyXZ"):
+                bad("hardware CashCore fitted bounds must cover legacy reward glow bounds in XZ")
+            if abs(child.get("fittedCenterErr", 99)) > 0.05:
+                bad(f"hardware CashCore center error {child.get('fittedCenterErr')} exceeds tolerance")
+            lc, ls, fp = child.get("legacyCoreCenter", [0, 0, 0]), child.get("legacyCoreSize", [0, 0, 0]), child.get("localPosition", [9, 9, 9])
+            if any(abs(a - b) > 0.02 for a, b in zip(fp, lc)):
+                bad("CashCore overlay position must equal legacy Bonus Cash Core center")
+            if any(abs(a - b) > 0.1 for a, b in zip(lc, cfg["legacyCenter"])):
+                bad(f"legacy core center {lc} != expected risk-route core position {cfg['legacyCenter']}")
+            fs = child.get("fittedSize", [0, 0, 0])
+            if fs[0] < ls[0] - 0.05 or fs[2] < ls[2] - 0.05:
+                bad(f"CashCore fitted size {fs} smaller than legacy reward glow size {ls} in XZ")
+            if any(v <= 0 for v in ls) or child.get("scale", 0) <= 0:
+                bad("legacy/fitted CashCore bounds/scale invalid")
+            if child.get("hardwareCoreLocalRef") is not True or not pres.get("hardwareCoreIsLocalObject") or not pres.get("hardwareCoreIsCashCoreInstance"):
+                bad("presenter hardwareCore local/instance provenance flags must all be true")
+            if o_info and (o_info.get("cashCorePrefabGuid") != info.get("prefabGuid") or o_info.get("cashCorePrefabPath") != prefab_rel or o_info.get("hardwareCoreLocalRef") is not True):
+                bad("phase4 unity stats cashCore overlay row differs from manifest prefab")
+
+        # ---------------- config wiring (EnvironmentHardware, PickupClip, preserved phase 1-3 fields)
+        config_path = os.path.join(ROOT, cfg["config"])
+        if not os.path.exists(config_path):
+            bad("stage config missing")
+        else:
+            config_txt = read(config_path)
+            wired = prov.get("stageWiring", {})
+            if p2.sha256(config_path) != wired.get("configSha256"):
+                bad("config sha differs from provenance")
+            fields = p2.parse_config_fields(config_txt)
+            if (wired.get("overlayGuid") != prev_overlay.get("prefabGuid")
+                    or wired.get("environmentHardwareGuid") != prev_overlay.get("prefabGuid")
+                    or fields.get("environmentHardwareGuid") != prev_overlay.get("prefabGuid")):
+                bad("config EnvironmentHardware GUID missing/mismatch overlay")
+            if os.path.exists(ov_path) and wired.get("overlaySha256") != p2.sha256(ov_path):
+                bad("stageWiring overlay hash stale")
+            m_pc = re.search(r"^\s*PickupClip:\s*(\{[^}]*\})?\s*$", config_txt, re.M)
+            pcv = m_pc.group(1) if m_pc and m_pc.group(1) else ""
+            pcg = re.search(r"guid: ([0-9a-f]{32})", pcv)
+            if not m_pc or "fileID: 0" in pcv or not pcg or audio_guid is None or pcg.group(1) != audio_guid:
+                bad("config PickupClip missing/null or does not reference the shared ui_pickup GUID")
+            if wired.get("pickupClipGuid") != audio_guid or not wired.get("pickupClipMatchesShared"):
+                bad("provenance PickupClip wiring record stale/mismatched")
+            for label, key_name in (("RocketModels", "rocketPrefabGuids"), ("LauncherModels", "launcherPrefabGuids")):
+                gm = re.search(r"^(\s*)%s:\s*\n((?:\s*-\s*\{[^\n]+\}\n)+)" % label, config_txt, re.M)
+                guids = re.findall(r"guid: ([0-9a-f]{32})", gm.group(2)) if gm else []
+                if len(guids) != 4 or any(not g for g in guids) or wired.get(key_name) != guids:
+                    bad(f"config {label} GUIDs missing/changed from provenance")
+            amb = re.search(r"^\s*AmbientLoop:\s*(\{[^}]*\})?\s*$", config_txt, re.M)
+            vic = re.search(r"^\s*VictoryCue:\s*(\{[^}]*\})?\s*$", config_txt, re.M)
+            amb_v = amb.group(1) if amb and amb.group(1) else ""
+            vic_v = vic.group(1) if vic and vic.group(1) else ""
+            ag = re.search(r"guid: ([0-9a-f]{32})", amb_v)
+            vg = re.search(r"guid: ([0-9a-f]{32})", vic_v)
+            if not amb or not ag or ag.group(1) != wired.get("ambientLoopGuid") or "fileID: 0" in amb_v:
+                bad("config AmbientLoop missing/changed from provenance")
+            if not vic or not vg or vg.group(1) != wired.get("victoryCueGuid") or "fileID: 0" in vic_v:
+                bad("config VictoryCue missing/changed from provenance")
+            if not wired.get("victoryCuePreserved") or (ag and vg and ag.group(1) == vg.group(1)):
+                bad("config VictoryCue must stay separate from AmbientLoop")
+        if ("public GameObject hardwareCore" not in presenter_txt or "public void TickHardwareCore(" not in presenter_txt
+                or "28f * deltaTime" not in presenter_txt or "hardwareCore.activeSelf" not in presenter_txt):
+            bad("StageHardwarePresenter.cs missing hardwareCore sync/rotation implementation")
+        if "hardwareCore == null && cashCore != null" not in presenter_txt:
+            bad("StageHardwarePresenter.cs must keep hiding legacy Cash Core renderers only once hardwareCore is wired")
+        if "IsKeptHazardVisual" not in presenter_txt or "MoveToBodyPrefix" not in presenter_txt:
+            bad("StageHardwarePresenter.cs lost Phase 3 hazard/child handling")
+
+        if len(failures) == before:
+            ok(f"Phase 4 [{key}] provenance hashes, CashCore FBX+LOD1+blend, 2-LOD/3-slot/tri/shadow budgets, collider-free prefab, overlay CashCore placement + local presenter ref, Phase 2/3 children/config wiring and shared PickupClip verified")
+
+    # ---------------- Scope reconciliation + manifest closure (recomputed from canonical IDs)
+    if not stage_filter:
+        before_scope = len(failures)
+
+        def scbad(msg):
+            fail("[phase4:scope] " + msg)
+
+        canonical4 = [(aid, all_by_id.get(aid)) for aid in PHASE4_IDS]
+        required = len(PHASE4_IDS)
+
+        def ready(a):
+            return (a is not None and isinstance(a.get("phase"), str) and a.get("phase") == "4"
+                    and a.get("status") == "implemented_phase4")
+
+        impl_hw = sum(1 for aid, a in canonical4 if ready(a) and a.get("hardwareBindings"))
+        impl_art = sum(1 for aid, a in canonical4 if ready(a) and a.get("artifacts"))
+        impl_total = sum(1 for aid, a in canonical4 if ready(a))
+        pending = [aid for aid, a in canonical4 if not ready(a)]
+        scope = manifest.get("phase4_scope", {})
+        if scope.get("required") != required:
+            scbad(f"phase4_scope.required={scope.get('required')} differs from required phase entries={required}")
+        if (scope.get("implemented_hardware") != impl_hw or scope.get("implemented_artifacts") != impl_art
+                or scope.get("implemented_total") != impl_total):
+            scbad("phase4_scope implemented counts do not match actual manifest entries")
+        if scope.get("pending") != pending:
+            scbad("phase4_scope.pending differs from actual unimplemented Phase 4 entries")
+        if scope.get("budgetAmendments"):
+            scbad("Phase 4 must have no budget amendments")
+        assets = manifest.get("assets", [])
+        all_impl = [a for a in assets if str(a.get("status", "")).startswith("implemented_")]
+        legacy = [a.get("id") for a in assets if a.get("status") == "legacy_placeholder"]
+        unknown = [a.get("id") for a in assets if not str(a.get("status", "")).startswith("implemented_") and a.get("status") != "legacy_placeholder"]
+        summary = manifest.get("scopeSummary", {})
+        expected_phase_counts = {
+            "phase0_5_implemented": ("implemented_phase0.5", 30), "phase1_implemented": ("implemented_phase1", 27),
+            "phase2_implemented": ("implemented_phase2", 6), "phase3_implemented": ("implemented_phase3", 27),
+            "phase4_implemented": ("implemented_phase4", 4),
+        }
+        if summary.get("total") != 94 or len(assets) != 94:
+            scbad(f"manifest total entries {len(assets)} / scopeSummary.total {summary.get('total')} != 94")
+        if summary.get("implemented_total") != len(all_impl):
+            scbad(f"scopeSummary.implemented_total {summary.get('implemented_total')} != actual {len(all_impl)}")
+        for sk, (status_value, cnt) in expected_phase_counts.items():
+            actual = sum(1 for a in assets if a.get("status") == status_value)
+            if actual != cnt:
+                scbad(f"actual {status_value} count {actual} != expected {cnt}")
+            if summary.get(sk) != actual:
+                scbad(f"scopeSummary.{sk}={summary.get(sk)} differs from actual {actual}")
+        if summary.get("legacy_remaining") != len(legacy):
+            scbad(f"scopeSummary.legacy_remaining {summary.get('legacy_remaining')} != actual {len(legacy)}")
+        if unknown:
+            scbad(f"manifest entries with unknown status: {unknown}")
+        if legacy:
+            scbad(f"legacy_placeholder entries remain: {legacy}")
+        if manifest.get("exemptionPolicy", {}).get("legacyExemptions"):
+            scbad("legacyExemptions must be empty")
+        if manifest.get("status") != "phase4-complete-awaiting-gate4" and "phase4" not in str(manifest.get("status", "")):
+            scbad(f"manifest status {manifest.get('status')!r} not marked phase4")
+        out("SCOPE required_phase4=%d implemented_total=%d (hardware=%d artifacts=%d) pending=%d legacy_remaining=%d total_implemented=%d/94" % (
+            required, impl_total, impl_hw, impl_art, len(pending), len(legacy), len(all_impl)))
+        if pending:
+            out("PENDING " + ", ".join(pending))
+        if gate == "4":
+            if pending:
+                scbad(f"Gate 4 final mode: {len(pending)} required Phase 4 entries are still pending")
+            if legacy or len(all_impl) != 94:
+                scbad("Gate 4 final mode: all 94 manifest entries must be implemented with zero legacy_placeholder entries")
+        if len(failures) == before_scope:
+            ok("Phase 4 scope reconciled: 4/4 Phase 4 entries (3 CashCore hardware + 1 shared pickup audio), 94/94 manifest entries implemented, 0 legacy_placeholder entries, zero budget amendments")
 
 
 if __name__ == "__main__":
