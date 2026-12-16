@@ -247,8 +247,19 @@ namespace RocketGame.Tests
                 Assert.That(config.LauncherModels[t].name, Is.EqualTo(launcherPrefix + "_Tier" + t));
                 Assert.That(AssetDatabase.GetAssetPath(config.LauncherModels[t]), Is.EqualTo(PrefabPath(stage, launcherPrefix + "_Tier" + t)));
             }
-            // Phase 1 scope: environment overlays / targets / audio for these maps stay legacy until later phases.
-            Assert.That(config.EnvironmentHardware, Is.Null, configName + " EnvironmentHardware must remain legacy/null in Phase 1");
+            // Phase 1 itself left EnvironmentHardware legacy/null; Phase 2 now wires the target/debris overlay
+            // through StageHardwarePresenter (never the Desert hide-except-whitelist presenter).
+            if (config.EnvironmentHardware != null)
+            {
+                Assert.That(config.EnvironmentHardware.GetComponent<DesertHardwarePresenter>(), Is.Null,
+                    configName + " must not use the Desert presenter");
+                StageHardwarePresenter presenter = config.EnvironmentHardware.GetComponent<StageHardwarePresenter>();
+                Assert.That(presenter, Is.Not.Null, configName + " EnvironmentHardware overlay must use StageHardwarePresenter");
+                Assert.That(presenter.targetPrefab, Is.Not.Null, configName + " presenter targetPrefab");
+                Assert.That(presenter.debrisPrefab, Is.Not.Null, configName + " presenter debrisPrefab");
+                Assert.That(config.EnvironmentHardware.GetComponentsInChildren<Collider>(true), Is.Empty,
+                    configName + " overlay must be collider-free");
+            }
         }
 
         [Test]

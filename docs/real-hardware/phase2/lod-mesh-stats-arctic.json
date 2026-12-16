@@ -1,0 +1,84 @@
+{
+  "IceboundFortress": {
+    "lod0Blend": "D:/RocketHardware/source/Arctic/IceboundFortress.blend",
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD1.fbx",
+        "triangles": 27332,
+        "vertices": 16166,
+        "materials": [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        "ratio": 0.5567,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD2.fbx",
+        "triangles": 6840,
+        "vertices": 5920,
+        "materials": [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        "ratio": 0.1393,
+        "shadows": false
+      }
+    ]
+  },
+  "IceboundFortressDebris": {
+    "lod0Blend": "D:/RocketHardware/source/Arctic/IceboundFortressDebris.blend",
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD1.fbx",
+        "triangles": 892,
+        "vertices": 526,
+        "materials": [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD2.fbx",
+        "triangles": 430,
+        "vertices": 295,
+        "materials": [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        "ratio": 0.28,
+        "shadows": false
+      }
+    ]
+  }
+}

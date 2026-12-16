@@ -1,0 +1,84 @@
+{
+  "OffshoreCommandCitadel": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/OffshoreCommandCitadel.blend",
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD1.fbx",
+        "triangles": 27334,
+        "vertices": 16399,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        "ratio": 0.5615,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD2.fbx",
+        "triangles": 6840,
+        "vertices": 6152,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        "ratio": 0.1405,
+        "shadows": false
+      }
+    ]
+  },
+  "OffshoreCommandCitadelDebris": {
+    "lod0Blend": "D:/RocketHardware/source/Megapolis/OffshoreCommandCitadelDebris.blend",
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD1.fbx",
+        "triangles": 572,
+        "vertices": 344,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD2.fbx",
+        "triangles": 276,
+        "vertices": 196,
+        "materials": [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        "ratio": 0.28,
+        "shadows": false
+      }
+    ]
+  }
+}

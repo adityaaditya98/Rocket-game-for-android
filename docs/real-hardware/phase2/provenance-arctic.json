@@ -1,0 +1,465 @@
+{
+  "phase": "2",
+  "stage": "arctic",
+  "stageKey": "arctic_harbor",
+  "stageTitle": "Arctic",
+  "generated": "2026-12-16",
+  "scope": "Arctic Phase 2 capital target (IceboundFortress, LOD0/1/2, 3 LODs, <=8 material slots), authored destruction debris (IceboundFortressDebris, 3 LODs) and integrated gold command beacon (Emit_Gold)",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Arctic",
+    "exportDir": "Assets/Game/Content/Hardware/Arctic/Models/Targets",
+    "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase2.cs; wrapper prefabs under Assets/Game/Content/Hardware/Arctic/Prefabs/Targets; overlay under Assets/Game/Content/Hardware/Arctic/Prefabs/Environment",
+    "scriptsSha256": {
+      "phase2_target_lib.py": "91fd62b2ab8bbd044bb18010fe4d5829f5de6b8b2b3e10264813f0226c1aa057",
+      "build_phase2_lods.py": "cfd931b6d2f12548180a7444a83b3b8963a76663e7d6dde51e95740fea0a5fe5",
+      "collect_phase2_stats.py": "a22955a03c3da8079f0392d584ff62b51dc59c4ca7d5339b33d593d90fb63070",
+      "build_arctic_targets.py": "5a8dacd9a5efa59cc5ca64a825fcb45e4baddabeb0b4a00deb9b60e458a9d2e7"
+    },
+    "contentScriptsSha256": {
+      "build_phase2_artifacts.py": "c36f356577374bebc5ed480207eca64854a9fc0b22c70c956f1c839c5aba8d7c",
+      "validate_hardware.py": "f6b7ebd7efe39b32ab3fdb4e1e2d573c1dd78b7ab0ac414f59ad902aae900e96"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "7b1c6229e401252457616c2ab9248e998c23a0d5bccbacea3af02e0610c859f3",
+      "Assets/Game/Core/StageWorld.cs": "447f7b71596680f975f4a5448737479a13598b2446c2789e240230e7a6ccb1ac",
+      "Assets/Game/Core/GameBootstrap.cs": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
+      "Assets/Game/Core/StageDefinition.cs": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
+      "Assets/Game/Editor/HardwareBuilder.Phase2.cs": "a493d56ab655b670667c34dd6fc94e494b63401adf81041b2ef6e21b0fd94d32"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase2/blender-mesh-stats-arctic.json",
+    "blenderMeshStatsSha256": "d86c1878f4976ad503c233b30b074f917970d8761ca66048be85f0ff7866d0f6",
+    "lodMeshStats": "docs/real-hardware/phase2/lod-mesh-stats-arctic.json",
+    "lodMeshStatsSha256": "ed70e404a79c78dd16c5c7248899f1ee4e651416b63c34b0d506f6dc8a7ce708",
+    "unityMeshStats": "docs/real-hardware/phase2/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "a516636cb6c3fd9b367d547c37c3f2e30b88149b0a8aec621fad289502f82a05",
+    "lodGenerator": "Tools/RealHardware/blender/build_phase2_lods.py --stage arctic",
+    "targetAuthoringScript": "Tools/RealHardware/blender/build_arctic_targets.py"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 2 target, debris and integrated beacon meshes + LOD derivatives are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS). Materials reuse existing license-cleared Resources/Surfaces PBR sets with stage palettes. No third-party meshes, textures or audio were added."
+  },
+  "materials": {
+    "Arctic_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Concrete.mat",
+      "guid": "1b600891fddd3e6448829b0cc44aa6d5"
+    },
+    "Arctic_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Armor.mat",
+      "guid": "9aa683863906e4f4cb1028bfb83f3787"
+    },
+    "Arctic_Steel": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Steel.mat",
+      "guid": "27d559a4165eb1842ac298523ec7cfa1"
+    },
+    "Arctic_Ice": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Ice.mat",
+      "guid": "f375b1fe7137539408e97362101edd19"
+    },
+    "Arctic_Glass": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Glass.mat",
+      "guid": "c3a43acb612b5054bb8e38e5b4679929"
+    },
+    "Arctic_Emit_Warm": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Warm.mat",
+      "guid": "8645477f97fdb3346b4913ed4beb50c9"
+    },
+    "Arctic_Emit_Cool": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Arctic_Emit_Cool.mat",
+      "guid": "b62a67c32f74a1044b7bf2a178c34189"
+    },
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Arctic/Materials/Emit_Gold.mat",
+      "guid": "bf5b6984ed060a845b6e060a38ba8680"
+    }
+  },
+  "beacon": {
+    "material": "Emit_Gold",
+    "color": "gold",
+    "hex": "#FFC94D",
+    "integratedInto": "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab",
+    "sharedPrefabWith": "target.arctic_harbor.icebound_fortress",
+    "budgetAmendedTo": "target_capital",
+    "emissionColorLinear": [
+      2.8,
+      1.316,
+      0.196
+    ],
+    "emissionTint": [
+      1.0,
+      0.47,
+      0.07
+    ],
+    "emissionIntensity": 2.8,
+    "emissionMaxChannel": 2.8,
+    "beam": {
+      "material": "Emit_Gold",
+      "geometry": "authored tapered emissive column (collar + lower flare + upper taper) joined into the target mesh",
+      "integratedIntoTargetMesh": true,
+      "preservedThroughLodsByVertexGroup": "BeaconKeep",
+      "extendsAboveHitboxTop": true,
+      "topLocalY": 36.00000762939453,
+      "note": "Beam column starts at the command lamp (local y ~20.45, Blender z) and rises to the recorded top; structural body (excluding beam) still fits inside the 70x42x51 hitbox. Replaces the legacy HardCutCourse beacon beam concept (legacy beam extended to local y ~80-94) for final 80-120 m approach readability; no collision geometry is added."
+    }
+  },
+  "assets": {
+    "IceboundFortress": {
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortress.fbx",
+      "fbxSha256": "2d3a5f7c0367baa588d111c7f31ef54d5794ee74cb1f1c9fe63693c6ba33bb7f",
+      "fbxGuid": "1ac4a273afa5a3e488de195655db356d",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceboundFortress.blend",
+      "sourceBlendSha256": "a4a73e177899f495b9743fa212696c66a2d2f90b3b54063805913ecd6cf7405a",
+      "triangles": 49096,
+      "vertices": 27048,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        49096,
+        27332,
+        6840
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD1.fbx",
+          "fbxSha256": "3ae43478007a1eed8df1f8c06499af4f12cf5801ee4d4699ded599f27a0a462f",
+          "fbxGuid": "a4c3d576de24acc4db76c6007d2a9388",
+          "triangles": 27332,
+          "vertices": 16166,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "ratio": 0.5567,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortress_LOD2.fbx",
+          "fbxSha256": "1b07e4369cc5e2558364246d6220b47ee7eaa336e7ed2bc98dbe3e873728aa41",
+          "fbxGuid": "fc3524c68eb194d4bbef934329d893e5",
+          "triangles": 6840,
+          "vertices": 5920,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "ratio": 0.1393,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        49096,
+        27332,
+        6840
+      ],
+      "unityLodMaterialSlots": [
+        8,
+        8,
+        8
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ]
+      ],
+      "unityBoundsSize": [
+        69.6182861328125,
+        56.600013732910156,
+        50.11280059814453
+      ],
+      "unityBoundsCenter": [
+        0.09113311767578125,
+        7.700000762939453,
+        -0.14360618591308594
+      ],
+      "unityBoundsMin": [
+        -34.71800994873047,
+        -20.600006103515625,
+        -25.20000648498535
+      ],
+      "unityBoundsMax": [
+        34.90027618408203,
+        36.00000762939453,
+        24.91279411315918
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortress.prefab"
+      ],
+      "prefabGuids": [
+        "df632c9409daae9429fcbbfff99640d0"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterialSlotCounts": [
+        8,
+        8,
+        8
+      ],
+      "unityMaterials": [
+        "Arctic_Armor",
+        "Arctic_Concrete",
+        "Arctic_Emit_Cool",
+        "Arctic_Emit_Warm",
+        "Arctic_Glass",
+        "Arctic_Ice",
+        "Arctic_Steel",
+        "Emit_Gold"
+      ],
+      "containsCollider": false,
+      "shadowLod2Off": true,
+      "prefabSha256": "3693c9d7106f5d90012483ceb1f27706ebef945d6cf95279535b6d934d4bd2d5",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender/phase2_target_lib.py + build_arctic_targets.py under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 2"
+    },
+    "IceboundFortressDebris": {
+      "modelFbx": "Assets/Game/Content/Hardware/Arctic/Models/Targets/IceboundFortressDebris.fbx",
+      "fbxSha256": "eb0a0974a88078a2a8a363feb472f31ca734c89f8edd1b974083b042437c8b00",
+      "fbxGuid": "4ed373413530b3149b0f47e4d9a61916",
+      "sourceBlend": "D:/RocketHardware/source/Arctic/IceboundFortressDebris.blend",
+      "sourceBlendSha256": "89acfedb3eb80bcb202fd9644d1256d3ba45740f072f3e0ba7bb6e2c9bcb22a9",
+      "triangles": 1540,
+      "vertices": 850,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        1540,
+        892,
+        430
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD1.fbx",
+          "fbxSha256": "b67a4fe4810fc13c93662a907a4d2126c89daf0e42e8e4400bcac2e3dea4b749",
+          "fbxGuid": "280eb896bcd01dd458b9bfcbd2c2b292",
+          "triangles": 892,
+          "vertices": 526,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "ratio": 0.58,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Arctic/Models/LODs/IceboundFortressDebris_LOD2.fbx",
+          "fbxSha256": "597ee0e484c11592101fa00af7bf0d225e3ae2627a81e8b968db3a5da1a7f7a9",
+          "fbxGuid": "df4e04e263878454a816d5aad3081b1b",
+          "triangles": 430,
+          "vertices": 295,
+          "materials": [
+            "Arctic_Armor",
+            "Arctic_Concrete",
+            "Arctic_Emit_Cool",
+            "Arctic_Emit_Warm",
+            "Arctic_Glass",
+            "Arctic_Ice",
+            "Arctic_Steel",
+            "Emit_Gold"
+          ],
+          "ratio": 0.28,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        1540,
+        892,
+        430
+      ],
+      "unityLodMaterialSlots": [
+        8,
+        8,
+        8
+      ],
+      "unityLodMaterials": [
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ],
+        [
+          "Arctic_Armor",
+          "Arctic_Concrete",
+          "Arctic_Emit_Cool",
+          "Arctic_Emit_Warm",
+          "Arctic_Glass",
+          "Arctic_Ice",
+          "Arctic_Steel",
+          "Emit_Gold"
+        ]
+      ],
+      "unityBoundsSize": [
+        63.497371673583984,
+        18.01407814025879,
+        37.131591796875
+      ],
+      "unityBoundsCenter": [
+        0.6634845733642578,
+        5.574049472808838,
+        -2.153064727783203
+      ],
+      "unityBoundsMin": [
+        -31.085201263427734,
+        -3.4329895973205566,
+        -20.718860626220703
+      ],
+      "unityBoundsMax": [
+        32.41217041015625,
+        14.58108901977539,
+        16.412731170654297
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Arctic/Prefabs/Targets/IceboundFortressDebris.prefab"
+      ],
+      "prefabGuids": [
+        "00a913e06ae5cb54fac39b443d97754c"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterialSlotCounts": [
+        8,
+        8,
+        8
+      ],
+      "unityMaterials": [
+        "Arctic_Armor",
+        "Arctic_Concrete",
+        "Arctic_Emit_Cool",
+        "Arctic_Emit_Warm",
+        "Arctic_Glass",
+        "Arctic_Ice",
+        "Arctic_Steel",
+        "Emit_Gold"
+      ],
+      "containsCollider": false,
+      "shadowLod2Off": true,
+      "prefabSha256": "6cab219c7b0e23e77e224cacaa8554dba421e326aa8695ac742c6a83bd29e7fa",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender/phase2_target_lib.py + build_arctic_targets.py under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 2"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Arctic/Prefabs/Environment/ArcticHardwareOverlay.prefab",
+    "prefabGuid": "96c167b416caa9e4491ad8ee4abe7075",
+    "prefabSha256": "6ea6dd0ff887db842900a5d33c15532e107473188ada62b4ba070034a403d557",
+    "presenterFields": {
+      "targetPrefab": "df632c9409daae9429fcbbfff99640d0",
+      "debrisPrefab": "00a913e06ae5cb54fac39b443d97754c",
+      "scriptGuid": "1996b86119222284aa9d3c661a670368"
+    },
+    "presenterScriptGuidMatches": true,
+    "colliderFree": true,
+    "usesStageHardwarePresenter": true
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
+    "configSha256": "744edc9f8e3f2b9498ec73da350a655edbad07f9d89ce0c3db9ea660473e79e6",
+    "rocketPrefabGuids": [
+      "59e5765d31d27e5438ffc3e6d30b291b",
+      "9b29dedbc1cd8de43b4872c7b404e0dd",
+      "7ac79c66d72e52847912461edaa354df",
+      "e090d48f400e59f4e945e6a546060a78"
+    ],
+    "launcherPrefabGuids": [
+      "fa857e442e52db343b1cfb063ed758f2",
+      "e82f4c1337bd18b4da0d9f1f8bd06284",
+      "6e2126c25da760c488e7a82c161e5d27",
+      "a9542a311c304314186052b59e9e305b"
+    ],
+    "targetPrefabGuid": "df632c9409daae9429fcbbfff99640d0",
+    "debrisPrefabGuid": "00a913e06ae5cb54fac39b443d97754c",
+    "overlayGuid": "96c167b416caa9e4491ad8ee4abe7075",
+    "environmentHardwareGuid": "96c167b416caa9e4491ad8ee4abe7075",
+    "configReferencesAll": true,
+    "configFields": {
+      "Id": "1",
+      "Distance": "2500",
+      "LaunchPitch": "82",
+      "TargetHeight": "24",
+      "LaunchPosition": "{x: 0, y: 9, z: 0}",
+      "environmentHardwareValue": "{fileID: 8079574796713068804, guid: 96c167b416caa9e4491ad8ee4abe7075, type: 3}",
+      "environmentHardwareGuid": "96c167b416caa9e4491ad8ee4abe7075",
+      "environmentHardwareNull": false
+    }
+  }
+}

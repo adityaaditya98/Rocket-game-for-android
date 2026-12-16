@@ -1,0 +1,16 @@
+Volcanic beacon rendered-colour analysis (real device 1080x2340 captures, Volcanic Canyon approach)
+
+Region scanned: x 490..630, y 380..1120 (beacon lamp + authored beam column; excludes the sun at x~463 and warm sky/lava).
+Pixel rule: bright cool/neutral pixels with max(R,G,B) > 200, G >= R-5, B >= R-5, B >= 150.
+Pure white = min(R,G,B) > 235. Cyan-dominant = G > R+20 and B > R+20.
+
+BEFORE (Gate 2 round-1 APK, device_volcanic_target_approach_124m.png, clipped-white lamp, no authored beam; stats measured before that stale capture was replaced):
+  bright pixels=326  avgRGB=(252.4, 252.2, 252.2)  pureWhite=309 (fraction 0.948)  cyanDominant=0 (fraction 0.000)
+
+AFTER (Gate 2 round-2 APK 174,983,304 bytes, SHA-256 3D87BCC8F833BAD083BC611F5A3446F14AE118046B4A1B05811ECE4419AA5467):
+  device_volcanic_target_approach_115m.png (115 m approach): bright pixels=1548  avgRGB=(96.1, 246.9, 246.8)  pureWhite=2 (fraction 0.001)  cyanDominant=1542 (fraction 0.996)
+  device_volcanic_target_approach_64m.png (64 m close approach): bright pixels=3066  avgRGB=(95.7, 251.4, 251.6)  pureWhite=0 (fraction 0.0)  cyanDominant=3066 (fraction 1.0)
+
+Material tuning: Emit_CyanWhite serialized _EmissionColor = (0.280, 1.295, 1.750) (tint (0.16, 0.74, 1.0) x intensity 1.75; base (0.06, 0.36, 0.50)), replacing the round-1 (0.960, 2.624, 3.200) that clipped all channels to white.
+Result: the Volcanic lamp + authored beam render as bright cyan-white (avg R ~96, G/B ~247-251) with 99.6-100% cyan-dominant pixels and 0-0.1% pure-white pixels (0 pure white at 64 m; 2 of 1548 pixels at 115 m); no gold is present on the Volcanic target/beacon.
+Note: the authored beam column adds ~3066 lit beam+lamp pixels in the scanned region; the legacy route-marker diamond overlaps part of the column in these captures (legacy guide markers remain until Phase 3/4).

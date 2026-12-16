@@ -1,0 +1,465 @@
+{
+  "phase": "2",
+  "stage": "megapolis",
+  "stageKey": "megapolis_atoll",
+  "stageTitle": "Megapolis",
+  "generated": "2026-12-16",
+  "scope": "Megapolis Phase 2 capital target (OffshoreCommandCitadel, LOD0/1/2, 3 LODs, <=8 material slots), authored destruction debris (OffshoreCommandCitadelDebris, 3 LODs) and integrated gold command beacon (Emit_Gold)",
+  "pipeline": {
+    "tool": "Blender 4.5.9 LTS (portable, headless)",
+    "binary": "D:\\Tools\\blender-4.5.9-windows-x64\\blender.exe",
+    "zipSha256": "41DA973B9BF95BB312CBEFF4D1982FEB13259B43C821686B9BAFEA4DFE5477CF",
+    "sourceBlendDir": "D:/RocketHardware/source/Megapolis",
+    "exportDir": "Assets/Game/Content/Hardware/Megapolis/Models/Targets",
+    "import": "Unity built-in FBX ModelImporter (.fbx), stage material remap + LODGroup wrapper prefabs in Assets/Game/Editor/HardwareBuilder.Phase2.cs; wrapper prefabs under Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets; overlay under Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment",
+    "scriptsSha256": {
+      "phase2_target_lib.py": "91fd62b2ab8bbd044bb18010fe4d5829f5de6b8b2b3e10264813f0226c1aa057",
+      "build_phase2_lods.py": "cfd931b6d2f12548180a7444a83b3b8963a76663e7d6dde51e95740fea0a5fe5",
+      "collect_phase2_stats.py": "a22955a03c3da8079f0392d584ff62b51dc59c4ca7d5339b33d593d90fb63070",
+      "build_megapolis_targets.py": "29002bed0b14413d86b77da4ab87513ec7136aced4d35693c2b5bbc9b15b14be"
+    },
+    "contentScriptsSha256": {
+      "build_phase2_artifacts.py": "c36f356577374bebc5ed480207eca64854a9fc0b22c70c956f1c839c5aba8d7c",
+      "validate_hardware.py": "f6b7ebd7efe39b32ab3fdb4e1e2d573c1dd78b7ab0ac414f59ad902aae900e96"
+    },
+    "runtimeSha256": {
+      "Assets/Game/Core/StageHardwarePresenter.cs": "7b1c6229e401252457616c2ab9248e998c23a0d5bccbacea3af02e0610c859f3",
+      "Assets/Game/Core/StageWorld.cs": "447f7b71596680f975f4a5448737479a13598b2446c2789e240230e7a6ccb1ac",
+      "Assets/Game/Core/GameBootstrap.cs": "ae944e17dd7c58a098f9b16a2f723cf67e1218595b976cce20ec259ee898cf88",
+      "Assets/Game/Core/StageDefinition.cs": "454e70cb87d7f60b6be8709fd4e87698b515459cdb25360af884f37ac74af85b",
+      "Assets/Game/Editor/HardwareBuilder.Phase2.cs": "a493d56ab655b670667c34dd6fc94e494b63401adf81041b2ef6e21b0fd94d32"
+    },
+    "blenderMeshStats": "docs/real-hardware/phase2/blender-mesh-stats-megapolis.json",
+    "blenderMeshStatsSha256": "3c62680387a193a065d55a99e172584a71cd369c501d2d4f3ef26f5540267b80",
+    "lodMeshStats": "docs/real-hardware/phase2/lod-mesh-stats-megapolis.json",
+    "lodMeshStatsSha256": "238c44748fd17f7ab034c40f9821d4f177d748408b3413e1992569333c676495",
+    "unityMeshStats": "docs/real-hardware/phase2/unity-mesh-stats.json",
+    "unityMeshStatsSha256": "a516636cb6c3fd9b367d547c37c3f2e30b88149b0a8aec621fad289502f82a05",
+    "lodGenerator": "Tools/RealHardware/blender/build_phase2_lods.py --stage megapolis",
+    "targetAuthoringScript": "Tools/RealHardware/blender/build_megapolis_targets.py"
+  },
+  "license": {
+    "newThirdPartyAssets": [],
+    "newTextures": [],
+    "notes": "All Phase 2 target, debris and integrated beacon meshes + LOD derivatives are original project work authored with project-owned scripts/tools (Blender 4.5.9 LTS). Materials reuse existing license-cleared Resources/Surfaces PBR sets with stage palettes. No third-party meshes, textures or audio were added."
+  },
+  "materials": {
+    "Megapolis_Concrete": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Concrete.mat",
+      "guid": "1f58a77bfba771e4d9e21192e6a87194"
+    },
+    "Megapolis_Armor": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Armor.mat",
+      "guid": "be11321561e71b14cbcc454dd440d2e4"
+    },
+    "Megapolis_DeckSteel": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DeckSteel.mat",
+      "guid": "d24114dce5927c74caa221370f78137a"
+    },
+    "Megapolis_DarkSteel": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_DarkSteel.mat",
+      "guid": "f3a86fc484cde314fa4352bc65c59f1c"
+    },
+    "Megapolis_Glass": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Glass.mat",
+      "guid": "9023e62eb87135d4d828c688c5d44d81"
+    },
+    "Megapolis_Emit_Warm": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Warm.mat",
+      "guid": "17fa9fc4202687e4b98082d18ae16530"
+    },
+    "Megapolis_Emit_Cool": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Megapolis_Emit_Cool.mat",
+      "guid": "1d965656df4ecee47b6d00a6aa970b15"
+    },
+    "Emit_Gold": {
+      "asset": "Assets/Game/Content/Hardware/Megapolis/Materials/Emit_Gold.mat",
+      "guid": "e602eeb804ff45844853f5472953e089"
+    }
+  },
+  "beacon": {
+    "material": "Emit_Gold",
+    "color": "gold",
+    "hex": "#FFC94D",
+    "integratedInto": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab",
+    "sharedPrefabWith": "target.megapolis_atoll.offshore_command_citadel",
+    "budgetAmendedTo": "target_capital",
+    "emissionColorLinear": [
+      2.8,
+      1.316,
+      0.196
+    ],
+    "emissionTint": [
+      1.0,
+      0.47,
+      0.07
+    ],
+    "emissionIntensity": 2.8,
+    "emissionMaxChannel": 2.8,
+    "beam": {
+      "material": "Emit_Gold",
+      "geometry": "authored tapered emissive column (collar + lower flare + upper taper) joined into the target mesh",
+      "integratedIntoTargetMesh": true,
+      "preservedThroughLodsByVertexGroup": "BeaconKeep",
+      "extendsAboveHitboxTop": true,
+      "topLocalY": 36.00000762939453,
+      "note": "Beam column starts at the command lamp (local y ~20.45, Blender z) and rises to the recorded top; structural body (excluding beam) still fits inside the 70x42x51 hitbox. Replaces the legacy HardCutCourse beacon beam concept (legacy beam extended to local y ~80-94) for final 80-120 m approach readability; no collision geometry is added."
+    }
+  },
+  "assets": {
+    "OffshoreCommandCitadel": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadel.fbx",
+      "fbxSha256": "00e81faeb84ea4ab43559deb28c0d2518250c8f2b925a7985fa7b7652a6b0e94",
+      "fbxGuid": "a1d81e846a4f14c4b8c36a398787605c",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/OffshoreCommandCitadel.blend",
+      "sourceBlendSha256": "50944677a8843de2aa5ea85ac26b3329f4ae05f7a69e2f4cb58252eead9b8628",
+      "triangles": 48684,
+      "vertices": 27074,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        48684,
+        27334,
+        6840
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD1.fbx",
+          "fbxSha256": "3fa27c6342dc6f2b918ca2c833c9367d4c10ae5d65c687d1ad0067c35b670aed",
+          "fbxGuid": "a419411779ae40549a990bbd62129e94",
+          "triangles": 27334,
+          "vertices": 16399,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "ratio": 0.5615,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadel_LOD2.fbx",
+          "fbxSha256": "09508ae8d5a11b922fbdca36ee03cc2f480291423b81662cf6d2ee195d5a2f07",
+          "fbxGuid": "2ba7f5aed87dc9e45aefa3d9208c2b50",
+          "triangles": 6840,
+          "vertices": 6152,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "ratio": 0.1405,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        48684,
+        27334,
+        6840
+      ],
+      "unityLodMaterialSlots": [
+        8,
+        8,
+        8
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsSize": [
+        69.23749542236328,
+        56.600013732910156,
+        49.36766052246094
+      ],
+      "unityBoundsCenter": [
+        0.0,
+        7.700000762939453,
+        0.224884033203125
+      ],
+      "unityBoundsMin": [
+        -34.61874771118164,
+        -20.600006103515625,
+        -24.458946228027344
+      ],
+      "unityBoundsMax": [
+        34.61874771118164,
+        36.00000762939453,
+        24.908714294433594
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadel.prefab"
+      ],
+      "prefabGuids": [
+        "9d55b7219a8ba8b4a8c0f01c9b9966e4"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterialSlotCounts": [
+        8,
+        8,
+        8
+      ],
+      "unityMaterials": [
+        "Emit_Gold",
+        "Megapolis_Armor",
+        "Megapolis_Concrete",
+        "Megapolis_DarkSteel",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "shadowLod2Off": true,
+      "prefabSha256": "bd516bc7cc4976de0f3d4a1d33858f99dc393ee1ed266b3cba52c0067e5b11f7",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender/phase2_target_lib.py + build_megapolis_targets.py under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 2"
+    },
+    "OffshoreCommandCitadelDebris": {
+      "modelFbx": "Assets/Game/Content/Hardware/Megapolis/Models/Targets/OffshoreCommandCitadelDebris.fbx",
+      "fbxSha256": "be4ed4caf4601aa52b184b84404af1b0749a927312bf9dd2a37b64c8cea46614",
+      "fbxGuid": "8f45a19c6af47ea419235ddc7d8cbdaf",
+      "sourceBlend": "D:/RocketHardware/source/Megapolis/OffshoreCommandCitadelDebris.blend",
+      "sourceBlendSha256": "fc62ff39bff65ccc01ba149edcc7ea423b109fda6ea373ed35341386e37b2b23",
+      "triangles": 988,
+      "vertices": 552,
+      "sourceMaterialSlots": 8,
+      "lodTris": [
+        988,
+        572,
+        276
+      ],
+      "lodMaterialCounts": [
+        8,
+        8,
+        8
+      ],
+      "lodFiles": [
+        {
+          "level": 1,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD1.fbx",
+          "fbxSha256": "0ec64afa4fe19aa70ec48a91706c0c39b7cb176792c75ffe5efd87d33a22024c",
+          "fbxGuid": "2098ebc8b722d8849aeeecb861f10f55",
+          "triangles": 572,
+          "vertices": 344,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "ratio": 0.58,
+          "shadows": true
+        },
+        {
+          "level": 2,
+          "fbx": "Assets/Game/Content/Hardware/Megapolis/Models/LODs/OffshoreCommandCitadelDebris_LOD2.fbx",
+          "fbxSha256": "e4192bdeac7a70d56ea6b5b985140f241fe5aa512e1f38bdd3bc5ffee90de1d1",
+          "fbxGuid": "6ccd74f1ca4e35d4caa1776dda817188",
+          "triangles": 276,
+          "vertices": 196,
+          "materials": [
+            "Emit_Gold",
+            "Megapolis_Armor",
+            "Megapolis_Concrete",
+            "Megapolis_DarkSteel",
+            "Megapolis_DeckSteel",
+            "Megapolis_Emit_Cool",
+            "Megapolis_Emit_Warm",
+            "Megapolis_Glass"
+          ],
+          "ratio": 0.28,
+          "shadows": false
+        }
+      ],
+      "unityLodTris": [
+        988,
+        572,
+        276
+      ],
+      "unityLodMaterialSlots": [
+        8,
+        8,
+        8
+      ],
+      "unityLodMaterials": [
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ],
+        [
+          "Emit_Gold",
+          "Megapolis_Armor",
+          "Megapolis_Concrete",
+          "Megapolis_DarkSteel",
+          "Megapolis_DeckSteel",
+          "Megapolis_Emit_Cool",
+          "Megapolis_Emit_Warm",
+          "Megapolis_Glass"
+        ]
+      ],
+      "unityBoundsSize": [
+        51.623863220214844,
+        15.37664794921875,
+        31.956897735595703
+      ],
+      "unityBoundsCenter": [
+        -0.4169769287109375,
+        6.002768516540527,
+        1.0268421173095703
+      ],
+      "unityBoundsMin": [
+        -26.22890853881836,
+        -1.6855554580688477,
+        -14.951606750488281
+      ],
+      "unityBoundsMax": [
+        25.394954681396484,
+        13.691092491149902,
+        17.005290985107422
+      ],
+      "prefabs": [
+        "Assets/Game/Content/Hardware/Megapolis/Prefabs/Targets/OffshoreCommandCitadelDebris.prefab"
+      ],
+      "prefabGuids": [
+        "15e767297bea2a7489f7b235359820b8"
+      ],
+      "prefabLodLevels": [
+        3
+      ],
+      "unityMaterialSlots": 8,
+      "unityMaterialSlotCounts": [
+        8,
+        8,
+        8
+      ],
+      "unityMaterials": [
+        "Emit_Gold",
+        "Megapolis_Armor",
+        "Megapolis_Concrete",
+        "Megapolis_DarkSteel",
+        "Megapolis_DeckSteel",
+        "Megapolis_Emit_Cool",
+        "Megapolis_Emit_Warm",
+        "Megapolis_Glass"
+      ],
+      "containsCollider": false,
+      "shadowLod2Off": true,
+      "prefabSha256": "469ee153c44215b221d32a32d9c136355ffee0f556329fd3ea39d69a34b0517e",
+      "sourceKind": "original",
+      "author": "Rocket Arcade (generated via Tools/RealHardware/blender/phase2_target_lib.py + build_megapolis_targets.py under owner approval)",
+      "license": "Project-owned original work; reuses existing license-cleared Resources/Surfaces PBR textures; no new third-party meshes or textures added in Phase 2"
+    }
+  },
+  "overlay": {
+    "prefab": "Assets/Game/Content/Hardware/Megapolis/Prefabs/Environment/MegapolisHardwareOverlay.prefab",
+    "prefabGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+    "prefabSha256": "2b3f385f6efcea55858935bc3e8b99947c874a2185645cccea33e834958bb6fe",
+    "presenterFields": {
+      "targetPrefab": "9d55b7219a8ba8b4a8c0f01c9b9966e4",
+      "debrisPrefab": "15e767297bea2a7489f7b235359820b8",
+      "scriptGuid": "1996b86119222284aa9d3c661a670368"
+    },
+    "presenterScriptGuidMatches": true,
+    "colliderFree": true,
+    "usesStageHardwarePresenter": true
+  },
+  "stageWiring": {
+    "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset",
+    "configSha256": "eba05e26a0ab792268c62953b71c6c4a8c887d5b01fbb239cdc0aa86a984ac20",
+    "rocketPrefabGuids": [
+      "c00c655d629655c409ccd314d41cffe6",
+      "56dd2fd4038bfd04da587b00b565531f",
+      "1e9d6ea30b5f2d84f8e669a192522446",
+      "93904e9966fa09349adb1f64a15ffe7f"
+    ],
+    "launcherPrefabGuids": [
+      "5e1d9d67dc7262843a4a2915be53709e",
+      "2acb35d8f18b7c244ba71594cf9c20a3",
+      "e1a695c62b4b0754e928b3e0df1af33e",
+      "3aefdb1f3a43dc744b4698a28eba31a3"
+    ],
+    "targetPrefabGuid": "9d55b7219a8ba8b4a8c0f01c9b9966e4",
+    "debrisPrefabGuid": "15e767297bea2a7489f7b235359820b8",
+    "overlayGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+    "environmentHardwareGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+    "configReferencesAll": true,
+    "configFields": {
+      "Id": "3",
+      "Distance": "7000",
+      "LaunchPitch": "18",
+      "TargetHeight": "24",
+      "LaunchPosition": "{x: 0, y: 12, z: 0}",
+      "environmentHardwareValue": "{fileID: 8470361661245003120, guid: 3df2fe53820fd9a48ad1f04da2fdd780, type: 3}",
+      "environmentHardwareGuid": "3df2fe53820fd9a48ad1f04da2fdd780",
+      "environmentHardwareNull": false
+    }
+  }
+}

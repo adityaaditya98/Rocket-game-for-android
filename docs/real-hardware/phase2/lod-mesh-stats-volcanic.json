@@ -1,0 +1,84 @@
+{
+  "MagmaStronghold": {
+    "lod0Blend": "D:/RocketHardware/source/Volcanic/MagmaStronghold.blend",
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD1.fbx",
+        "triangles": 22120,
+        "vertices": 13020,
+        "materials": [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStronghold_LOD2.fbx",
+        "triangles": 6864,
+        "vertices": 5392,
+        "materials": [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        "ratio": 0.18,
+        "shadows": false
+      }
+    ]
+  },
+  "MagmaStrongholdDebris": {
+    "lod0Blend": "D:/RocketHardware/source/Volcanic/MagmaStrongholdDebris.blend",
+    "lods": [
+      {
+        "level": 1,
+        "path": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD1.fbx",
+        "triangles": 978,
+        "vertices": 571,
+        "materials": [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        "ratio": 0.58,
+        "shadows": true
+      },
+      {
+        "level": 2,
+        "path": "Assets/Game/Content/Hardware/Volcanic/Models/LODs/MagmaStrongholdDebris_LOD2.fbx",
+        "triangles": 472,
+        "vertices": 318,
+        "materials": [
+          "Emit_CyanWhite",
+          "Volcanic_Armor",
+          "Volcanic_Basalt",
+          "Volcanic_Concrete",
+          "Volcanic_Copper",
+          "Volcanic_Emit_Ember",
+          "Volcanic_Glass",
+          "Volcanic_Steel"
+        ],
+        "ratio": 0.28,
+        "shadows": false
+      }
+    ]
+  }
+}

@@ -9,6 +9,7 @@ FAIL phase0_5_scope implemented counts do not match actual manifest entries
 FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 0.5 final mode: 1 required Phase 0.5 entries are still pending
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Phase 0.5 LOD2 triangle budget violation (rocket.t0 lod2 1000 < 1384) === exit=1
 FAIL DuneRunner_Tier0: LOD2 has 1384 tris > budget 1000 (rocket.desert_outpost.dune_runner.t0)
@@ -24,6 +25,8 @@ FAIL Provenance thumbnailReferenced flag does not match live StageCatalog conten
 === Phase 1 missing Stage02 rocket prefab reference in config asset === exit=1
 FAIL [arctic] Stage config changed since provenance generation (stale wiring)
 FAIL [arctic] Stage config is missing a rocket hardware prefab reference
+FAIL [phase2:arctic] Stage config changed since provenance generation (stale wiring)
+FAIL [phase2:arctic] Stage config is missing a rocket hardware prefab reference
 
 === Phase 1 LOD1 triangle budget violation (FrostPike t0 lod1_tris lowered to 4500 < actual 4510) === exit=1
 FAIL FrostPike_Tier0: LOD1 has 4510 tris > budget 4500 (rocket.arctic_harbor.frost_pike.t0)
@@ -44,9 +47,12 @@ FAIL phase1_scope.pending differs from actual unimplemented Phase 1 entries
 FAIL phase1_scope.stages.megapolis_atoll counts do not match actual manifest entries
 FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
 FAIL Gate 1 final mode: 1 required Phase 1 entries are still pending
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Gate 1 requires all 30 Desert entries: Desert 29/30 with reconciled counters must still fail === exit=1
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Phase 1 missing FX artifacts (Megapolis exhaust artifacts removed, artifact scope reconciled to 2) === exit=1
 FAIL fx.exhaust.megapolis_atoll: implemented Phase 1 entry has neither hardwareBindings nor artifacts
@@ -62,18 +68,24 @@ FAIL Missing required Phase 0.5 manifest entry: fx.exhaust.desert_outpost
 FAIL phase0_5_scope.required=29 differs from required phase entries=30
 FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Canonical membership: Desert exhaust reassigned to phase 4 legacy_placeholder with reconciled counters still fails === exit=1
 FAIL Phase 0.5 entry fx.exhaust.desert_outpost has phase '4' (must remain string "0.5")
 FAIL phase0_5_scope.required=29 differs from required phase entries=30
 FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Canonical membership: duplicate Desert entry appended with reconciled counters still fails === exit=1
 FAIL Manifest asset count total=95 assetCount=95 differs from approved 94 entries
 FAIL Duplicate manifest asset id: fx.exhaust.desert_outpost (x2)
 FAIL phase0_5_scope.required=31 differs from required phase entries=30
 FAIL phase0_5_scope implemented counts do not match actual manifest entries
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Canonical Phase 1 structure: Megapolis exhaust replaced by an extra launcher binding (counts reconciled 25/2, 9 per stage) still fails === exit=1
 FAIL Missing required Phase 1 manifest entry: fx.exhaust.megapolis_atoll
@@ -93,6 +105,8 @@ FAIL Phase 0.5 entry fx.exhaust.desert_outpost has phase 0.5 (must remain string
 FAIL phase0_5_scope.required=29 differs from required phase entries=30
 FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 0.5 final mode: 1 required Phase 0.5 entries are still pending
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 === Phase-type bypass: Desert exhaust phase changed to numeric 0.5 (legacy_placeholder, counters reconciled) must fail --gate 1 === exit=1
 FAIL Manifest entry fx.exhaust.desert_outpost has non-canonical phase value 0.5 (must be a string in 0.5/1/2/3/4)
@@ -100,5 +114,7 @@ FAIL Phase 0.5 entry fx.exhaust.desert_outpost has phase 0.5 (must remain string
 FAIL phase0_5_scope.required=29 differs from required phase entries=30
 FAIL phase0_5_scope.pending differs from actual unimplemented Phase 0.5 entries
 FAIL Gate 1 final mode: 1 required Phase 0.5 entries are still pending
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals
+FAIL scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)
 
 negative test expected all non-zero with expected diagnostics: True

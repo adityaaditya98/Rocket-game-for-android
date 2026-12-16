@@ -21,6 +21,7 @@ P05 = os.path.join(DOCS, "phase0.5")
 CONTENT = os.path.join(ROOT, "Assets", "Game", "Content", "Hardware", "Desert")
 PREFABS = os.path.join(CONTENT, "Prefabs")
 P1 = os.path.join(DOCS, "phase1")
+P2 = os.path.join(DOCS, "phase2")
 REPORT = os.path.join(P05, "validation-report.txt")
 P1_STAGES = {
     "arctic": {"title": "Arctic", "stageKey": "arctic_harbor", "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset",
@@ -62,6 +63,25 @@ def _phase1_ids():
 
 
 PHASE1_IDS = _phase1_ids()
+
+P2_STAGES = {
+    "arctic": {"title": "Arctic", "stageKey": "arctic_harbor", "stageId": 1,
+               "targetModel": "IceboundFortress", "debrisModel": "IceboundFortressDebris",
+               "targetEntry": "target.arctic_harbor.icebound_fortress", "beaconEntry": "pickup.target_beacon.arctic_harbor",
+               "beaconMaterial": "Emit_Gold", "beaconColor": "gold", "forbiddenMaterials": [],
+               "config": "Assets/Game/Levels/Stage02_ArcticHarbor/Stage02_ArcticHarbor_Config.asset"},
+    "volcanic": {"title": "Volcanic", "stageKey": "volcanic_canyon", "stageId": 2,
+                 "targetModel": "MagmaStronghold", "debrisModel": "MagmaStrongholdDebris",
+                 "targetEntry": "target.volcanic_canyon.magma_stronghold", "beaconEntry": "pickup.target_beacon.volcanic_canyon",
+                 "beaconMaterial": "Emit_CyanWhite", "beaconColor": "cyan-white", "forbiddenMaterials": ["Emit_Gold"],
+                 "config": "Assets/Game/Levels/Stage03_VolcanicCanyon/Stage03_VolcanicCanyon_Config.asset"},
+    "megapolis": {"title": "Megapolis", "stageKey": "megapolis_atoll", "stageId": 3,
+                  "targetModel": "OffshoreCommandCitadel", "debrisModel": "OffshoreCommandCitadelDebris",
+                  "targetEntry": "target.megapolis_atoll.offshore_command_citadel", "beaconEntry": "pickup.target_beacon.megapolis_atoll",
+                  "beaconMaterial": "Emit_Gold", "beaconColor": "gold", "forbiddenMaterials": [],
+                  "config": "Assets/Game/Levels/Stage04_MegapolisAtoll/Stage04_MegapolisAtoll_Config.asset"},
+}
+PHASE2_IDS = [cfg["targetEntry"] for cfg in P2_STAGES.values()] + [cfg["beaconEntry"] for cfg in P2_STAGES.values()]
 
 lines = []
 failures = []
@@ -182,17 +202,29 @@ def validate_manifest_membership(manifest):
     for a in assets:
         if a.get("phase") == "1" and a.get("id") not in exp1:
             fail(f"Unexpected/substituted Phase 1 manifest entry: {a.get('id')}")
+    exp2 = set(PHASE2_IDS)
+    for aid in PHASE2_IDS:
+        e = by_id.get(aid)
+        if e is None:
+            fail(f"Missing required Phase 2 manifest entry: {aid}")
+        elif not isinstance(e.get("phase"), str) or e.get("phase") != "2":
+            fail(f"Phase 2 entry {aid} has phase {e.get('phase')!r} (must remain string \"2\")")
+    for a in assets:
+        if a.get("phase") == "2" and a.get("id") not in exp2:
+            fail(f"Unexpected/substituted Phase 2 manifest entry: {a.get('id')}")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gate", default=None, choices=["0.5", "1"])
+    ap.add_argument("--gate", default=None, choices=["0.5", "1", "2"])
     ap.add_argument("--stage", default=None, choices=["arctic", "volcanic", "megapolis"])
     ap.add_argument("--report", default=None)
     args = ap.parse_args()
     global REPORT
     if args.report:
         REPORT = args.report
+    elif args.gate == "2":
+        REPORT = os.path.join(P2, "validation-report.txt")
     elif args.gate == "1":
         REPORT = os.path.join(P1, "validation-report.txt")
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
@@ -201,7 +233,7 @@ def main():
     membership_before = len(failures)
     validate_manifest_membership(manifest)
     if len(failures) == membership_before:
-        ok("Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs and 27 canonical Phase 1 IDs")
+        ok("Manifest membership verified: 94 entries, 30 canonical Phase 0.5 IDs, 27 canonical Phase 1 IDs and 6 canonical Phase 2 IDs")
     prov = json.load(open(os.path.join(P05, "provenance-desert.json"), encoding="utf-8"))
     assets_by_id = {}
 
@@ -459,17 +491,22 @@ def main():
         out("PENDING " + ", ".join(pending_recomputed))
     if args.gate == "0.5" and pending_recomputed:
         fail("Gate 0.5 final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
-    if args.gate == "1" and pending_recomputed:
-        fail("Gate 1 final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
+    if args.gate in ("1", "2") and pending_recomputed:
+        fail(f"Gate {args.gate} final mode: %d required Phase 0.5 entries are still pending" % len(pending_recomputed))
 
     # 6. Phase 1: Arctic / Volcanic / Megapolis vehicles + stage exhaust FX (generalized stage-scoped checks).
     validate_phase1(manifest, args.gate, args.stage)
+
+    # 7. Phase 2: Arctic / Volcanic / Megapolis capital targets + debris + integrated beacons.
+    validate_phase2(manifest, args.gate, args.stage)
 
     if failures:
         out("RESULT: FAIL (%d issues)" % len(failures))
         code = 1
     else:
-        if args.gate == "1":
+        if args.gate == "2":
+            suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust + Phase 2 targets/beacons implemented and budget-verified)"
+        elif args.gate == "1":
             suffix = " (Phase 0.5 Desert + Phase 1 vehicles/exhaust implemented and budget-verified)"
         else:
             suffix = " (hardware slice; pending Phase 0.5 items remain)" if pending_recomputed else " (all Phase 0.5 entries implemented and budget-verified)"
@@ -868,10 +905,448 @@ def validate_phase1(manifest, gate, stage_filter):
             stage_key, required, impl_total, impl_hw, impl_art, len(pending_recomputed)))
     if pending_recomputed:
         out("PENDING_PHASE1 " + ", ".join(pending_recomputed))
-    if gate == "1" and pending_recomputed:
-        fail("Gate 1 final mode: %d required Phase 1 entries are still pending" % len(pending_recomputed))
+    if gate in ("1", "2") and pending_recomputed:
+        fail(f"Gate {gate} final mode: %d required Phase 1 entries are still pending" % len(pending_recomputed))
     if checked_prefabs:
         ok("Checked %d Phase 1 vehicle prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, nozzle anchors) against per-entry manifest budgets" % checked_prefabs)
+
+
+def validate_phase2(manifest, gate, stage_filter):
+    """Phase 2 cumulative check: 3 capital targets + authored debris + 3 integrated target beacons.
+    Derives compliance from each manifest entry's own budget and live prefab/config/provenance content."""
+    p2_entries = [a for a in manifest["assets"] if isinstance(a.get("phase"), str) and a.get("phase") == "2"]
+    selected = [stage_filter] if stage_filter else list(P2_STAGES.keys())
+    checked_prefabs = 0
+    target_capital = manifest.get("budgets", {}).get("target_capital", {})
+    amendments = manifest.get("budgetAmendments", {}).get("changes", [])
+
+    def prefab_path_for(title, model):
+        return f"Assets/Game/Content/Hardware/{title}/Prefabs/Targets/{model}.prefab"
+
+    for key in selected:
+        cfg = P2_STAGES[key]
+        prov_path = os.path.join(P2, f"provenance-{key}.json")
+        if not os.path.exists(prov_path):
+            fail(f"Phase 2 provenance missing: docs/real-hardware/phase2/provenance-{key}.json")
+            continue
+        prov = json.load(open(prov_path, encoding="utf-8"))
+        stage_ok = True
+
+        def bad(msg):
+            nonlocal stage_ok
+            stage_ok = False
+            fail(msg)
+
+        # ---- provenance hashes: scripts, content scripts, runtime, stats, FBX/LOD/blend, prefabs
+        for script, digest in prov["pipeline"]["scriptsSha256"].items():
+            p = os.path.join(ROOT, "Tools", "RealHardware", "blender", script)
+            if not os.path.exists(p) or sha256(p) != digest:
+                bad(f"[phase2:{key}] Blender script hash mismatch: {script}")
+        for script, digest in prov["pipeline"].get("contentScriptsSha256", {}).items():
+            p = os.path.join(ROOT, "Tools", "RealHardware", script)
+            if not os.path.exists(p) or sha256(p) != digest:
+                bad(f"[phase2:{key}] Content script hash mismatch: {script}")
+        for f, digest in prov["pipeline"].get("runtimeSha256", {}).items():
+            p = os.path.join(ROOT, f)
+            if not os.path.exists(p) or sha256(p) != digest:
+                bad(f"[phase2:{key}] Runtime script hash mismatch: {f}")
+        for stat_key, hash_key in (("blenderMeshStats", "blenderMeshStatsSha256"), ("lodMeshStats", "lodMeshStatsSha256"),
+                                   ("unityMeshStats", "unityMeshStatsSha256")):
+            rel_path = prov["pipeline"].get(stat_key, "")
+            full = os.path.join(ROOT, rel_path)
+            if not os.path.exists(full) or sha256(full) != prov["pipeline"].get(hash_key):
+                bad(f"[phase2:{key}] stats file missing/hash mismatch: {rel_path}")
+
+        mat_guid_to_name = {v["guid"]: n for n, v in prov.get("materials", {}).items()}
+        allowed = set(prov.get("materials", {}).keys())
+        if len(allowed) != 8:
+            bad(f"[phase2:{key}] expected 8 stage target materials in provenance, found {len(allowed)}")
+        beacon_mat = cfg["beaconMaterial"]
+        if beacon_mat not in allowed:
+            bad(f"[phase2:{key}] beacon material {beacon_mat} is not an allowed stage material")
+        for forbidden in cfg["forbiddenMaterials"]:
+            if forbidden in allowed:
+                bad(f"[phase2:{key}] forbidden beacon material {forbidden} must not exist for this stage")
+        # Live-render colour rule: the serialized beacon material emission must preserve its stage hue instead of
+        # clipping every channel to near-white under Neutral tonemapping/bloom. The cyan-white rule (R <= 0.5,
+        # G > 3R, B > 4R, B >= 0.85G, peak <= 2.0) rejects the Gate 2 round-1 (0.96, 2.624, 3.2) emission that
+        # rendered pure white on device while accepting the retuned (0.28, 1.295, 1.75) material.
+        if beacon_mat in prov.get("materials", {}):
+            bm_path = os.path.join(ROOT, prov["materials"][beacon_mat].get("asset", ""))
+            bm_txt = read(bm_path) if os.path.exists(bm_path) else ""
+            em = re.search(r"-\s*_EmissionColor:\s*\{r:\s*([-0-9.eE]+),\s*g:\s*([-0-9.eE]+),\s*b:\s*([-0-9.eE]+)(?:,\s*a:\s*([-0-9.eE]+))?", bm_txt)
+            er = eg = eb = ea = None
+            if not em:
+                bad(f"[phase2:{key}] beacon material {beacon_mat} missing serialized _EmissionColor")
+            else:
+                er, eg, eb = (float(em.group(i)) for i in range(1, 4))
+                ea = float(em.group(4)) if em.group(4) is not None else None
+                if cfg["beaconColor"] == "cyan-white":
+                    if not (er <= 0.5 and eg > er * 3.0 and eb > er * 4.0 and eb >= eg * 0.85 and max(er, eg, eb) <= 2.0):
+                        bad(f"[phase2:{key}] beacon material {beacon_mat} emission ({er:.3f},{eg:.3f},{eb:.3f}) is not cyan-dominant/low-enough to stay cyan-white after tonemapping")
+                else:
+                    if not (er > eg > eb and er > eb * 2.5 and max(er, eg, eb) <= 4.0):
+                        bad(f"[phase2:{key}] beacon material {beacon_mat} emission ({er:.3f},{eg:.3f},{eb:.3f}) is not a warm gold colour")
+            bprov = prov.get("beacon", {})
+            required_emission_fields = ("emissionColorLinear", "emissionTint", "emissionIntensity", "emissionMaxChannel")
+            missing_fields = [f for f in required_emission_fields if bprov.get(f) is None]
+            if missing_fields:
+                bad(f"[phase2:{key}] provenance beacon metadata must record serialized emission fields; missing: {', '.join(missing_fields)}")
+            elif er is not None:
+                # Provenance must match the live material on every derived emission field (no stale RGB, tint,
+                # intensity or peak channel). Intensity is the serialized alpha (1.0 when alpha is unset), matching
+                # build_phase2_artifacts.parse_material_emission.
+                live_intensity = ea if (ea is not None and ea > 0.001) else 1.0
+                live_tint = (er / live_intensity, eg / live_intensity, eb / live_intensity)
+                live_max = max(er, eg, eb)
+                prov_rgb = bprov.get("emissionColorLinear") or []
+                if len(prov_rgb) != 3 or any(abs(float(prov_rgb[i]) - (er, eg, eb)[i]) > 0.02 for i in range(3)):
+                    bad(f"[phase2:{key}] provenance beacon emissionColorLinear differs from live material {beacon_mat}")
+                if abs(float(bprov.get("emissionIntensity")) - live_intensity) > 0.02:
+                    bad(f"[phase2:{key}] provenance beacon emissionIntensity {bprov.get('emissionIntensity')} differs from live material {beacon_mat} serialized alpha-derived intensity {live_intensity:.3f}")
+                prov_tint = bprov.get("emissionTint") or []
+                if len(prov_tint) != 3 or any(abs(float(prov_tint[i]) - live_tint[i]) > 0.02 for i in range(3)):
+                    bad(f"[phase2:{key}] provenance beacon emissionTint {bprov.get('emissionTint')} differs from live material {beacon_mat} ({live_tint[0]:.3f},{live_tint[1]:.3f},{live_tint[2]:.3f})")
+                if abs(float(bprov.get("emissionMaxChannel")) - live_max) > 0.02:
+                    bad(f"[phase2:{key}] provenance beacon emissionMaxChannel {bprov.get('emissionMaxChannel')} differs from live material {beacon_mat} ({live_max:.3f})")
+            bm_meta = bprov.get("beam", {})
+            if not bm_meta.get("integratedIntoTargetMesh") or bm_meta.get("material") != beacon_mat:
+                bad(f"[phase2:{key}] provenance beacon beam metadata missing/mismatched (authored beam must be integrated in target mesh using {beacon_mat})")
+            elif bm_meta.get("topLocalY") is None or bm_meta["topLocalY"] < 30.0:
+                bad(f"[phase2:{key}] beacon beam topLocalY {bm_meta.get('topLocalY')} is too low to read as a beam")
+
+        model_by_fbxguid = {}
+        expected_prefab_by_model = {}
+        for model in (cfg["targetModel"], cfg["debrisModel"]):
+            info = prov.get("assets", {}).get(model)
+            if info is None:
+                bad(f"[phase2:{key}] provenance missing model {model}")
+                continue
+            fbx = os.path.join(ROOT, info["modelFbx"])
+            if not os.path.exists(fbx) or sha256(fbx) != info["fbxSha256"]:
+                bad(f"[phase2:{key}] FBX hash mismatch/missing: {info['modelFbx']}")
+            elif guid_of(fbx + ".meta") != info["fbxGuid"]:
+                bad(f"[phase2:{key}] FBX meta GUID mismatch: {info['modelFbx']}")
+            src = info.get("sourceBlend")
+            if not src or not os.path.exists(src) or sha256(src) != info.get("sourceBlendSha256"):
+                bad(f"[phase2:{key}] source .blend missing/hash mismatch for {model}")
+            lod_files = info.get("lodFiles", [])
+            if len(lod_files) != 2:
+                bad(f"[phase2:{key}] {model}: expected 2 LOD FBX files (LOD1/LOD2), found {len(lod_files)}")
+            for lod in lod_files:
+                lp = os.path.join(ROOT, lod["fbx"])
+                if not os.path.exists(lp) or sha256(lp) != lod["fbxSha256"]:
+                    bad(f"[phase2:{key}] LOD FBX hash mismatch/missing: {lod['fbx']}")
+                if lod.get("fbxGuid"):
+                    if guid_of(lp + ".meta") != lod["fbxGuid"]:
+                        bad(f"[phase2:{key}] LOD FBX meta GUID mismatch: {lod['fbx']}")
+                    model_by_fbxguid[lod["fbxGuid"]] = model
+            expected_prefab = prefab_path_for(cfg["title"], model)
+            expected_prefab_by_model[model] = expected_prefab
+            if info.get("prefabs") != [expected_prefab]:
+                bad(f"[phase2:{key}] {model}: provenance prefab path {info.get('prefabs')} differs from canonical {expected_prefab}")
+            for prefab_path in info.get("prefabs", []):
+                full = os.path.join(ROOT, prefab_path)
+                if not os.path.exists(full) or sha256(full) != info.get("prefabSha256"):
+                    bad(f"[phase2:{key}] Prefab missing/hash mismatch: {prefab_path}")
+                elif guid_of(full + ".meta") not in info.get("prefabGuids", []):
+                    bad(f"[phase2:{key}] Prefab GUID mismatch: {prefab_path}")
+            model_by_fbxguid[info["fbxGuid"]] = model
+
+        # ---- overlay + presenter
+        overlay = prov.get("overlay", {})
+        overlay_path = os.path.join(ROOT, overlay.get("prefab", ""))
+        overlay_txt = read(overlay_path) if os.path.exists(overlay_path) else ""
+        target_guid = prov.get("assets", {}).get(cfg["targetModel"], {}).get("prefabGuids", [None])[0]
+        debris_guid = prov.get("assets", {}).get(cfg["debrisModel"], {}).get("prefabGuids", [None])[0]
+        if not os.path.exists(overlay_path) or sha256(overlay_path) != overlay.get("prefabSha256") or guid_of(overlay_path + ".meta") != overlay.get("prefabGuid"):
+            bad(f"[phase2:{key}] overlay prefab missing/hash/guid mismatch: {overlay.get('prefab')}")
+        if "Collider:" in overlay_txt or not overlay.get("colliderFree", False):
+            bad(f"[phase2:{key}] overlay prefab must be collider-free")
+        if "StageHardwarePresenter" not in overlay_txt or not overlay.get("usesStageHardwarePresenter", False):
+            bad(f"[phase2:{key}] overlay does not use StageHardwarePresenter")
+        pf = overlay.get("presenterFields", {})
+        if pf.get("targetPrefab") != target_guid or not target_guid:
+            bad(f"[phase2:{key}] overlay presenter targetPrefab is not bound to the canonical target prefab")
+        if pf.get("debrisPrefab") != debris_guid or not debris_guid:
+            bad(f"[phase2:{key}] overlay presenter debrisPrefab is not bound to the canonical debris prefab")
+        if not overlay.get("presenterScriptGuidMatches", False):
+            bad(f"[phase2:{key}] overlay presenter script GUID does not match StageHardwarePresenter.cs")
+        live_target = re.search(r"targetPrefab: \{fileID: \d+, guid: ([0-9a-f]{32})", overlay_txt)
+        live_debris = re.search(r"debrisPrefab: \{fileID: \d+, guid: ([0-9a-f]{32})", overlay_txt)
+        if not live_target or live_target.group(1) != target_guid:
+            bad(f"[phase2:{key}] live overlay targetPrefab reference differs from canonical target prefab")
+        if not live_debris or live_debris.group(1) != debris_guid:
+            bad(f"[phase2:{key}] live overlay debrisPrefab reference differs from canonical debris prefab")
+
+        # ---- stage config wiring (live read; stale provenance fails)
+        sw = prov.get("stageWiring", {})
+        cfg_path = os.path.join(ROOT, sw.get("config", ""))
+        if not os.path.exists(cfg_path):
+            bad(f"[phase2:{key}] Stage config missing: {sw.get('config')}")
+            cfg_txt = ""
+        else:
+            cfg_txt = read(cfg_path)
+            if sw.get("configSha256") and sha256(cfg_path) != sw["configSha256"]:
+                bad(f"[phase2:{key}] Stage config changed since provenance generation (stale wiring)")
+            for label, guids in (("rocket", sw.get("rocketPrefabGuids", [])), ("launcher", sw.get("launcherPrefabGuids", []))):
+                if len(guids) != 4 or not all(g and g in cfg_txt for g in guids):
+                    bad(f"[phase2:{key}] Stage config is missing a {label} hardware prefab reference")
+            m_env = re.search(r"^\s*EnvironmentHardware:\s*\{fileID:\s*\d+,\s*guid:\s*([0-9a-f]{32})", cfg_txt, re.M)
+            live_env_guid = m_env.group(1) if m_env else None
+            if not live_env_guid:
+                bad(f"[phase2:{key}] Stage config EnvironmentHardware is missing/not wired to the overlay prefab")
+            elif live_env_guid != overlay.get("prefabGuid"):
+                bad(f"[phase2:{key}] Stage config EnvironmentHardware GUID {live_env_guid} differs from overlay prefab GUID {overlay.get('prefabGuid')}")
+            if sw.get("environmentHardwareGuid") != overlay.get("prefabGuid") or sw.get("overlayGuid") != overlay.get("prefabGuid"):
+                bad(f"[phase2:{key}] provenance overlay/environmentHardware GUID mismatch")
+            if not sw.get("configReferencesAll", False):
+                bad(f"[phase2:{key}] provenance configReferencesAll is false")
+
+        # ---- canonical per-stage manifest entries
+        stage_entries = [a for a in p2_entries if a.get("stage") == cfg["stageKey"]]
+        canonical_ids = {cfg["targetEntry"], cfg["beaconEntry"]}
+        seen = {a.get("id") for a in stage_entries}
+        for aid in sorted(canonical_ids):
+            if aid not in seen:
+                fail(f"[phase2:{key}] Missing canonical Phase 2 entry {aid} for stage {cfg['stageKey']}")
+        for a in stage_entries:
+            if a.get("id") not in canonical_ids:
+                fail(f"[phase2:{key}] Unexpected/substituted Phase 2 entry for {cfg['stageKey']}: {a.get('id')}")
+        if len(stage_entries) != 2:
+            fail(f"[phase2:{key}] expected exactly 2 canonical Phase 2 entries (1 target + 1 beacon), found {len(stage_entries)}")
+
+        by_id_stage = {a.get("id"): a for a in stage_entries}
+        target_entry = by_id_stage.get(cfg["targetEntry"])
+        beacon_entry = by_id_stage.get(cfg["beaconEntry"])
+        bound_prefab_guids = set()
+
+        def check_binding(model, binding, entry_id, budget, require_beacon=False):
+            nonlocal checked_prefabs
+            if model not in prov.get("assets", {}):
+                return
+            info = prov["assets"][model]
+            expected_path = expected_prefab_by_model.get(model)
+            bound_path = (binding.get("prefab") or "").replace("\\", "/")
+            if bound_path != expected_path:
+                fail(f"{entry_id}: bound prefab {bound_path} does not match canonical target prefab {expected_path}")
+                return
+            prefab_full = os.path.join(ROOT, bound_path)
+            if not os.path.exists(prefab_full):
+                fail(f"{entry_id}: bound prefab missing {bound_path}")
+                return
+            g = binding.get("prefabGuid")
+            bound_prefab_guids.add(g)
+            if guid_of(prefab_full + ".meta") != g:
+                fail(f"{entry_id}: manifest binding prefab GUID differs from live prefab {bound_path}")
+            if g not in info.get("prefabGuids", []):
+                fail(f"{entry_id}: binding prefab GUID {g} is not a Phase 2 [{key}] provenance prefab for {model}")
+            checked_prefabs += 1
+            txt = read(prefab_full)
+            live = parse_phase1_prefab(txt, mat_guid_to_name)
+            if live["bad_slot"]:
+                fail(f"{model}: {live['bad_slot']}")
+            max_slots = live["max_slots"]
+            mmax = budget.get("materials_max")
+            if mmax is not None and max_slots > mmax:
+                fail(f"{model}: {max_slots} material slots exceeds {entry_id} budget {mmax}")
+            bad_mats = sorted(m for m in live["materials"] if m not in allowed)
+            if bad_mats:
+                fail(f"{model}: unmapped material(s) {bad_mats}")
+            if sorted(live["materials"]) != sorted(binding.get("materials", [])):
+                fail(f"{model}: prefab materials {sorted(live['materials'])} differ from manifest binding ({entry_id})")
+            if live["has_collider"]:
+                fail(f"{model}: hardware prefab must be collider-free")
+            if "UV Box" in txt or "Generated_" in txt:
+                fail(f"{model}: legacy generated mesh/name found in hardware prefab")
+            if "guid: 0000000000000000e000000000000000" in txt:
+                fail(f"{model}: built-in primitive mesh reference found")
+            actual_lods = live["lod_levels"]
+            if "LODGroup:" not in txt or actual_lods < 2:
+                fail(f"{model}: missing authored LODGroup/LODs (found {actual_lods})")
+            if budget.get("lods") is not None and actual_lods != budget["lods"]:
+                fail(f"{model}: LOD count {actual_lods} exceeds/violates budget lods={budget['lods']} ({entry_id})")
+            if binding.get("lodLevels") != actual_lods:
+                fail(f"{model}: manifest binding lodLevels={binding.get('lodLevels')} differs from prefab LODs={actual_lods}")
+            expected = sorted((str(s["fileID"]), s["fbxGuid"]) for s in binding.get("meshSubassets", []))
+            if live["mesh_refs"] != expected:
+                fail(f"{model}: prefab mesh subassets do not match manifest binding ({entry_id})")
+            if info["fbxGuid"] not in [g2 for _, g2 in live["mesh_refs"]]:
+                fail(f"{model}: prefab does not reference its authored FBX guid")
+            if any(g2 not in model_by_fbxguid for _, g2 in live["mesh_refs"]):
+                fail(f"{model}: prefab mesh references unknown FBX guid")
+            elif any(model_by_fbxguid[g2] != model for _, g2 in live["mesh_refs"]):
+                fail(f"{model}: prefab references a different model's FBX")
+            if not info.get("shadowLod2Off", False):
+                fail(f"{model}: LOD2 must have shadows disabled (shadow_lod_max={budget.get('shadow_lod_max')})")
+            ulods = info.get("unityLodTris", [])
+            blods = info.get("lodTris", [])
+            uslots = info.get("unityLodMaterialSlots", [])
+            bmats = info.get("lodMaterialCounts", [])
+            if len(ulods) != actual_lods:
+                fail(f"{model}: Unity mesh stats LOD count {len(ulods)} != prefab LOD count {actual_lods}")
+            if len(blods) != actual_lods:
+                fail(f"{model}: Blender LOD stats count {len(blods)} != prefab LOD count {actual_lods}")
+            if mmax is not None:
+                for idx, cnt in enumerate(uslots):
+                    if cnt > mmax:
+                        fail(f"{model}: LOD{idx} uses {cnt} material slots > budget {mmax} ({entry_id})")
+                for idx, cnt in enumerate(bmats):
+                    if cnt > mmax:
+                        fail(f"{model}: LOD{idx} uses {cnt} materials > budget {mmax} ({entry_id})")
+            for idx, limit_key in enumerate(("lod0_tris", "lod1_tris", "lod2_tris")):
+                limit = budget.get(limit_key)
+                if limit is None:
+                    continue
+                if idx >= len(ulods):
+                    if limit > 0:
+                        fail(f"{model}: missing LOD{idx} required by {entry_id} budget")
+                    continue
+                if ulods[idx] > limit:
+                    fail(f"{model}: LOD{idx} has {ulods[idx]} tris > budget {limit} ({entry_id})")
+                if idx < len(blods) and blods[idx] is not None and blods[idx] > limit:
+                    fail(f"{model}: Blender LOD{idx} has {blods[idx]} tris > budget {limit} ({entry_id})")
+            if require_beacon:
+                if beacon_mat not in live["materials"]:
+                    fail(f"{model}: required {cfg['beaconColor']} beacon material {beacon_mat} missing from target prefab")
+                for forbidden in cfg["forbiddenMaterials"]:
+                    if forbidden in live["materials"]:
+                        fail(f"{model}: forbidden beacon material {forbidden} found on {cfg['beaconColor']}-beacon stage {key}")
+
+        # ---- target entry
+        if target_entry is not None:
+            entry_id = cfg["targetEntry"]
+            if target_entry.get("status") != "implemented_phase2":
+                fail(f"{entry_id}: status is {target_entry.get('status')!r} (expected implemented_phase2)")
+            if target_entry.get("category") != "target_capital":
+                fail(f"{entry_id}: category={target_entry.get('category')} must be target_capital")
+            budget = target_entry.get("budget", {})
+            for field in ("lods", "lod0_tris", "lod1_tris", "lod2_tris", "materials_max"):
+                if target_capital.get(field) is not None and budget.get(field) != target_capital.get(field):
+                    fail(f"{entry_id}: budget.{field}={budget.get(field)} differs from target_capital profile {target_capital.get(field)}")
+            bindings = target_entry.get("hardwareBindings") or []
+            expected_models = [cfg["targetModel"], cfg["debrisModel"]]
+            expected_paths = [expected_prefab_by_model.get(m) for m in expected_models]
+            bound_paths = [(b.get("prefab") or "").replace("\\", "/") for b in bindings]
+            if len(bindings) != 2 or bound_paths != expected_paths:
+                fail(f"{entry_id}: hardwareBindings must be exactly [targetPrefab, debrisPrefab]={expected_paths}, found {bound_paths}")
+            else:
+                check_binding(cfg["targetModel"], bindings[0], entry_id, budget, require_beacon=True)
+                check_binding(cfg["debrisModel"], bindings[1], entry_id, budget)
+                tb = target_entry.get("beacon", {})
+                if tb.get("material") != beacon_mat or tb.get("color") != cfg["beaconColor"]:
+                    fail(f"{entry_id}: manifest beacon metadata {tb} does not match required {beacon_mat}/{cfg['beaconColor']}")
+                if bindings[0].get("prefabGuid") == bindings[1].get("prefabGuid"):
+                    fail(f"{entry_id}: target and debris bindings share the same prefab GUID")
+            if target_entry.get("artifacts"):
+                fail(f"{entry_id}: hardware target entry must not carry UI/FX artifacts")
+
+        # ---- beacon entry (integrated into target prefab; budget amended to target_capital profile)
+        if beacon_entry is not None:
+            entry_id = cfg["beaconEntry"]
+            if beacon_entry.get("status") != "implemented_phase2":
+                fail(f"{entry_id}: status is {beacon_entry.get('status')!r} (expected implemented_phase2)")
+            if beacon_entry.get("category") != "pickup":
+                fail(f"{entry_id}: category={beacon_entry.get('category')} must be pickup")
+            bbudget = beacon_entry.get("budget", {})
+            for field in ("lods", "lod0_tris", "lod1_tris", "lod2_tris", "materials_max", "primary_texture_px"):
+                if target_capital.get(field) is not None and bbudget.get(field) != target_capital.get(field):
+                    fail(f"{entry_id}: amended beacon budget.{field}={bbudget.get(field)} differs from target_capital profile {target_capital.get(field)}")
+            if beacon_entry.get("sharedPrefabWith") != cfg["targetEntry"]:
+                fail(f"{entry_id}: sharedPrefabWith={beacon_entry.get('sharedPrefabWith')} must reference {cfg['targetEntry']}")
+            if beacon_entry.get("beaconMaterial") != beacon_mat or beacon_entry.get("beaconColor") != cfg["beaconColor"]:
+                fail(f"{entry_id}: beaconMaterial/beaconColor must be {beacon_mat}/{cfg['beaconColor']}")
+            bbindings = beacon_entry.get("hardwareBindings") or []
+            if len(bbindings) != 1 or (bbindings[0].get("prefab") or "").replace("\\", "/") != expected_prefab_by_model.get(cfg["targetModel"]):
+                fail(f"{entry_id}: beacon entry must bind exactly the integrated target prefab {expected_prefab_by_model.get(cfg['targetModel'])}")
+            else:
+                if bbindings[0].get("prefabGuid") != target_guid:
+                    fail(f"{entry_id}: beacon binding prefab GUID differs from target prefab GUID")
+                expected = sorted((str(s["fileID"]), s["fbxGuid"]) for s in bbindings[0].get("meshSubassets", []))
+                tinfo = prov.get("assets", {}).get(cfg["targetModel"], {})
+                tp = os.path.join(ROOT, expected_prefab_by_model.get(cfg["targetModel"], "___"))
+                if os.path.exists(tp):
+                    tlive = parse_phase1_prefab(read(tp), mat_guid_to_name)
+                    if tlive["mesh_refs"] != expected:
+                        fail(f"{entry_id}: beacon binding meshSubassets do not match target prefab mesh refs")
+                    if tlive["max_slots"] > bbudget.get("materials_max", 0):
+                        fail(f"{entry_id}: target prefab {tlive['max_slots']} material slots exceeds beacon budget {bbudget.get('materials_max')}")
+                    if beacon_mat not in tlive["materials"]:
+                        fail(f"{entry_id}: beacon material {beacon_mat} missing from bound target prefab")
+                    for forbidden in cfg["forbiddenMaterials"]:
+                        if forbidden in tlive["materials"]:
+                            fail(f"{entry_id}: forbidden material {forbidden} found in bound target prefab")
+                ulods = tinfo.get("unityLodTris", [])
+                for idx, limit_key in enumerate(("lod0_tris", "lod1_tris", "lod2_tris")):
+                    limit = bbudget.get(limit_key)
+                    if limit is not None and idx < len(ulods) and ulods[idx] > limit:
+                        fail(f"{entry_id}: LOD{idx} has {ulods[idx]} tris > budget {limit}")
+            amend = next((c for c in amendments if c.get("id") == beacon_entry.get("budgetAmendment") or c.get("entries") == entry_id), None)
+            if not amend or "target_capital" not in str(amend.get("to", "")):
+                fail(f"{entry_id}: missing documented budget amendment to target_capital profile in manifest budgetAmendments")
+            if "pickup.target_beacon." in str(amend.get("entries", "")) and amend.get("entries") != entry_id:
+                fail(f"{entry_id}: budget amendment entry mismatch {amend.get('entries')}")
+            if beacon_entry.get("artifacts"):
+                fail(f"{entry_id}: integrated beacon entry must not carry UI/FX artifacts")
+
+        # ---- every provenance prefab must be bound; phase 2 scope recomputed
+        for model, info in prov.get("assets", {}).items():
+            for pg in info.get("prefabGuids", []):
+                if pg not in bound_prefab_guids:
+                    bad(f"[phase2:{key}] Provenance prefab not bound in manifest Phase 2 entries: {model}")
+        if stage_ok:
+            n_fbx = len(prov.get("assets", {}))
+            n_lod = sum(len(i.get("lodFiles", [])) for i in prov.get("assets", {}).values())
+            ok(f"Phase 2 [{key}] provenance hashes, {n_fbx} FBX + {n_lod} LOD FBX, {cfg['beaconColor']} beacon material {beacon_mat}, overlay/presenter and config EnvironmentHardware wiring verified")
+
+    # ---- Phase 2 scope reconciliation (recomputed from manifest, never trusting stored summaries)
+    if stage_filter is None:
+        required = len(p2_entries)
+        impl_hw = sum(1 for a in p2_entries if a.get("status") == "implemented_phase2" and a.get("hardwareBindings"))
+        impl_total = sum(1 for a in p2_entries if a.get("status") == "implemented_phase2")
+        pending = [a.get("id") for a in p2_entries if a.get("status") != "implemented_phase2"]
+        scope = manifest.get("phase2_scope", {})
+        if required != 6:
+            fail(f"phase2_scope must cover all 6 required Phase 2 entries (found {required})")
+        if scope.get("required") != required:
+            fail(f"phase2_scope.required={scope.get('required')} differs from required phase entries={required}")
+        if scope.get("implemented_hardware") != impl_hw or scope.get("implemented_total") != impl_total:
+            fail("phase2_scope implemented counts do not match actual manifest entries")
+        if scope.get("pending") != pending:
+            fail("phase2_scope.pending differs from actual unimplemented Phase 2 entries")
+        for k, c in P2_STAGES.items():
+            st_entries = [a for a in p2_entries if a.get("stage") == c["stageKey"]]
+            st_impl = sum(1 for a in st_entries if a.get("status") == "implemented_phase2")
+            st = scope.get("stages", {}).get(c["stageKey"])
+            if not st or st.get("required") != 2 or st.get("implemented") != st_impl or len(st_entries) != 2:
+                fail(f"phase2_scope.stages.{c['stageKey']} counts do not match actual manifest entries")
+            elif st.get("beaconMaterial") != c["beaconMaterial"] or st.get("beaconColor") != c["beaconColor"]:
+                fail(f"phase2_scope.stages.{c['stageKey']} beacon metadata does not match required {c['beaconMaterial']}/{c['beaconColor']}")
+        all_impl = [a for a in manifest["assets"] if str(a.get("status", "")).startswith("implemented_")]
+        legacy = len(manifest["assets"]) - len(all_impl)
+        summary = manifest.get("scopeSummary", {})
+        if (summary.get("phase2_implemented") != impl_total or summary.get("legacy_remaining") != legacy
+                or summary.get("implemented_total") != len(all_impl) or summary.get("total") != len(manifest["assets"])):
+            fail("scopeSummary counts do not match recomputed manifest implementation/legacy totals (phase 2)")
+        out("SCOPE required_phase2=%d implemented_total=%d (hardware=%d) pending=%d legacy_remaining=%d" % (
+            required, impl_total, impl_hw, len(pending), legacy))
+        if pending:
+            out("PENDING_PHASE2 " + ", ".join(pending))
+        if gate == "2" and pending:
+            fail("Gate 2 final mode: %d required Phase 2 entries are still pending" % len(pending))
+    else:
+        stage_key = P2_STAGES[stage_filter]["stageKey"]
+        st_entries = [a for a in p2_entries if a.get("stage") == stage_key]
+        st_impl = sum(1 for a in st_entries if a.get("status") == "implemented_phase2")
+        st = manifest.get("phase2_scope", {}).get("stages", {}).get(stage_key, {})
+        if len(st_entries) != 2 or st.get("required") != 2 or st.get("implemented") != st_impl:
+            fail(f"phase2_scope.stages.{stage_key} counts do not match actual manifest entries")
+        pending_stage = [a.get("id") for a in st_entries if a.get("status") != "implemented_phase2"]
+        if gate == "2" and pending_stage:
+            fail(f"Gate 2 final mode [{stage_key}]: {len(pending_stage)} required Phase 2 entries are still pending")
+        out("SCOPE stage=%s required_phase2=2 implemented_total=%d pending=%d" % (stage_key, st_impl, len(pending_stage)))
+    if checked_prefabs:
+        ok("Checked %d Phase 2 target/debris prefabs (LODGroup levels, serialized material slots, triangle budgets, mesh bindings, beacon material) against per-entry manifest budgets" % checked_prefabs)
 
 
 if __name__ == "__main__":

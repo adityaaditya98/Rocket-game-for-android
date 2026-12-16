@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="107" result="Passed" total="107" passed="107" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.9246535">
+  <test-suite type="TestSuite" id="1000" name="Rocket Arcade" fullname="Rocket Arcade" runstate="Runnable" testcasecount="107" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.924654" total="107" passed="107" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1132" name="RocketGame.EditMode.dll" fullname="D:/Android development/rocket-game-for-android/Library/ScriptAssemblies/RocketGame.EditMode.dll" runstate="Runnable" testcasecount="106" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.916295" total="106" passed="106" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="17168" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1133" name="RocketGame" fullname="RocketGame" runstate="Runnable" testcasecount="106" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.915916" total="106" passed="106" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1134" name="Tests" fullname="RocketGame.Tests" runstate="Runnable" testcasecount="106" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.915605" total="106" passed="106" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="CampaignTests" fullname="RocketGame.Tests.CampaignTests" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.032088" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1010" name="AFlightCannotSkipTheGlideOrRewardSequence" fullname="RocketGame.Tests.CampaignTests.AFlightCannotSkipTheGlideOrRewardSequence" methodname="AFlightCannotSkipTheGlideOrRewardSequence" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1751327351" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.009358" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="ARecordStoresTheImpactLocation" fullname="RocketGame.Tests.CampaignTests.ARecordStoresTheImpactLocation" methodname="ARecordStoresTheImpactLocation" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1248239485" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.004279" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="CashCoreSettlesOnlyOnVictoryAndOnlyOnce" fullname="RocketGame.Tests.CampaignTests.CashCoreSettlesOnlyOnVictoryAndOnlyOnce" methodname="CashCoreSettlesOnlyOnVictoryAndOnlyOnce" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1467421523" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000815" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="NormalizationRepairsOlderOrIncompleteSaves" fullname="RocketGame.Tests.CampaignTests.NormalizationRepairsOlderOrIncompleteSaves" methodname="NormalizationRepairsOlderOrIncompleteSaves" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1516721265" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002868" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="OnlyOrdinaryFailuresSkipTheRewardModal" fullname="RocketGame.Tests.CampaignTests.OnlyOrdinaryFailuresSkipTheRewardModal" methodname="OnlyOrdinaryFailuresSkipTheRewardModal" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1114970568" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000330" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="RepeatedAndBackwardMovementCannotIncreasePayout" fullname="RocketGame.Tests.CampaignTests.RepeatedAndBackwardMovementCannotIncreasePayout" methodname="RepeatedAndBackwardMovementCannotIncreasePayout" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="900135498" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000319" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="TargetRemainingTracksDistanceNotPathLength" fullname="RocketGame.Tests.CampaignTests.TargetRemainingTracksDistanceNotPathLength" methodname="TargetRemainingTracksDistanceNotPathLength" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="214977946" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002307" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="UpgradePurchasesCheckFundsAndCurrencySaturates" fullname="RocketGame.Tests.CampaignTests.UpgradePurchasesCheckFundsAndCurrencySaturates" methodname="UpgradePurchasesCheckFundsAndCurrencySaturates" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1722541942" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000402" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="VictoryUnlocksTheNextStageAndPaysOnlyOnce" fullname="RocketGame.Tests.CampaignTests.VictoryUnlocksTheNextStageAndPaysOnlyOnce" methodname="VictoryUnlocksTheNextStageAndPaysOnlyOnce" classname="RocketGame.Tests.CampaignTests" runstate="Runnable" seed="1999307835" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000201" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1011" name="HardwareTests" fullname="RocketGame.Tests.HardwareTests" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.137131" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1024" name="AllHardwarePrefabsAreAuthoredMeshesWithMappedMaterialsAndNoColliders" fullname="RocketGame.Tests.HardwareTests.AllHardwarePrefabsAreAuthoredMeshesWithMappedMaterialsAndNoColliders" methodname="AllHardwarePrefabsAreAuthoredMeshesWithMappedMaterialsAndNoColliders" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="617364528" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.047886" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="CommandShipFitsExistingHitboxEnvelopeAndKeepsBeacon" fullname="RocketGame.Tests.HardwareTests.CommandShipFitsExistingHitboxEnvelopeAndKeepsBeacon" methodname="CommandShipFitsExistingHitboxEnvelopeAndKeepsBeacon" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="2011050922" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002890" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1021" name="DesertLauncherHardwarePrefabIsUprightAndBudgeted" fullname="RocketGame.Tests.HardwareTests.DesertLauncherHardwarePrefabIsUprightAndBudgeted" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002677" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1017" name="DesertLauncherHardwarePrefabIsUprightAndBudgeted(0)" fullname="RocketGame.Tests.HardwareTests.DesertLauncherHardwarePrefabIsUprightAndBudgeted(0)" methodname="DesertLauncherHardwarePrefabIsUprightAndBudgeted" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1645244858" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.001115" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="DesertLauncherHardwarePrefabIsUprightAndBudgeted(1)" fullname="RocketGame.Tests.HardwareTests.DesertLauncherHardwarePrefabIsUprightAndBudgeted(1)" methodname="DesertLauncherHardwarePrefabIsUprightAndBudgeted" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="721184422" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000220" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="DesertLauncherHardwarePrefabIsUprightAndBudgeted(2)" fullname="RocketGame.Tests.HardwareTests.DesertLauncherHardwarePrefabIsUprightAndBudgeted(2)" methodname="DesertLauncherHardwarePrefabIsUprightAndBudgeted" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1719503011" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="DesertLauncherHardwarePrefabIsUprightAndBudgeted(3)" fullname="RocketGame.Tests.HardwareTests.DesertLauncherHardwarePrefabIsUprightAndBudgeted(3)" methodname="DesertLauncherHardwarePrefabIsUprightAndBudgeted" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="38726328" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000175" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1023" name="DesertStageConfigWiresHardwareCatalogAndOverlay" fullname="RocketGame.Tests.HardwareTests.DesertStageConfigWiresHardwareCatalogAndOverlay" methodname="DesertStageConfigWiresHardwareCatalogAndOverlay" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1080760829" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.006903" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="DesertUiVfxAndAudioArtifactsAreWiredIntoTheGame" fullname="RocketGame.Tests.HardwareTests.DesertUiVfxAndAudioArtifactsAreWiredIntoTheGame" methodname="DesertUiVfxAndAudioArtifactsAreWiredIntoTheGame" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1477876435" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.017400" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1016" name="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget" fullname="RocketGame.Tests.HardwareTests.DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.004533" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1012" name="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(0)" fullname="RocketGame.Tests.HardwareTests.DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(0)" methodname="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1696067414" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002922" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(1)" fullname="RocketGame.Tests.HardwareTests.DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(1)" methodname="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="959095952" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000357" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(2)" fullname="RocketGame.Tests.HardwareTests.DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(2)" methodname="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1700981495" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000220" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(3)" fullname="RocketGame.Tests.HardwareTests.DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget(3)" methodname="DuneRunnerHardwarePrefabKeepsNozzleContractAndBudget" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="441933583" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000207" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1027" name="OverlayObstacleBoundsMatchLegacyCollidersAndContainLaunchSiteColliders" fullname="RocketGame.Tests.HardwareTests.OverlayObstacleBoundsMatchLegacyCollidersAndContainLaunchSiteColliders" methodname="OverlayObstacleBoundsMatchLegacyCollidersAndContainLaunchSiteColliders" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="778282339" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.031878" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="WreckThreeMastAndSailCoverLegacyColliderCrossSections" fullname="RocketGame.Tests.HardwareTests.WreckThreeMastAndSailCoverLegacyColliderCrossSections" methodname="WreckThreeMastAndSailCoverLegacyColliderCrossSections" classname="RocketGame.Tests.HardwareTests" runstate="Runnable" seed="1595098222" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.020889" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1028" name="Phase1HardwareTests" fullname="RocketGame.Tests.Phase1HardwareTests" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.121323" total="28" passed="28" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1054" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.045079" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1042" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,0,&quot;ArcticLauncher_Tier0&quot;,6.5f,4.2f,4.5f,9.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,0,&quot;ArcticLauncher_Tier0&quot;,6.5f,4.2f,4.5f,9.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1477979749" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.011427" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1043" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,1,&quot;ArcticLauncher_Tier1&quot;,6.5f,4.2f,4.5f,9.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,1,&quot;ArcticLauncher_Tier1&quot;,6.5f,4.2f,4.5f,9.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="889843319" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002717" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,2,&quot;ArcticLauncher_Tier2&quot;,6.5f,4.2f,4.5f,9.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,2,&quot;ArcticLauncher_Tier2&quot;,6.5f,4.2f,4.5f,9.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1251766760" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002707" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1045" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,3,&quot;ArcticLauncher_Tier3&quot;,6.5f,4.2f,4.5f,9.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Arctic&quot;,3,&quot;ArcticLauncher_Tier3&quot;,6.5f,4.2f,4.5f,9.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1886655719" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002680" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1046" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,0,&quot;VolcanicLauncher_Tier0&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,0,&quot;VolcanicLauncher_Tier0&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="2142879676" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003822" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1047" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,1,&quot;VolcanicLauncher_Tier1&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,1,&quot;VolcanicLauncher_Tier1&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1515845156" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002697" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1048" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,2,&quot;VolcanicLauncher_Tier2&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,2,&quot;VolcanicLauncher_Tier2&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="650554791" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003118" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,3,&quot;VolcanicLauncher_Tier3&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Volcanic&quot;,3,&quot;VolcanicLauncher_Tier3&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1754676997" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002690" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,0,&quot;MegapolisLauncher_Tier0&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,0,&quot;MegapolisLauncher_Tier0&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="265259334" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003449" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,1,&quot;MegapolisLauncher_Tier1&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,1,&quot;MegapolisLauncher_Tier1&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="923593276" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002253" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,2,&quot;MegapolisLauncher_Tier2&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,2,&quot;MegapolisLauncher_Tier2&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="789990975" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002536" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,3,&quot;MegapolisLauncher_Tier3&quot;,6.5f,4.2f,4.5f,12.0f)" fullname="RocketGame.Tests.Phase1HardwareTests.LauncherHardwareIsSeatedOnPadWithBudgetsAndTint(&quot;Megapolis&quot;,3,&quot;MegapolisLauncher_Tier3&quot;,6.5f,4.2f,4.5f,12.0f)" methodname="LauncherHardwareIsSeatedOnPadWithBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1066476086" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003271" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1059" name="Phase1StageExhaustTexturesAreAuthoredAndBoundToFlightEffects" fullname="RocketGame.Tests.Phase1HardwareTests.Phase1StageExhaustTexturesAreAuthoredAndBoundToFlightEffects" methodname="Phase1StageExhaustTexturesAreAuthoredAndBoundToFlightEffects" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1039400236" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.017189" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1041" name="RocketHardwareKeepsNozzleContractBudgetsAndTint" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.033751" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1029" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,0,&quot;FrostPike_Tier0&quot;,5.1f,3.0f,2.25f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,0,&quot;FrostPike_Tier0&quot;,5.1f,3.0f,2.25f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1724869371" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.005875" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,1,&quot;FrostPike_Tier1&quot;,5.1f,3.0f,2.25f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,1,&quot;FrostPike_Tier1&quot;,5.1f,3.0f,2.25f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="175557889" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002042" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,2,&quot;FrostPike_Tier2&quot;,5.1f,3.0f,2.25f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,2,&quot;FrostPike_Tier2&quot;,5.1f,3.0f,2.25f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="394998147" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002220" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,3,&quot;FrostPike_Tier3&quot;,5.1f,3.0f,2.25f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Arctic&quot;,3,&quot;FrostPike_Tier3&quot;,5.1f,3.0f,2.25f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1103012234" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002032" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,0,&quot;CinderHauler_Tier0&quot;,5.35f,3.5f,2.8f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,0,&quot;CinderHauler_Tier0&quot;,5.35f,3.5f,2.8f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="48245781" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003243" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,1,&quot;CinderHauler_Tier1&quot;,5.35f,3.5f,2.8f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,1,&quot;CinderHauler_Tier1&quot;,5.35f,3.5f,2.8f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1431071953" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002135" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,2,&quot;CinderHauler_Tier2&quot;,5.35f,3.5f,2.8f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,2,&quot;CinderHauler_Tier2&quot;,5.35f,3.5f,2.8f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="51327327" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002191" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,3,&quot;CinderHauler_Tier3&quot;,5.35f,3.5f,2.8f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Volcanic&quot;,3,&quot;CinderHauler_Tier3&quot;,5.35f,3.5f,2.8f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="548558681" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002139" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,0,&quot;SkylineDart_Tier0&quot;,6.1f,3.6f,2.2f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,0,&quot;SkylineDart_Tier0&quot;,6.1f,3.6f,2.2f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="76104119" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003217" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,1,&quot;SkylineDart_Tier1&quot;,6.1f,3.6f,2.2f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,1,&quot;SkylineDart_Tier1&quot;,6.1f,3.6f,2.2f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1516486463" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002098" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1039" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,2,&quot;SkylineDart_Tier2&quot;,6.1f,3.6f,2.2f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,2,&quot;SkylineDart_Tier2&quot;,6.1f,3.6f,2.2f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="636861939" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002075" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1040" name="RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,3,&quot;SkylineDart_Tier3&quot;,6.1f,3.6f,2.2f)" fullname="RocketGame.Tests.Phase1HardwareTests.RocketHardwareKeepsNozzleContractBudgetsAndTint(&quot;Megapolis&quot;,3,&quot;SkylineDart_Tier3&quot;,6.1f,3.6f,2.2f)" methodname="RocketHardwareKeepsNozzleContractBudgetsAndTint" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1176477753" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002600" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1058" name="StageConfigsWireAllFourRocketAndLauncherTiers" fullname="RocketGame.Tests.Phase1HardwareTests.StageConfigsWireAllFourRocketAndLauncherTiers" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.023055" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1055" name="StageConfigsWireAllFourRocketAndLauncherTiers(&quot;Stage02_ArcticHarbor&quot;,&quot;Arctic&quot;,&quot;FrostPike&quot;,&quot;ArcticLauncher&quot;)" fullname="RocketGame.Tests.Phase1HardwareTests.StageConfigsWireAllFourRocketAndLauncherTiers(&quot;Stage02_ArcticHarbor&quot;,&quot;Arctic&quot;,&quot;FrostPike&quot;,&quot;ArcticLauncher&quot;)" methodname="StageConfigsWireAllFourRocketAndLauncherTiers" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1726963969" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.007344" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="StageConfigsWireAllFourRocketAndLauncherTiers(&quot;Stage03_VolcanicCanyon&quot;,&quot;Volcanic&quot;,&quot;CinderHauler&quot;,&quot;VolcanicLauncher&quot;)" fullname="RocketGame.Tests.Phase1HardwareTests.StageConfigsWireAllFourRocketAndLauncherTiers(&quot;Stage03_VolcanicCanyon&quot;,&quot;Volcanic&quot;,&quot;CinderHauler&quot;,&quot;VolcanicLauncher&quot;)" methodname="StageConfigsWireAllFourRocketAndLauncherTiers" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1812255148" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.007730" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="StageConfigsWireAllFourRocketAndLauncherTiers(&quot;Stage04_MegapolisAtoll&quot;,&quot;Megapolis&quot;,&quot;SkylineDart&quot;,&quot;MegapolisLauncher&quot;)" fullname="RocketGame.Tests.Phase1HardwareTests.StageConfigsWireAllFourRocketAndLauncherTiers(&quot;Stage04_MegapolisAtoll&quot;,&quot;Megapolis&quot;,&quot;SkylineDart&quot;,&quot;MegapolisLauncher&quot;)" methodname="StageConfigsWireAllFourRocketAndLauncherTiers" classname="RocketGame.Tests.Phase1HardwareTests" runstate="Runnable" seed="1280137811" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.006985" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1060" name="Phase2HardwareTests" fullname="RocketGame.Tests.Phase2HardwareTests" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.239788" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1061" name="BeaconEmissionRulesRejectRound1WhiteClippingEmission" fullname="RocketGame.Tests.Phase2HardwareTests.BeaconEmissionRulesRejectRound1WhiteClippingEmission" methodname="BeaconEmissionRulesRejectRound1WhiteClippingEmission" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="1031312540" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000682" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1069" name="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume" fullname="RocketGame.Tests.Phase2HardwareTests.DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.011805" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1066" name="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume(&quot;Arctic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume(&quot;Arctic&quot;)" methodname="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="178927759" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.006575" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume(&quot;Volcanic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume(&quot;Volcanic&quot;)" methodname="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="1638207305" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002354" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume(&quot;Megapolis&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume(&quot;Megapolis&quot;)" methodname="DebrisPrefabsHaveThreeLodsShareAllowedMaterialsAndFitTargetVolume" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="1245836026" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002225" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1074" name="DesertOverlayPresenterAndConfigRemainUnchangedByPhase2" fullname="RocketGame.Tests.Phase2HardwareTests.DesertOverlayPresenterAndConfigRemainUnchangedByPhase2" methodname="DesertOverlayPresenterAndConfigRemainUnchangedByPhase2" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="1763101584" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000587" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1073" name="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog" fullname="RocketGame.Tests.Phase2HardwareTests.StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002141" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1070" name="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog(&quot;Arctic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog(&quot;Arctic&quot;)" methodname="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="64040211" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.001106" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1071" name="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog(&quot;Volcanic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog(&quot;Volcanic&quot;)" methodname="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="1559492232" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000177" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1072" name="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog(&quot;Megapolis&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog(&quot;Megapolis&quot;)" methodname="StageConfigWiresHardwareOverlayPresenterAndPreservesPhase1Catalog" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="1138277047" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000144" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1078" name="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract" fullname="RocketGame.Tests.Phase2HardwareTests.StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.167994" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1075" name="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract(&quot;Arctic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract(&quot;Arctic&quot;)" methodname="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="49620697" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.040455" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1076" name="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract(&quot;Volcanic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract(&quot;Volcanic&quot;)" methodname="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="871721936" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.045461" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1077" name="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract(&quot;Megapolis&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract(&quot;Megapolis&quot;)" methodname="StagePresenterReplacesOnlyLegacyTargetAndDebrisVisualsAndKeepsHitboxLowQualityAndVictoryContract" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="811560159" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.081456" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1065" name="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon" fullname="RocketGame.Tests.Phase2HardwareTests.TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.053785" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1062" name="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon(&quot;Arctic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon(&quot;Arctic&quot;)" methodname="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="531909339" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.027032" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon(&quot;Volcanic&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon(&quot;Volcanic&quot;)" methodname="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="745888121" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.011859" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1064" name="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon(&quot;Megapolis&quot;)" fullname="RocketGame.Tests.Phase2HardwareTests.TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon(&quot;Megapolis&quot;)" methodname="TargetPrefabsHaveAuthoredLodsBudgetsFitHitboxAndIntegratedBeacon" classname="RocketGame.Tests.Phase2HardwareTests" runstate="Runnable" seed="460115766" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.013222" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1079" name="SaveManagerTests" fullname="RocketGame.Tests.SaveManagerTests" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.075357" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1083" name="ANewerSaveCannotBeOverwrittenByTheCurrentGame" fullname="RocketGame.Tests.SaveManagerTests.ANewerSaveCannotBeOverwrittenByTheCurrentGame" methodname="ANewerSaveCannotBeOverwrittenByTheCurrentGame" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" seed="1946151372" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.014214" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[The existing campaign was saved by a newer version. Progress in this session will not replace it.
+]]></output>
+            </test-case>
+            <test-case id="1085" name="CorruptionRecoversTheLastValidBackup" fullname="RocketGame.Tests.SaveManagerTests.CorruptionRecoversTheLastValidBackup" methodname="CorruptionRecoversTheLastValidBackup" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" seed="2132124026" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.023980" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1084" name="OlderSavesUseDefaultGuideAndJoystickSettings" fullname="RocketGame.Tests.SaveManagerTests.OlderSavesUseDefaultGuideAndJoystickSettings" methodname="OlderSavesUseDefaultGuideAndJoystickSettings" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" seed="860031910" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003297" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1082" name="UnrecognizableSavePreservesTheLastValidBackup" fullname="RocketGame.Tests.SaveManagerTests.UnrecognizableSavePreservesTheLastValidBackup" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.032397" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1080" name="UnrecognizableSavePreservesTheLastValidBackup(&quot;{}&quot;)" fullname="RocketGame.Tests.SaveManagerTests.UnrecognizableSavePreservesTheLastValidBackup(&quot;{}&quot;)" methodname="UnrecognizableSavePreservesTheLastValidBackup" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" seed="1596131694" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.015684" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1081" name="UnrecognizableSavePreservesTheLastValidBackup(&quot;{bad json&quot;)" fullname="RocketGame.Tests.SaveManagerTests.UnrecognizableSavePreservesTheLastValidBackup(&quot;{bad json&quot;)" methodname="UnrecognizableSavePreservesTheLastValidBackup" classname="RocketGame.Tests.SaveManagerTests" runstate="Runnable" seed="1548232716" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.016007" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1086" name="StagePresentationTests" fullname="RocketGame.Tests.StagePresentationTests" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.068761" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1099" name="FastCourseSweepCanCollectTheCoreAndRetryRestoresIt" fullname="RocketGame.Tests.StagePresentationTests.FastCourseSweepCanCollectTheCoreAndRetryRestoresIt" methodname="FastCourseSweepCanCollectTheCoreAndRetryRestoresIt" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1341717032" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.001236" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1096" name="GeneratedCourseHasACompleteRouteAndResetHazards" fullname="RocketGame.Tests.StagePresentationTests.GeneratedCourseHasACompleteRouteAndResetHazards" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.003312" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1092" name="GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage01_DesertOutpost&quot;,14,0)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage01_DesertOutpost&quot;,14,0)" methodname="GeneratedCourseHasACompleteRouteAndResetHazards" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1103750495" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.001880" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1093" name="GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage02_ArcticHarbor&quot;,13,1)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage02_ArcticHarbor&quot;,13,1)" methodname="GeneratedCourseHasACompleteRouteAndResetHazards" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1307900796" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000328" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1094" name="GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage03_VolcanicCanyon&quot;,14,3)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage03_VolcanicCanyon&quot;,14,3)" methodname="GeneratedCourseHasACompleteRouteAndResetHazards" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1555163946" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000178" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1095" name="GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage04_MegapolisAtoll&quot;,11,2)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedCourseHasACompleteRouteAndResetHazards(&quot;Stage04_MegapolisAtoll&quot;,11,2)" methodname="GeneratedCourseHasACompleteRouteAndResetHazards" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1727067283" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000227" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1091" name="GeneratedStageHasAVisibleSkyAndLight" fullname="RocketGame.Tests.StagePresentationTests.GeneratedStageHasAVisibleSkyAndLight" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.001742" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1087" name="GeneratedStageHasAVisibleSkyAndLight(&quot;Stage01_DesertOutpost&quot;)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedStageHasAVisibleSkyAndLight(&quot;Stage01_DesertOutpost&quot;)" methodname="GeneratedStageHasAVisibleSkyAndLight" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="182068934" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000976" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1088" name="GeneratedStageHasAVisibleSkyAndLight(&quot;Stage02_ArcticHarbor&quot;)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedStageHasAVisibleSkyAndLight(&quot;Stage02_ArcticHarbor&quot;)" methodname="GeneratedStageHasAVisibleSkyAndLight" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1750034571" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000127" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="GeneratedStageHasAVisibleSkyAndLight(&quot;Stage03_VolcanicCanyon&quot;)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedStageHasAVisibleSkyAndLight(&quot;Stage03_VolcanicCanyon&quot;)" methodname="GeneratedStageHasAVisibleSkyAndLight" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1988638358" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1090" name="GeneratedStageHasAVisibleSkyAndLight(&quot;Stage04_MegapolisAtoll&quot;)" fullname="RocketGame.Tests.StagePresentationTests.GeneratedStageHasAVisibleSkyAndLight(&quot;Stage04_MegapolisAtoll&quot;)" methodname="GeneratedStageHasAVisibleSkyAndLight" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1645927121" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1098" name="HazardTelegraphsForASecondAndResetsOnRetry" fullname="RocketGame.Tests.StagePresentationTests.HazardTelegraphsForASecondAndResetsOnRetry" methodname="HazardTelegraphsForASecondAndResetsOnRetry" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="779319389" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.002245" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1097" name="RouteGuidesCanBeHiddenWithoutRemovingTheCourse" fullname="RocketGame.Tests.StagePresentationTests.RouteGuidesCanBeHiddenWithoutRemovingTheCourse" methodname="RouteGuidesCanBeHiddenWithoutRemovingTheCourse" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="532943825" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.000566" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1104" name="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier" fullname="RocketGame.Tests.StagePresentationTests.SignaturePreviewHasItsHullAndRearNozzleAtEveryTier" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.058270" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1100" name="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;DuneRunner&quot;,&quot;Ivory fuselage&quot;,-2.42f)" fullname="RocketGame.Tests.StagePresentationTests.SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;DuneRunner&quot;,&quot;Ivory fuselage&quot;,-2.42f)" methodname="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="73559940" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.015492" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1101" name="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;FrostPike&quot;,&quot;Frost Pike hull&quot;,-2.4f)" fullname="RocketGame.Tests.StagePresentationTests.SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;FrostPike&quot;,&quot;Frost Pike hull&quot;,-2.4f)" methodname="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="2057213315" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.013623" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1102" name="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;CinderHauler&quot;,&quot;Cinder Hauler hull&quot;,-2.45f)" fullname="RocketGame.Tests.StagePresentationTests.SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;CinderHauler&quot;,&quot;Cinder Hauler hull&quot;,-2.45f)" methodname="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1758467404" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.013763" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1103" name="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;SkylineDart&quot;,&quot;Skyline Dart hull&quot;,-2.79f)" fullname="RocketGame.Tests.StagePresentationTests.SignaturePreviewHasItsHullAndRearNozzleAtEveryTier(&quot;SkylineDart&quot;,&quot;Skyline Dart hull&quot;,-2.79f)" methodname="SignaturePreviewHasItsHullAndRearNozzleAtEveryTier" classname="RocketGame.Tests.StagePresentationTests" runstate="Runnable" seed="1161121078" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.014471" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1105" name="TextureUpgradeTests" fullname="RocketGame.Tests.TextureUpgradeTests" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.239445" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1110" name="GeneratedStageMeshesHaveUv0AndTangents" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageMeshesHaveUv0AndTangents" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.106454" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1106" name="GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage01_DesertOutpost&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage01_DesertOutpost&quot;)" methodname="GeneratedStageMeshesHaveUv0AndTangents" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="2001264584" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.006893" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1107" name="GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage02_ArcticHarbor&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage02_ArcticHarbor&quot;)" methodname="GeneratedStageMeshesHaveUv0AndTangents" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="278847738" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.005719" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1108" name="GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage03_VolcanicCanyon&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage03_VolcanicCanyon&quot;)" methodname="GeneratedStageMeshesHaveUv0AndTangents" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1112825023" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.008872" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1109" name="GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage04_MegapolisAtoll&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageMeshesHaveUv0AndTangents(&quot;Stage04_MegapolisAtoll&quot;)" methodname="GeneratedStageMeshesHaveUv0AndTangents" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="565748567" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:04Z" duration="0.084207" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1115" name="GeneratedStageUsesTexturedSurfaceFamilies" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageUsesTexturedSurfaceFamilies" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.074849" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1111" name="GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage01_DesertOutpost&quot;,&quot;Sandstone&quot;,&quot;Stage water&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage01_DesertOutpost&quot;,&quot;Sandstone&quot;,&quot;Stage water&quot;)" methodname="GeneratedStageUsesTexturedSurfaceFamilies" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="99193254" result="Passed" start-time="2026-12-16 03:43:04Z" end-time="2026-12-16 03:43:05Z" duration="0.025215" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1112" name="GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage02_ArcticHarbor&quot;,&quot;Ice&quot;,&quot;Stage water&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage02_ArcticHarbor&quot;,&quot;Ice&quot;,&quot;Stage water&quot;)" methodname="GeneratedStageUsesTexturedSurfaceFamilies" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="731511519" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.014853" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1113" name="GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage03_VolcanicCanyon&quot;,&quot;Basalt&quot;,&quot;Stage water&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage03_VolcanicCanyon&quot;,&quot;Basalt&quot;,&quot;Stage water&quot;)" methodname="GeneratedStageUsesTexturedSurfaceFamilies" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1508014248" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.016024" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1114" name="GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage04_MegapolisAtoll&quot;,&quot;CityFacade&quot;,&quot;Stage water&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.GeneratedStageUsesTexturedSurfaceFamilies(&quot;Stage04_MegapolisAtoll&quot;,&quot;CityFacade&quot;,&quot;Stage water&quot;)" methodname="GeneratedStageUsesTexturedSurfaceFamilies" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="301924986" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.017078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1129" name="LauncherPrefabsUseTexturedSurfaces" fullname="RocketGame.Tests.TextureUpgradeTests.LauncherPrefabsUseTexturedSurfaces" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.008775" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1126" name="LauncherPrefabsUseTexturedSurfaces(&quot;Launcher_1&quot;,&quot;Painted&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.LauncherPrefabsUseTexturedSurfaces(&quot;Launcher_1&quot;,&quot;Painted&quot;)" methodname="LauncherPrefabsUseTexturedSurfaces" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1801577618" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.004345" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1127" name="LauncherPrefabsUseTexturedSurfaces(&quot;Launcher_Arctic&quot;,&quot;Painted&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.LauncherPrefabsUseTexturedSurfaces(&quot;Launcher_Arctic&quot;,&quot;Painted&quot;)" methodname="LauncherPrefabsUseTexturedSurfaces" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1656777955" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.001835" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="LauncherPrefabsUseTexturedSurfaces(&quot;DuneRunner_Launcher_4&quot;,&quot;Painted&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.LauncherPrefabsUseTexturedSurfaces(&quot;DuneRunner_Launcher_4&quot;,&quot;Painted&quot;)" methodname="LauncherPrefabsUseTexturedSurfaces" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1796281098" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.001459" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1130" name="PackedSurfaceTexturesHaveUrpImportSettings" fullname="RocketGame.Tests.TextureUpgradeTests.PackedSurfaceTexturesHaveUrpImportSettings" methodname="PackedSurfaceTexturesHaveUrpImportSettings" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="478885699" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.006966" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1125" name="RocketPrefabsUseTexturedHullAndHardwareMaterials" fullname="RocketGame.Tests.TextureUpgradeTests.RocketPrefabsUseTexturedHullAndHardwareMaterials" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.031350" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1121" name="RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;DuneRunner&quot;,&quot;Ivory fuselage&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;DuneRunner&quot;,&quot;Ivory fuselage&quot;)" methodname="RocketPrefabsUseTexturedHullAndHardwareMaterials" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1096231793" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.008922" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1122" name="RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;FrostPike&quot;,&quot;Frost Pike hull&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;FrostPike&quot;,&quot;Frost Pike hull&quot;)" methodname="RocketPrefabsUseTexturedHullAndHardwareMaterials" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1272173271" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.007009" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1123" name="RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;CinderHauler&quot;,&quot;Cinder Hauler hull&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;CinderHauler&quot;,&quot;Cinder Hauler hull&quot;)" methodname="RocketPrefabsUseTexturedHullAndHardwareMaterials" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1854668137" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.006297" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1124" name="RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;SkylineDart&quot;,&quot;Skyline Dart hull&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.RocketPrefabsUseTexturedHullAndHardwareMaterials(&quot;SkylineDart&quot;,&quot;Skyline Dart hull&quot;)" methodname="RocketPrefabsUseTexturedHullAndHardwareMaterials" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="87513721" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.007432" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1120" name="StageSkyMaterialsUseCloudAtmosphere" fullname="RocketGame.Tests.TextureUpgradeTests.StageSkyMaterialsUseCloudAtmosphere" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.003821" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1116" name="StageSkyMaterialsUseCloudAtmosphere(&quot;Stage01_DesertOutpost&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.StageSkyMaterialsUseCloudAtmosphere(&quot;Stage01_DesertOutpost&quot;)" methodname="StageSkyMaterialsUseCloudAtmosphere" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="785390361" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.001576" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1117" name="StageSkyMaterialsUseCloudAtmosphere(&quot;Stage02_ArcticHarbor&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.StageSkyMaterialsUseCloudAtmosphere(&quot;Stage02_ArcticHarbor&quot;)" methodname="StageSkyMaterialsUseCloudAtmosphere" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1526174188" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.000269" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1118" name="StageSkyMaterialsUseCloudAtmosphere(&quot;Stage03_VolcanicCanyon&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.StageSkyMaterialsUseCloudAtmosphere(&quot;Stage03_VolcanicCanyon&quot;)" methodname="StageSkyMaterialsUseCloudAtmosphere" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1620447769" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.000258" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1119" name="StageSkyMaterialsUseCloudAtmosphere(&quot;Stage04_MegapolisAtoll&quot;)" fullname="RocketGame.Tests.TextureUpgradeTests.StageSkyMaterialsUseCloudAtmosphere(&quot;Stage04_MegapolisAtoll&quot;)" methodname="StageSkyMaterialsUseCloudAtmosphere" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="1847826444" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.000223" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1131" name="SurfaceLibraryReferencesAllPackedMaps" fullname="RocketGame.Tests.TextureUpgradeTests.SurfaceLibraryReferencesAllPackedMaps" methodname="SurfaceLibraryReferencesAllPackedMaps" classname="RocketGame.Tests.TextureUpgradeTests" runstate="Runnable" seed="699884343" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.004341" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1138" name="Unity.Addressables.DocExampleCode.Editor.Tests.dll" fullname="D:/Android development/rocket-game-for-android/Library/ScriptAssemblies/Unity.Addressables.DocExampleCode.Editor.Tests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.002109" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="17168" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1139" name="AddressableAssets" fullname="AddressableAssets" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.001641" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1140" name="DocExampleCode" fullname="AddressableAssets.DocExampleCode" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.001310" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1136" name="TestStub" fullname="AddressableAssets.DocExampleCode.TestStub" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.000977" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1137" name="RequiredTest" fullname="AddressableAssets.DocExampleCode.TestStub.RequiredTest" methodname="RequiredTest" classname="AddressableAssets.DocExampleCode.TestStub" runstate="Runnable" seed="1243455985" result="Passed" start-time="2026-12-16 03:43:05Z" end-time="2026-12-16 03:43:05Z" duration="0.000157" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/rockz/AppData/LocalLow/Rocket Arcade/Rocket Arcade\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
