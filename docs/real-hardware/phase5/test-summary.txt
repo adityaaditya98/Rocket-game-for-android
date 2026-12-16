@@ -1,0 +1,18 @@
+PHASE 5 TEST SUMMARY
+EditMode: Passed total=142 passed=142 failed=0 skipped=0 (134 previous + 8 new Phase 5 tests)
+PlayMode: Passed total=42 passed=42 failed=0 skipped=0 (previous 42 preserved)
+Campaign: 36/36 PASS (docs/real-hardware/phase5/test-campaign.txt)
+Syntax: PASS (docs/real-hardware/phase5/test-syntax.txt)
+
+New Phase 5 EditMode tests:
+- RocketGame.Tests.Phase5HardwareTests.MegapolisBackdropMaterialsHaveGpuInstancingEnabled (6 Megapolis city-kit materials keep GPU instancing enabled, URP/Lit)
+- RocketGame.Tests.Phase5HardwareTests.PresenterRetunesCityBackdropLodThresholdsOnOverlayInstances (CityTower/CityQuay LOD thresholds .95/.45/0, LOD1 shadows off, SRP Batcher paused while city overlay active and restored on release; other landmark thresholds untouched)
+- RocketGame.Tests.Phase5HardwareTests.DevelopmentProbeSourceIsFullyGuardedByDevelopmentBuild (Phase0FrameProbe.cs fully wrapped in single #if DEVELOPMENT_BUILD ... #endif, no #else)
+- RocketGame.Tests.Phase5SaveCompatibilityTests.PreVersionSaveWithCashLoadsWithDefaultsAndRoundTrips
+- RocketGame.Tests.Phase5SaveCompatibilityTests.OlderSchemaMissingNewerSettingsPreservesAllKnownFields
+- RocketGame.Tests.Phase5SaveCompatibilityTests.CampaignCompleteDeviceSaveFixtureLoadsWithAllProgressPreserved
+- RocketGame.Tests.Phase5SaveCompatibilityTests.NewerVersionPrimaryOrBackupIsReadOnlyAndNeverOverwritten
+- RocketGame.Tests.Phase5SaveCompatibilityTests.OldSaveCorruptionStillRecoversLastValidBackup
+
+Existing suites preserved unchanged; no tests weakened. Campaign rules and C# syntax checks re-run on the final tree.
+Raw NUnit XML: test-results-editmode.xml, test-results-playmode.xml; campaign/syntax logs: test-campaign.txt, test-syntax.txt.

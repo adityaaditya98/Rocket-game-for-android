@@ -20,13 +20,13 @@
     "contentScriptsSha256": {
       "build_phase4_audio.py": "98480023835cbb30c7c939ffbe72e547fbc68863dd84e015f0e48b14b4ff6215",
       "build_phase4_artifacts.py": "7249b09a6e2957f4559a4e7176969ea6c921b603db961e410643a6c2112a2d09",
-      "validate_hardware.py": "4499c5ac8f83084ec3b872b2565db681dc0e6bc1abf2ceb6ca69d84b595f01d6"
+      "validate_hardware.py": "b1da09b48df8e3e5e42cb417517ed187de04f651194c5e0acae36eb82f7fbb86"
     },
     "runtimeSha256": {
-      "Assets/Game/Core/StageHardwarePresenter.cs": "50a0858777b381957318a440041b90b61cab21f5fe07726ba4ee1158479c26fc",
+      "Assets/Game/Core/StageHardwarePresenter.cs": "534d0ab6b48dfac095b81837dcd005767124ce592f816f751e1865ae5fea5049",
       "Assets/Game/Core/StageWorld.cs": "000b5f0c8e6d18b514be33eb59e388d6048faba958702d9a6fe9ee41cf3b82fb",
       "Assets/Game/Core/ArcadeAudio.cs": "b7943a6c2e1ca3f067145c139b9d0ffed4abd054fd384190d34469f606338f4a",
-      "Assets/Game/Core/GameBootstrap.cs": "afac9e013e1f33f38a45d563c51040a8475c3d5385bac25e06e9e63682c4017e",
+      "Assets/Game/Core/GameBootstrap.cs": "0e9cbf0aea77969178cd2a18d416057f93aa804bd574ce1a093bb70e0576d210",
       "Assets/Game/Core/StageDefinition.cs": "2a5ac4c0eab7e55b0b2058da7a5a41028660e140f61c44629bd7ff8166161306"
     },
     "editorSha256": {
@@ -60,7 +60,7 @@
     "Core_Dark": {
       "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Core_Dark.mat",
       "guid": "89267903eb83cd14abc9e48d4264f718",
-      "sha256": "b6dc0c7a05f93f6ffe017fed9905db1510f031e9aeecd8aee0e99a790ccc8a2d",
+      "sha256": "253f848a288a584ebddea2cdf441da65ec4c7d7ac6f228d13e0434444ed5f3d1",
       "shaderGuid": "933532a4fcc9baf4fa0491de14d08ed7",
       "baseColor": [
         0.34,
@@ -98,7 +98,7 @@
     "Core_Gold": {
       "asset": "Assets/Game/Content/Hardware/Volcanic/Materials/Core_Gold.mat",
       "guid": "a8563610228d7844eafdb4e033c6570e",
-      "sha256": "8d4beda7ba511fac8ab72a77ae7b7c4d0dc817f55c8be9b8bf0f72074c6bfa07",
+      "sha256": "e5bf45940d3d495c15de60aa9b2fc2690e2aa5abbf1b89b5e5bafa4b637d503a",
       "shaderGuid": "933532a4fcc9baf4fa0491de14d08ed7",
       "baseColor": [
         1.0,
@@ -242,7 +242,7 @@
   "overlay": {
     "prefab": "Assets/Game/Content/Hardware/Volcanic/Prefabs/Environment/VolcanicHardwareOverlay.prefab",
     "prefabGuid": "5aa0a888fdde2224c968c87ea141c4c8",
-    "prefabSha256": "9c6933e5dfd116addc9d150f35a9cf355806862c1da94807d059c1aea9a9fef9",
+    "prefabSha256": "dc99f06625d68a892a3ced0caeaf237ca117b49c0052b670d25578f2e311cc2b",
     "colliderFree": true,
     "childCount": 67,
     "movingHazardChildren": 3,
@@ -323,7 +323,7 @@
       "debrisPrefab": "5a980b2f41e4efb439da640dcd5adec7",
       "scriptGuid": "1996b86119222284aa9d3c661a670368",
       "scriptGuidMatches": true,
-      "hardwareCoreFileId": "5620654536889188010",
+      "hardwareCoreFileId": "68144035902087165",
       "hardwareCoreIsLocalObject": true,
       "hardwareCoreIsCashCoreInstance": true
     },
@@ -367,7 +367,7 @@
     "configSha256": "e5c13155b622ac134572ddc59d9bc613da5e46fe726af022f13bad7ccd38d752",
     "environmentHardwareGuid": "5aa0a888fdde2224c968c87ea141c4c8",
     "overlayGuid": "5aa0a888fdde2224c968c87ea141c4c8",
-    "overlaySha256": "9c6933e5dfd116addc9d150f35a9cf355806862c1da94807d059c1aea9a9fef9",
+    "overlaySha256": "dc99f06625d68a892a3ced0caeaf237ca117b49c0052b670d25578f2e311cc2b",
     "pickupClipGuid": "bc1557f1f249382469f53bc3cdb55fd4",
     "pickupClipAsset": "Assets/Game/Content/Hardware/Shared/Audio/ui_pickup.wav",
     "pickupClipMatchesShared": true,

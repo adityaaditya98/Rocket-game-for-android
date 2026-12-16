@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace RocketGame
 {
@@ -24,6 +25,13 @@ namespace RocketGame
 
         private StageWorld world;
         private bool applied;
+        private bool srpBatchingDisabled;
+        private const float CityBackdropRange = 1300f;
+        private readonly List<Transform> cityBackdrop = new List<Transform>();
+        private Camera cachedCamera;
+        private Vector3 lastCullPosition;
+        private bool cullInitialized;
+        private readonly List<CourseHazard> hazards = new List<CourseHazard>();
         private bool[] hazardWasActive;
         private FlightEffects effects;
 
@@ -58,7 +66,7 @@ namespace RocketGame
             if (world == null) return;
             applied = true;
 
-            var hazards = CollectHazards();
+            RefreshHazards();
             var warningRoots = new List<Transform>();
             foreach (CourseHazard hazard in hazards)
                 if (hazard != null && hazard.Warning != null) warningRoots.Add(hazard.Warning.transform);
@@ -90,6 +98,24 @@ namespace RocketGame
             // move under world.Details (Low quality hides that whole hierarchy).
             var childSnapshot = new List<Transform>();
             foreach (Transform child in transform) childSnapshot.Add(child);
+            bool hasCityBackdrop = false;
+            cityBackdrop.Clear();
+            foreach (Transform child in childSnapshot)
+                if (TuneCityBackdropLods(child))
+                {
+                    hasCityBackdrop = true;
+                    cityBackdrop.Add(child);
+                }
+            // GPU instancing (enabled on the Megapolis city-kit materials) batches the 300 repeated CityTower /
+            // CityQuay prefab instances into a handful of instanced draws, but Unity's SRP Batcher takes priority
+            // over instancing while enabled. Disable SRP batching only while a city-backdrop overlay (Megapolis)
+            // is active; every other stage keeps the SRP Batcher and its existing draw-call profile. Restored in
+            // OnDestroy when the stage unloads.
+            if (hasCityBackdrop && GraphicsSettings.useScriptableRenderPipelineBatching)
+            {
+                GraphicsSettings.useScriptableRenderPipelineBatching = false;
+                srpBatchingDisabled = true;
+            }
             var hazardCursor = new Dictionary<string, int>();
             foreach (Transform child in childSnapshot)
             {
@@ -123,21 +149,86 @@ namespace RocketGame
                 hazardWasActive[i] = hazards[i] != null && hazards[i].Body != null && hazards[i].Body.gameObject.activeSelf;
         }
 
-        private List<CourseHazard> CollectHazards()
+        /// <summary>Phase 5 distance culling for the Megapolis city backdrop: repeated CityTower/CityQuay
+        /// instances farther than 1300 m from the flight camera are deactivated (haze-obscured districts) so the
+        /// flight camera draws only the nearest district plus the authored skyline/bridges/landmarks. Purely
+        /// visual, re-evaluated only when the camera moves >24 m; colliders/routes/hazards are untouched.</summary>
+        private void UpdateCityBackdropCulling()
         {
-            var result = new List<CourseHazard>();
-            if (world == null) return result;
+            if (cityBackdrop.Count == 0) return;
+            if (cachedCamera == null)
+                cachedCamera = Camera.allCamerasCount > 0 ? Camera.allCameras[0] : null;
+            if (cachedCamera == null) return;
+            Vector3 position = cachedCamera.transform.position;
+            if (cullInitialized && (position - lastCullPosition).sqrMagnitude < 576f) return;
+            lastCullPosition = position;
+            cullInitialized = true;
+            for (int i = 0; i < cityBackdrop.Count; i++)
+            {
+                Transform child = cityBackdrop[i];
+                if (child == null) continue;
+                bool show = Mathf.Abs(child.position.z - position.z) <= CityBackdropRange;
+                if (child.gameObject.activeSelf != show) child.gameObject.SetActive(show);
+            }
+        }
+
+        /// <summary>Phase 5 performance hardening for the Megapolis city backdrop: the 240 CityTower + 60 CityQuay
+        /// instances keep their authored meshes/materials/LODs, but switch to the authored lower LODs earlier
+        /// (LOD0 only when large on screen, LOD2 for distant silhouettes) so flight-camera visible triangles stay
+        /// inside the 450k budget. Applied at runtime to overlay instances only; prefab LOD assets are untouched.</summary>
+        private static bool TuneCityBackdropLods(Transform child)
+        {
+            if (child == null) return false;
+            string n = child.name;
+            bool cityKit = n.StartsWith("CityTower_", System.StringComparison.Ordinal) ||
+                           n.StartsWith("CityQuay_", System.StringComparison.Ordinal);
+            if (!cityKit) return false;
+            LODGroup group = child.GetComponent<LODGroup>();
+            if (group == null) return true;
+            LOD[] lods = group.GetLODs();
+            if (lods.Length >= 2)
+            {
+                if (lods.Length >= 3)
+                {
+                    lods[0].screenRelativeTransitionHeight = .95f;
+                    lods[1].screenRelativeTransitionHeight = .45f;
+                    lods[2].screenRelativeTransitionHeight = 0f;
+                }
+                else
+                {
+                    lods[0].screenRelativeTransitionHeight = .95f;
+                    lods[1].screenRelativeTransitionHeight = 0f;
+                }
+                group.SetLODs(lods);
+                group.RecalculateBounds();
+            }
+            // Repeated city-kit backdrop instances never cast shadows (heavy shadows stay near heroes/obstacles/
+            // target). Authored meshes/materials/LODs are unchanged.
+            for (int lod = 0; lod < lods.Length; lod++)
+            {
+                Renderer[] renderers = lods[lod].renderers ?? new Renderer[0];
+                foreach (Renderer r in renderers)
+                    if (r != null) r.shadowCastingMode = ShadowCastingMode.Off;
+            }
+            return true;
+        }
+
+        /// <summary>Collects the legacy CourseHazard list once when the overlay is applied. LateUpdate reuses the
+        /// cached list so per-frame hazard/FX polling allocates nothing during flight (avoids periodic GC hitches).</summary>
+        private void RefreshHazards()
+        {
+            hazards.Clear();
+            if (world == null) return;
             if (world.Hazards != null && world.Hazards.Length > 0)
             {
                 foreach (CourseHazard hazard in world.Hazards)
-                    if (hazard != null) result.Add(hazard);
+                    if (hazard != null) hazards.Add(hazard);
             }
-            if (result.Count == 0)
+            if (hazards.Count == 0)
             {
                 foreach (CourseHazard hazard in world.GetComponentsInChildren<CourseHazard>(true))
-                    if (hazard != null) result.Add(hazard);
+                    if (hazard != null) hazards.Add(hazard);
             }
-            return result;
         }
 
         private static CourseHazard NextHazard(List<CourseHazard> hazards, string hazardName, Dictionary<string, int> cursor)
@@ -188,12 +279,30 @@ namespace RocketGame
         // Low quality (hazard bodies are never parented under world.Details).
         private static bool IsKeptHazardVisual(Transform t) => t.name == "Falling ice";
 
+        /// <summary>Restores global rendering state changed for the Megapolis city backdrop (called from OnDestroy
+        /// when the stage unloads; public so EditMode tests can clean up deterministic runtime overrides).</summary>
+        public void ReleaseRuntimeOverrides()
+        {
+            if (srpBatchingDisabled)
+            {
+                GraphicsSettings.useScriptableRenderPipelineBatching = true;
+                srpBatchingDisabled = false;
+            }
+        }
+
+        private void OnDestroy()
+        {
+            ReleaseRuntimeOverrides();
+            if (hazards != null) hazards.Clear();
+            cityBackdrop.Clear();
+        }
+
         private void LateUpdate()
         {
             if (!applied) Apply();
             TickHardwareCore(Time.deltaTime);
+            UpdateCityBackdropCulling();
             if (effects == null || world == null) return;
-            var hazards = CollectHazards();
             if (hazardWasActive == null || hazardWasActive.Length != hazards.Count) hazardWasActive = new bool[hazards.Count];
             for (int i = 0; i < hazards.Count; i++)
             {

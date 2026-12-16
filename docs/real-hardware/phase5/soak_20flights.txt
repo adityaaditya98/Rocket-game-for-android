@@ -1,0 +1,64 @@
+PHASE 5 20-FLIGHT MIXED GAMEPLAY SOAK (AUTO/AUTO, real device taps+swipes, existing campaign-complete save)
+device=Redmi Note 8 Pro serial=cmkr6px47pugmzlv
+flights=20 (victories=11, crashes/misses=9) same-stage relaunches=12 stage deployments=8
+save: Flights 297 -> 317 (delta +20); Cash 1037990 -> 1106642; CompletedStages 15 -> 15; CurrentStage 3; Version 1; UnlockedStage 3
+unity_exceptions_total=0
+
+#01 desert    desert_victory         outcome=victory     dur=10.96s flights 297->298 cash 1037990->1039490 PSS 490219->473103 Graphics 169744KB windows=1 exc=0
+     t=20.01 frame=16.7/16.8/17.4 PASS
+#02 desert    desert_miss            outcome=auto_return dur=13.42s flights 298->299 cash 1039490->1040690 PSS 475633->472466 Graphics 168784KB windows=2 exc=0
+     t=35.01 frame=16.7/16.8/17.4 PASS
+     t=40.01 frame=16.7/16.8/17.4 PASS
+#03 desert    desert_victory         outcome=victory     dur=10.97s flights 299->300 cash 1040690->1042190 PSS 469850->474150 Graphics 169864KB windows=1 exc=0
+     t=55.01 frame=16.7/17.0/18.1 PASS
+#04 desert    desert_miss            outcome=auto_return dur=13.42s flights 300->301 cash 1042190->1043390 PSS 478906->473658 Graphics 168788KB windows=1 exc=0
+     t=75.01 frame=16.7/16.8/17.4 PASS
+#05 arctic    arctic_victory         outcome=victory     dur=14.58s flights 301->302 cash 1043390->1046490 PSS 473310->502502 Graphics 193400KB windows=2 exc=0
+     t=95.02 frame=16.7/16.8/17.4 PASS
+     t=100.02 frame=16.7/16.8/17.4 PASS
+#06 arctic    arctic_miss            outcome=auto_return dur=15.99s flights 302->303 cash 1046490->1048990 PSS 485770->483862 Graphics 174280KB windows=2 exc=0
+     t=120.02 frame=16.7/16.9/18.1 PASS
+     t=125.02 frame=16.7/16.9/18.1 PASS
+#07 arctic    arctic_victory         outcome=victory     dur=14.58s flights 303->304 cash 1048990->1052090 PSS 492571->487771 Graphics 177209KB windows=2 exc=0
+     t=140.02 frame=16.7/16.8/17.4 PASS
+     t=145.02 frame=16.7/16.8/17.4 PASS
+#08 arctic    arctic_miss            outcome=auto_return dur=15.98s flights 304->305 cash 1052090->1054590 PSS 492746->491050 Graphics 180024KB windows=2 exc=0
+     t=165.03 frame=16.7/16.9/18.1 PASS
+     t=170.03 frame=16.7/16.9/18.1 PASS
+#09 volcanic  volcanic_victory       outcome=victory     dur=18.21s flights 305->306 cash 1054590->1059990 PSS 485326->498694 Graphics 185740KB windows=2 exc=0
+     t=190.03 frame=16.7/16.8/17.4 PASS
+     t=195.03 frame=16.7/16.8/17.4 PASS
+#10 volcanic  volcanic_miss          outcome=auto_return dur=19.25s flights 306->307 cash 1059990->1064490 PSS 514963->538446 Graphics 225328KB windows=2 exc=0
+     t=215.03 frame=16.7/16.9/18.1 PASS
+     t=220.03 frame=16.7/16.9/18.0 PASS
+#11 volcanic  volcanic_victory       outcome=victory     dur=18.16s flights 307->308 cash 1064490->1069890 PSS 514602->506742 Graphics 193568KB windows=2 exc=0
+     t=240.04 frame=16.7/16.9/18.1 PASS
+     t=245.04 frame=16.7/17.0/18.1 PASS
+#12 volcanic  volcanic_miss          outcome=auto_return dur=19.14s flights 308->309 cash 1069890->1074390 PSS 515479->546850 Graphics 233392KB windows=3 exc=0
+     t=265.04 frame=16.7/16.8/17.4 PASS
+     t=270.04 frame=16.7/16.8/17.4 PASS
+     t=275.04 frame=16.7/16.8/17.4 PASS
+#13 megapolis megapolis_victory      outcome=victory     dur=22.53s flights 309->310 cash 1074390->1082590 PSS 531182->595262 Graphics 263552KB windows=4 exc=0
+     t=290.05 frame=16.7/16.8/17.4 PASS
+     t=295.05 frame=16.7/16.8/17.3 PASS
+     t=300.05 frame=16.7/16.8/17.4 PASS
+     t=305.05 frame=16.7/16.8/17.4 PASS
+#14 megapolis megapolis_early_crash  outcome=auto_return dur= 6.43s flights 310->311 cash 1082590->1084188 PSS 593594->567034 Graphics 235304KB windows=0 exc=0
+#15 megapolis megapolis_victory      outcome=victory     dur=22.52s flights 311->312 cash 1084188->1092388 PSS 568706->626250 Graphics 294504KB windows=4 exc=0
+     t=335.05 frame=16.7/16.8/17.4 PASS
+     t=340.05 frame=16.7/16.8/17.4 PASS
+     t=345.05 frame=16.7/16.8/17.4 PASS
+     t=350.05 frame=16.7/16.8/17.4 PASS
+#16 megapolis megapolis_early_crash  outcome=auto_return dur= 6.42s flights 312->313 cash 1092388->1093986 PSS 565378->598647 Graphics 266833KB windows=0 exc=0
+#17 desert    desert_victory         outcome=victory     dur=10.85s flights 313->314 cash 1093986->1095486 PSS 567570->569539 Graphics 251417KB windows=2 exc=0
+     t=380.06 frame=16.7/16.8/17.4 PASS
+     t=385.06 frame=16.7/16.8/17.3 PASS
+#18 arctic    arctic_victory         outcome=victory     dur=14.59s flights 314->315 cash 1095486->1098586 PSS 537966->547026 Graphics 228300KB windows=2 exc=0
+     t=400.06 frame=16.7/16.8/17.4 PASS
+     t=405.06 frame=16.7/16.8/17.4 PASS
+#19 volcanic  volcanic_victory       outcome=victory     dur=18.08s flights 315->316 cash 1098586->1103986 PSS 578151->551962 Graphics 232000KB windows=3 exc=0
+     t=425.06 frame=16.7/16.8/17.4 PASS
+     t=430.06 frame=16.7/16.8/17.4 PASS
+     t=435.07 frame=16.7/16.8/17.4 PASS
+#20 megapolis megapolis_victory      outcome=auto_return dur= 9.69s flights 316->317 cash 1103986->1106642 PSS 551562->585930 Graphics 249332KB windows=1 exc=0
+     t=455.07 frame=16.7/16.8/17.4 PASS

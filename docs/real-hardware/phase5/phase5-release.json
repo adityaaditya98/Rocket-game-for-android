@@ -1,0 +1,1412 @@
+{
+  "phase": "5",
+  "generated": "2026-12-16",
+  "manifestStatus": "phase5-release-candidate-awaiting-gate5",
+  "manifest": {
+    "total": 94,
+    "implemented_total": 94,
+    "phase0_5_implemented": 30,
+    "phase1_implemented": 27,
+    "phase2_implemented": 6,
+    "phase3_implemented": 27,
+    "phase4_implemented": 4,
+    "legacy_remaining": 0,
+    "legacyExemptions": 0,
+    "budgetAmendments": 7
+  },
+  "device": {
+    "model": "Redmi Note 8 Pro",
+    "serial": "cmkr6px47pugmzlv",
+    "resolution": "1080x2340",
+    "android": "16 / API 36",
+    "package": "com.RocketArcade.RocketArcade"
+  },
+  "apk": {
+    "path": "Builds/Android/RocketGame-Development.apk",
+    "bytes": 200071496,
+    "sha256": "7f1ec7124cf233fb54f8b35280e754dc938da7d98343724ba1cf359ac9ef2b33"
+  },
+  "releaseAab": {
+    "path": "Builds/Android/RocketGame-Release.aab",
+    "bytes": 198657453,
+    "sha256": "798a4847984ed4f95b752a0eb79269a2e1e07d18514f10c1a855f5afaef0bc14"
+  },
+  "tests": {
+    "editMode": {
+      "result": "Passed",
+      "total": 142,
+      "passed": 142,
+      "failed": 0,
+      "skipped": 0,
+      "file": "docs/real-hardware/phase5/test-results-editmode.xml",
+      "sha256": "8b135b640f3357e2cf564689bb836654559972b3bb7669efd39b40153217ab35"
+    },
+    "playMode": {
+      "result": "Passed",
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0,
+      "file": "docs/real-hardware/phase5/test-results-playmode.xml",
+      "sha256": "5e4a93c0cd266bbbe0aa78c3ca116566434e10dc8b64ee8b088ae3405bea7ab7"
+    },
+    "campaign": {
+      "file": "docs/real-hardware/phase5/test-campaign.txt",
+      "sha256": "0243ce1d1c21acb08bc1f12f76265e0da97baaa3e5bfe45024e093cafad49786",
+      "passed": 36,
+      "total": 36
+    },
+    "syntax": {
+      "file": "docs/real-hardware/phase5/test-syntax.txt",
+      "sha256": "9db9958ed78c6d75f8e21d198be3a85392c06cdb8dc4b483c3f5243b2ac04f0d",
+      "result": "passed"
+    }
+  },
+  "validation": {
+    "negativeLog": "docs/real-hardware/phase5/validator-negative-test.txt",
+    "negativeCases": 19,
+    "finalReport": "docs/real-hardware/phase5/validation-report-final.txt"
+  },
+  "evidence": [
+    {
+      "path": "docs/real-hardware/phase5/addressables-validation.txt",
+      "bytes": 2735,
+      "sha256": "9321c4aa64ac02f84a24069b3c449b51518b457639a5dee03d45a558742ee093"
+    },
+    {
+      "path": "docs/real-hardware/phase5/apk-build-log.txt",
+      "bytes": 419711,
+      "sha256": "db972bb7ece963d194084be258f4e8e6d1252f5346ac8366ba84c394e67da9e0"
+    },
+    {
+      "path": "docs/real-hardware/phase5/apk-info.txt",
+      "bytes": 7455,
+      "sha256": "afb77f51b88bacb0f975987aec50ebda4f7b53dd54cc05e534cfdcd226bd0437"
+    },
+    {
+      "path": "docs/real-hardware/phase5/course-colliders-arctic.json",
+      "bytes": 84252,
+      "sha256": "ad0e932326eec535e2246d80b9af6bfe8b40f2598e865990af44202e695ed33b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/course-colliders-desert.json",
+      "bytes": 84007,
+      "sha256": "943f28352135f7981f8c6a77d5d7a7696246a43d7548bc833cb4b32447ee5650"
+    },
+    {
+      "path": "docs/real-hardware/phase5/course-colliders-megapolis.json",
+      "bytes": 24964,
+      "sha256": "0283d5fb94938b0b0ba330c7ff40f5f7726df8ceccf82d6b9617b6b61d2b560e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/course-colliders-volcanic.json",
+      "bytes": 75308,
+      "sha256": "d6ae6ccc01d5abf463cee5d07b96d5a834d6f4a52c10915c9bb36f45e87ebe46"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device-info.txt",
+      "bytes": 2082,
+      "sha256": "e15afdf8aa752bd98950427895b8b0aa29b331c045839b33bff1b105265a0777"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_auto_04.0s.png",
+      "bytes": 1249048,
+      "sha256": "ba7c90a74c80e9428f59c3e55cba802fe4cf02372678b9f2a68e9f9c9197cb5e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_auto_13.2s.png",
+      "bytes": 898718,
+      "sha256": "0c06ce249cfddc0e888beddfb4ed2cb7e0096a10a1862cd4a4d9d28024f50ced"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_auto_14.0s.png",
+      "bytes": 1746958,
+      "sha256": "045f751cac6ac2041d9534ecd65d7fea8fab63389dadf9d2845111f90ffb101f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_auto_14.8s.png",
+      "bytes": 653398,
+      "sha256": "0308e23d6c3152c6fa02627bb092bd5e4d5c6b5b81dc7ae3065fa40d971775db"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_hangar_auto.png",
+      "bytes": 1733005,
+      "sha256": "cc09cada3215ce3f425075c751eb1d28daf35d5c84df0cb1f3889c9852761947"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_low_quality_05.0s.png",
+      "bytes": 1104833,
+      "sha256": "546b3190d4e8ed4f6c1ab2e44dd3eb352605fec325978cdc39a7f969b4bf452c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_low_quality_13.1s.png",
+      "bytes": 870166,
+      "sha256": "acececda1d5fe7ee55f87d4ac1abbb2c320fb532faa134d74953d76bd1e3ff00"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_low_quality_14.1s.png",
+      "bytes": 1399518,
+      "sha256": "71e374a1b5b3d50003b5a043a7af63a04e1bd4662f95e03d7d9bf02ed1db46f5"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_low_quality_hangar.png",
+      "bytes": 1562420,
+      "sha256": "37e47598f1fe95033c94e052acc2556c789480869ad770c84dec4708f63fa6c3"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_low_quality_victory_modal.png",
+      "bytes": 577884,
+      "sha256": "05a5910b9d8fec6c373718ed2f2a3bb719090bbe1d3b61274467eccdb4015615"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_arctic_victory_modal_auto.png",
+      "bytes": 669832,
+      "sha256": "7de567738735f2bda23263114054e7a94cd288b000cda6b848d1500d8fef3627"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_auto_04.0s.png",
+      "bytes": 1692963,
+      "sha256": "4516c051862ee98274b1202553d0905dec55e7f0aa03c6bdbff74b6e131849a2"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_auto_09.5s.png",
+      "bytes": 1252437,
+      "sha256": "af5e56d9f49bac4005a8e1d35dd3ba5d89ddd71502d07734c30ea3933a5989da"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_auto_10.3s.png",
+      "bytes": 945933,
+      "sha256": "2d24b4866251ab4fe3e438c63767ed9586867a69609e8a98fbc110e85382e0f9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_auto_11.2s.png",
+      "bytes": 1028287,
+      "sha256": "7587697544b3a044e6307fc53bdcd9786e6fa0e51539fd21fdd4e018e0c86a9b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_hangar_auto.png",
+      "bytes": 2088492,
+      "sha256": "f066bcedc89e0b8760f4cf4ee083081f7952440edff1c912fb4deabe6d0e0fb4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_low_quality_04.4s.png",
+      "bytes": 1819142,
+      "sha256": "a62cabc20c2507a207ce95468a020c349a22cd66a45449f1f980bd14278b0a93"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_low_quality_09.4s.png",
+      "bytes": 1142835,
+      "sha256": "e34d4e758d29e0fbd0a67250a8d25e867f7d3de46144e50ee98892fdbc51a0d4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_low_quality_10.4s.png",
+      "bytes": 756155,
+      "sha256": "f3782823b5174b7c0fbbb85c382cd13d856bb434c9e7df78acdfd14fe77ce60e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_low_quality_hangar.png",
+      "bytes": 1852893,
+      "sha256": "b922d00f84f9b820381a4ce17e0fb48fb1b7420184db055cb6e9e05cfd636238"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_low_quality_victory_modal.png",
+      "bytes": 354989,
+      "sha256": "e672948cfccb8a26f01033b4ef803b588ccafc95b3aba8f4b2c370bca5976f1b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_desert_victory_modal_auto.png",
+      "bytes": 415313,
+      "sha256": "67f90c37faa43f9043e7d96d3da6e295c5870baf9f46c74432561d669cb9b1ed"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_maps_final.png",
+      "bytes": 855403,
+      "sha256": "e67e815692648da1f3d7d64ee59d129a81395910a2d53fd08239ae98b35b7262"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_maps_final_after.png",
+      "bytes": 739523,
+      "sha256": "b049b074b73806290603c110099e5e752878f7592e58353828a39439886f4976"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_auto_04.0s.png",
+      "bytes": 1349665,
+      "sha256": "2119959a697150997433b01b8b64b3d052b96ab5e900890771305a987b744f0f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_auto_21.2s.png",
+      "bytes": 1032570,
+      "sha256": "3626b73ec02fd1f3be6696b8cc63df9ece662f17b607c3dc8eb91c0ab467fbb4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_auto_21.9s.png",
+      "bytes": 1412188,
+      "sha256": "baf9722156ec16dffb4ab2a4e37c3cb00f8af56ebb569219ee568cd23f5e04a9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_auto_22.8s.png",
+      "bytes": 917216,
+      "sha256": "dbb555e7a0c2bc865128605747d4472868c2adb612ea64d89825224333da98e9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_hangar_auto.png",
+      "bytes": 2209916,
+      "sha256": "c546bbcff0f0d0b417160e445b52bb6fc539fa1d9ff08faaa8070f6a9aeb55db"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_low_quality_05.0s.png",
+      "bytes": 1005614,
+      "sha256": "bc790573d5abd842ccc0f1a33f31b4d126ad5f75bd8b1232cdf27c3d8d195c55"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_low_quality_21.1s.png",
+      "bytes": 1189380,
+      "sha256": "9278238a6ce5aa31db0e94342b609899391b64a44a3f391f7cdff9af01e2a6d9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_low_quality_22.1s.png",
+      "bytes": 929793,
+      "sha256": "cff74a1afd4000fab57569eac2e873f6355c0f0a94692189a71cf9c201a1c05d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_low_quality_hangar.png",
+      "bytes": 1989387,
+      "sha256": "5d15fd5e199669a43167c84af84ac76c05a770122bd1bee14cd46307fef514eb"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_low_quality_victory_modal.png",
+      "bytes": 330695,
+      "sha256": "f3fcd9d3c05065a4356535847a6306c35a8d6d9751de7ac34e07878622c4d07c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_megapolis_victory_modal_auto.png",
+      "bytes": 371070,
+      "sha256": "206c28ee034c2ab0793cdcbac99d863d7018398f9579e1939251aebb249177c3"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_save_after_final_launch.json",
+      "bytes": 810,
+      "sha256": "8343f2a1845328ca3ef4209f7b7a53f5cb46e14473f93c0a0052ea8079fa6f20"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_save_before_final.json",
+      "bytes": 810,
+      "sha256": "8343f2a1845328ca3ef4209f7b7a53f5cb46e14473f93c0a0052ea8079fa6f20"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_save_before_final_bak.json",
+      "bytes": 810,
+      "sha256": "0542cb0c16a122bfa8afc8db86d149e3dc504881f55cf789f2ae26917a7d5651"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_settings_auto_restored.png",
+      "bytes": 378916,
+      "sha256": "1d2fa1239ec3bd321ce5eb2631c9f56d5733d7144eb962d697691601a5d56f6c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_settings_low_quality.png",
+      "bytes": 331159,
+      "sha256": "57e1d7e52a0624e84efe146b9a874433a7337bc8ee02db2aae3a864765dbb50a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_shop_final.png",
+      "bytes": 757899,
+      "sha256": "b01be597597fcc8235769c5870b2c98d2a26f14f4a23c8f2a41c637f97f68692"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_auto_04.0s.png",
+      "bytes": 2810939,
+      "sha256": "1f70f74a582c5b8ff2371fff15ea8907ba8c3d687a1fc712b82d7c582f67c2ea"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_auto_16.7s.png",
+      "bytes": 2855938,
+      "sha256": "e83e20d0fe542c461a55125df281fa68ca124086118a71a2f1d68b827cd3477c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_auto_17.5s.png",
+      "bytes": 2496102,
+      "sha256": "4f363a2d6cc2beb3c0b37a0a387ac171b5e30895da7592d37c47838200ddf27d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_auto_18.4s.png",
+      "bytes": 1398963,
+      "sha256": "a05161535c5ff8275f7143067b6f61510e3f758479a5e7b57582b57ba84c9d43"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_hangar_auto.png",
+      "bytes": 2487811,
+      "sha256": "6669821b0ba2f246fc58691a0c3c9ad039491913aceaf7fb4447d7e2056be063"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_low_quality_05.0s.png",
+      "bytes": 2580181,
+      "sha256": "1ac103e486136912788d11b07f61ec61d865db4f114a4446171009fa0fa30519"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_low_quality_16.6s.png",
+      "bytes": 2598576,
+      "sha256": "650e45d84c8434c961c33b405c61bd0e3cc5c8791d0623fca185197e9ab4f3f3"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_low_quality_17.6s.png",
+      "bytes": 1899059,
+      "sha256": "5dd34df56657bed48353e1631db936db0d2990e00ec292b081a642599691b100"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_low_quality_hangar.png",
+      "bytes": 2130278,
+      "sha256": "a7ed3a505bcaf39a7ec372a972bb3215581e20d9bc6c0e5384472d89b7c8a9ff"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_low_quality_victory_modal.png",
+      "bytes": 1233885,
+      "sha256": "4d73b12d96555b35d8d199d1fdcccee77661d242ede422ca14acbb4a5828b6a8"
+    },
+    {
+      "path": "docs/real-hardware/phase5/device_volcanic_victory_modal_auto.png",
+      "bytes": 1441493,
+      "sha256": "aeee1fb41876af176600be41d0d7e954b81027c16175be653977cda70079a40d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/installed-size.txt",
+      "bytes": 4730,
+      "sha256": "4baff76c686ea99f9f6b17a8169374a6835cc131a1124353f5741dbde8c60c2f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_arctic_auto.txt",
+      "bytes": 38993,
+      "sha256": "ba770cdb2db8f45d8adb065e613f76ae281da4c7f15344bba82d5a7f63f7d873"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_arctic_fps60.txt",
+      "bytes": 43448,
+      "sha256": "1921999c857ff877d4675ae538c72b74b6cacd3df5709b8a02455f1d7b60c6bc"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_arctic_high.txt",
+      "bytes": 52148,
+      "sha256": "2f3d0fecaffe33862c032c5fc4ba523f8053b8f184565c6dac24e74fab18178d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_arctic_high_retry.txt",
+      "bytes": 39691,
+      "sha256": "1ac519325c5a9442c2bccc13209330763a80244316eff8416a8838bf60e65b88"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_arctic_low.txt",
+      "bytes": 34817,
+      "sha256": "14e956c8f50df36afdc085da978ca51b31e3917910d60ceb513ec8f3f261a1e4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_arctic_medium.txt",
+      "bytes": 36408,
+      "sha256": "e163625ff2db6db02e0d0e47d187c31d241c6d208aabc9ecfb0476a90d7960e6"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_desert_auto.txt",
+      "bytes": 41392,
+      "sha256": "c01a34897e3faef77f91a41b39064c24887e180d7ab167595aaac8a0de2564d1"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_desert_fps60.txt",
+      "bytes": 29770,
+      "sha256": "8c794045cc0fc2f92e702ebad9734a931bfd4240f8ddb4ffdfda7d53e73f990d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_desert_high.txt",
+      "bytes": 40976,
+      "sha256": "fa105b15a279c34ae5e57f37feab7a2317c5840766a60118852a7c617e8ac843"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_desert_low.txt",
+      "bytes": 34892,
+      "sha256": "1da5eac1e1c68b1a85e7fe6514476863fe68d236b85e4fd3d2be0450b2180795"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_desert_medium.txt",
+      "bytes": 54988,
+      "sha256": "caf7f11d11d35c620c2f5d152c039b5aba116597c93a3a3b878ebf82613d294c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_auto.txt",
+      "bytes": 42839,
+      "sha256": "488907c3db758536ec82d948bed5d8dcd6597fb9160e640c71581e0c7f00a7fa"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_auto_retry.txt",
+      "bytes": 57262,
+      "sha256": "35b4760303cf1c355aff9167c77f479a1df965022eef09a96201e1cdb604bce8"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_fps60.txt",
+      "bytes": 47033,
+      "sha256": "12054eacf082d3680b7e2c42acf27ae9336fccc5d78dd68609698666aba86e88"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_high.txt",
+      "bytes": 44416,
+      "sha256": "e593ea56385d7a4273bb36b0bf4c4002ff34ef0b4482f8cc81a1c138b4e11b90"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_low.txt",
+      "bytes": 64021,
+      "sha256": "3c695f5832d4e95c0da656ae7ddd33eb97f311e40e0c3e678b902c6e3fa88e93"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_low_retry.txt",
+      "bytes": 56253,
+      "sha256": "ed20373f7aeb9bbe9a2261022eb1c1ee56b96a211d28462ec919086de749e46a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_medium.txt",
+      "bytes": 38589,
+      "sha256": "f5ae35932569859c6c62c2039000429b641dadfc79ba3993d8a46ad8e2702ea5"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_megapolis_medium_retry.txt",
+      "bytes": 46601,
+      "sha256": "2c4909c0e433592dac361463340fe084c75194eae41dd26fec892de322f61e03"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_volcanic_auto.txt",
+      "bytes": 37375,
+      "sha256": "290946c82bc489467d2ca07dd8dcfbd66b8d271439defe0d47f61bce0da8489c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_volcanic_fps60.txt",
+      "bytes": 39569,
+      "sha256": "8de47d46e1f3291d464aa8f91c9a052ff01619e6dc81a4eec5a6d66d6647e43f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_volcanic_high.txt",
+      "bytes": 53061,
+      "sha256": "337cff59423d1bf61af4b4d5f1c59cdff3fae522a167b24dd3b502e4186de73b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_volcanic_low.txt",
+      "bytes": 44814,
+      "sha256": "39d28630059f1206b568640fe756b29931e13fccc009bcaed40b6dc0398b841d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_matrix_volcanic_medium.txt",
+      "bytes": 50066,
+      "sha256": "fa48c838129319c7f03bf160c96235ebb911ebbd0630385b2871109decb0eac3"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_mem_arctic.txt",
+      "bytes": 46460,
+      "sha256": "22ff5803698fcb80933ae2eecc8d9a84e60e57571c3bb7f21c8f926834129dea"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_mem_desert.txt",
+      "bytes": 46045,
+      "sha256": "61b7a97ee939eeb4d8cc5951ab56794f1f1ad3d207a1b123853508a89f55e6cf"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_mem_megapolis.txt",
+      "bytes": 64263,
+      "sha256": "221bf2239fafcc76dc9ea3b9fd85fc78c9c637ab0b26c85324221d9475e4fb13"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_mem_volcanic.txt",
+      "bytes": 50210,
+      "sha256": "7f7a32b8a0f8699beea43e9b2779d2f888cd147701118a288ecf9332de144e85"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_01_desert_victory.txt",
+      "bytes": 31979,
+      "sha256": "77eef11fc98cfd3fb927ab1a591175fe2dc0e903b6468f24a6e4817bdc62b099"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_02_desert_miss.txt",
+      "bytes": 26436,
+      "sha256": "98039d9de3e679ba011c9f7d31eaf3df74a894752349177b775f0040c370b7de"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_03_desert_victory.txt",
+      "bytes": 24655,
+      "sha256": "a90da5ecdb4f917a647930454588ed4343fa791971045611a7bb7571b74823c0"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_04_desert_miss.txt",
+      "bytes": 23330,
+      "sha256": "402b45de0b7fb8163d9ee217b9e015bb423302594c1235c0b29977edb9de2f33"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_05_arctic_victory.txt",
+      "bytes": 26990,
+      "sha256": "8c1c7758712f967bc7bbd476184482eba7f009a53976893e9c949180d0f2ff1b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_06_arctic_miss.txt",
+      "bytes": 31189,
+      "sha256": "17fce5940d403d5e90b2e08e201e8bcd7c61d46e3041678802698904c83cff62"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_07_arctic_victory.txt",
+      "bytes": 48178,
+      "sha256": "620cae4daea337b00763cacde260a9f8e076ac81cc3f5aa06e6638feed74ef28"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_08_arctic_miss.txt",
+      "bytes": 28748,
+      "sha256": "5f388d3bfef5d4be25fb0eade294b16051949db8d581aadc81399c67e06033b2"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_09_volcanic_victory.txt",
+      "bytes": 33865,
+      "sha256": "dea25d0deb3945e0d515a829ece209e4380faf4a9b5cb6633028decc3d43c996"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_10_volcanic_miss.txt",
+      "bytes": 27805,
+      "sha256": "68346ed4af9d46e9e029e503fa576a09cfbd89a53a4976e71a1513736b222e47"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_11_volcanic_victory.txt",
+      "bytes": 40282,
+      "sha256": "6197c4377c9ff247b9ce8f95b125cb92499138853c9c3e027932dca1767e1806"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_12_volcanic_miss.txt",
+      "bytes": 32549,
+      "sha256": "614c297e253501a47cd60e6731c6174cce4eccd6c846e5a208fba0bc523cd09a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_13_megapolis_victory.txt",
+      "bytes": 48219,
+      "sha256": "1ddf4eb24dac985c2c27f1f6762fc7e4de0a347e7c60a40bd5a9febe423bd611"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_14_megapolis_early_crash.txt",
+      "bytes": 18051,
+      "sha256": "7be79c530f5202c6114c500fc4b8b690f41dd37a24cf026d66cef9cc13fda5e1"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_15_megapolis_victory.txt",
+      "bytes": 35195,
+      "sha256": "5f9a0a519449bea27f014edd0f5774db2b502466f1bd0d975562e6389303ef35"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_16_megapolis_early_crash.txt",
+      "bytes": 19021,
+      "sha256": "47479ef7682d9c8e499331f4c410244f6bba6ebc85c12bd0b373d6d28b3a5ee0"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_17_desert_victory.txt",
+      "bytes": 23900,
+      "sha256": "37f206b1990e423a17221bec1a1c535c465629d1873d8d3653614c7015cfd116"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_18_arctic_victory.txt",
+      "bytes": 30321,
+      "sha256": "817ff945834a15bb184a13f8059393553c71f4f61c09d2a8831e830bda9bb74a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_19_volcanic_victory.txt",
+      "bytes": 35123,
+      "sha256": "16bef338c5cfe109ad3384717764e7f0f7c6523b74b7a50c5f1191f7d4d89e21"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_soak_flight_20_megapolis_victory.txt",
+      "bytes": 31379,
+      "sha256": "a2f0e5023ea26936b2af9ac29873af74d80be0dab348c9391ac46aebe4832328"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_thermal_soak.txt",
+      "bytes": 138157,
+      "sha256": "448ea8541d95949f2314372170c1bb9ebcd966742bca163870c245b9cabf3b31"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_transitions.txt",
+      "bytes": 41188,
+      "sha256": "ec3bcbeaf9136944934641ba4fa75b9ba2d9785dc8b9c6a35523160666f2774b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_arctic_auto.txt",
+      "bytes": 5304,
+      "sha256": "23ff3f116199bbaf144460ebb2132f5c0832eb9025395e06b5b563c45930eab4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_arctic_low.txt",
+      "bytes": 5713,
+      "sha256": "e98650af25780b24dffd4318fe7e1a26b524720eccbf295c876a8a237d14270d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_desert_auto.txt",
+      "bytes": 4615,
+      "sha256": "2b72d9254771cf1bb1a5bdc6ffe6d72924505fdb8ccdb403f909c75bb9ffbd64"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_desert_low.txt",
+      "bytes": 4915,
+      "sha256": "c39de9364250a89fc73a20a53fa7a295832318c948dc55947b48e8deca769e03"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_megapolis_auto.txt",
+      "bytes": 6101,
+      "sha256": "3fe6e2d026812ca8f7f059b30b97860a81503144fb6e305d9d0b650ffb4d18bf"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_megapolis_low.txt",
+      "bytes": 7323,
+      "sha256": "b95515b0ac754e3116e11db08101ae90ad7b77d0a81865b3e317ed173dff2f4e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_volcanic_auto.txt",
+      "bytes": 6002,
+      "sha256": "f53c7e63f5aadb5cfb0f39c76d845813cb0a03f54be556a9756b8ef31dc08eb1"
+    },
+    {
+      "path": "docs/real-hardware/phase5/logcat_visual_volcanic_low.txt",
+      "bytes": 6517,
+      "sha256": "37951d643f8ab34b7cf9617114d2ee8f6bd7dadaae16ffebb277da8062fee911"
+    },
+    {
+      "path": "docs/real-hardware/phase5/mem_samples.json",
+      "bytes": 28583,
+      "sha256": "1b0574471778f7fc3adf0944f943eea88fd04941edd76033fd292a41eff01068"
+    },
+    {
+      "path": "docs/real-hardware/phase5/mem_samples.txt",
+      "bytes": 2134,
+      "sha256": "d6e475f9c2c51716b3a605c2c79f079aa668d7b05e97f1ea36984883a815eb9d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo__transition_warmflight_flight_5s.txt",
+      "bytes": 3490,
+      "sha256": "3469c68d94252cabc5cdd36a41fc7cd272392a904418b2829c8fba899b6530d2"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_arctic_hangar.txt",
+      "bytes": 3490,
+      "sha256": "3f459bd918efadec310888a33c39e8c2beec87a9c3aa5dceced4f0d3716c0a88"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_arctic_hangar_after.txt",
+      "bytes": 3490,
+      "sha256": "bd34e1c580f3baa143ca9c6f432b7ce1d8d61d5780bb71fb6a8f713465b028fc"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_desert_hangar.txt",
+      "bytes": 3490,
+      "sha256": "67820e2a38e21020374403bc6f7eaf6f20d95c2af0ddddaae61c23bfc2286f58"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_desert_hangar_after.txt",
+      "bytes": 3490,
+      "sha256": "9726ac02f22942421a4c2e136821739f17c039abd5594fd9d0d5d1b15ac801b4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_arctic_flight_10s.txt",
+      "bytes": 3490,
+      "sha256": "8f9ac70e7402ae7e7b8f9772035ddb2faccb40a8188bec4f83267071040eb47b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_arctic_flight_6s.txt",
+      "bytes": 3490,
+      "sha256": "348b740dae2c556410ea67c9812cdc5021e14b5d21718a8318c0619a1f47ba0e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_desert_flight_6s.txt",
+      "bytes": 3490,
+      "sha256": "bb20a3d73b7dce2f972b5fa8c8fb0fbd0ff540fb3e8990e540a0a08902d2b46a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_desert_flight_8s.txt",
+      "bytes": 3490,
+      "sha256": "cdcbb015c1a5b69ac33e5d986098998992024f84c536fca1e2250c2030ee3cb6"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_megapolis_flight_12s.txt",
+      "bytes": 3490,
+      "sha256": "d4278dc9fded0025f3f511ad0997f3610eb57bda0f3618de33b2a46d3edf1c6f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_megapolis_flight_17s.txt",
+      "bytes": 3490,
+      "sha256": "d96be25c1c68eac92e8aba533ec78a23fa59f0a6db052bb914975233c0521f6d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_megapolis_flight_21s.txt",
+      "bytes": 3490,
+      "sha256": "1062d407168125fc9f34a527e06d47550e8ffc7cc104609314b622b832af379a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_megapolis_flight_7s.txt",
+      "bytes": 3490,
+      "sha256": "b5f47b0976245b2c24a9d98d9669b426e0a3ed3080e5e16d6102d62db04e9780"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_volcanic_flight_12s.txt",
+      "bytes": 3490,
+      "sha256": "d45f9fa65ae1b34ee5a90f7f4f0eca3a6fafe8bb4deb9be49f8f807441e8fb82"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_volcanic_flight_16s.txt",
+      "bytes": 3490,
+      "sha256": "31ebe1cb1d1893fcac94a9d9188352cecded0dc700ee59a62f92566a69547823"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_logcat_mem_volcanic_flight_7s.txt",
+      "bytes": 3490,
+      "sha256": "5338391f8f818f1f5866b27b7d27a7a5c379388e5fcbf77d67f8bc5193a3e97a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_megapolis_hangar.txt",
+      "bytes": 3490,
+      "sha256": "c9b0e6bc72984b591a1b42b338adc07e4c2472a00cbf7bb17fa895d1801982be"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_megapolis_hangar_after.txt",
+      "bytes": 3490,
+      "sha256": "367fa5f9049d65b3e0efae935159829d32e81d5e1995b8c8665974cca4b85b69"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_thermal_soak_end_hangar.txt",
+      "bytes": 3490,
+      "sha256": "c9cfa71dd9f80df7dbf23c9a4fa73ad9be1952a9ee30ba694f662d9be5651cf7"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_volcanic_hangar.txt",
+      "bytes": 3490,
+      "sha256": "cf573c1a7ca1e1e686445f09b7d09ab34b72bb079efc6c4454c93e2862810f53"
+    },
+    {
+      "path": "docs/real-hardware/phase5/meminfo_volcanic_hangar_after.txt",
+      "bytes": 3490,
+      "sha256": "bd456af6c86039c85eca9802c25c2e1b0f4ae186557d1ae58e7621fa7db17e7a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/perf-matrix.json",
+      "bytes": 94249,
+      "sha256": "c4b66d7294d3cc83dfb1fc42114631d9d242c87e7150c093fa3835fd623076d7"
+    },
+    {
+      "path": "docs/real-hardware/phase5/perf-matrix.txt",
+      "bytes": 20652,
+      "sha256": "80ac3d972a4e94813fbc7cc14778fe36869ae7f6963b44da36a58a5a289fac9a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/perf-runs.json",
+      "bytes": 9761,
+      "sha256": "a3e8304c4c8e95c3d96840cc0c70bcfd1d868b26500552463cf65a9391cc0584"
+    },
+    {
+      "path": "docs/real-hardware/phase5/release-build-info.txt",
+      "bytes": 7455,
+      "sha256": "afb77f51b88bacb0f975987aec50ebda4f7b53dd54cc05e534cfdcd226bd0437"
+    },
+    {
+      "path": "docs/real-hardware/phase5/repeat-generation.txt",
+      "bytes": 2931,
+      "sha256": "ad9729816768665bec69341be0195d0800e295a93db9da7564e06982957181e2"
+    },
+    {
+      "path": "docs/real-hardware/phase5/save_compatibility.txt",
+      "bytes": 2305,
+      "sha256": "e97f7bd6b252422f1315cbcc981006d1ed2521b47f59ad069500f23276b47ae4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_20flights.json",
+      "bytes": 21086,
+      "sha256": "0f17e3e93e5291b8556e1c542402dcebc52e528664d752a8a7d7bee05cb1fcfa"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_20flights.txt",
+      "bytes": 5181,
+      "sha256": "ad4974ce3c5f5b9a05c6bca25d6fcdbab91628de99847a557abe571482838b20"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_01_after.txt",
+      "bytes": 3490,
+      "sha256": "a1231931987a9301125c7ff0377ab08f6ea714e81e775f9505aae085b0d5b2a1"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_01_before.txt",
+      "bytes": 3490,
+      "sha256": "f6a86397e5d5889160d9c91cb072c720abb80bb708e43e81081bb3d45d1a063c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_02_after.txt",
+      "bytes": 3490,
+      "sha256": "b1833dbd236c3d9b0a4c059d48f74316e98bee35544a47351a4197ccad61d3bb"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_02_before.txt",
+      "bytes": 3490,
+      "sha256": "5b6c488fdc36edb47e107f296c66c8505b91aa2bb03832b2eb9dc3e24f573819"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_03_after.txt",
+      "bytes": 3490,
+      "sha256": "95226bb5bc651c60d7288c85f55f1b9773355f91c703393439cd51fe9e666f11"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_03_before.txt",
+      "bytes": 3490,
+      "sha256": "f77d3bbb1d8c735fbece8d84815d5451e457abd90d16aab5c3ea9a9e2db74596"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_04_after.txt",
+      "bytes": 3490,
+      "sha256": "fd2667949bc294e8b587b24d5ddaf03a1ea43bb547a2b08ed35081ff3164dd07"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_04_before.txt",
+      "bytes": 3490,
+      "sha256": "0ca1b0e20ab9783f9360e3e22a2f8322c843baed947a6868f092bbce3c39a95d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_05_after.txt",
+      "bytes": 3490,
+      "sha256": "88f3b8e50e0e1f87cf20f668da113aac9195cafb864f239a6e0186455164f004"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_05_before.txt",
+      "bytes": 3490,
+      "sha256": "c6f37c2b7e9278e1c77013c8b7727e64b210bc0adc7baede4bc8d779af5339f4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_06_after.txt",
+      "bytes": 3490,
+      "sha256": "0583af352eda5e6337360e77a240e771b2ce004b901f0e82f4e3bb812ced5359"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_06_before.txt",
+      "bytes": 3490,
+      "sha256": "f79009e979e09db37b680d9e6c62a92620ef9e0a25de7ae977574c159e1cc387"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_07_after.txt",
+      "bytes": 3490,
+      "sha256": "77bf237d8dbd217b408f2c02beeaad1cff4e6ed4f0d46ec2130050ac7c5c27d4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_07_before.txt",
+      "bytes": 3490,
+      "sha256": "c2c82a16cc7dbe3d80c2ae0268381f955c62876e2471455ee962cb707042861c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_08_after.txt",
+      "bytes": 3490,
+      "sha256": "0a136178bccf8a2a6c4eccad7ef4f0f19b487a20437ab6cde6e4e68d20419198"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_08_before.txt",
+      "bytes": 3490,
+      "sha256": "e3b55aee0fa861e40f27cf5f23caf43e9f235676ad647d0f45925bb011d0eb12"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_09_after.txt",
+      "bytes": 3490,
+      "sha256": "d56a8a2d8be954f1c7b86690fb7604603a896534cdcfcdbbc92664840379fbb8"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_09_before.txt",
+      "bytes": 3490,
+      "sha256": "00bbad7d4e839f73b1f799ce82a4748e2897dd4398c0e760bb4e4c0d66ed4ba1"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_10_after.txt",
+      "bytes": 3490,
+      "sha256": "cde28fcb663d6ca37bb8f59717a27f0d04ef895fbb1e200915eb320528b68679"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_10_before.txt",
+      "bytes": 3490,
+      "sha256": "feeb22d7b19adcff5199304fbd79844aa10c41da3fe4a219db0ef4a128781bd9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_11_after.txt",
+      "bytes": 3490,
+      "sha256": "5ae0f95f0844275b53375befa01cdb158d46ac3925097afbb11095c1b785aa99"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_11_before.txt",
+      "bytes": 3490,
+      "sha256": "269f4df276625eb23d118140c34dd5c63950ff680c90a3b58cb14233c1910100"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_12_after.txt",
+      "bytes": 3490,
+      "sha256": "7345fc0e3c27cf35223053fff212b0e2f5e74c15d77a6c97c48b9f9b8395fab3"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_12_before.txt",
+      "bytes": 3490,
+      "sha256": "f0744a5cf1a9cb1b362befbc5b41bdd66dec74a39fc6edf99fea5a26aadaad44"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_13_after.txt",
+      "bytes": 3490,
+      "sha256": "4e72e102df50916ad76e7bb1cec804aa4a90d68114564295ceafc873f787c95e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_13_before.txt",
+      "bytes": 3490,
+      "sha256": "311d982e24885933b3510011eedc0d91cd28be77252dc3b424b14f5b561c9eae"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_14_after.txt",
+      "bytes": 3490,
+      "sha256": "8489954babc4509e4d51864bc90363d89d4ee4cd2055a3f50c29c4f8089d3d5e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_14_before.txt",
+      "bytes": 3490,
+      "sha256": "6c2ba15fdd7d9a7dc3290bc18ee8fb1047adbde191fbd2815d76738875c712d7"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_15_after.txt",
+      "bytes": 3490,
+      "sha256": "70df22143f7bb3caa87b40da225f59983027353c28377dcc953c860221caf26d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_15_before.txt",
+      "bytes": 3490,
+      "sha256": "e936d430e9fee9644151d3b3aa0bafe2052f35b7c9522b9eca56cfa6833b345e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_16_after.txt",
+      "bytes": 3490,
+      "sha256": "45b29b20ab3eac456b8d91457777688a2fb5139d23c9a593f71e9881e44cb392"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_16_before.txt",
+      "bytes": 3490,
+      "sha256": "08313e15359619676d73b0005a6fe2fe6a63f6b868c51cd285cff10065d20e9d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_17_after.txt",
+      "bytes": 3490,
+      "sha256": "20a586ea018c5d37a4a571b9969b483d63427134391e5c72dbfb7f17d2d278bb"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_17_before.txt",
+      "bytes": 3490,
+      "sha256": "2287b6adf333b7397c70919d37d9cc81e6992553bc784b7314f456a1adc5f929"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_18_after.txt",
+      "bytes": 3490,
+      "sha256": "121e16d73410bc576ec92a01df5a417ebef03ae2a4a3644865d74b9adb283ecc"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_18_before.txt",
+      "bytes": 3490,
+      "sha256": "d347c7be0425164088e2d718e8acab89430567a14a6b9672a643c82e59e70380"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_19_after.txt",
+      "bytes": 3490,
+      "sha256": "432be50c438636d253ebbe9d6a5dbc63ad3539172794b43778d36971a47b22c6"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_19_before.txt",
+      "bytes": 3490,
+      "sha256": "07c75d53401a0f0943a249884ade61fff2b79deb14ae0d1829edf286dd8c8969"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_20_after.txt",
+      "bytes": 3490,
+      "sha256": "a09ca1c7daf003e47d409955d4010c027f767b059c2cad0a19471d22b6705e92"
+    },
+    {
+      "path": "docs/real-hardware/phase5/soak_meminfo_20_before.txt",
+      "bytes": 3490,
+      "sha256": "f5490d8b22e70773c8f0a20df63466635b430c15afe9f42d57d2a84bd288a784"
+    },
+    {
+      "path": "docs/real-hardware/phase5/test-campaign.txt",
+      "bytes": 1078,
+      "sha256": "0243ce1d1c21acb08bc1f12f76265e0da97baaa3e5bfe45024e093cafad49786"
+    },
+    {
+      "path": "docs/real-hardware/phase5/test-results-editmode.xml",
+      "bytes": 125714,
+      "sha256": "8b135b640f3357e2cf564689bb836654559972b3bb7669efd39b40153217ab35"
+    },
+    {
+      "path": "docs/real-hardware/phase5/test-results-playmode.xml",
+      "bytes": 34558,
+      "sha256": "5e4a93c0cd266bbbe0aa78c3ca116566434e10dc8b64ee8b088ae3405bea7ab7"
+    },
+    {
+      "path": "docs/real-hardware/phase5/test-summary.txt",
+      "bytes": 1738,
+      "sha256": "4d750ffe401a49e98d079ab02caf90dab288451d6fbbe9837c24744972f9f62f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/test-syntax.txt",
+      "bytes": 25,
+      "sha256": "9db9958ed78c6d75f8e21d198be3a85392c06cdb8dc4b483c3f5243b2ac04f0d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal__transition_warmflight_flight_5s.txt",
+      "bytes": 7906,
+      "sha256": "227aa4a3315df221b788a61c8dce8838413953d3284835293e58187c7554255a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_arctic_hangar.txt",
+      "bytes": 7925,
+      "sha256": "ed560519c96507554b01aeb713ac3f428120cdf8e1d40489b736ec29862337c9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_arctic_hangar_after.txt",
+      "bytes": 7916,
+      "sha256": "c0118823e208592c994570ba1ed54def764703e169932acaa6c957f7bd8c678d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_desert_hangar.txt",
+      "bytes": 7922,
+      "sha256": "4892f64e5df5efa0d71cb0676a0ea946ae8b80aee75d2bf9027872a1a53fe94e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_desert_hangar_after.txt",
+      "bytes": 7925,
+      "sha256": "50dc122f7295424c526d66434c5ef9fd83b3655514d60d12dcbcafcef774cc38"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_arctic_flight_10s.txt",
+      "bytes": 7916,
+      "sha256": "88144b52907eca4227339b39b6e8443af1aec159c5cea7ee2a02208f59474ee0"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_arctic_flight_6s.txt",
+      "bytes": 7925,
+      "sha256": "9109bb4424449f2005eae3cfd1af21d57181954ba1f4fdf2bf509c08dc9167dd"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_desert_flight_6s.txt",
+      "bytes": 7908,
+      "sha256": "295b27bc3e9bc4eddcc059b2720b885215ba6a084fb3bfc4472226e9eea1c577"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_desert_flight_8s.txt",
+      "bytes": 7908,
+      "sha256": "0ad413337f268a8bb91d30bc856ca71cac8b0ac0d96bff796d652c28d1ba71f5"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_megapolis_flight_12s.txt",
+      "bytes": 7925,
+      "sha256": "44b6fbd543563ab1446fd55c1e67fa32c04a874c4bb82f6fd785f5f100ef6245"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_megapolis_flight_17s.txt",
+      "bytes": 7925,
+      "sha256": "17720565c1da3d88c178bb174b71308d5c4f8cfb6de647bf08ab822cd2e37f31"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_megapolis_flight_21s.txt",
+      "bytes": 7916,
+      "sha256": "bce082be177ec720e601e600397c10e2f0775fdc7de157578c85a7bb77157862"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_megapolis_flight_7s.txt",
+      "bytes": 7920,
+      "sha256": "98e4e11cb693d58e65bd82ca1c91bf9a711eae3cffe937f26f407c9e45e0b8e7"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_volcanic_flight_12s.txt",
+      "bytes": 7916,
+      "sha256": "c270106de1a2dfcbdc5f47a58f5cad3eea2530a7d6086aa6bced9c001791fc5f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_volcanic_flight_16s.txt",
+      "bytes": 7925,
+      "sha256": "8728197c030a4738fa7c1ad2586113c77eb3830afca8034c5f9ae7131eb58e1c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_logcat_mem_volcanic_flight_7s.txt",
+      "bytes": 7925,
+      "sha256": "36fa4a7f1eb3ea066212bcb35692f384d2481e0fb85a29a2f1e1a7cac602d085"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_megapolis_hangar.txt",
+      "bytes": 7925,
+      "sha256": "970e4121d0f66ac155e9053919e8fb4f55bab08b77618e8e0c7ea08746fd0dc8"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_megapolis_hangar_after.txt",
+      "bytes": 7920,
+      "sha256": "28cffb8fc65e31add031ad3b629863f5e55a58164241ec4311fde368aad09535"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak.json",
+      "bytes": 13544,
+      "sha256": "046c0c897c56c6abc60db89d248feee41037a01e1560e2dddc69f75dcf7fc4f4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_analysis.txt",
+      "bytes": 1329,
+      "sha256": "8451057d03a9a41579ce691372353a9544e21fa76158fdf2161c141ed78fcaf8"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_flights.txt",
+      "bytes": 1767,
+      "sha256": "9bb2511405c7c7331455eba3c4442ab78efcd6f7303450d0c602aa25ca09440c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min00.txt",
+      "bytes": 3490,
+      "sha256": "6f199076387620b171629d72dd1bbee7de72f015eb1dafcd9a6caaf4377eb821"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min01.txt",
+      "bytes": 3490,
+      "sha256": "24cca1f6da2b31ebbe61a5867daf1ade8572c1f35e7e3f6e127a70bbb6ac7fb4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min02.txt",
+      "bytes": 3490,
+      "sha256": "47a722eeb26122e588b4728c341d11c897ed78271475576c77760a5431e5375d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min03.txt",
+      "bytes": 3490,
+      "sha256": "f6a60c5e2cf2053830a81b512f94a0007d5ae23c580a13089dda379aefd3215a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min04.txt",
+      "bytes": 3490,
+      "sha256": "2704708b83696255fe2416db3f9f79e7ccb2c1d67362188ac20e94c9cc59a7f4"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min05.txt",
+      "bytes": 3490,
+      "sha256": "adc0f477fccdcdf7e59866d1caa08b70001f5806c3a3b612c4022a83d7f54df8"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min06.txt",
+      "bytes": 3490,
+      "sha256": "790a678c8b8948590352303b8294d3f6801cc55e7f0ba51395ee7b89ce0c1c64"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min07.txt",
+      "bytes": 3490,
+      "sha256": "91f0eba7040b010f34f47045ca5b613ed2c2aa697ee3c874cf81f1cbc50d6070"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min08.txt",
+      "bytes": 3490,
+      "sha256": "6d3f9fcde85ab539afc32a1aad5055ffec391461efa70670ec59242190937388"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min09.txt",
+      "bytes": 3490,
+      "sha256": "a38ad0f0fe4e0b2e2fecf9375f71f2f8968598df019bcd5b523fcdcf01047799"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/meminfo_min10.txt",
+      "bytes": 3490,
+      "sha256": "e8ed4f7b1cd115352b9cc7cb24ebcf14de42649f8664493be67e6cabf55a7485"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min00.txt",
+      "bytes": 7924,
+      "sha256": "bc0d83b63dd0ad86694271b8fa5e323707bbb189d0312867f98c7073a89ee43b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min01.txt",
+      "bytes": 7908,
+      "sha256": "71a6ec179457a04a0f2c058c550a7f1d29e700f5f46b71cbeac78060b333fbc6"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min02.txt",
+      "bytes": 7920,
+      "sha256": "70c94704f60f1c5f7552ff364733e8e148c6b3fdaf9a8ad59040ba22d6a158a2"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min03.txt",
+      "bytes": 7922,
+      "sha256": "294c1af4056db96b85122be50d942e968e8667f6316d69a33f17fa6710aa5a7c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min04.txt",
+      "bytes": 7924,
+      "sha256": "9eacd873964fd4193bd68ef0fbea8b5c625c0db35db365937f6aac451abf0f14"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min05.txt",
+      "bytes": 7915,
+      "sha256": "25f7ca74731a71d6f9fe5bddc2b4df611b7a957ac813ad2c4183955b01b226ce"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min06.txt",
+      "bytes": 7908,
+      "sha256": "ddab8b4db4c891d2d292b29c59fea71d9943e5ec50cbc43f50636fcbb5809c7c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min07.txt",
+      "bytes": 7918,
+      "sha256": "97c02b7391447f9344880f2efd9995a0a6d0cd99209e02360a187472d4fde52a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min08.txt",
+      "bytes": 7924,
+      "sha256": "45731e5207bf8ec8c18ee58e4f03e763c48cfe202f0e305bf26099619426bdc1"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min09.txt",
+      "bytes": 7915,
+      "sha256": "8310a25f39a90cf308b87bf942dd5243e6636d02f12d44d156ff4a88c7ce533f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_raw/thermal_min10.txt",
+      "bytes": 7924,
+      "sha256": "e4905c1897c2ef43479bf885e18b3ac2d8ef8dbdd99b19926b617f2362c7744b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_soak_samples.txt",
+      "bytes": 3764,
+      "sha256": "696910e9a635dee6b99e4716a351345b357df56e945c9c8ba89727044eb0009f"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_thermal_soak_end_hangar.txt",
+      "bytes": 7924,
+      "sha256": "e4905c1897c2ef43479bf885e18b3ac2d8ef8dbdd99b19926b617f2362c7744b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_volcanic_hangar.txt",
+      "bytes": 7916,
+      "sha256": "8377df58131bc8394c88ccdc98456ebf0148de66aa86f56beb181cd60fc41fad"
+    },
+    {
+      "path": "docs/real-hardware/phase5/thermal_volcanic_hangar_after.txt",
+      "bytes": 7925,
+      "sha256": "8848508b4611fadd268370df6b7075e271b3a49439548880e2219a1d051c9000"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_01_arctic.txt",
+      "bytes": 3490,
+      "sha256": "1ac78079e0b5bb8ed98f40e239c377e978392d5dbb9de21128fe29164816144e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_02_volcanic.txt",
+      "bytes": 3490,
+      "sha256": "2a41c54dfa0e92730e8a81fb194fdf0b3a9f7c487a19ec9eced47f7056e9fc5a"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_03_megapolis.txt",
+      "bytes": 3490,
+      "sha256": "5c2190f42782ec7006dbe36433f21e16d8639f9b1dce14f9342e9ff3633aa580"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_04_desert.txt",
+      "bytes": 3490,
+      "sha256": "b1c8206a45a877d7e86b644fe26936b28568ebcab9f85f0079541fe58c41dc50"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_05_arctic.txt",
+      "bytes": 3490,
+      "sha256": "c18319cf4b938cda1170827b072e38941c58887c2eaaf8eb4e0dbd491e6d5853"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_06_volcanic.txt",
+      "bytes": 3490,
+      "sha256": "4cf911639303c7291be57539d03a6bf9ae5703babaf8296ff7c603bd8feb477b"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_07_megapolis.txt",
+      "bytes": 3490,
+      "sha256": "9796cdbc58f1ca090006ecd07deb38a634a1c16565293bb862579e3eba50b03e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_08_desert.txt",
+      "bytes": 3490,
+      "sha256": "2d9ddca0cb03128ac7618a1e1529d969646b4a3b685696db3f53d491024d57ef"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_09_arctic.txt",
+      "bytes": 3490,
+      "sha256": "48119609b8d69f6dea05a1af3a08890de755b71bed760fc2593b5a198c6caac7"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_10_volcanic.txt",
+      "bytes": 3490,
+      "sha256": "e06ed4e2ca2817f2cf4581454fbd36b0abb0e4f2cedaf75207876860cc4f75fe"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_11_megapolis.txt",
+      "bytes": 3490,
+      "sha256": "3dc9757901b4f4501ba7ef91df38f0481796d3c94d607eb7bfce5b0fdc7c4f9e"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_12_desert.txt",
+      "bytes": 3490,
+      "sha256": "9c0106c7d07c3c1823f66d5ae5f49c83b8b7e59e77d3c026f2253e25f67d6b91"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_13_arctic.txt",
+      "bytes": 3490,
+      "sha256": "ed53419c12559b37609d97faf0560b9d2f5e6729d978b27df35c39261c8c8cbb"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_14_volcanic.txt",
+      "bytes": 3490,
+      "sha256": "88d6a481474764df94f02a0260ff25c1be01c6930b924eafbbd77a2fde1dbde3"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_15_megapolis.txt",
+      "bytes": 3490,
+      "sha256": "9403d4bfa3b5e716ea3f503e28d4900707d0d5acffd05390aea65ecef3cec57d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_16_desert.txt",
+      "bytes": 3490,
+      "sha256": "18a182740c03c69f7ffe31638a2896a71cc5d069d7e1d6b9349e6ffe97c712f6"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_17_arctic.txt",
+      "bytes": 3490,
+      "sha256": "ae528d7856548ccf1169ee254bd7e1c74a9025c93f01c67ead97991fbffae549"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_18_volcanic.txt",
+      "bytes": 3490,
+      "sha256": "d6095f36c201f7d6cafb4c954a2ac911145fb6cd6ff639ae748d86dfdf23a9dc"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_19_megapolis.txt",
+      "bytes": 3490,
+      "sha256": "4396660c7f9d285b8fa9f8e18bb8a774a35d7cf87bc4d132227f3f08fb0520b9"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_20_desert.txt",
+      "bytes": 3490,
+      "sha256": "1210e7045f90e87d8c22d764f13bc1e50c116f7835ae9ca7e7522b88aa923b1d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_baseline_desert_hangar.txt",
+      "bytes": 3490,
+      "sha256": "ca384fe017438657df758225a2f3fdc2ee5fe3aa69e3e9fb64fb64a4ac85f458"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_baseline_desert_hangar_after_warmflight.txt",
+      "bytes": 3490,
+      "sha256": "6465c9f25484165f78c21849d78d2e8fcbbf634d6af50342557b0e36cdeb6aff"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_final_desert_hangar.txt",
+      "bytes": 3490,
+      "sha256": "77dd7b3761a8a44a582658fbd89286ac8ac4d829251ebd4de174c766ca0d6f2c"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_memory.json",
+      "bytes": 4217,
+      "sha256": "a998e1ca846f84980a25a3d68b7a803e586beae7220d1ffb652d7be7dabea87d"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_memory.txt",
+      "bytes": 2761,
+      "sha256": "a58e26776c24f847409df1aaf37253aa465706146596044de75de8d1668e7596"
+    },
+    {
+      "path": "docs/real-hardware/phase5/transition_sequence_check.txt",
+      "bytes": 3052,
+      "sha256": "34fc29865e93b5b9822e8f9e48e0e15cd1a6a2488e9eacdedcc24d22d80c9f60"
+    }
+  ]
+}

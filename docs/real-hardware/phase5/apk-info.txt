@@ -1,0 +1,88 @@
+FINAL DEVELOPMENT APK (BuildOptions.Development, includes dev-only Phase0FrameProbe diagnostics)
+path=Builds/Android/RocketGame-Development.apk
+bytes=200071496 (190.80 MiB / 200.07 MB)
+sha256=7f1ec7124cf233fb54f8b35280e754dc938da7d98343724ba1cf359ac9ef2b33
+built=2026-12-16 18:37:22
+zip_entries=543 sum_compress_bytes=183998996
+probe_string_scan_APK: ROCKET=[('assets/bin/Data/Managed/Metadata/global-metadata.dat', 4)] Phase0FrameProbe=[('assets/bin/Data/RuntimeInitializeOnLoads.json', 1), ('assets/bin/Data/Managed/Metadata/global-metadata.dat', 2)]
+
+RELEASE AAB (BuildOptions.None, no development-only probe)
+path=Builds/Android/RocketGame-Release.aab
+bytes=198657453 (189.45 MiB / 198.66 MB)
+sha256=798a4847984ed4f95b752a0eb79269a2e1e07d18514f10c1a855f5afaef0bc14
+built=2026-12-16 18:51:59
+zip_entries=827 sum_compress_bytes=198487741
+probe_string_scan_AAB (must be empty): ROCKET=[] Phase0FrameProbe=[]
+AAB contains base/manifest=True base/dex=1 lib/arm64-v8a/libil2cpp.so=True
+
+aapt2 dump badging (exit=0):
+  package: name='com.RocketArcade.RocketArcade' versionCode='1' versionName='0.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+  targetSdkVersion:'36'
+  uses-permission: name='android.permission.INTERNET'
+  uses-permission: name='android.permission.VIBRATE'
+  uses-permission: name='com.RocketArcade.RocketArcade.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+  application-label:'Rocket Arcade'
+  launchable-activity: name='com.unity3d.player.UnityPlayerGameActivity'  label='' icon=''
+  native-code: 'arm64-v8a'
+aapt2 dump permissions (exit=0):
+  package: com.RocketArcade.RocketArcade
+  uses-permission: name='android.permission.INTERNET'
+  uses-permission: name='android.permission.VIBRATE'
+  uses-permission: name='com.RocketArcade.RocketArcade.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+apksigner verify --print-certs APK (exit=0):
+  Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+  Signer #1 certificate SHA-256 digest: a38557687ba1722b4303cd18533c766148640b08aa28b4aac06a313f48856447
+  Signer #1 certificate SHA-1 digest: a74a5b0f64c1d5cc330d766939456212ba23a932
+  Signer #1 certificate MD5 digest: 6c2abbbbf4e32ae95145150939f17372
+  WARNING: A restricted method in java.lang.System has been called
+  WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/rockz/AppData/Local/Android/Sdk/build-tools/36.0.0/lib/apksigner.jar)
+  WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+  WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+AAB signature entries (jarsigner/Play upload signing still owner action): ['META-INF/ANDROIDD.RSA']
+
+ADDRESSABLES BUNDLES IN APK (assets/aa/Android):
+  assets/aa/Android/7af29dc016cf2b404d52da10798dc5b0_monoscripts_91259024f8d921767d5f6a409597c7be.bundle       1821 bytes
+  assets/aa/Android/7af29dc016cf2b404d52da10798dc5b0_unitybuiltinassets_20eb52f3a04f241d73c7563ca3c5b1a3.bundle     156443 bytes
+  assets/aa/Android/stage01_desertoutpost_assets_all_8dbf89e6281cb7a0438872f675d66063.bundle   14110697 bytes
+  assets/aa/Android/stage01_desertoutpost_scenes_all_92a104ce98f6cc06b3db832d9534b505.bundle   10091153 bytes
+  assets/aa/Android/stage02_arcticharbor_assets_all_fa7a733232fe7284690e433f3a0ddc14.bundle    19980623 bytes
+  assets/aa/Android/stage02_arcticharbor_scenes_all_44042e2d36ac8d7854481d437204f18f.bundle     8525894 bytes
+  assets/aa/Android/stage03_volcaniccanyon_assets_all_71eef8abfa49dec023076d2768177e56.bundle   23684436 bytes
+  assets/aa/Android/stage03_volcaniccanyon_scenes_all_694b33f8bd82100074e406d5522a1762.bundle   12212646 bytes
+  assets/aa/Android/stage04_megapolisatoll_assets_all_cc08a6aa94c0aa23c71697fe6c4aeaf1.bundle   26990451 bytes
+  assets/aa/Android/stage04_megapolisatoll_scenes_all_0b577d9d2fb738bcd27987213a46cc09.bundle    5930505 bytes
+
+DEVICE INSTALLED PACKAGE (adb -s cmkr6px47pugmzlv):
+$ dumpsys package com.RocketArcade.RocketArcade | grep -E 'versionName|versionCode|minSdk|targetSdk|lastUpdateTime|codePath|resourcePath|dataDir|primaryCpuAbi' | head -12
+  codePath=/data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==
+      resourcePath=/data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==
+      primaryCpuAbi=arm64-v8a
+      versionCode=1 minSdk=26 targetSdk=36
+      versionName=0.1.0
+      lastUpdateTime=2026-12-16 18:37:52
+        dataDir=/data/user/0/com.RocketArcade.RocketArcade
+$ pm path com.RocketArcade.RocketArcade
+  package:/data/app/~~G0lq49Z1lYdO1oGsfYibBw==/com.RocketArcade.RocketArcade-NC6oprEp9yxwe6eSoRFz2w==/base.apk
+$ dumpsys meminfo com.RocketArcade.RocketArcade | grep -E 'TOTAL PSS|TOTAL RSS' | head -2
+  TOTAL PSS:   478887            TOTAL RSS:   621732       TOTAL SWAP PSS:      163
+
+AAB MANIFEST PERMISSIONS (bundletool 1.17.2 dump manifest):
+  <manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="2" android:versionCode="1" android:versionName="0.1.0" package="com.RocketArcade.RocketArcade" platformBuildVersionCode="36" platformBuildVersionName="16">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+  <uses-permission android:name="com.RocketArcade.RocketArcade.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+  Note: INTERNET + FOREGROUND_SERVICE(+DATA_SYNC) are Unity/player default manifest entries; the game uses no runtime
+  network APIs, all Addressables content is local (no remote catalog/CCD/URL), no paid services or analytics SDKs.
+  VIBRATE is used by Handheld.Vibrate on impact. Optional owner hardening: strip unused permissions via custom AndroidManifest.
+APK SIGNING: apksigner verified with local debug certificate DN "C=US, O=Android, CN=Android Debug" (SHA-256 a3855768...56447);
+  debug APK and release AAB are local/test-key signed only - owner upload keystore / Play App Signing required for store submission.
+  AAB signature entry META-INF/ANDROIDD.RSA (debug/test key).
+INSTALLED STORAGE MEASUREMENT (device, final development APK installed; raw output + parse in installed-size.txt):
+  cmd package get-package-storage-stats --user 0 com.RocketArcade.RocketArcade (emitted stats then shell UID SecurityException warning; raw output preserved in installed-size.txt):
+    code=295290880 bytes (281.61 MiB / 295.29 MB decimal) = pm reported code footprint (APK 200071496 + lib 94892896 = 294964392 B file sizes; pm code includes 326488 B additional code accounting)
+    data=6668289 bytes (6.36 MiB / 6.67 MB decimal) INCLUDES cache; cache=12288 bytes is a subset and NOT additive
+    total installed = code + data = 301959169 bytes (287.97 MiB / 301.96 MB decimal)
+  budget compare: code 281.61 MiB <=300; total 287.97 MiB <=300 MiB (consistent with 220 MiB base convention); strict decimal-MB total +1.96 MB over 300.0 MB while code 295.29 MB decimal is under; disclosed

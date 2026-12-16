@@ -4,7 +4,7 @@
   "owner": "Rocket Arcade human owner",
   "lead": "Lead Engineer & Technical Art Director",
   "supervisor": "gpt-6.3-astra (Codex, high reasoning)",
-  "status": "phase4-complete-awaiting-gate4",
+  "status": "phase5-release-candidate-awaiting-gate5",
   "definitionOfReal": "Manifest-approved authored hardware; zero unapproved primitive/low-detail stand-ins at final acceptance; original or license-cleared; readable at real portrait gameplay distance.",
   "exemptionPolicy": {
     "categories": [
@@ -8048,7 +8048,7 @@
     "phase3_implemented": 27,
     "phase4_implemented": 4,
     "legacy_remaining": 0,
-    "note": "Phase 0.5 (Desert, 30) + Phase 1 (vehicles/exhaust, 27) + Phase 2 (targets/beacons/debris, 6) + Phase 3 (world landmarks, hazards, environments, FX/audio/thumbnails, 27) + Phase 4 (Cash Core variants + shared pickup chime, 4) implemented = 94/94; zero legacy_placeholder entries remain. Phase 5 hardening / final Gate 5 / human sign-off pending."
+    "note": "Phase 0.5 (30) + Phase 1 (27) + Phase 2 (6) + Phase 3 (27) + Phase 4 (4) = 94/94 manifest entries implemented; zero legacy_placeholder entries and zero legacy exemptions. Phase 5 release candidate verified via validate_hardware.py --gate 5 with real-device evidence; final Gate 5 supervisor + human playtest sign-off pending/recorded in docs/real-hardware/phase5/gate5-packet.md."
   },
   "phase2_scope": {
     "required": 6,
@@ -8219,5 +8219,22 @@
     "unityMeshStats": "docs/real-hardware/phase4/unity-mesh-stats.json",
     "budgetAmendments": [],
     "note": "Phase 4 covers 3 authored Bonus Cash Core pickup variants (Arctic / Volcanic / Megapolis; 2 LODs <=8000/1500 tris, 3 material slots, shadow_lod_max 0) + 1 shared original pickup chime (audio.ui_pickup) wired via StageDefinition.PickupClip on all four stage configs and fired once per CashCore pickup. All 94 manifest entries are now implemented with zero legacy_placeholder entries; Phase 5 hardening/final Gate 5 remains."
+  },
+  "phase5_scope": {
+    "required": 0,
+    "newManifestEntries": 0,
+    "manifestClosure": "94/94 implemented (30 + 27 + 6 + 27 + 4)",
+    "legacyRemaining": 0,
+    "legacyExemptions": 0,
+    "budgetAmendments": {
+      "count": 7,
+      "unchanged": true
+    },
+    "finalManifestStatus": "phase5-release-candidate-awaiting-gate5",
+    "releaseRecord": "docs/real-hardware/phase5/phase5-release.json",
+    "report": "docs/real-hardware/phase5/report.md",
+    "gatePacket": "docs/real-hardware/phase5/gate5-packet.md",
+    "releaseChecklist": "docs/real-hardware/phase5/release-checklist.md",
+    "note": "Phase 5 adds no manifest entries and no budget amendments; it hardens diagnostics/performance, verifies all 94 implemented entries cumulatively, and records real-device release evidence."
   }
 }

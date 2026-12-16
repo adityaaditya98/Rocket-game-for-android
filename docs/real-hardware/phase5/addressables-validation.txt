@@ -1,0 +1,32 @@
+PHASE 5 ADDRESSABLES / PROJECT VALIDATION EVIDENCE
+validate_hardware.py --gate 5 checks: 4 local stage groups with live scene/config GUID entries, local build/load paths,
+remote catalog/CCD disabled, no URLs, one assets + one scenes bundle per stage in Library/com.unity.addressables/aa/Android/Android,
+ProjectSetup.Validate dependency isolation (stage scenes/configs/prefabs only depend on their own stage folder; bootstrap/core deps allowed).
+
+Final build log: TestResults/phase5-apk-test8.log
+  Rocket Game: stage dependency and Addressables validation passed.
+  Android build saved at Builds/Android/RocketGame-Development.apk
+Final build log: TestResults/AAB.log
+  Rocket Game: stage dependency and Addressables validation passed.
+  Android build saved at Builds/Android/RocketGame-Release.aab
+
+Built Addressables local catalog (Library/com.unity.addressables/aa/Android, sizes in bytes):
+  catalog.bin                                             6229
+  catalog.hash                                              32
+  settings.json                                            853
+
+Built Addressables stage bundles (Library/com.unity.addressables/aa/Android/Android, sizes in bytes):
+  7af29dc016cf2b404d52da10798dc5b0_monoscripts_91259024f8d921767d5f6a409597c7be.bundle                       1821
+  7af29dc016cf2b404d52da10798dc5b0_unitybuiltinassets_20eb52f3a04f241d73c7563ca3c5b1a3.bundle              156443
+  stage01_desertoutpost_assets_all_8dbf89e6281cb7a0438872f675d66063.bundle                               14110697
+  stage01_desertoutpost_scenes_all_92a104ce98f6cc06b3db832d9534b505.bundle                               10091153
+  stage02_arcticharbor_assets_all_fa7a733232fe7284690e433f3a0ddc14.bundle                                19980623
+  stage02_arcticharbor_scenes_all_44042e2d36ac8d7854481d437204f18f.bundle                                 8525894
+  stage03_volcaniccanyon_assets_all_71eef8abfa49dec023076d2768177e56.bundle                              23684436
+  stage03_volcaniccanyon_scenes_all_694b33f8bd82100074e406d5522a1762.bundle                              12212646
+  stage04_megapolisatoll_assets_all_cc08a6aa94c0aa23c71697fe6c4aeaf1.bundle                              26990451
+  stage04_megapolisatoll_scenes_all_0b577d9d2fb738bcd27987213a46cc09.bundle                               5930505
+
+Per-stage isolation: each Stage0X group contains only that stage scene+config; no stage scene/config depends on another
+stage folder (ProjectSetup.Validate passes on every final APK/AAB build); stage Addressables bundles are self-contained
+(stage assets bundle includes hardware prefabs/materials/meshes/textures/audio/fx/thumbnails, scenes bundle includes the stage scene).

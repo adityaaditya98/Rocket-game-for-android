@@ -1,0 +1,205 @@
+--- probe logcat (scripted flight) ---
+--------- beginning of kernel
+12-16 19:09:31.202     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 19:09:31.211     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7554 us
+12-16 19:09:31.213     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16798 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+--------- beginning of main
+12-16 19:09:30.740 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=state t=372.51 state=Countdown stage=0
+12-16 19:09:30.740 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:30.740 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:30.740 14558 14581 I Unity   : 
+12-16 19:09:31.314     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16801 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:31.414     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16804 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:31.514     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16807 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:31.074  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:31.614     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16810 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:31.715     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16813 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:31.817     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16816 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:31.886   883   883 D [BT]    : mtk_bt_op: BT_VND_OP_LPM_WAKE_SET_STATE
+12-16 19:09:31.887 12204 12255 I bluetooth: system/gd/hci/le_address_manager.cc:581 GetNextPrivateAddressIntervalRange: client=LeAddressManager, nonwake=8m55s, wake=14m33s
+12-16 19:09:32.391     0     0 I [STP-PSM] [I]stp_psm_disable_by_tx_rx_density: STP speed rx:0 tx:20
+12-16 19:09:32.391     0     0 I [STP-PSM] [I]stp_psm_disable_by_tx_rx_density: Low speed,Enable monitor
+12-16 19:09:32.394     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 19:09:31.890 12204 12255 I bluetooth: system/gd/hci/le_address_manager.cc:782 OnCommandComplete: Received command complete with op_code LE_SET_RANDOM_ADDRESS(0x2005)
+12-16 19:09:31.890 12204 12255 I bluetooth: system/gd/hci/le_address_manager.cc:802 OnCommandComplete: update random address : xx:xx:xx:xx:53:24
+12-16 19:09:31.890 12204 12255 I bluetooth: system/gd/hci/le_address_manager.cc:397 resume_registered_clients: Resuming registered clients
+12-16 19:09:31.890 12204 12255 I bluetooth: system/gd/hci/le_scanning_manager_impl.cc:627 stop_scan: Scanning already stopped, return!
+12-16 19:09:32.395     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 19:09:32.395     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 19:09:32.396     0     0 I [MTK-BT]BT_read: Shorten read count from 2048 to 2048
+12-16 19:09:32.454     0     0 I MTK-BTIF-EXP[I]mtk_wcn_btif_dpidle_ctrl: enter deep idle
+12-16 19:09:32.490 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=flight_start t=374.26
+12-16 19:09:32.490 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:32.490 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:32.490 14558 14581 I Unity   : 
+12-16 19:09:32.490 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=state t=374.26 state=Powered stage=0
+12-16 19:09:32.490 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:32.490 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:32.490 14558 14581 I Unity   : 
+12-16 19:09:32.575  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:33.290 14558 14581 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=375.06 context=mixed flightPct=16.3 dtAvg=16.67 jank17=3.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/17.0/25.9 stage=0 tier=1 rate=60 draw=105/151 setpass=21/31 tris=47705/64444 texMB=50.7 gfxMB=108.7 unityMB=88.7 reservedMB=246.1 spikes=none
+12-16 19:09:33.290 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:33.290 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:09:33.290 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:33.290 14558 14581 I Unity   : 
+12-16 19:09:33.796     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 46
+12-16 19:09:33.836     0     0 I mt6358-pmic 1000d000.pwrap: mt6359-pmic: Reg[0xf9e]=0x1,name=bat_h,hwirq=112,type=4
+12-16 19:09:33.836     0     0 I         : [bat_h_int_handler] cur_thd_volt=3650
+12-16 19:09:34.077  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:35.298     0     0 I         : [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-16 19:09:35.298     0     0 I [ccci1/net]to: clr(699:0)
+12-16 19:09:35.298     0     0 I         : [ccci1/net]ccmni0(1,1), irat_MD1, rx=(829,397717,2832), tx=(759,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 19:09:35.298     0     0 I [ccci1/net]to: clr(699:0)
+12-16 19:09:35.298     0     0 I         : [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,2832), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 19:09:35.298     0     0 I [ccci1/net]to: clr(699:0)
+12-16 19:09:35.298     0     0 I         : [ccci1/net]ccmni2(0,0), irat_MD1, rx=(3101,3848111,2832), tx=(363,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 19:09:35.298     0     0 I         : [ccci1/cif]total cnt=61393;rxq0 isr_cnt=5;rxq1 isr_cnt=1337;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3170;rxq5 isr_cnt=56601;rxq6 isr_cnt=280;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-16 19:09:35.560     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 19:09:35.430 17342 13195 I gle.android.gms: Explicit concurrent mark compact GC freed 12MB AllocSpace bytes, 4(208KB) LOS objects, 50% free, 25MB/51MB, paused 518us,3.497ms total 174.420ms
+12-16 19:09:35.578  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+--------- beginning of system
+12-16 19:09:35.888  1697  1881 D ActivityManager: freezing 31413 com.google.android.projection.gearhead:car
+12-16 19:09:35.890  1697  1881 D ActivityManager: freezing 31789 com.android.vending:background
+12-16 19:09:35.891  1697  1881 D ActivityManager: freezing 31180 com.android.vending
+12-16 19:09:35.892  1697  1881 D ActivityManager: freezing 7879 android.process.media
+12-16 19:09:35.892  1697  1881 D ActivityManager: freezing 27550 com.android.permissioncontroller
+12-16 19:09:35.893  1697  1881 D ActivityManager: freezing 14490 com.android.carrierdefaultapp
+12-16 19:09:35.893  1697  1881 D ActivityManager: freezing 31158 com.google.android.apps.maps
+12-16 19:09:35.894  1697  1881 D ActivityManager: freezing 12977 com.android.camera
+12-16 19:09:35.894  1697  1881 D ActivityManager: freezing 31194 com.google.android.youtube
+12-16 19:09:35.895  1697  1881 D ActivityManager: freezing 31172 com.google.android.apps.youtube.music
+12-16 19:09:35.896  1697  1881 D ActivityManager: freezing 14355 com.android.messaging
+12-16 19:09:35.898  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.899  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.899  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10118} in 1ms
+12-16 19:09:35.899  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.900  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.900  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10116} in 2ms
+12-16 19:09:35.901  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.902  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.902  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10081} in 1ms
+12-16 19:09:35.903  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.905  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.905  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10164} in 4ms
+12-16 19:09:35.906  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.907  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.907  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10108} in 2ms
+12-16 19:09:35.908  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.909  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.909  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10192} in 1ms
+12-16 19:09:35.910  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.910  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.910  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10084} in 1ms
+12-16 19:09:35.911  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.912  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.912  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10190} in 2ms
+12-16 19:09:35.912  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.913  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.913  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10189} in 1ms
+12-16 19:09:35.914  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-16 19:09:35.915  1697  1938 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-16 19:09:35.915  1697  1938 D InetDiagMessage: Destroyed live tcp sockets for uids={10132} in 2ms
+12-16 19:09:36.876     0     0 I mt6358-pmic 1000d000.pwrap: mt6359-pmic: Reg[0xf9e]=0x2,name=bat_l,hwirq=113,type=4
+12-16 19:09:36.876     0     0 I         : [bat_l_int_handler] cur_thd_volt=3550
+12-16 19:09:37.080  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:38.270     0     0 E mtk_charger_alarm_timer_func: not suspend, wake up charger
+12-16 19:09:38.273     0     0 W mt635x_auxadc_read_raw: 1 callbacks suppressed
+12-16 19:09:38.273     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BATADC, channel=0, adc_out=0x4a16, adc_result=3646
+12-16 19:09:38.304     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1e2, adc_result=529
+12-16 19:09:38.305     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9fe, adc_result=2810
+12-16 19:09:38.305     0     0 E Vbat=3646,Ibat=-2124,I=0,VChr=5000,T=41,Soc=8: 10,CT:3:3 hv:1 pd:5:0 Ra:0 Rp:3000 usb_state:2
+12-16 19:09:38.306     0     0 E mtk_is_charger_on: charger_online=1, chr_type=3
+12-16 19:09:38.307     0     0 E mtk_charger_start_timer: alarm timer start:174025 828437522
+12-16 19:09:38.309     0     0 I         : mt635x-auxadc mt635x-auxadc: name:BAT_TEMP, channel=3, adc_out=0x1de, adc_result=525
+12-16 19:09:38.310     0     0 I         : mt635x-auxadc mt635x-auxadc: name:VBIF, channel=11, adc_out=0x9ff, adc_result=2811
+12-16 19:09:38.312     0     0 E         : [SW_JEITA] Battery Normal Temperature between 15 and 45 !!
+12-16 19:09:38.312     0     0 E [SW_JEITA]preState: 3 newState:3 tmp:41 cv:0 jeita_enable_dual_chg: 1
+12-16 19:09:38.355     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 46
+12-16 19:09:38.484     0     0 E tmp     : 41 (jeita:1 sm:3 cv:0 en:1) (sm:1) en:0 c:0 s:1 ov:0 0 0
+12-16 19:09:38.056  1697  6986 W libbinder.Binder: Binder transaction to android.hardware.input.IInputManager code 1598246212 took 2012ms. Data bytes: 220 Reply bytes: 4 Flags: 16
+12-16 19:09:38.291 14558 14581 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=380.06 context=flight flightPct=100.0 dtAvg=16.67 jank17=2.0 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.4 cpuN=300 cpu=16.7/16.9/17.3 stage=0 tier=1 rate=60 draw=89/97 setpass=26/29 tris=32396/35170 texMB=50.7 gfxMB=108.7 unityMB=88.7 reservedMB=246.1 spikes=none
+12-16 19:09:38.291 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:38.291 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:09:38.291 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:38.291 14558 14581 I Unity   : 
+12-16 19:09:38.847     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: ICHG = 500mA, AICR = 250mA, MIVR = 4200mV, IEOC = 200mA, CV = 4330mV
+12-16 19:09:38.847     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: VBUS = 5000mV, IBUS = 150mA, VSYS = 3660mV, VBAT = 3616mV, IBAT = 10mA
+12-16 19:09:38.847     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_EN = 0, CHG_STATUS = ready, CHG_STAT1 = 0xA0
+12-16 19:09:38.847     0     0 I mt6360_pmu_chg.2.auto: mt6360_dump_registers: CHG_CTRL1 = 0x00, CHG_CTRL2 = 0x1A
+12-16 19:09:38.582  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:40.560     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 19:09:40.083  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:40.319  1067  1067 I thermal_repeater: [recvMdThermalInfo] ret=27, strLen=127,  3, 48, -50, 0, 32767, 9456
+12-16 19:09:41.004     0     0 I mt6358-pmic 1000d000.pwrap: mt6359-pmic: Reg[0xf9e]=0x1,name=bat_h,hwirq=112,type=4
+12-16 19:09:41.004     0     0 I         : [bat_h_int_handler] cur_thd_volt=3650
+12-16 19:09:41.585  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:41.897   883 12258 D [BT]    : mtk_bt_op: BT_VND_OP_LPM_WAKE_SET_STATE
+12-16 19:09:43.086  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:43.291 14558 14581 I Unity   : ROCKET_FRAME_PROBE reason=periodic t=385.06 context=flight flightPct=100.0 dtAvg=16.67 jank17=1.7 jank33=0.0 jank50=0.0 frameN=300 frame=16.7/16.8/17.3 cpuN=300 cpu=16.7/16.8/17.1 stage=0 tier=1 rate=60 draw=58/83 setpass=23/27 tris=29143/46525 texMB=50.7 gfxMB=108.7 unityMB=88.7 reservedMB=246.1 spikes=none
+12-16 19:09:43.291 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:43.291 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Flush(String)
+12-16 19:09:43.291 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:43.291 14558 14581 I Unity   : 
+12-16 19:09:43.851     0     0 I ufshcd-mtk bootdevice: rr,ret 0,4086 us
+12-16 19:09:43.858     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7503 us
+12-16 19:09:43.863     0     0 I ufshcd-mtk bootdevice: rr,ret 0,4530 us
+12-16 19:09:43.357 14558 14558 W UnityMain: type=1400 audit(0.0:8427): avc:  denied  { link } for  name="campaign.json" dev="fuse" ino=50611 scontext=u:r:untrusted_app:s0:c197,c256,c512,c768 tcontext=u:object_r:fuse:s0 tclass=file permissive=0 app=com.RocketArcade.RocketArcade
+12-16 19:09:43.363 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=flight_end t=385.11
+12-16 19:09:43.363 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:43.363 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:43.363 14558 14581 I Unity   : 
+12-16 19:09:43.363 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=state t=385.11 state=Victory stage=0
+12-16 19:09:43.363 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:43.363 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:43.363 14558 14581 I Unity   : 
+12-16 19:09:43.869     0     0 I vibrator_drv vibrator_enable(94): [vibrator]cancel hrtimer, cust:25ms, value:550, activate:1, shutdown:0
+12-16 19:09:43.869     0     0 I vibrator_drv on_vibrator(77): update vibrator enable, ldo=0
+12-16 19:09:43.869     0     0 I vibrator_drv vibr_Enable(50): vibr enable
+12-16 19:09:43.996     0     0 I mt6358-pmic 1000d000.pwrap: mt6359-pmic: Reg[0xf9e]=0x2,name=bat_l,hwirq=113,type=4
+12-16 19:09:43.996     0     0 I         : [bat_l_int_handler] cur_thd_volt=3550
+12-16 19:09:44.032     0     0 I mt6360_pmu_chg.2.auto: mt6360_get_tchg: tchg = 46
+12-16 19:09:44.419     0     0 I vibrator_drv vibrator_timer_func(131): [vibrator]set vibr_state 0
+12-16 19:09:44.419     0     0 I vibrator_drv off_vibrator(83): update vibrator disable, ldo=1
+12-16 19:09:44.419     0     0 I vibrator_drv vibr_Disable(64): vibr disable
+12-16 19:09:44.420     0     0 I vibrator_drv vibrator_enable(94): [vibrator]cancel hrtimer, cust:25ms, value:550, activate:0, shutdown:0
+12-16 19:09:44.420     0     0 I vibrator_drv off_vibrator(83): update vibrator disable, ldo=0
+12-16 19:09:44.588     0     0 I mt6358-pmic 1000d000.pwrap: mt6359-pmic: Reg[0xf9e]=0x1,name=bat_h,hwirq=112,type=4
+12-16 19:09:44.588     0     0 I         : [bat_h_int_handler] cur_thd_volt=3650
+12-16 19:09:44.589  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:44.625 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=state t=386.39 state=Reward stage=0
+12-16 19:09:44.625 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:44.625 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:44.625 14558 14581 I Unity   : 
+12-16 19:09:45.538     0     0 I         : [ccci0/dpmaif][dpmaif_traffic_monitor_func] g_dp_uid_mask_count = 0
+12-16 19:09:45.538     0     0 I [ccci1/net]to: clr(699:0)
+12-16 19:09:45.538     0     0 I         : [ccci1/net]ccmni0(1,1), irat_MD1, rx=(829,397717,2832), tx=(759,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x3,0x81,0x0,0x0)
+12-16 19:09:45.538     0     0 I [ccci1/net]to: clr(699:0)
+12-16 19:09:45.538     0     0 I         : [ccci1/net]ccmni1(0,0), irat_MD1, rx=(3054,2627113,2832), tx=(1804,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 19:09:45.538     0     0 I [ccci1/net]to: clr(699:0)
+12-16 19:09:45.538     0     0 I         : [ccci1/net]ccmni2(0,0), irat_MD1, rx=(3101,3848111,2832), tx=(363,0,0), txq_len=(0,0), tx_drop=(0,0,0), rx_drop=(0,0), tx_busy=(0,0), sta=(0x2,0x80,0x1,0x1)
+12-16 19:09:45.538     0     0 I         : [ccci1/cif]total cnt=61395;rxq0 isr_cnt=5;rxq1 isr_cnt=1337;rxq2 isr_cnt=0;rxq3 isr_cnt=0;rxq4 isr_cnt=3170;rxq5 isr_cnt=56603;rxq6 isr_cnt=280;rxq7 isr_cnt=0;rxq8 isr_cnt=0;rxq9 isr_cnt=0;rxq10 isr_cnt=0;rxq11 isr_cnt=0;rxq12 isr_cnt=0;rxq13 isr_cnt=0;rxq14 isr_cnt=0;rxq15 isr_cnt=1;rxq16 isr_cnt=0;rxq17 isr_cnt=0;rxq18 isr_cnt=0;rxq19 isr_cnt=0;rxq20 isr_cnt=0;rxq21 isr_cnt=0;rxq22 isr_cnt=0;rxq23 isr_cnt=0;
+12-16 19:09:45.561     0     0 W [name:spm&]Power/swap IdleBus26m: No enter --- IdleSyspll: No enter --- IdleDram: No enter ---
+12-16 19:09:46.031     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16861 n tail=300 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:46.232     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16864 n tail=120 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 19:09:45.792 14558 14558 D gti.InputConnection: onKey: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=158984911000000, downTime=158984911000000, deviceId=-1, source=0x0, displayId=-1 }
+12-16 19:09:45.793 14558 14558 D gti.InputConnection: onKey: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=1, eventTime=158984915000000, downTime=158984915000000, deviceId=-1, source=0x101, displayId=-1 }
+12-16 19:09:45.793 14558 14558 D gti.InputConnection: onKey: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=1, eventTime=158984916000000, downTime=158984915000000, deviceId=-1, source=0x101, displayId=-1 }
+12-16 19:09:45.794 14558 14558 D gti.InputConnection: onKey: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x20, repeatCount=0, eventTime=158984915000000, downTime=158984911000000, deviceId=-1, source=0x0, displayId=-1 }
+12-16 19:09:46.306     0     0 I sd 0    : 0:0:2: [sdc] Synchronizing SCSI cache
+12-16 19:09:45.808 14558 14558 D GameActivity: ************** mainWorkCallback *********
+12-16 19:09:45.808 14558 14558 D gti.InputConnection: setSoftKeyboardActive, active: false
+12-16 19:09:45.808 14558 14558 I ImeTracker: com.RocketArcade.RocketArcade:537881f2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-16 19:09:45.809 14558 14558 D InsetsController: hide(ime())
+12-16 19:09:45.809 14558 14558 I ImeTracker: com.RocketArcade.RocketArcade:537881f2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-16 19:09:45.809 14558 14558 D GameActivity: ************** mainWorkCallback *********
+12-16 19:09:45.809 14558 14558 D gti.InputConnection: setSoftKeyboardActive, active: false
+12-16 19:09:45.809 14558 14558 I ImeTracker: com.RocketArcade.RocketArcade:c82af6d5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-16 19:09:45.810 14558 14558 D InsetsController: hide(ime())
+12-16 19:09:45.810 14558 14558 I ImeTracker: com.RocketArcade.RocketArcade:c82af6d5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-16 19:09:46.315     0     0 I ufshcd-mtk bootdevice: rs,ret 0,7613 us
+12-16 19:09:45.908 14558 14581 I Unity   : ROCKET_FRAME_PROBE event=state t=387.68 state=Hangar stage=0
+12-16 19:09:45.908 14558 14581 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-16 19:09:45.908 14558 14581 I Unity   : RocketGame.Phase0FrameProbe:Update()
+12-16 19:09:45.908 14558 14581 I Unity   : 
+12-16 19:09:46.090  3594  3594 W EffectHeartbeatMonitor: Heartbeat stalled: count=0 unchanged since last check
+12-16 19:09:46.700     0     0 I logd    : logdr: UID=2000 GID=2000 PID=16872 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

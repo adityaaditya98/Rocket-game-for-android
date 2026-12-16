@@ -1,0 +1,22 @@
+PHASE 5 TRANSITION SEQUENCE RE-VERIFICATION OF RETAINED FULL-SEQUENCE LOGCAT
+generated=2026-12-16 after supervisor round-2 review (tooling fix + retained-evidence check)
+inputs: docs/real-hardware/phase5/logcat_transitions.txt (cleared once before transition 1; preserved across all 20 counted deployments), transition_memory.json, transition_*.txt
+
+parser: every ROCKET_FRAME_PROBE event= payload; select event=state state=Hangar; collect stage values in order.
+hangar_state_events=20
+hangar_stage_order=1,2,3,0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3,0
+expected_order=1,2,3,0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3,0
+ordered_hangar_sequence_ok=True
+unity_exceptions=0
+oom_or_fatal=False
+counted_samples_in_json=20
+elapsed_s_min=3.55 elapsed_s_max=4.66
+raw_transition_star_txt_files=23 (20 counted samples + 2 baseline dumps + 1 final dump; excludes transition_memory.txt)
+raw_files=transition_01_arctic.txt, transition_02_volcanic.txt, transition_03_megapolis.txt, transition_04_desert.txt, transition_05_arctic.txt, transition_06_volcanic.txt, transition_07_megapolis.txt, transition_08_desert.txt, transition_09_arctic.txt, transition_10_volcanic.txt, transition_11_megapolis.txt, transition_12_desert.txt, transition_13_arctic.txt, transition_14_volcanic.txt, transition_15_megapolis.txt, transition_16_desert.txt, transition_17_arctic.txt, transition_18_volcanic.txt, transition_19_megapolis.txt, transition_20_desert.txt, transition_baseline_desert_hangar.txt, transition_baseline_desert_hangar_after_warmflight.txt, transition_final_desert_hangar.txt
+
+Tooling state (fixed after round-2 finding):
+  - Tools/RealHardware/phase5_device.py deploy() now reads the latest probe event t before tapping Maps/DEPLOY and calls wait_state("Hangar", timeout=22.0, stage=stage, after_t=before_t), requiring a fresh Hangar state event emitted AFTER the deployment begins (stale historical Hangar events in a preserved logcat can no longer satisfy the wait).
+  - Tools/RealHardware/phase5_runner.py cmd_transitions() PASS condition now enforces the exact ordered Hangar stage sequence ["1","2","3","0"] x5 (not just sample count) and writes ordered_hangar_sequence_ok to transition_memory.txt.
+  - The retained transition run above was captured before the fresh-event after_t fix; its later-transition elapsed_s values (3.55-3.58 s vs 4.19-4.66 s early) reflect that earlier wait semantics. The retained log independently confirms all 20 actual Hangar events in the exact expected order and 0 exceptions, and all memory samples reconcile (peak +9.50% at transition 19, final +1.76%). A device re-run with the fixed fresh-event wait was attempted but the Redmi Note 8 Pro (left at 3% battery with insufficient charging) went offline before the rerun could execute; no fresh-event rerun evidence is claimed.
+
+RESULT: ordered_hangar_sequence_ok=True; 20/20 Hangar events in exact expected order; unity_exceptions=0; memory thresholds PASS (see transition_memory.txt). Fresh-event deploy() fix applied in tooling; on-device rerun pending device reconnection.

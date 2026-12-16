@@ -1,0 +1,899 @@
+{
+  "before": {
+    "Version": 1,
+    "Cash": 1037990,
+    "Missile": 9,
+    "Fuel": 5,
+    "Profit": 1,
+    "CurrentStage": 3,
+    "UnlockedStage": 3,
+    "CompletedStages": 15,
+    "Flights": 297,
+    "Purchases": 12,
+    "NewRecords": 6,
+    "ClaimedMissions": 0,
+    "OwnedCosmetics": 1,
+    "EquippedCosmetics": 1,
+    "LifetimeMeters": 916862,
+    "InvertPitch": false,
+    "Challenge": false,
+    "Vibration": true,
+    "FixedJoystick": false,
+    "ShowGuides": true,
+    "Sensitivity": 1.0,
+    "Volume": 1.0,
+    "Music": 0.699999988079071,
+    "Effects": 1.0,
+    "Quality": 0,
+    "FrameRate": 0,
+    "Records": [
+      {
+        "Meters": 1200,
+        "CrashMeters": 1200,
+        "X": 73.30228424072266,
+        "Y": 34.97633361816406,
+        "Z": 1480.189697265625
+      },
+      {
+        "Meters": 2500,
+        "CrashMeters": 2500,
+        "X": 0.0,
+        "Y": 224.33645629882812,
+        "Z": 2783.23974609375
+      },
+      {
+        "Meters": 4500,
+        "CrashMeters": 4500,
+        "X": 0.0,
+        "Y": 131.73306274414062,
+        "Z": 4780.974609375
+      },
+      {
+        "Meters": 7000,
+        "CrashMeters": 7000,
+        "X": 0.0,
+        "Y": -4.76837158203125e-07,
+        "Z": 7054.03955078125
+      }
+    ]
+  },
+  "after": {
+    "Version": 1,
+    "Cash": 1106642,
+    "Missile": 9,
+    "Fuel": 5,
+    "Profit": 1,
+    "CurrentStage": 3,
+    "UnlockedStage": 3,
+    "CompletedStages": 15,
+    "Flights": 317,
+    "Purchases": 12,
+    "NewRecords": 6,
+    "ClaimedMissions": 0,
+    "OwnedCosmetics": 1,
+    "EquippedCosmetics": 1,
+    "LifetimeMeters": 977714,
+    "InvertPitch": false,
+    "Challenge": false,
+    "Vibration": true,
+    "FixedJoystick": false,
+    "ShowGuides": true,
+    "Sensitivity": 1.0,
+    "Volume": 1.0,
+    "Music": 0.699999988079071,
+    "Effects": 1.0,
+    "Quality": 0,
+    "FrameRate": 0,
+    "Records": [
+      {
+        "Meters": 1200,
+        "CrashMeters": 1200,
+        "X": 73.30228424072266,
+        "Y": 34.97633361816406,
+        "Z": 1480.189697265625
+      },
+      {
+        "Meters": 2500,
+        "CrashMeters": 2500,
+        "X": 0.0,
+        "Y": 224.33645629882812,
+        "Z": 2783.23974609375
+      },
+      {
+        "Meters": 4500,
+        "CrashMeters": 4500,
+        "X": 0.0,
+        "Y": 131.73306274414062,
+        "Z": 4780.974609375
+      },
+      {
+        "Meters": 7000,
+        "CrashMeters": 7000,
+        "X": 0.0,
+        "Y": -4.76837158203125e-07,
+        "Z": 7054.03955078125
+      }
+    ]
+  },
+  "flights": [
+    {
+      "flight": 1,
+      "stage": "desert",
+      "profile": "desert_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 10.96,
+      "flights_before": 297,
+      "flights_after": 298,
+      "cash_before": 1037990,
+      "cash_after": 1039490,
+      "pss_before_kb": 490219,
+      "pss_after_kb": 473103,
+      "graphics_after_kb": 169744,
+      "exceptions": 0,
+      "clean_windows": 1,
+      "windows": [
+        {
+          "t": 20.01,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_01_desert_victory.txt"
+    },
+    {
+      "flight": 2,
+      "stage": "desert",
+      "profile": "desert_miss",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 13.42,
+      "flights_before": 298,
+      "flights_after": 299,
+      "cash_before": 1039490,
+      "cash_after": 1040690,
+      "pss_before_kb": 475633,
+      "pss_after_kb": 472466,
+      "graphics_after_kb": 168784,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 35.01,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 40.01,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_02_desert_miss.txt"
+    },
+    {
+      "flight": 3,
+      "stage": "desert",
+      "profile": "desert_victory",
+      "reused_stage": true,
+      "outcome": "victory",
+      "duration_s": 10.97,
+      "flights_before": 299,
+      "flights_after": 300,
+      "cash_before": 1040690,
+      "cash_after": 1042190,
+      "pss_before_kb": 469850,
+      "pss_after_kb": 474150,
+      "graphics_after_kb": 169864,
+      "exceptions": 0,
+      "clean_windows": 1,
+      "windows": [
+        {
+          "t": 55.01,
+          "frame": [
+            16.7,
+            17.0,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_03_desert_victory.txt"
+    },
+    {
+      "flight": 4,
+      "stage": "desert",
+      "profile": "desert_miss",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 13.42,
+      "flights_before": 300,
+      "flights_after": 301,
+      "cash_before": 1042190,
+      "cash_after": 1043390,
+      "pss_before_kb": 478906,
+      "pss_after_kb": 473658,
+      "graphics_after_kb": 168788,
+      "exceptions": 0,
+      "clean_windows": 1,
+      "windows": [
+        {
+          "t": 75.01,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_04_desert_miss.txt"
+    },
+    {
+      "flight": 5,
+      "stage": "arctic",
+      "profile": "arctic_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 14.58,
+      "flights_before": 301,
+      "flights_after": 302,
+      "cash_before": 1043390,
+      "cash_after": 1046490,
+      "pss_before_kb": 473310,
+      "pss_after_kb": 502502,
+      "graphics_after_kb": 193400,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 95.02,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 100.02,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_05_arctic_victory.txt"
+    },
+    {
+      "flight": 6,
+      "stage": "arctic",
+      "profile": "arctic_miss",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 15.99,
+      "flights_before": 302,
+      "flights_after": 303,
+      "cash_before": 1046490,
+      "cash_after": 1048990,
+      "pss_before_kb": 485770,
+      "pss_after_kb": 483862,
+      "graphics_after_kb": 174280,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 120.02,
+          "frame": [
+            16.7,
+            16.9,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 125.02,
+          "frame": [
+            16.7,
+            16.9,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_06_arctic_miss.txt"
+    },
+    {
+      "flight": 7,
+      "stage": "arctic",
+      "profile": "arctic_victory",
+      "reused_stage": true,
+      "outcome": "victory",
+      "duration_s": 14.58,
+      "flights_before": 303,
+      "flights_after": 304,
+      "cash_before": 1048990,
+      "cash_after": 1052090,
+      "pss_before_kb": 492571,
+      "pss_after_kb": 487771,
+      "graphics_after_kb": 177209,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 140.02,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 145.02,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_07_arctic_victory.txt"
+    },
+    {
+      "flight": 8,
+      "stage": "arctic",
+      "profile": "arctic_miss",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 15.98,
+      "flights_before": 304,
+      "flights_after": 305,
+      "cash_before": 1052090,
+      "cash_after": 1054590,
+      "pss_before_kb": 492746,
+      "pss_after_kb": 491050,
+      "graphics_after_kb": 180024,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 165.03,
+          "frame": [
+            16.7,
+            16.9,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 170.03,
+          "frame": [
+            16.7,
+            16.9,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_08_arctic_miss.txt"
+    },
+    {
+      "flight": 9,
+      "stage": "volcanic",
+      "profile": "volcanic_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 18.21,
+      "flights_before": 305,
+      "flights_after": 306,
+      "cash_before": 1054590,
+      "cash_after": 1059990,
+      "pss_before_kb": 485326,
+      "pss_after_kb": 498694,
+      "graphics_after_kb": 185740,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 190.03,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 195.03,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_09_volcanic_victory.txt"
+    },
+    {
+      "flight": 10,
+      "stage": "volcanic",
+      "profile": "volcanic_miss",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 19.25,
+      "flights_before": 306,
+      "flights_after": 307,
+      "cash_before": 1059990,
+      "cash_after": 1064490,
+      "pss_before_kb": 514963,
+      "pss_after_kb": 538446,
+      "graphics_after_kb": 225328,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 215.03,
+          "frame": [
+            16.7,
+            16.9,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 220.03,
+          "frame": [
+            16.7,
+            16.9,
+            18.0
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_10_volcanic_miss.txt"
+    },
+    {
+      "flight": 11,
+      "stage": "volcanic",
+      "profile": "volcanic_victory",
+      "reused_stage": true,
+      "outcome": "victory",
+      "duration_s": 18.16,
+      "flights_before": 307,
+      "flights_after": 308,
+      "cash_before": 1064490,
+      "cash_after": 1069890,
+      "pss_before_kb": 514602,
+      "pss_after_kb": 506742,
+      "graphics_after_kb": 193568,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 240.04,
+          "frame": [
+            16.7,
+            16.9,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 245.04,
+          "frame": [
+            16.7,
+            17.0,
+            18.1
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_11_volcanic_victory.txt"
+    },
+    {
+      "flight": 12,
+      "stage": "volcanic",
+      "profile": "volcanic_miss",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 19.14,
+      "flights_before": 308,
+      "flights_after": 309,
+      "cash_before": 1069890,
+      "cash_after": 1074390,
+      "pss_before_kb": 515479,
+      "pss_after_kb": 546850,
+      "graphics_after_kb": 233392,
+      "exceptions": 0,
+      "clean_windows": 3,
+      "windows": [
+        {
+          "t": 265.04,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 270.04,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 275.04,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_12_volcanic_miss.txt"
+    },
+    {
+      "flight": 13,
+      "stage": "megapolis",
+      "profile": "megapolis_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 22.53,
+      "flights_before": 309,
+      "flights_after": 310,
+      "cash_before": 1074390,
+      "cash_after": 1082590,
+      "pss_before_kb": 531182,
+      "pss_after_kb": 595262,
+      "graphics_after_kb": 263552,
+      "exceptions": 0,
+      "clean_windows": 4,
+      "windows": [
+        {
+          "t": 290.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 295.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.3
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 300.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 305.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_13_megapolis_victory.txt"
+    },
+    {
+      "flight": 14,
+      "stage": "megapolis",
+      "profile": "megapolis_early_crash",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 6.43,
+      "flights_before": 310,
+      "flights_after": 311,
+      "cash_before": 1082590,
+      "cash_after": 1084188,
+      "pss_before_kb": 593594,
+      "pss_after_kb": 567034,
+      "graphics_after_kb": 235304,
+      "exceptions": 0,
+      "clean_windows": 0,
+      "windows": [],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_14_megapolis_early_crash.txt"
+    },
+    {
+      "flight": 15,
+      "stage": "megapolis",
+      "profile": "megapolis_victory",
+      "reused_stage": true,
+      "outcome": "victory",
+      "duration_s": 22.52,
+      "flights_before": 311,
+      "flights_after": 312,
+      "cash_before": 1084188,
+      "cash_after": 1092388,
+      "pss_before_kb": 568706,
+      "pss_after_kb": 626250,
+      "graphics_after_kb": 294504,
+      "exceptions": 0,
+      "clean_windows": 4,
+      "windows": [
+        {
+          "t": 335.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 340.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 345.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 350.05,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_15_megapolis_victory.txt"
+    },
+    {
+      "flight": 16,
+      "stage": "megapolis",
+      "profile": "megapolis_early_crash",
+      "reused_stage": true,
+      "outcome": "auto_return",
+      "duration_s": 6.42,
+      "flights_before": 312,
+      "flights_after": 313,
+      "cash_before": 1092388,
+      "cash_after": 1093986,
+      "pss_before_kb": 565378,
+      "pss_after_kb": 598647,
+      "graphics_after_kb": 266833,
+      "exceptions": 0,
+      "clean_windows": 0,
+      "windows": [],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_16_megapolis_early_crash.txt"
+    },
+    {
+      "flight": 17,
+      "stage": "desert",
+      "profile": "desert_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 10.85,
+      "flights_before": 313,
+      "flights_after": 314,
+      "cash_before": 1093986,
+      "cash_after": 1095486,
+      "pss_before_kb": 567570,
+      "pss_after_kb": 569539,
+      "graphics_after_kb": 251417,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 380.06,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 385.06,
+          "frame": [
+            16.7,
+            16.8,
+            17.3
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_17_desert_victory.txt"
+    },
+    {
+      "flight": 18,
+      "stage": "arctic",
+      "profile": "arctic_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 14.59,
+      "flights_before": 314,
+      "flights_after": 315,
+      "cash_before": 1095486,
+      "cash_after": 1098586,
+      "pss_before_kb": 537966,
+      "pss_after_kb": 547026,
+      "graphics_after_kb": 228300,
+      "exceptions": 0,
+      "clean_windows": 2,
+      "windows": [
+        {
+          "t": 400.06,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 405.06,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_18_arctic_victory.txt"
+    },
+    {
+      "flight": 19,
+      "stage": "volcanic",
+      "profile": "volcanic_victory",
+      "reused_stage": false,
+      "outcome": "victory",
+      "duration_s": 18.08,
+      "flights_before": 315,
+      "flights_after": 316,
+      "cash_before": 1098586,
+      "cash_after": 1103986,
+      "pss_before_kb": 578151,
+      "pss_after_kb": 551962,
+      "graphics_after_kb": 232000,
+      "exceptions": 0,
+      "clean_windows": 3,
+      "windows": [
+        {
+          "t": 425.06,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 430.06,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        },
+        {
+          "t": 435.07,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_19_volcanic_victory.txt"
+    },
+    {
+      "flight": 20,
+      "stage": "megapolis",
+      "profile": "megapolis_victory",
+      "reused_stage": false,
+      "outcome": "auto_return",
+      "duration_s": 9.69,
+      "flights_before": 316,
+      "flights_after": 317,
+      "cash_before": 1103986,
+      "cash_after": 1106642,
+      "pss_before_kb": 551562,
+      "pss_after_kb": 585930,
+      "graphics_after_kb": 249332,
+      "exceptions": 0,
+      "clean_windows": 1,
+      "windows": [
+        {
+          "t": 455.07,
+          "frame": [
+            16.7,
+            16.8,
+            17.4
+          ],
+          "ok": true,
+          "fails": []
+        }
+      ],
+      "log": "docs/real-hardware/phase5/logcat_soak_flight_20_megapolis_victory.txt"
+    }
+  ],
+  "exceptions_total": 0
+}

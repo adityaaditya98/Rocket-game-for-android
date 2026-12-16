@@ -1,0 +1,148 @@
+IsStatusOverride: false
+ThermalEventListeners:
+	callbacks: 4
+	killed: false
+	broadcasts count: -1
+ThermalStatusListeners:
+	callbacks: 5
+	killed: false
+	broadcasts count: -1
+Thermal Status: 0
+Cached temperatures:
+	Temperature{mValue=28.900002, mType=2, mName=mtktsbattery, mStatus=0}
+	Temperature{mValue=27.000002, mType=5, mName=mtktsbtsmdpa, mStatus=0}
+	Temperature{mValue=45.038002, mType=0, mName=CPU, mStatus=0}
+	Temperature{mValue=45.038002, mType=1, mName=GPU, mStatus=0}
+	Temperature{mValue=45.038002, mType=9, mName=NPU, mStatus=0}
+	Temperature{mValue=30.000002, mType=3, mName=mtktsAP, mStatus=0}
+HAL Ready: true
+HAL connection:
+	ThermalHAL AIDL 3  connected: yes
+Current temperatures from HAL:
+	Temperature{mValue=54.619003, mType=9, mName=NPU, mStatus=0}
+	Temperature{mValue=41.000004, mType=5, mName=mtktsbtsmdpa, mStatus=0}
+	Temperature{mValue=54.619003, mType=0, mName=CPU, mStatus=0}
+	Temperature{mValue=45.000004, mType=3, mName=mtktsAP, mStatus=0}
+	Temperature{mValue=42.100002, mType=2, mName=mtktsbattery, mStatus=0}
+	Temperature{mValue=54.619003, mType=1, mName=GPU, mStatus=0}
+Current cooling devices from HAL:
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-adp-mutt}
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-mutt03}
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-mutt01}
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-mutt00}
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-mdoff}
+	CoolingDevice{mValue=0, mType=5, mName=mtk-cl-vpu}
+	CoolingDevice{mValue=10, mType=3, mName=mtk-cl-gpu}
+	CoolingDevice{mValue=0, mType=2, mName=mtktscpu-sysrst}
+	CoolingDevice{mValue=0, mType=2, mName=cpu29}
+	CoolingDevice{mValue=0, mType=2, mName=cpu23}
+	CoolingDevice{mValue=0, mType=2, mName=cpu21}
+	CoolingDevice{mValue=0, mType=2, mName=cpu20}
+	CoolingDevice{mValue=0, mType=2, mName=cpu31}
+	CoolingDevice{mValue=0, mType=2, mName=cpu18}
+	CoolingDevice{mValue=0, mType=2, mName=cpu17}
+	CoolingDevice{mValue=0, mType=2, mName=cpu33}
+	CoolingDevice{mValue=0, mType=2, mName=cpu15}
+	CoolingDevice{mValue=0, mType=2, mName=cpu10}
+	CoolingDevice{mValue=0, mType=2, mName=cpu08}
+	CoolingDevice{mValue=0, mType=2, mName=cpu07}
+	CoolingDevice{mValue=0, mType=2, mName=cpu03}
+	CoolingDevice{mValue=0, mType=2, mName=cpu28}
+	CoolingDevice{mValue=0, mType=2, mName=cpu00}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-cam00}
+	CoolingDevice{mValue=0, mType=2, mName=cpu_adaptive_1}
+	CoolingDevice{mValue=0, mType=2, mName=cpu30}
+	CoolingDevice{mValue=0, mType=2, mName=cpu11}
+	CoolingDevice{mValue=0, mType=2, mName=cpu06}
+	CoolingDevice{mValue=0, mType=6, mName=mtktswmt-pa2}
+	CoolingDevice{mValue=0, mType=2, mName=cpu32}
+	CoolingDevice{mValue=0, mType=2, mName=cpu_adaptive_2}
+	CoolingDevice{mValue=0, mType=6, mName=mtktswmt-pa1}
+	CoolingDevice{mValue=0, mType=6, mName=tzimgs5-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=tzimgs4-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=tzimgs2-sysrst}
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-mutt02}
+	CoolingDevice{mValue=0, mType=2, mName=cpu_adaptive_0}
+	CoolingDevice{mValue=0, mType=2, mName=cpu04}
+	CoolingDevice{mValue=0, mType=6, mName=tzimgs0-sysrst}
+	CoolingDevice{mValue=0, mType=4, mName=mtktspa-sysrst}
+	CoolingDevice{mValue=0, mType=2, mName=cpu16}
+	CoolingDevice{mValue=0, mType=6, mName=mtktspmic-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mt6359vgpu-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mtktscharger-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mt6359tsx-sysrst}
+	CoolingDevice{mValue=0, mType=1, mName=mtktsbattery-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown03}
+	CoolingDevice{mValue=0, mType=2, mName=cpu22}
+	CoolingDevice{mValue=0, mType=6, mName=mt6359dcxo-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mtktsAP-sysrst}
+	CoolingDevice{mValue=0, mType=2, mName=cpu02}
+	CoolingDevice{mValue=0, mType=2, mName=cpu01}
+	CoolingDevice{mValue=0, mType=2, mName=cpu27}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-cam02}
+	CoolingDevice{mValue=0, mType=6, mName=mtktsbuck-sysrst}
+	CoolingDevice{mValue=0, mType=2, mName=cpu05}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-shutdown02}
+	CoolingDevice{mValue=0, mType=2, mName=cpu25}
+	CoolingDevice{mValue=0, mType=6, mName=mtktswmt-sysrst}
+	CoolingDevice{mValue=0, mType=2, mName=cpu24}
+	CoolingDevice{mValue=0, mType=2, mName=cpu14}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-shutdown01}
+	CoolingDevice{mValue=0, mType=1, mName=mtk-cl-char_curr}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-cam-urgent}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown06}
+	CoolingDevice{mValue=0, mType=6, mName=mt6359vproc-sysrst}
+	CoolingDevice{mValue=0, mType=2, mName=cpu12}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-backlight02}
+	CoolingDevice{mValue=0, mType=2, mName=cpu13}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown05}
+	CoolingDevice{mValue=0, mType=4, mName=mtk-cl-noIMS}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown01}
+	CoolingDevice{mValue=0, mType=6, mName=tzimgs1-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown04}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown02}
+	CoolingDevice{mValue=0, mType=2, mName=cpu09}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-backlight03}
+	CoolingDevice{mValue=0, mType=2, mName=cpu19}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown00}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-kshutdown07}
+	CoolingDevice{mValue=0, mType=6, mName=mt6359vcore-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=tzimgs3-sysrst}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-cam01}
+	CoolingDevice{mValue=0, mType=2, mName=cpu26}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-backlight01}
+	CoolingDevice{mValue=0, mType=6, mName=mtk-cl-shutdown00}
+Temperature static thresholds from HAL:
+	TemperatureThreshold{mType=9, mName=NPU, mHotThrottlingThresholds=[NaN, NaN, NaN, 85.0, 90.0, 100.0, 117.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=5, mName=mtktsbtsmdpa, mHotThrottlingThresholds=[NaN, NaN, NaN, 68.0, 90.0, 100.0, 110.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=0, mName=CPU, mHotThrottlingThresholds=[NaN, NaN, NaN, 85.0, 90.0, 100.0, 117.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=mtktsAP, mHotThrottlingThresholds=[NaN, NaN, NaN, 50.0, 70.0, 80.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=2, mName=mtktsbattery, mHotThrottlingThresholds=[NaN, NaN, NaN, 50.0, 55.0, 59.0, 60.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=1, mName=GPU, mHotThrottlingThresholds=[NaN, NaN, NaN, 85.0, 90.0, 100.0, 117.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+Temperature headroom thresholds:
+[NaN, NaN, NaN, 1.0, 1.6666666, 2.0, 2.3333333]
+
+Current Battery Service state:
+  AC powered: true
+  USB powered: false
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 300900
+ Time when the latest updated value of the Max charging current was sent via battery changed broadcast: +2d0h11m25s954ms
+  Max charging voltage: 3640000
+  Charge counter: 480381
+  status: 4
+  health: 2
+  present: true
+  level: 11
+  scale: 100
+  voltage: 3640
+ Time when the latest updated value of the voltage was sent via battery changed broadcast: +2d0h11m16s562ms
+ The last voltage value sent via the battery changed broadcast: 3640
+  temperature: 410
+  technology: Li-poly
+  Charging state: 0
+  Charging policy: 0
+  Capacity level: -1
+  Maximum capacity: 4367100
+  Design capacity: 4500000

@@ -16,6 +16,8 @@ namespace RocketGame
         private UniversalRenderPipelineAsset instance;
         private RenderPipelineAsset previous;
         public float Emission => tier <= 0 ? .35f : tier == 1 ? .70f : 1f;
+        /// <summary>Read-only diagnostic view of the resolved quality tier (-1 before first Apply, 0 LOW, 1 MEDIUM, 2 HIGH).</summary>
+        public int Tier => tier;
 
         public void Apply(CampaignData data, Camera view, StageWorld world, Light sun, bool betweenFlights)
         {

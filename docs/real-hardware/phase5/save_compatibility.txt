@@ -1,0 +1,25 @@
+PHASE 5 OLD-SAVE COMPATIBILITY EVIDENCE
+Save schema: CampaignData.LatestVersion = 1; StageCount = 4 (unchanged from Phase 0).
+SaveManager compatibility guards verified by code + validator --gate 5: JSON object bounds check, header Version/Cash parse,
+  header.Version > LatestVersion -> Newer/read-only, primary -> backup fallback, atomic temp write + File.Replace backup,
+  JsonUtility.FromJsonOverwrite + CampaignData.Normalize() repair (clamps/arrays/records/unlocks), read-only temporary progress notice.
+
+Device test: final APK installed with `adb -s cmkr6px47pugmzlv install -r` over the existing campaign-complete save (no wipe, no schema change).
+Snapshot before final install vs immediately after final launch on device:
+  fields_identical=True (27 keys compared)
+  Version=1 CompletedStages=15 UnlockedStage=3 CurrentStage=3 Flights=217 Cash=641336 Missile=9 Fuel=5 Profit=1
+  OwnedCosmetics=1 EquippedCosmetics=1 Quality=0 FrameRate=0 ShowGuides=True FixedJoystick=False
+  Records meters=[1200, 2500, 4500, 7000]; all four stages COMPLETE (bit 0..3 set in 15).
+  Evidence files: device_save_before_final.json, device_save_after_final_launch.json (+ backup snapshot).
+
+Live device progression during Phase 5 testing (expected from real flights, schema unchanged):
+  soak20: Flights 297->317, Cash 1,037,990->1,106,642, CompletedStages 15->15, Version 1.
+  thermal soak/transitions/visuals continued incrementing Flights/Cash with CompletedStages 15 and Version 1 preserved.
+
+Automated EditMode tests (Phase5SaveCompatibilityTests, 5/5 pass):
+  - PreVersionSaveWithCashLoadsWithDefaultsAndRoundTrips (pre-Version save with Cash + empty Records -> defaults, round-trip)
+  - OlderSchemaMissingNewerSettingsPreservesAllKnownFields (older partial schema -> known fields preserved, new settings defaults)
+  - CampaignCompleteDeviceSaveFixtureLoadsWithAllProgressPreserved (campaign-complete device save fixture preserved; round-trip)
+  - NewerVersionPrimaryOrBackupIsReadOnlyAndNeverOverwritten (Version 42 primary/backup -> temporary/read-only, file never overwritten)
+  - OldSaveCorruptionStillRecoversLastValidBackup (corrupt primary recovers backup)
+Existing SaveManagerTests (4 tests), CampaignTests, Test-Campaign.ps1 (36/36) and PlayMode flight/stage suites all green.

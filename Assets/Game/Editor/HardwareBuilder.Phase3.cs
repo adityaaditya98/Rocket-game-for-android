@@ -272,6 +272,18 @@ namespace RocketGame.Editor
                 EnsureNewPhase3Material(ctx, MatSpec.Paint("Megapolis_ContainerTeal", new Color32(20, 148, 148, 255)));
             }
             ctx.Log.AppendLine($"[{ctx.Key}] Phase 3 material palette resolved: {ctx.MaterialMap.Count} materials");
+            // Phase 5 release hardening: repeated Megapolis city-kit instances share meshes/materials; enabling
+            // GPU instancing on their materials keeps draw calls inside the flight budget on device. Repro: a clean
+            // generator run sets the same flag as Phase5ContentBuilder.EnableBackdropInstancing.
+            foreach (string instancedName in Phase5ContentBuilder.InstancedMegapolisMaterials)
+            {
+                if (ctx.MaterialMap.TryGetValue(instancedName, out Material instancedMaterial) && instancedMaterial != null
+                    && !instancedMaterial.enableInstancing)
+                {
+                    instancedMaterial.enableInstancing = true;
+                    EditorUtility.SetDirty(instancedMaterial);
+                }
+            }
         }
 
         // ------------------------------------------------------------------ Phase 3 world prefab creation
